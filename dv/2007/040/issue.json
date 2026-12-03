@@ -1,0 +1,162 @@
+{
+  "number": 40,
+  "year": 2007,
+  "publishedAt": "2007-05-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3662",
+      "title": "Закон за изменение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3662",
+      "textSha256": "c47987a990b80fd5327b060d036686228b01d59297174b404dce814799cc4f22",
+      "path": "materials/3662.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "3663",
+      "title": "Закон за изменение на Закона за ветераните от войните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3663",
+      "textSha256": "2b473b291b4e34f2816e96b9c3acdce7f2d49571a195c59a8ab3319641923d36",
+      "path": "materials/3663.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3664",
+      "title": "Закон за изменение и допълнение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3664",
+      "textSha256": "2f1bd5ed4724e9a041189b9680346c941962db039fd5af753fcae63b3a772143",
+      "path": "materials/3664.md",
+      "targetLawCodes": [
+        "ZZBUT"
+      ]
+    },
+    {
+      "idMat": "3665",
+      "title": "Закон за ратифициране на Конвенцията, съставена на основание член К.3 от Договора за Европейския съюз, за лишаването от право да се управлява моторно превозно средство",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3665",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3666",
+      "title": "Решение за приемане на Годишна работна програма на Народното събрание по въпросите на Европейския съюз (2007 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3667",
+      "title": "Постановление № 106 от 8 май 2007 г. за приемане на Правилник за организацията и дейността на Междуведомствената комисия за възстановяване и подпомагане към Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3667",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3668",
+      "title": "Постановление № 107 от 8 май 2007 г. за изменение и допълнение на Правилника за издаване на българските документи за самоличност, приет с Постановление № 61 на Министерския съвет от 1999 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3669",
+      "title": "Постановление № 111 от 15 май 2007 г. за приемане на Наредба за образуване на средствата за работна заплата в търговските дружества с над 50 на сто държавно или общинско участие в капитала през 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3670",
+      "title": "Решение № 323 от 8 май 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - баластра, обект - изключителна държавна собственост, от находище “Узунпара”, общини Стамболийски и “Родопи”, област Пловдив, на “АГРО ЕРГ” - ООД, Пловдив",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3671",
+      "title": "Споразумение за сътрудничество между Министерството на отбраната на Република България и Министерството на националната отбрана на Китайската народна република",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3672",
+      "title": "Приложение А към Военнотехническото споразумение - Споразумения относно статута на Международните сили за поддържане на сигурността в Афганистан",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3673",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Гаранционния фонд",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3673",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3674",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Комисията за защита на личните данни и нейната администрация",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3675",
+      "title": "Наредба № 10 от 7 май 2007 г. за условията и реда за подаване на заявления за подпомагане и за плащане при преструктуриране и конверсия на винени лозя",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3676",
+      "title": "Наредба № 16-437 от 4 май 2007 г. за условията и реда за извършване на дейности с токсичните химически вещества и техните прекурсори",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3677",
+      "title": "Наредба № 21 от 25 април 2007 г. за правилата за освидетелстване при определяне на медицинската годност за летателна работа и други видове авиационни дейности в гражданското въздухоплаване",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3677",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3678",
+      "title": "Инструкция № Iз-723 от 16 април 2007 г. за взаимодействието между Министерството на вътрешните работи и Националната служба за охрана при президента на Република България",
+      "issuer": "Министерство на вътрешните работи, Национална служба за охрана",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3678",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3679",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 5 от 2005 г. за приемане и съхраняване на разплащателните ведомости на прекратени осигурители без правоприемник",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3679",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "law_code": "ZKSD",
+  "law_title": "Закон за кредитиране на студенти и докторанти",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2008-08-05",
+      "path": "versions/2008-08-05.md"
+    },
+    {
+      "date": "2009-05-01",
+      "path": "versions/2009-05-01.md",
+      "diff_from_prev": "diffs/2008-08-05_to_2009-05-01.diff"
+    },
+    {
+      "date": "2009-09-15",
+      "path": "versions/2009-09-15.md",
+      "diff_from_prev": "diffs/2009-05-01_to_2009-09-15.diff"
+    },
+    {
+      "date": "2010-01-01",
+      "path": "versions/2010-01-01.md",
+      "diff_from_prev": "diffs/2009-09-15_to_2010-01-01.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2010-01-01_to_2013-08-02.diff"
+    },
+    {
+      "date": "2015-01-01",
+      "path": "versions/2015-01-01.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2015-01-01.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2015-01-01_to_2026-01-01.diff"
+    },
+    {
+      "date": "2026-01-23",
+      "path": "versions/2026-01-23.md",
+      "diff_from_prev": "diffs/2026-01-01_to_2026-01-23.diff"
+    }
+  ]
+}

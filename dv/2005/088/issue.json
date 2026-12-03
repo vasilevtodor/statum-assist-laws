@@ -1,0 +1,143 @@
+{
+  "number": 88,
+  "year": 2005,
+  "publishedAt": "2005-11-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "992",
+      "title": "Закон за изменение и допълнение на Закона за биологичното разнообразие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=992",
+      "textSha256": "b9a1122653659cd6d67c0cc4bccdd9258c9240a13acaa943fa1695f7ac2e430f",
+      "path": "materials/992.md",
+      "targetLawCodes": [
+        "ZBR",
+        "ZUT",
+        "ZLOD",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "993",
+      "title": "Закон за националната стандартизация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=993",
+      "textSha256": "5e0609f4dcb77527da894ac27fcfa78b1c8f6ed7d61471a6bb3f69bcdc639b5c",
+      "path": "materials/993.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "994",
+      "title": "Закон за изменение и допълнение на Закона за далекосъобщенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=994",
+      "textSha256": "d82a2cee49e8c00d7566c0cfb3f27aec0214d6fc5740166ecbd2578bc9c163b4",
+      "path": "materials/994.md",
+      "targetLawCodes": [
+        "ZPU",
+        "ZOVSRB",
+        "ZBIYE",
+        "ZVV",
+        "ZGMO",
+        "ZGV",
+        "ZJT",
+        "ZAP",
+        "ZMPVVP",
+        "ZKPO",
+        "ZPSK",
+        "ZZ2",
+        "ZI",
+        "ZLZ",
+        "ZOOS",
+        "ZP3",
+        "ZRT",
+        "ZRR",
+        "ZRKZGT",
+        "ZRA",
+        "ZS2",
+        "ZTIP",
+        "ZTOTK",
+        "ZUO",
+        "ZUT",
+        "ZFVS",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "995",
+      "title": "Закон за ратифициране на Конвенцията за Европейския институт за гората",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "996",
+      "title": "Постановление № 225 от 28 октомври 2005 г. за разрешаване на бюджетни кредити за сметка на държавни инвестиционни заеми по бюджетите на Министерството на труда и социалната политика и Министерството на транспорта и за предоставяне на допълнителни средства на Национална компания “Железопътна инфраструктура” за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=996",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "997",
+      "title": "Постановление № 226 от 28 октомври 2005 г. за въвеждане на автономни мерки за суспендиране на митата за внос на червено и бяло грозде за преработка",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "998",
+      "title": "Постановление № 227 от 28 октомври 2005 г. за въвеждане на автономни мерки за суспендиране на митата за внос на корнишони и сладки пиперки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "999",
+      "title": "Изменение и допълнение на Приложение III на Конвенцията относно процедурата по предварително обосновано съгласие при международната търговия с определени опасни химични вещества и пестициди",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1000",
+      "title": "Приложение VI на Конвенцията относно процедурата по предварително обосновано съгласие при международната търговия с определени опасни химични вещества и пестициди",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1000",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1001",
+      "title": "Наредба № 13 от 27 октомври 2005 г. за условията и реда за подаване на досиета и упражняване на контрол на съответствието на географски означения на земеделски и хранителни продукти",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1002",
+      "title": "Наредба № 14 от 27 октомври 2005 г. за условията и реда за издаване на разрешителни за въвеждане на неместни или повторно въвеждане на местни дървесни, храстови и ловни видове в природата и отчитане мнението на обществеността в района на повторно въвеждане",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1003",
+      "title": "Наредба № 18 от 20 октомври 2005 г. за контрол върху качеството на банкнотите и монетите в налично-паричното обращение",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1003",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "number": 50,
+  "year": 2026,
+  "publishedAt": "2026-06-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "243580",
+      "title": "Закон за изменение на Закона за държавната финансова инспекция",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243580",
+      "textSha256": "a6c5d0067f4857131c85a8b3445c252eb1c47c96a928838ab3ec8c2d23bd107b",
+      "path": "materials/243580.md",
+      "targetLawCodes": [
+        "ZDFI"
+      ]
+    },
+    {
+      "idMat": "243751",
+      "title": "Правилник за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243760",
+      "title": "Постановление № 65 от 29 май 2026 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243627",
+      "title": "Многостранно споразумение между компетентните органи за автоматичен обмен на информация съгласно Рамката за предоставяне на информация за криптоактиви",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243628",
+      "title": "Допълнение към Многостранното споразумение между компетентните органи за автоматичен обмен на информация за финансови сметки",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243628",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243743",
+      "title": "Поправка на явна техническа грешка при обнародването на Наредбата за изменение и допълнение на Наредба № 9 от 2023 г. за условията и реда за прилагане на интервенциите „Биологично растениевъдство“ и „Биологично пчеларство“, включени в Стратегическия план за развитието на земеделието и селските райони за периода 2023 – 2027 г. на Министерството на земеделието и храните (ДВ, бр. 34 от 7 април 2026 г.)",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243743",
+      "targetLawCodes": []
+    }
+  ]
+}

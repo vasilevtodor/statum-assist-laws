@@ -1,0 +1,122 @@
+{
+  "number": 61,
+  "year": 2015,
+  "publishedAt": "2015-08-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "96378",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96378",
+      "textSha256": "7679a591242470f048c76765dc3423fa813c611274216fc2d098cc629dbf35eb",
+      "path": "materials/96378.md",
+      "targetLawCodes": [
+        "ZDFGUD",
+        "ZZO",
+        "ZMVR",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "96388",
+      "title": "Закон за изменение и допълнение на Закона за общинския дълг",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96388",
+      "textSha256": "3ea4c3ff3ac79f2577f868c4c6d8565cb28219db4dc35323c4c8ba6924279d76",
+      "path": "materials/96388.md",
+      "targetLawCodes": [
+        "ZOD"
+      ]
+    },
+    {
+      "idMat": "96404",
+      "title": "Закон за изменение и допълнение на Закона за банковата несъстоятелност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96404",
+      "textSha256": "5732248e86078617fd7681e1302d904498f9363effedd4780e326caa213fd407",
+      "path": "materials/96404.md",
+      "targetLawCodes": [
+        "ZBN"
+      ]
+    },
+    {
+      "idMat": "96405",
+      "title": "Закон за управление и функциониране на системата за защита на националната сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96405",
+      "targetLawCodes": [],
+      "textSha256": "8a639e67878a992518edf6bc644a51ff11714d0803c4d35fe468d4878820f16f",
+      "path": "materials/96405.md"
+    },
+    {
+      "idMat": "96406",
+      "title": "Закон за Националната служба за охрана",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96406",
+      "textSha256": "14fe7eafe949100fb6cdc9c0ea68669d6a9a60c6255682e6dc775e67a862f5c3",
+      "path": "materials/96406.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96387",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96387",
+      "textSha256": "05492512662d830506ba404e33a1348ef4f1147d5977825126bc89e88285172a",
+      "path": "materials/96387.md",
+      "targetLawCodes": [
+        "ZS",
+        "ZBR",
+        "ZV2",
+        "ZVSN",
+        "ZV3",
+        "ZVSGZG",
+        "ZVSONI",
+        "ZDS2",
+        "ZJ",
+        "ZZT",
+        "ZKIR",
+        "ZOSOI",
+        "ZOZZ",
+        "ZPZP",
+        "ZPSK",
+        "ZPPCK",
+        "ZSKI",
+        "ZSN",
+        "ZUT",
+        "ZUQK"
+      ]
+    },
+    {
+      "idMat": "96585",
+      "title": "Указ № 162 за насрочване на избори за общински съветници и за кметове на 25 октомври 2015 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96586",
+      "title": "Указ № 163 за определяне на 25 октомври 2015 г. за дата на произвеждане на национален референдум с въпрос: „Подкрепяте ли да може да се гласува и дистанционно по електронен път при произвеждане на изборите и референдумите?“",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96517",
+      "title": "Решение № 1512-МИ от 4 август 2015 г. относно утвърждаване образци на изборните книжа за произвеждане на избори за общински съветници и кметове",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96517",
+      "targetLawCodes": []
+    }
+  ]
+}

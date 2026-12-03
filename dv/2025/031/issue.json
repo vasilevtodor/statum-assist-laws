@@ -1,0 +1,82 @@
+{
+  "number": 31,
+  "year": 2025,
+  "publishedAt": "2025-04-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "233836",
+      "title": "Закон за изискванията за достъпност на продукти и услуги",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233836",
+      "textSha256": "10c75e3299f37d9e2f8ed8ba75604810e1403cdac5babb000ad8cd7307fb6e60",
+      "path": "materials/233836.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233909",
+      "title": "Закон за ратифициране на Международен договор (Letter of Offer and Acceptance – LOA) BU-P-LBI „Придобиване на оборудване за комуникационна сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233909",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234047",
+      "title": "Решение за избиране на секретар на Петдесет и първото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234047",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234024",
+      "title": "Указ № 57 за награждаване на проф. Ма Сипу – гражданин на Китайската народна република, с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234024",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234012",
+      "title": "Постановление № 24 от 8 април 2025 г. за организация и координация на подготовката на Социалния план за климата на Република България и за определяне на органите и структурите, отговорни за неговата подготовка и управление, и на техните основни функции",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234048",
+      "title": "Постановление № 25 от 9 април 2025 г. за одобряване на промени по бюджета на Министерството на отбраната за 2025 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234048",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234061",
+      "title": "Постановление № 26 от 9 април 2025 г. за приемане на Устройствен правилник на Министерството на електронното управление",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234061",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233927",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-773 от 2015 г. за условията и реда за осигуряване на храна или левовата й равностойност на служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233928",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-1289 от 30 септември 2022 г. за организация на дейността в Министерството на вътрешните работи по териториалното обслужване на населението",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233928",
+      "targetLawCodes": []
+    }
+  ]
+}

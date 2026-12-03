@@ -1,0 +1,140 @@
+{
+  "number": 60,
+  "year": 2019,
+  "publishedAt": "2019-07-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "139975",
+      "title": "Закон за изменение на Закона за държавния бюджет на Република България за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139975",
+      "textSha256": "f8b9e0d301aa57a99ff28ff4f72e5110b0106b3e9920d0dfd6fee551976e56b4",
+      "path": "materials/139975.md",
+      "targetLawCodes": [
+        "ZPP",
+        "ZDS2",
+        "ZOS"
+      ]
+    },
+    {
+      "idMat": "139795",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139795",
+      "textSha256": "dda6516f061aae38203204ea7058f48f5b73271f1d6b1b5048b9033a277457e4",
+      "path": "materials/139795.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "139849",
+      "title": "Закон за допълнение на Закона за концесиите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139849",
+      "textSha256": "d9996e9fae312353ae83019b32bcda0c2ad65bbbe0ee36bff01fe40ab8009445",
+      "path": "materials/139849.md",
+      "targetLawCodes": [
+        "ZK2",
+        "ZT2",
+        "ZUQK",
+        "ZZWOS"
+      ]
+    },
+    {
+      "idMat": "139850",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139850",
+      "textSha256": "b381ec726e5ff4c4f04060a4e841f0e0a55dcdf76b74ca635dd9712628c26af0",
+      "path": "materials/139850.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139851",
+      "title": "Закон за ратифициране на Рамково споразумение между Министерството на икономиката на Република България и Lockheed Martin Global INC относно програма за индустриално сътрудничество F-16 блок 70",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139851",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140042",
+      "title": "Закон за ратифициране на международен договор (LOA) BU-D-SAB „Самолети F-16 Block 70 и свързана с тях поддръжка“ (F-16 Block 70 aircraft and associated support), международен договор (LOA) BU-D-AAA „Боеприпаси в подкрепа на F-16“ (Munitions in support of the F-16), международен договор (LOA) BU-P-AAD „Sidewinder AIM 9X Блок II ракети, свързани материали и услуги“ (Sidewinder AIM 9X Block II Missiles, associated material and services) и международен договор (LOA) BU-P-LAR „Многофункционална система за разпределение на информация – Съвместна тактическа радиосистема (MIDS JTRS) (5) и свързана с нея поддръжка и оборудване“ (Multifunctional Information Distribution System Joint Tactical Radio System (MIDS JTRS) (5) and related support and equipment)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140053",
+      "title": "Решение по Годишния доклад за дейността на Комисията за защита на конкуренцията за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140054",
+      "title": "Решение за създаване на Временна анкетна комисия за изясняване на всички факти и обстоятелства около случая с източване на информация от електронната база данни на Националната агенция за приходите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140054",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140013",
+      "title": "Постановление № 188 от 25 юли 2019 г. за изменение и допълнение на Правилника за прилагане на Закона за семейни помощи за деца, приет с Постановление № 139 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139909",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139909",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139972",
+      "title": "Правилник за администрацията на Върховния административен съд",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139972",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139930",
+      "title": "Правилник за дейността на Комисията за защита на личните данни и на нейната администрация",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139921",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-3 от 2011 г. за условията, размерите и реда за изплащане на допълнително възнаграждение за рискове за живота и здравето, които не могат да бъдат отстранени, ограничени или намалени, за военнослужещите и цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140008",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-29 от 2010 г. за условията и реда за адаптация на военнослужещите от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия при освобождаване от военна служба",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140008",
+      "targetLawCodes": []
+    }
+  ]
+}

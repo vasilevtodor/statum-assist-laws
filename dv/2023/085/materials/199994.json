@@ -1,0 +1,18 @@
+{
+  "idMat": "199994",
+  "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199994",
+  "textSha256": "4cadb4af710415c994c75afe8f8285baee22307ef11af6ca307e754a35ea98e4",
+  "path": "materials/199994.md",
+  "targetLawCodes": [
+    "ZKFN",
+    "ZDKISD",
+    "ZPFI",
+    "KZ",
+    "ZKI",
+    "ZVPKII",
+    "ZKNIP"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "number": 104,
+  "year": 2013,
+  "publishedAt": "2013-12-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "80752",
+      "title": "Закон за изменение и допълнение на Закона за уреждане правата на граждани с многогодишни жилищно-спестовни влогове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80752",
+      "textSha256": "08b0c736da5cf610ccaebad139d5999bb02ed937d7a2e00fe4d960ded4c3acf8",
+      "path": "materials/80752.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80751",
+      "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80751",
+      "textSha256": "5d4d3d2a2a17ff09d0b7598fc833dceabcf3acd3edb91884e409a92e8391fa8b",
+      "path": "materials/80751.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "80750",
+      "title": "Закон за допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80750",
+      "textSha256": "5cfb293988a51aa8249a1689f61398b1703cb0f19b5c8d5f2ebafff9558af03d",
+      "path": "materials/80750.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "80801",
+      "title": "Решение № 11 от 26 ноември 2013 г. по конституционно дело № 20 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80767",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Националната служба по зърното към министъра на земеделието и храните",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80767",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80754",
+      "title": "Наредба за изменение и допълнение на Наредба № 20 от 2001 г. за условията и реда, при които лекарствените продукти, съдържащи наркотични вещества, могат да бъдат освободени от някои мерки за контрол",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80729",
+      "title": "Наредба за изменение и допълнение на Наредба № 54 от 2004 г. за техническите изисквания и оценяване съответствието на оборудването на морските кораби",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80729",
+      "targetLawCodes": []
+    }
+  ]
+}

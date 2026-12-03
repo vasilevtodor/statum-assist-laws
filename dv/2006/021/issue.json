@@ -1,0 +1,118 @@
+{
+  "number": 21,
+  "year": 2006,
+  "publishedAt": "2006-03-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1520",
+      "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1520",
+      "textSha256": "bd5921107ff4e6950bd3b7b447d82d0ac7589fc210ebcca148c546df627e5c50",
+      "path": "materials/1520.md",
+      "targetLawCodes": [
+        "ZSPD"
+      ]
+    },
+    {
+      "idMat": "1521",
+      "title": "Закон за изменение и допълнение на Закона за паметниците на културата и музеите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1521",
+      "textSha256": "51596cf07a13de707e893cb42cac31926d806434f71b6492e9d1a400fd842e78",
+      "path": "materials/1521.md",
+      "targetLawCodes": [
+        "ZZRK"
+      ]
+    },
+    {
+      "idMat": "1522",
+      "title": "Закон за изменение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1522",
+      "textSha256": "d249840f8a4f7495e9cecac3a4bf070eb0340201e6b3ac695b8d618c3111f646",
+      "path": "materials/1522.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "1523",
+      "title": "Закон за финансовото управление и контрол в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1523",
+      "textSha256": "e042e7eca992a9b124a6883b8293bae10f9765259382c396c0af836d240c6b30",
+      "path": "materials/1523.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1524",
+      "title": "Постановление № 42 от 1 март 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1524",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54710",
+      "title": "Поправка в Постановление № 34 на Министерския съвет от 2006 г. за приемане на Устройствен правилник на Министерството на външните работи (ДВ, бр. 19 от 2006 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54710",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1525",
+      "title": "Спогодба между Република България и Великото херцогство Люксембург за социално осигуряване",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1525",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1526",
+      "title": "Наредба за изменение и допълнение на Наредба № I-45 от 2000 г. за регистрацията, отчета, пускането в движение и спирането от движение на моторните превозни средства и на ремаркетата, теглени от тях",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1526",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1527",
+      "title": "Наредба № 21 от 10 февруари 2006 г. за максимално допустимите концентрации на нежелани субстанции и продукти във фуражите",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1528",
+      "title": "Наредба № 22 от 10 февруари 2006 г. за условията и реда за обезвреждане на странични животински продукти и на продукти, получени от тях, и на специфичнорискови материали извън обектите, регистрирани в РВМС",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1528",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1529",
+      "title": "Наредба № 23 от 22 февруари 2006 г. за реда за водене на регистър на договорите за влог на зърно от регистрирани зърнохранилища",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1529",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1530",
+      "title": "Наредба № 24 от 28 февруари 2006 г. за реда за пускане на пазара на употребявана земеделска и горска техника и резервни части, осигуряващи нейната безопасност",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1530",
+      "targetLawCodes": []
+    }
+  ]
+}

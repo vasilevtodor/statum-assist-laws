@@ -1,0 +1,70 @@
+{
+  "number": 15,
+  "year": 2021,
+  "publishedAt": "2021-02-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "155923",
+      "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155923",
+      "textSha256": "76f826b8ca02cf8a7ce255679de2dfd78d87876b3305ea1ff048400648dded6d",
+      "path": "materials/155923.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155953",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155953",
+      "textSha256": "bc1667c84d506cf0fb8f4d7fdf0926b22e04effb5f030a958f3c024e3f5b5eec",
+      "path": "materials/155953.md",
+      "targetLawCodes": [
+        "ZARIDS"
+      ]
+    },
+    {
+      "idMat": "156070",
+      "title": "Указ № 56 за насрочване на частичен избор за кмет на кметство Вресово, община Руен, област Бургас, на 27 юни 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156070",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155304",
+      "title": "Изменения и допълнения на Приложения „А“ и „В“ на Европейската спогодба за международен превоз на опасни товари по шосе (ADR)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155304",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155863",
+      "title": "Правилник за организацията на дейността на Помирителната комисия по Закона за храните",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155863",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155707",
+      "title": "Наредба № 1 от 28 януари 2021 г. за утвърждаване на медицински стандарт „Ортопедия и травматология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155707",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155970",
+      "title": "Наредба № 6 от 11 февруари 2021 г. за условията и реда за провеждане на следдипломно обучение в областта на ветеринарната медицина",
+      "issuer": "Министерство на земеделието, храните и горите, Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155970",
+      "targetLawCodes": []
+    }
+  ]
+}

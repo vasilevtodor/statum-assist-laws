@@ -1,0 +1,68 @@
+{
+  "number": 87,
+  "year": 2018,
+  "publishedAt": "2018-10-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "130725",
+      "title": "Закон за изменение на Закона за ратифициране на Конвенцията за премахване на изискването за легализация на чуждестранни публични актове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130725",
+      "textSha256": "40281253c8f762e29c04a54e83aefe3c805cd11e081ff7408d45dae6fa07aa32",
+      "path": "materials/130725.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130726",
+      "title": "Закон за ратифициране на Споразумението между Република България и Организацията на Обединените нации по прехрана и земеделие (ФАО) за изграждане на Субрегионално техническо звено в гр. Бургас за оказване на съдействие на операциите по Проект „BlackSea4Fish“, сключено чрез размяна на писма",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130726",
+      "textSha256": "606ff4b618be943420f63c367f0681ff576b78606c633793f11bec6ac218e045",
+      "path": "materials/130726.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130727",
+      "title": "Закон за ратифициране на Протокола за удължаване на срока на действие на Споразумението между правителството на Република България и правителството на Съединените американски щати за научно-технологично сътрудничество, подписано на 4 януари 2008 г. във Вашингтон",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130727",
+      "textSha256": "86e98a283621a84fbfe117b67c2dfcad8ce019480caedbc604da2cc764a20030",
+      "path": "materials/130727.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130794",
+      "title": "Решение № 14 от 9 октомври 2018 г. по конституционно дело № 12 от 2017 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130794",
+      "textSha256": "6d897fbef0b19a55bf640fd3d01d59a311b72db1a039b0b030cbcf13d11d1fcb",
+      "path": "materials/130794.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130806",
+      "title": "Наредба за изменение и допълнение на Наредба № 13 от 2004 г. за реда за издаване на разрешения на производители и заготвители на посевен и посадъчен материал и за регистрация на търговци на посевен и посадъчен материал",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130806",
+      "textSha256": "133882183ba4835fc1e33b48e94603474c1f25946be7a6d4b6c5026459bac524",
+      "path": "materials/130806.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130750",
+      "title": "Наредба № 18 от 9 октомври 2018 г. за придобиване на квалификация по професията „Хотелиер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130750",
+      "textSha256": "80cb43bb2a596bc3d7a54b823fa4ec184281c812157a68ce14fdff163c04185f",
+      "path": "materials/130750.md",
+      "targetLawCodes": []
+    }
+  ]
+}

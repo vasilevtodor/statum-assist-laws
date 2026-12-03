@@ -1,0 +1,92 @@
+{
+  "number": 95,
+  "year": 2016,
+  "publishedAt": "2016-11-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "109378",
+      "title": "Закон за независимия финансов одит",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109378",
+      "textSha256": "e95aaba42d40cd90f7a11bf97250bfb013a60d3643c32fba380dec14427fb5c8",
+      "path": "materials/109378.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109377",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109377",
+      "textSha256": "6110ad1dbb2689054dca8e6bca0117327b8509ddb8ccd013f1a14238ba531a80",
+      "path": "materials/109377.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109489",
+      "title": "Наредба за изменение на Наредба № Із-2205 от 2012 г. за условията и реда за извършване на контрол върху дейностите с оръжия, боеприпаси, взривни вещества и пиротехнически изделия",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109489",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109375",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2010 г. за търговия на овощен посадъчен материал и овощни растения, предназначени за производство на плодове на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109463",
+      "title": "Наредба № 20 от 18 ноември 2016 г. за съдържанието, условията и реда за създаването и поддържането на горскостопанските карти",
+      "issuer": "Министерство на земеделието и храните, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109463",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109498",
+      "title": "Наредба за изменение на Наредба № Н-00-0001 от 2011 г. за извършване на теренни археологически проучвания",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109498",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109458",
+      "title": "Наредба № 14 от 16 ноември 2016 г. за представителното облекло на лицата от институциите в системата на предучилищното и училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109484",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2010 г. за проектиране, изграждане и поддържане на електрически уредби за ниско напрежение в сгради",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109484",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109307",
+      "title": "Наредба № РД-07-5 от 15 ноември 2016 г. за минималните изисквания за осигуряване на здравето и безопасността на работещите при рискове, свързани с експозиция на електромагнитни полета",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109307",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109339",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 2009 г. за лицензиране на платежните институции, дружествата за електронни пари и операторите на платежни системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109339",
+      "targetLawCodes": []
+    }
+  ]
+}

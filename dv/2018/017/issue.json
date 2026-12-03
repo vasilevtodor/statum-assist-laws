@@ -1,0 +1,208 @@
+{
+  "number": 17,
+  "year": 2018,
+  "publishedAt": "2018-02-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "122792",
+      "title": "Закон за изменение и допълнение на Закона за железопътния транспорт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122792",
+      "textSha256": "3a761c4649201922102a45fd746c76814e3f775c0a1dd9d663a99887aff4d43f",
+      "path": "materials/122792.md",
+      "targetLawCodes": [
+        "ZJT",
+        "ZVD"
+      ]
+    },
+    {
+      "idMat": "122794",
+      "title": "Закон за изменение и допълнение на Закона за фуражите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122794",
+      "textSha256": "124f7aec09b29a989485e4e211c6c958551884e0711d9694d77f3bc0dabe2924",
+      "path": "materials/122794.md",
+      "targetLawCodes": [
+        "ZF",
+        "ZVD",
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "122791",
+      "title": "Закон за изменение на Закона за държавните такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122791",
+      "textSha256": "a212e4c8323362b41897c5c32a80775a2a6aad8bb5497350da3d9e856366c146",
+      "path": "materials/122791.md",
+      "targetLawCodes": [
+        "ZDT",
+        "ZVO",
+        "ZZO",
+        "ZJT",
+        "ZZJ",
+        "ZLOD",
+        "ZVD",
+        "ZDP",
+        "ZUZSO"
+      ]
+    },
+    {
+      "idMat": "122790",
+      "title": "Закон за изменение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122790",
+      "textSha256": "6bfa0d32354ed88c4c9ade59b53ed526b3a38040011a4d3441a925201ef0b416",
+      "path": "materials/122790.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "122705",
+      "title": "Закон за изменение и допълнение на Закона за защита на класифицираната информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122705",
+      "textSha256": "a94074a5f8f8c5842ff279e9a24c809a42bfac80ff6a8938325aab5d1592c79e",
+      "path": "materials/122705.md",
+      "targetLawCodes": [
+        "ZZKI"
+      ]
+    },
+    {
+      "idMat": "122793",
+      "title": "Закон за допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122793",
+      "textSha256": "320886753a7e709c818b675e62c16eb5d6e33a20d224c90e29c31339adeabddf",
+      "path": "materials/122793.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "122949",
+      "title": "Закон за изменение и допълнение на Закона за посевния и посадъчния материал",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122949",
+      "textSha256": "165ba1bcdf60b12f796a51590bf406acb93242ae7273b2e5e7ea118e87723197",
+      "path": "materials/122949.md",
+      "targetLawCodes": [
+        "ZPPM",
+        "ZVSN",
+        "ZG",
+        "ZZR",
+        "ZLOD",
+        "ZOZZ",
+        "ZVD",
+        "ZJ",
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "123124",
+      "title": "Решение за предсрочно освобождаване на Валери Мирчев Жаблянов от поста заместник-председател на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123298",
+      "title": "Решение по Годишния доклад на министъра на правосъдието по изпълнението на решенията на Европейския съд по правата на човека по дела срещу Република България през 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122930",
+      "title": "Указ № 43 за насрочване на частичен избор за кмет на кметство Галиче, община Бяла Слатина, област Враца, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123119",
+      "title": "Указ № 44 за насрочване на частичен избор за кмет на кметство Маломир, община Върбица, област Шумен, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123228",
+      "title": "Указ № 47 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за банковата несъстоятелност, приет от 44-то Народно събрание на 9 февруари 2018 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122956",
+      "title": "Постановление № 23 от 16 февруари 2018 г. за изменение и допълнение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122956",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122996",
+      "title": "Постановление № 24 от 19 февруари 2018 г. за изменение и допълнение на Тарифата за таксите, които се събират от органите на държавния здравен контрол и националните центрове по проблемите на общественото здраве по Закона за здравето, приета с Постановление № 242 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122996",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122973",
+      "title": "Решение № 98 от 16 февруари 2018 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 2 от Закона за подземните богатства – неметални полезни изкопаеми – индустриални минерали – кварцови пясъци, от находище „Дервент“, участък „Север“ и участък „Запад“, разположено в землищата на с. Юнак и с. Казашка река, община Аврен, област Варна, на „Темос – ГМ“ – ЕООД, София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122935",
+      "title": "Правилник за изменение на Правилника за организацията и дейността на съветите за тристранно сътрудничество",
+      "issuer": "Национален съвет за тристранно сътрудничество",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122936",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Фонда за компенсиране на инвеститорите",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122926",
+      "title": "Наредба за изменение на Наредба № 8121з-968 от 2014 г. за правилата и нормите за пожарна безопасност при извършване на дейности в земеделските земи",
+      "issuer": "Министерство на вътрешните работи, Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122926",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123102",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2015 г. за условията и реда за прилагане на схемите за директни плащания",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123102",
+      "targetLawCodes": []
+    }
+  ]
+}

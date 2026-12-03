@@ -1,0 +1,80 @@
+{
+  "billId": "167573",
+  "lastScraped": "2026-11-10",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-09-28",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-09-30",
+      "subEvents": [
+        {
+          "date": "2026-10-01",
+          "committee": "Комисия по бюджет и финанси"
+        },
+        {
+          "date": "2026-10-08",
+          "committee": "Комисия по външна политика"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-10-09",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-10-09",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-10-09",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 95/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": true,
+      "id": "3793"
+    },
+    {
+      "name": "Комисия по външна политика",
+      "leading": false,
+      "id": "3797"
+    },
+    {
+      "name": "Комисия по правни въпроси",
+      "leading": false,
+      "id": "3816"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "idMat": "111586",
+  "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111586",
+  "textSha256": "8fa3ec03a3086ff0d18b9a74c596eedccee0257b2bf1827d5a3d528f6d3c6c38",
+  "path": "materials/111586.md",
+  "targetLawCodes": [
+    "ZUT",
+    "ZKS",
+    "ZZB",
+    "ZMVR",
+    "ZUO",
+    "ZG"
+  ]
+}

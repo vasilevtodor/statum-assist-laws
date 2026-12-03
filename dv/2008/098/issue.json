@@ -1,0 +1,244 @@
+{
+  "number": 98,
+  "year": 2008,
+  "publishedAt": "2008-11-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "10622",
+      "title": "Закон за изменение на Закона за гарантиране на влоговете в банките",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10622",
+      "textSha256": "d474fe588f7c7ab7abc45aa7429ed2789b6d92a48b980181d5b2753c5f9619f8",
+      "path": "materials/10622.md",
+      "targetLawCodes": [
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "10766",
+      "title": "Закон за уреждане на някои трудови и осигурителни права на български граждани",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10766",
+      "textSha256": "54fe3d41cc4bd0e7324317776b58ee11c0093e0527d8a856c253bbfe95fc1995",
+      "path": "materials/10766.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10764",
+      "title": "Закон за изменение и допълнение на Закона за статистиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10764",
+      "textSha256": "f0a7a02870940e96e3274972cd409cb396a3914c50afca049b27f5958190b50e",
+      "path": "materials/10764.md",
+      "targetLawCodes": [
+        "ZS2"
+      ]
+    },
+    {
+      "idMat": "10763",
+      "title": "Закон за независимите оценители",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10763",
+      "textSha256": "e2d25a285da15d93f5303f2e4899ee47b320d1a0c23354405b8d9843e480c68f",
+      "path": "materials/10763.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10759",
+      "title": "Закон за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10759",
+      "textSha256": "127a84d3edc8506f08691c50b584369128768613e4b092906bd85540689bdf0f",
+      "path": "materials/10759.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10765",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10765",
+      "textSha256": "1ba98f299462222e4f766438206bc1ff5ece3984a7df70c592767addf7091456",
+      "path": "materials/10765.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "10762",
+      "title": "Закон за изменение и допълнение на Закона за държавната финансова инспекция",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10762",
+      "textSha256": "dcbffe1e3a3e35525ac293c649dbe28c7e72b6f5de1355ee00193c2302ade564",
+      "path": "materials/10762.md",
+      "targetLawCodes": [
+        "ZDFI",
+        "ZMVR",
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "10760",
+      "title": "Закон за Държавния фонд за гарантиране устойчивост на държавната пенсионна система",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10760",
+      "textSha256": "ac41cf94933b3ee1b581297f616bbd46d7d16d8de4114399c2016d351fb2dfd5",
+      "path": "materials/10760.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10761",
+      "title": "Закон за изменение и допълнение на Закона за устройството на държавния бюджет",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10761",
+      "textSha256": "7765be30021fa154b29f567aaff5d5fc5eb00fb40d8070e2223e5a94dc29aaae",
+      "path": "materials/10761.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10901",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на Държавното обществено осигуряване за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10901",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10903",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на Националната здравноосигурителна каса за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10902",
+      "title": "Решение по Годишния отчет за дейността на Националната здравноосигурителна каса за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10904",
+      "title": "Решение по Годишния отчет за дейността на Комисията за финансов надзор за 2007 г., Годишния финансов отчет на Комисията за финансов надзор за 2007 г. и Отчета за изпълнението на бюджета на Комисията за финансов надзор за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10798",
+      "title": "Указ № 301 за насрочване на частичен избор за кмет на кметство Свидня, община Своге, Софийска област, на 21 февруари 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10799",
+      "title": "Указ № 303 за насрочване на частичен избор за кмет на кметство Венчан, община Провадия, област Варна, на 21 февруари 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10800",
+      "title": "Указ № 304 за насрочване на частичен избор за кмет на община Раковски, област Пловдив, на 21 февруари 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10801",
+      "title": "Указ № 305 за насрочване на частичен избор за кмет на кметство Владая, район “Витоша”, Столична община, област София-град, на 21 февруари 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10802",
+      "title": "Указ № 306 за награждаване на Васил Стефанов Димчев с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10802",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10803",
+      "title": "Указ № 307 за награждаване на Рангел Петров Вълчанов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10804",
+      "title": "Указ № 308 за награждаване на Пламен Иванов Карталов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10804",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10805",
+      "title": "Указ № 309 за награждаване на Веселин Димитров Мамков с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10805",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10806",
+      "title": "Указ № 310 за награждаване на Иван Димитров Вълев с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10807",
+      "title": "Указ № 311 за награждаване на Милан Василев Миланов с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10769",
+      "title": "Наредба за изменение и допълнение на Наредба № 32 от 1999 г. за периодичните прегледи за проверка на техническата изправност на пътните превозни средства",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10769",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10717",
+      "title": "Правила за условията и реда за предоставяне и ползване на функциите на мрежата “идентификация на линията на викащия”, “идентификация на свързаната линия” и “тонално номеронабиране”",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10717",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10716",
+      "title": "Правила за условията и реда за предоставяне на услугата “избор на оператор”",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10716",
+      "targetLawCodes": []
+    }
+  ]
+}

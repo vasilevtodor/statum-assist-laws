@@ -1,0 +1,207 @@
+{
+  "number": 52,
+  "year": 2008,
+  "publishedAt": "2008-06-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "5288",
+      "title": "Закон за изменение и допълнение на Закона за екстрадицията и Европейската заповед за арест",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5288",
+      "textSha256": "94ce212dbc8f1e2903f8a11ebf148ce9bf9e36c2bff43e11336d303ad37853fc",
+      "path": "materials/5288.md",
+      "targetLawCodes": [
+        "ZEEZA"
+      ]
+    },
+    {
+      "idMat": "5289",
+      "title": "Закон за изменение и допълнение на Закона за безмитната търговия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5289",
+      "textSha256": "c7db4c3209c46afe9d6298dd88eb7209a3bad2df4b1a854dff83a4c4675b4971",
+      "path": "materials/5289.md",
+      "targetLawCodes": [
+        "ZBT",
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "5290",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5290",
+      "textSha256": "49cffac5b4f9a9bd0eadbb934be10150cb77fd96ab3cfc0c5f209d02d0a7578e",
+      "path": "materials/5290.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZQAV",
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "5291",
+      "title": "Решение за промени в състава на Временната анкетна комисия за проучване на обстоятелствата за трагичния инцидент във влака София - Кардам на 28 февруари 2008 г., както и на нормативната уредба, свързана с безопасността на железопътния транспорт",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5291",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5292",
+      "title": "Решение за избиране на секретар на Четиридесетото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5293",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Асамблеята на Западноевропейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5293",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5294",
+      "title": "Решение за избиране на инспектори в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5295",
+      "title": "Решение за попълване състава на Комисията по политиката при бедствия и аварии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5295",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5296",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5296",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5297",
+      "title": "Решение за промени в състава на Комисията по гражданското общество и медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5297",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5298",
+      "title": "Решение за попълване състава на Комисията по европейските въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5299",
+      "title": "Решение за попълване състава на Комисията по енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5299",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5300",
+      "title": "Решение за промени в състава и ръководството на Комисията по местно самоуправление, регионална политика и благоустройство",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5301",
+      "title": "Решение за попълване състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5301",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5302",
+      "title": "Указ № 181 за награждаване на Йовчо Маргаритов Крушев с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5302",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5303",
+      "title": "Указ № 182 за награждаване на Вежди Летиф Рашидов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5303",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5304",
+      "title": "Указ № 183 за награждаване на Дора Георгиева Христова с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5304",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5305",
+      "title": "Указ № 184 за награждаване на Крум Димитров Дамянов с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5305",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5306",
+      "title": "Постановление № 116 от 30 май 2008 г. за изменение на Единния класификатор на длъжностите в администрацията, приет с Постановление № 47 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5306",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5307",
+      "title": "Постановление № 117 от 30 май 2008 г. за издигане на българска кандидатура за поста Генерален директор на Организацията за образование, наука и култура на ООН (ЮНЕСКО) и за предоставяне на допълнителни финансови средства от централния бюджет за 2008 г. по бюджета на Министерството на външните работи за координиране на кампанията за подкрепа сред държавите - членки на ЮНЕСКО, в полза на българската кандидатура",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5307",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5308",
+      "title": "Постановление № 118 от 30 май 2008 г. за допълнение на Постановление № 175 на Министерския съвет от 2007 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5308",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5309",
+      "title": "Постановление № 119 от 30 май 2008 г. за определяне на условия, ред и механизъм за прихващане на недължимо платени и надплатени суми, както и на неправомерно получени или неправомерно усвоени средства от страна на бюджетните и държавните предприятия, получавани от предприсъединителните инструменти, фондовете на Европейския съюз, както и такива, представляващи национално съфинансиране или авансово финансиране",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5309",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5310",
+      "title": "Протокол между правителството на Република България и правителството на Република Индия за изменение и допълнение на Договора между правителството на Република България и правителството на Република Индия за насърчаване и защита на инвестициите",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5310",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "number": 43,
+  "year": 2002,
+  "publishedAt": "2002-04-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200204301",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOP",
+        "ZUT"
+      ],
+      "textSha256": "ded8a98e02bc4dd135447d4175d48d5708f98539ee75b4437916fafd4b30d3a5",
+      "path": "materials/99200204301.md"
+    },
+    {
+      "idMat": "99200204302",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZDP"
+      ],
+      "textSha256": "5bec6075746a5b7a077714e635eeb66167e09bf8d3ab9314abbb2cbcbbafc295",
+      "path": "materials/99200204302.md"
+    }
+  ]
+}

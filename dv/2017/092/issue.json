@@ -1,0 +1,85 @@
+{
+  "number": 92,
+  "year": 2017,
+  "publishedAt": "2017-11-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "119626",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119626",
+      "textSha256": "782f4e41c9203c6a9f2c9d92d44fe898b8e657995f9f06a40a5a1230db779db5",
+      "path": "materials/119626.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZMDT",
+        "ZKPO",
+        "ZDDS",
+        "ZS3",
+        "ZRA",
+        "ZUT",
+        "ZH2",
+        "ZKNVP",
+        "ZRT",
+        "ZQOD",
+        "ZKS",
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "119624",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119624",
+      "textSha256": "739bbf56be541c28eada9f3352ad3f334d96aeeb021b34046ea92fdabb0c890f",
+      "path": "materials/119624.md",
+      "targetLawCodes": [
+        "ZKFN",
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "119627",
+      "title": "Закон за ратифициране на Техничес­кото споразумение между правителството на Република България и Върховното главно командване на Обединените въоръжени сили на НАТО в Европа (SHAPE) относно осигуряването на поддръжка от страната-домакин на дейности на съюзнически сили в контекста на Съвместните сили с много висока степен на готовност (VJTF)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119807",
+      "title": "Правилник за устройството и дейността на Стационарната комуникационна и информационна система",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119806",
+      "title": "Наредба за изменение на Наредба № 1 от 2008 г. за контрол на прекурсорите на наркотични вещества",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119853",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2013 г. за условията и реда за съхраняване на запаси по Закона за запасите от нефт и нефтопродукти",
+      "issuer": "Държавна агенция \"Държавен резерв и военновременни запаси\" при Министерския съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119853",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119846",
+      "title": "Инструкция за изменение на Инструкция № Із-207 от 2006 г. за прилагане на мерките по чл. 76а от Закона за българските документи за самоличност",
+      "issuer": "Министерство на вътрешните работи, Министерство на външните работи, Държавна агенция за закрила на детето",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119846",
+      "targetLawCodes": []
+    }
+  ]
+}

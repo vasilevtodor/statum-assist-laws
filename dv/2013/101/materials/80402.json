@@ -1,0 +1,13 @@
+{
+  "idMat": "80402",
+  "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80402",
+  "textSha256": "de9c921fe3d32cca69eea85323d2baeef44de96b6ae46db6b9ca5e70cb5267e4",
+  "path": "materials/80402.md",
+  "targetLawCodes": [
+    "ZMDT",
+    "ZVO"
+  ]
+}

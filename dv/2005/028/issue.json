@@ -1,0 +1,74 @@
+{
+  "number": 28,
+  "year": 2005,
+  "publishedAt": "2005-04-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "15118",
+      "title": "Закон за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15118",
+      "textSha256": "8a5a02d3574bf0a9ee0f9951abb6b624d7a4bd2789ff3e3ea3380c04d07d0993",
+      "path": "materials/15118.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15119",
+      "title": "Закон за изменение и допълнение на Закона за туризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15119",
+      "textSha256": "bd41a601220efca63519db1ad3f2f2e619bd13df09e524646ac23e7e38d9c039",
+      "path": "materials/15119.md",
+      "targetLawCodes": [
+        "ZT2",
+        "ZFI",
+        "ZNQ",
+        "ZZRK",
+        "ZDDS",
+        "ZZD3",
+        "ZPB",
+        "ZPOO",
+        "ZAPSMP",
+        "ZZT",
+        "ZMGO",
+        "ZUT",
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "15120",
+      "title": "Протокол между Министерството на отбраната на Република България и Министерството на националната отбрана на Република Турция за сътрудничество в областта на картографията",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15127",
+      "title": "Наредба № 8 от 18 март 2005 г. за провеждане на задължителните начални, периодични и предсъстезателни медицински прегледи на лица, упражняващи физическо възпитание и спорт",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15121",
+      "title": "Наредба № 9 от 21 март 2005 г. за условията и реда за създаване и поддържане на публичен регистър на обектите с обществено предназначение, контролирани от регионалните инспекции за опазване и контрол на общественото здраве",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15121",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15122",
+      "title": "Наредба № 6 от 14 февруари 2005 г. за придобиване на квалификация по професия “Икономист-информатик”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15122",
+      "targetLawCodes": []
+    }
+  ]
+}

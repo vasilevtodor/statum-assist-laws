@@ -1,0 +1,158 @@
+{
+  "number": 18,
+  "year": 2006,
+  "publishedAt": "2006-02-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1470",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1470",
+      "textSha256": "9ed4b2dc10c324824290ea4f04e8ca87575862b40c81bc8c90f7eb482914cf38",
+      "path": "materials/1470.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "1471",
+      "title": "Закон за допълнение на Закона за интеграция на хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1471",
+      "textSha256": "09f87f34bc64c3870a534747cf3ea1a89bb0c3667e87f064f7aecf33be946f6f",
+      "path": "materials/1471.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1472",
+      "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1472",
+      "textSha256": "ca1b66bc822964a30a8772a6468f56ca95cb2e0a2a7ea89cb482fbe50f909bbe",
+      "path": "materials/1472.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZDT"
+      ]
+    },
+    {
+      "idMat": "1473",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1473",
+      "textSha256": "012d2acc301f92c33424bc4ae333c4b7b53af9454c5f4c3eb5f9e5f9d6425acb",
+      "path": "materials/1473.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "1474",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1474",
+      "textSha256": "d322ed9d0ec96f0125da337784adb309915090b9b96ca7244aa40502e5ae41e5",
+      "path": "materials/1474.md",
+      "targetLawCodes": [
+        "ZPZP",
+        "ZOP",
+        "ZOZZ",
+        "ZVSN"
+      ]
+    },
+    {
+      "idMat": "1475",
+      "title": "Указ № 35 за награждаване на Негово Височество Брат Ендрю Бърти - Велик Магистър на Суверенния военен благотворителен орден на Свети Йоан от Йерусалим, Родос и Малта, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1478",
+      "title": "Постановление № 31 от 20 февруари 2006 г. за изменение и допълнение на Правилника за прилагане на Закона за пътищата, приет с Постановлениe № 245 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1478",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1476",
+      "title": "Постановление № 28 от 14 февруари 2006 г. за приемане на Наредба за условията и реда за съхраняване и унищожаване на наркотични вещества, растения и прекурсори, както и за вземане на представителни проби от тях",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1477",
+      "title": "Постановление № 30 от 20 февруари 2006 г. за откриване на дипломатическото представителство на Република България в Адис Абеба, Федерална демократична република Етиопия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1479",
+      "title": "Спогодба между правителството на Република България и правителството на Азербайджанската република за облекчен визов режим",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1479",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1480",
+      "title": "Меморандум за сътрудничество в областта на европейската и евроатлантическата интеграция между правителството на Република България и Съвета на министрите на Сърбия и Черна гора",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1480",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1481",
+      "title": "Наредба № 16 от 3 февруари 2006 г. за защита и хуманно отношение при отглеждане и използване на селскостопански животни",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1481",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1482",
+      "title": "Наредба № 18 от 10 февруари 2006 г. за здравните изисквания към животни компаньони при придвижването и транспортирането им с нетърговска цел",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1482",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1483",
+      "title": "Наредба № 19 от 10 февруари 2006 г. за мерките за профилактика, ограничаване и ликвидиране на болестта инфлуенца (грип) по птиците",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1483",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1484",
+      "title": "Наредба № 20 от 10 февруари 2006 г. за изискванията към дейностите, извършвани на всички етапи от събирането до обезвреждането на странични животински продукти и на продукти, получени от тях, както и тяхната употреба, пускане на пазара и транзитно преминаване",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1484",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1485",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 1999 г. за регистриране и отчитане на продажби в търговските обекти",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1485",
+      "targetLawCodes": []
+    }
+  ]
+}

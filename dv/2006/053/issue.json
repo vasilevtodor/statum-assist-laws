@@ -1,0 +1,155 @@
+{
+  "number": 53,
+  "year": 2006,
+  "publishedAt": "2006-06-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2123",
+      "title": "Закон за ратифициране на Конвенцията на Съвета на Европа за предотвратяване на тероризма",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2124",
+      "title": "Закон за ратифициране на Споразумението между Република България и Европейския съюз, установяващо рамка за участието на Република България в операциите на Европейския съюз за управление на кризи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2125",
+      "title": "Закон за потребителския кредит",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2125",
+      "textSha256": "c9eb49d580b6ae8c7e8fc5144125d0122830650de2862ccd5f4d0d2a4fd91807",
+      "path": "materials/2125.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2126",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2126",
+      "textSha256": "bad27ff61769ad21b66003d2ab2d08529c8cadf023886e643b7d2e2e9c823790",
+      "path": "materials/2126.md",
+      "targetLawCodes": [
+        "ZPSK",
+        "ZK2"
+      ]
+    },
+    {
+      "idMat": "2127",
+      "title": "Закон за изменение и допълнение на Закона за възстановяване собствеността върху одържавени недвижими имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2127",
+      "textSha256": "b5ee61905f691f41bedf3f69addaa83ede725b154f9be1080f3f4d0a98ae4050",
+      "path": "materials/2127.md",
+      "targetLawCodes": [
+        "ZVSONI"
+      ]
+    },
+    {
+      "idMat": "2129",
+      "title": "Постановление № 151 от 21 юни 2006 г. за изменение и допълнение на Наредбата за възлагане на малки обществени поръчки, приета с Постановление № 249 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2128",
+      "title": "Постановление № 150 от 21 юни 2006 г. за приемане на Правилник за прилагане на Закона за обществените поръчки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2128",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2130",
+      "title": "Постановление № 152 от 21 юни 2006 г. за отменяне на Постановление № 147 на Министерския съвет от 2005 г. за структурни промени в системата на здравеопазването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2131",
+      "title": "Европейска конвенция за защита на животните, отглеждани за селскостопански цели",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2131",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2132",
+      "title": "Европейска конвенция за защита на животните при умъртвяване чрез клане",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2133",
+      "title": "Европейска конвенция за защита на гръбначните животни, използвани за експериментални и други научни цели",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2133",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2134",
+      "title": "Протокол за изменение на Европейската конвенция за защита на гръбначните животни, използвани за експериментални и други научни цели",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2135",
+      "title": "Европейска конвенция за защита на животните компаньони",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2136",
+      "title": "Европейска конвенция за защита на животните по време на международен транспорт",
+      "issuer": "Национална ветеринарномедицинска служба",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2137",
+      "title": "Наредба № 16 от 20 юни 2006 г. за обработка и превоз на опасни товари по море и по вътрешни водни пътища",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2138",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2004 г. за воденето и съхраняването на регистрите от Комисията за финансов надзор и за подлежащите на вписване обстоятелства",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2139",
+      "title": "Решение № 6762 от 20 юни 2006 г. по административно дело № 8874 от 2004 г",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2139",
+      "targetLawCodes": []
+    }
+  ]
+}

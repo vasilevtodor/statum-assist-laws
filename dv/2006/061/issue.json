@@ -1,0 +1,148 @@
+{
+  "number": 61,
+  "year": 2006,
+  "publishedAt": "2006-07-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2273",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2273",
+      "textSha256": "b4f8492145bfb3fdd98fd750db06f2dde5078e5f284104b9031a5fc61532b880",
+      "path": "materials/2273.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "2274",
+      "title": "Решение за откриване на Архитектурен факултет в структурата на Висшето строително училище “Любен Каравелов” - София",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2275",
+      "title": "Решение за удължаване срока на действие на Временната комисия за установяване на отнетото и възстановено имущество на семействата на бившите царе Фердинанд I и Борис III и техните наследници",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2276",
+      "title": "Постановление № 177 от 18 юли 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2277",
+      "title": "Постановление № 178 от 18 юли 2006 г. за разпределение на средствата по т. 22 от приложение № 4 към чл. 8, ал. 1 от Закона за държавния бюджет на Република България за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2278",
+      "title": "Постановление № 179 от 18 юли 2006 г. за увеличаване числения състав на Министерството на вътрешните работи и за предоставяне на допълнителни средства по бюджета на Министерството на вътрешните работи за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2279",
+      "title": "Постановление № 180 от 20 юли 2006 г. за определяне минимален размер на пенсията за осигурителен стаж и възраст и за еднократно индексиране на пенсии за трудова дейност от 1 юли 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2286",
+      "title": "Наредба за изменение и допълнение на Наредба № 91 от 2004 г. за одобряване типа на нови моторни превозни средства и техните ремаркета по отношение на електромагнитната съвместимост и за одобряване типа на електрически/електронен монтажен възел по отношение на електромагнитната съвместимост",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2287",
+      "title": "Наредба № 1 от 15 юни 2006 г. за атестиране на съдии, прокурори, следователи",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2288",
+      "title": "Наредба № 2 от 28 юни 2006 г. относно реда за провеждане на конкурси за съдии, прокурори и следователи",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2289",
+      "title": "Инструкция № И-6 от 6 юли 2006 г. за осигуряване на текущ обмен на информация между Националната агенция за приходите към министъра на финансите и Министерството на регионалното развитие и благоустройството",
+      "issuer": "Министерство на финансите, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2285",
+      "title": "Наредба за изменение и допълнение на Наредба № 68 от 2003 г. за одобряване типа на нови моторни превозни средства от категория М1 по отношение на масите и размерите",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2280",
+      "title": "Конвенция за опазване на нематериалното културно наследство",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2281",
+      "title": "Меморандум за разбирателство между Министерството на отбраната на Република България и Министерството на отбраната на Република Сърбия за съвместно обучение и учение на техни въоръжени сили",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2282",
+      "title": "Правилник за допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2283",
+      "title": "Наредба за изменение и допълнение на Наредба № 64 от 2003 г. за одобряване типа на нови моторни превозни средства по отношение на устройствата за измерване на скоростта и оборудването за заден ход",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2284",
+      "title": "Наредба за изменение и допълнение на Наредба № 65 от 2003 г. за одобряване типа на устройства за звуков сигнал на моторни превозни средства",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2284",
+      "targetLawCodes": []
+    }
+  ]
+}

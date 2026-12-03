@@ -1,0 +1,200 @@
+{
+  "number": 54,
+  "year": 2020,
+  "publishedAt": "2020-06-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "148900",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148900",
+      "textSha256": "d0542622989e405b90d375b11b3bfefd75d55ae2db6eb5b245d717a7b1da4738",
+      "path": "materials/148900.md",
+      "targetLawCodes": [
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "148899",
+      "title": "Закон за изменение и допълнение на Закона за техническите изисквания към продуктите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148899",
+      "textSha256": "b7ac670e7882de5d28e86d4f81ab701db5e5898666719f8603ee6bdd8f539cf7",
+      "path": "materials/148899.md",
+      "targetLawCodes": [
+        "ZTIP"
+      ]
+    },
+    {
+      "idMat": "148925",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148925",
+      "textSha256": "2766320f640facb703455bd1e1bed934bfd2fd32111a6dd41c3bf1982c361ba3",
+      "path": "materials/148925.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZZO",
+        "ZKKK",
+        "ZPSK",
+        "ZTOTK"
+      ]
+    },
+    {
+      "idMat": "149037",
+      "title": "Решение по Отчета за дейността на Съвета за електронни медии за периода 1 януари 2019 г. – 31 декември 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149037",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149038",
+      "title": "Решение по Отчета за дейността на Българската телеграфна агенция, включващ и финансов отчет за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149038",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149039",
+      "title": "Решение за приемане на Годишен отчет за дейността на Комисията за защита на личните данни за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149039",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149064",
+      "title": "Решение по Годишния доклад за дейността на Българската академия на науките за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149064",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148960",
+      "title": "Указ № 105 за освобождаване на Бойко Василев Коцев от длъжността извънреден и пълномощен посланик на Република България в Република Узбекистан",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148960",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148961",
+      "title": "Указ № 106 за назначаване на Атанас Василев Кръстин – извънреден и пълномощен посланик на Република България в Руската федерация, и за извънреден и пълномощен посланик на Република България в Република Узбекистан със седалище в Москва, Руската федерация",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148961",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149025",
+      "title": "Указ № 112 за награждаване на проф. д-р Атанас Димитров Щерев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149025",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149056",
+      "title": "Постановление № 118 от 12 юни 2020 г. за изменение и допълнение на Постановление № 70 на Министерския съвет от 2020 г. за осигуряване на основни групи храни, произведени на територията на Република България, във веригите от магазини, представляващи търговски обекти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149056",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149065",
+      "title": "Постановление № 119 от 12 юни 2020 г. за одобряване на промени по бюджета на Министерството на финансите за 2020 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149065",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149066",
+      "title": "Постановление № 120 от 12 юни 2020 г. за одобряване на допълнителни разходи/трансфери за 2020 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2020 г., приета с Постановление № 50 на Министерския съвет от 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149066",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149067",
+      "title": "Постановление № 121 от 12 юни 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149067",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149068",
+      "title": "Постановление № 122 от 12 юни 2020 г. за изменение и допълнение на Устройствения правилник на Агенцията по геодезия, картография и кадастър, приет с Постановление № 242 на Министерския съвет от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149069",
+      "title": "Постановление № 123 от 12 юни 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149069",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149070",
+      "title": "Постановление № 124 от 12 юни 2020 г. за изменение и допълнение на Правилника за организацията на дейността на Съвета за административната реформа, приет с Постановление № 283 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149070",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149011",
+      "title": "Протокол за изменение на Договора между Република България и Руската федерация за социална сигурност от 27 февруари 2009 г., подписан на 4 март 2019 г. в София",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149012",
+      "title": "Протокол за изменение на Споразумението между министъра на труда и социалната политика на Република България и Министерството на здравеопазването и социалното развитие на Руската федерация за прилагане на Договора между Република България и Руската федерация за социална сигурност от 27 февруари 2009 г.",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149079",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на регионалните инспекции по околната среда и водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149079",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148957",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2015 г. за придобиване на специалност в системата на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148973",
+      "title": "Наредба № 11 от 2 юни 2020 г. за придобиване на квалификация по професията „Офис мениджър“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148973",
+      "targetLawCodes": []
+    }
+  ]
+}

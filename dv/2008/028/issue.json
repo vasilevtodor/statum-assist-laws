@@ -1,0 +1,150 @@
+{
+  "number": 28,
+  "year": 2008,
+  "publishedAt": "2008-03-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4931",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4931",
+      "textSha256": "dd610b8b0ba6ce79674ef4295421e9b8cdb32728436ef73e5ba7f879a7d02393",
+      "path": "materials/4931.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "4932",
+      "title": "Закон за изменение и допълнение на Закона за Консултативен съвет за национална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4932",
+      "textSha256": "7df77b5eb0fcc5579e4dd69df5e35c252dc2b42db1dc840a55e482fd10c95d77",
+      "path": "materials/4932.md",
+      "targetLawCodes": [
+        "ZKSNS"
+      ]
+    },
+    {
+      "idMat": "4933",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу финансирането на тероризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4933",
+      "textSha256": "ad0b2bc0d9d8ea5b4a43688f60deca8f76dabdb21c050f00a182efc115a6368d",
+      "path": "materials/4933.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4934",
+      "title": "Закон за изменение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4934",
+      "textSha256": "6ce7cce9e72da020c9aa57fc24e27751474c1f12f9045f9f0b4056b83479c68d",
+      "path": "materials/4934.md",
+      "targetLawCodes": [
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "4935",
+      "title": "Закон за допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4935",
+      "textSha256": "096035b5558ac4f93694f6d2960bbce6e7e9ec40f8c749767fd89e031368348c",
+      "path": "materials/4935.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "4936",
+      "title": "Закон за изменение и допълнение на Закона за митниците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4936",
+      "textSha256": "0b11288665e5f76229a3bb210bec041a11e871d6924f1a135c21996655cc1406",
+      "path": "materials/4936.md",
+      "targetLawCodes": [
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "4937",
+      "title": "Закон за ратифициране на Договора между правителството на Република България и правителството на Държавата Катар за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4938",
+      "title": "Решение за закриване на Юридическия факултет в структурата на Техническия университет -­ Варна",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4938",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4939",
+      "title": "Решение № 2 от 6 март 2008 г. по конституционно дело № 1 от 2008 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4940",
+      "title": "Правилник за структурата и организацията на дейността на служба “Военна полиция”",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4941",
+      "title": "Правилник за изменение на Устройствения правилник на Националния институт за изследване на вино и спиртни напитки -­ София",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4942",
+      "title": "Правилник за изменение на Устройствения правилник на Центъра на промишлеността на Република България в Москва, Руска федерация",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4943",
+      "title": "Правилник за допълнение на Правилника за администрацията в районните, окръжните, административните, военните и апелативните съдилища",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4944",
+      "title": "Наредба № 3 от 4 март 2008 г. за критериите за класификация на лекарствените продукти и изискванията към документацията за извършване на промяна в класификацията",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4944",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4945",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2003 г. за свидетелствата за правоспособност на авиационния персонал",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4945",
+      "targetLawCodes": []
+    }
+  ]
+}

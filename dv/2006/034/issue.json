@@ -1,0 +1,98 @@
+{
+  "number": 34,
+  "year": 2006,
+  "publishedAt": "2006-04-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1721",
+      "title": "Закон за търговския регистър",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1721",
+      "textSha256": "6616efb9e1fbd490c0b69f3c932618699546d958c5af5a15a13a35548f461e3c",
+      "path": "materials/1721.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1722",
+      "title": "Решение във връзка с Великденската ваканция на Народното събрание за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1723",
+      "title": "Решение по предложение за гласуване недоверие на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1724",
+      "title": "Решение № 3 от 13 април 2006 г. по конституционно дело № 4 от 2006 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1725",
+      "title": "Постановление № 81 от 7 април 2006 г. за предоставяне на допълнителни средства по бюджетите на Министерството на културата, Министерството на образованието и науката, Българската национална телевизия и на общините Батак, Брацигово, Дряново, Копривщица, Козлодуй, Кюстендил, Русе, Панагюрище, Пазарджик, Павликени, Перущица, Стрелча и Пловдив за честване на 130 години от Априлското въстание",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1725",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1726",
+      "title": "Европейска конвенция за гражданството",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1726",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1727",
+      "title": "Споразумение между страните по Северноатлантическия договор за сътрудничество в областта на атомната информация",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1727",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1728",
+      "title": "Наредба за изменение на Наредба № I-45 от 2000 г. за регистрацията, отчета, пускането в движение и спирането от движение на моторни превозни средства и на ремаркета, теглени от тях",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1728",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1729",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2001 г. за условията и реда за предписване и отпускане на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1729",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1730",
+      "title": "Инструкция № 1 от 5 април 2006 г. за образуване на средствата за работна заплата в търговските дружества ­- лечебни заведения с над 50 на сто държавно или общинско участие, през 2006 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1730",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1731",
+      "title": "Наредба № 33 от 23 март 2006 г. за условията и реда за употреба на хормонални ветеринарномедицински продукти, бета-агонисти и тиреостатици",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1731",
+      "targetLawCodes": []
+    }
+  ]
+}

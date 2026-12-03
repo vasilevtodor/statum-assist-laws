@@ -1,0 +1,113 @@
+{
+  "number": 85,
+  "year": 2004,
+  "publishedAt": "2004-09-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "18700",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18700",
+      "textSha256": "f8395b9340cf979f1e9dd4f258b76a3521dd29812952df515d2cfae8dcf4a2f0",
+      "path": "materials/18700.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "18701",
+      "title": "Закон за изменение и допълнение на Закона за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18701",
+      "textSha256": "aea481969251c8ea481eda0f84144e010f6e66f00137abe176a1e8bc47f09da4",
+      "path": "materials/18701.md",
+      "targetLawCodes": [
+        "ZKFN",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "18713",
+      "title": "Постановление № 241 от 8 септември 2004 г. за одобряване на Тарифа за арбитражните такси по дела, които се разглеждат от Арбитражния съд към Агенцията по обществени поръчки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18713",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18714",
+      "title": "Наредба № 5 от 19 юли 2004 г. за изискванията, на които трябва да отговарят билкозаготвителните пунктове и складовете за билки",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18702",
+      "title": "Наредба № 30 от 19 юли 2004 г. за утвърждаване на медицински стандарт “Физикална и рехабилитационна медицина”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18702",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18715",
+      "title": "Наредба за изменение и допълнение на Наредба № 23 от 2004 г. за утвърждаване на медицински стандарт “Очни болести”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18715",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18716",
+      "title": "Наредба за изменение и допълнение на Наредба № 24 от 2001 г. за условията и реда за признаване на организации на производители на плодове и зеленчуци",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18717",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2002 г. за условията и реда за финансово подпомагане от Министерството на младежта и спорта на дейностите на спортни организации и за експлоатация на спортни обекти и съоръжения",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18717",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18718",
+      "title": "Меморандум за разбирателство между Министерството на транспорта и съобщенията на Република България и Министерството на информационното общество на Република Словения за сътрудничество в областта на информационното общество, електронните комуникации и пощенските услуги",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18719",
+      "title": "Наредба № 15 от 2 септември 2004 г. за условията и реда за осигуряване на универсалната далекосъобщителна услуга и качеството, на което тя отговаря",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18720",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2003 г. за реда и начина за промяна на участие и за прехвърляне на натрупаните средства на осигурено лице от един фонд за допълнително пенсионно осигуряване в друг съответен фонд, управляван от друго пенсионноосигурително дружество",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18721",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2003 г. за Централния депозитар на ценни книжа",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18721",
+      "targetLawCodes": []
+    }
+  ]
+}

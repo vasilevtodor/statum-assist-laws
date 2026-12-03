@@ -1,0 +1,120 @@
+{
+  "number": 42,
+  "year": 2018,
+  "publishedAt": "2018-05-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "126373",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126373",
+      "textSha256": "6ec048574bea7b4b2ed3ac96fbfabfb345d4a6edb86437035dc9ecfd2911cd08",
+      "path": "materials/126373.md",
+      "targetLawCodes": [
+        "ZS",
+        "ZAZ",
+        "ZKIR",
+        "ZK3",
+        "ZP2"
+      ]
+    },
+    {
+      "idMat": "126374",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126374",
+      "textSha256": "8e36f2da6d64c22e0f066108256f212ac674793c48b9cd39e019b26ef26cbf65",
+      "path": "materials/126374.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "126375",
+      "title": "Закон за ратифициране на Споразумението за услуги за подпомагане изпълнението на проекти между Министерството на околната среда и водите на Република България и Европейската банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126432",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126432",
+      "textSha256": "a5a63b0c149a38f7dcf2c504b457dc2f09f2e0537d7d1e51df6022676c42a8e2",
+      "path": "materials/126432.md",
+      "targetLawCodes": [
+        "ZZD"
+      ]
+    },
+    {
+      "idMat": "126693",
+      "title": "Решение по Доклада за дейността на Временната комисия за установяване на всички факти и обстоятелства във връзка с приватизацията и планираната продажба на дружествата на ЧЕЗ Груп в България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126694",
+      "title": "Решение по Отчета за дейността на Комисията за защита от дискриминация за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126695",
+      "title": "Решение за попълване състава на Комисията по взаимодействието с неправителствените организации и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126532",
+      "title": "Решение № 9 от 10 май 2018 г. по конституционно дело № 5 от 2017 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126532",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126658",
+      "title": "Договор № РД-НС-01-2-1 от 14 май 2018 г. за изменение и допълнение на Националния рамков договор за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2018 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126658",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126512",
+      "title": "Наредба за изменение и допълнение на Наредба № 44 от 2006 г. за ветеринарномедицинските изисквания към животновъдните обекти",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126512",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126513",
+      "title": "Наредба № 6 от 10 май 2018 г. за реда за лицензиране на спортните организации в Република България",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126513",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126531",
+      "title": "Решение № 410 от 10 януари 2018 г. по административно дело № 12089 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126531",
+      "targetLawCodes": []
+    }
+  ]
+}

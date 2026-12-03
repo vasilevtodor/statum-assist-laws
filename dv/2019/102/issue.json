@@ -1,0 +1,99 @@
+{
+  "number": 102,
+  "year": 2019,
+  "publishedAt": "2019-12-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "144176",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144176",
+      "textSha256": "0aa824eb42c253545e890da0ae051f8e5b91da526264acb33f513acb3988cb69",
+      "path": "materials/144176.md",
+      "targetLawCodes": [
+        "ZM3",
+        "ZMDT",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "144177",
+      "title": "Закон за изменение и допълнение на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144177",
+      "textSha256": "d39c1aa879dcdea5c69ca4efdb921ee702f556bceefa36d79b86c335de91eb2d",
+      "path": "materials/144177.md",
+      "targetLawCodes": [
+        "ZDKISD",
+        "ZKFN",
+        "ZPFI",
+        "ZPPCK"
+      ]
+    },
+    {
+      "idMat": "144178",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144178",
+      "textSha256": "e3593c4932336c5456a236967c99d4d485d354fc93ec88b071d6881feb03ee9d",
+      "path": "materials/144178.md",
+      "targetLawCodes": [
+        "ZOP",
+        "ZEU",
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "144313",
+      "title": "Постановление № 375 от 27 декември 2019 г. за приемане на Правилник за организацията и дейността на Съвета по киберсигурността",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144313",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "144314",
+      "title": "Постановление № 376 от 27 декември 2019 г. за изменение и допълнение на Правилника за прилагане на Закона за държавната собственост, приет с Постановление № 254 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "144304",
+      "title": "Решение № 798 от 27 декември 2019 г. за определяне на дните за религиозни празници на вероизповеданията, различни от източноправославното, през 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144304",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "144305",
+      "title": "Решение № 801 от 27 декември 2019 г. за откриване на процедура за възлагане на концесия за морски плаж „Равда – Олимпийски надежди“, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144305",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "144298",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за ползване и изплащане на паричните помощи за профилактика и рехабилитация",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "144279",
+      "title": "Решение № 479 от 19 декември 2019 г. за приемане на Правила за реда и сроковете за съгласуване на общи условия на договорите с потребителите на пощенски услуги",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144279",
+      "targetLawCodes": []
+    }
+  ]
+}

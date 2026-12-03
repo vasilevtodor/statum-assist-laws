@@ -1,0 +1,40 @@
+{
+  "number": 38,
+  "year": 2026,
+  "publishedAt": "2026-04-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "243034",
+      "title": "Постановление № 48 от 22 април 2026 г. за изменение и допълнение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243034",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243030",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2015 г. за учебния план",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243030",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242741",
+      "title": "Наредба за отменяне на Наредба № 21 от 2007 г. за правилата за изграждане на мобилни далекосъобщителни мрежи и съоръжения",
+      "issuer": "Министерство на транспорта и съобщенията, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242741",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242742",
+      "title": "Наредба за отменяне на Наредба № 35 от 2012 г. за правилата и нормите за проектиране, изграждане и въвеждане в експлоатация на кабелни електронни съобщителни мрежи и прилежащата им инфраструктура",
+      "issuer": "Министерство на транспорта и съобщенията, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242742",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "number": 41,
+  "year": 2007,
+  "publishedAt": "2007-05-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3680",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Федерална република Германия за изменение на Спогодбата между правителството на Република България и правителството на Федерална република Германия за финансовото сътрудничество (2000 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3680",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3681",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Федерална република Германия за изменение на Спогодбата между правителството на Република България и правителството на Федерална република Германия за финансовото сътрудничество (2001 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3681",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3682",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Федерална република Германия за изменение на Спогодбата между правителството на Република България и правителството на Федерална република Германия за финансовото сътрудничество (2002 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3683",
+      "title": "Закон за ратифициране на Споразумението между Република България и Международната банка за възстановяване и развитие за предоставяне на отпусната безвъзмездна помощ от японското правителство за подготовка на проект “Втори заем за развитие на политиките” (дарение TF057777)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3684",
+      "title": "Закон за ратифициране на Заемното споразумение (Втори проект за улесняване на търговията и транспорта) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3685",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3685",
+      "textSha256": "fcc6b8d7df947954998163bd39527f184857408c0be2ef5233c68dddab93fbae",
+      "path": "materials/3685.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3686",
+      "title": "Закон за изменение и допълнение на Закона за експортното застраховане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3686",
+      "textSha256": "d2bd1b83f2e7212006f1684e5cd0dfab13e24e605673c46adf429be434af520e",
+      "path": "materials/3686.md",
+      "targetLawCodes": [
+        "ZEZ"
+      ]
+    },
+    {
+      "idMat": "3687",
+      "title": "Закон за закриване на Агенцията за чуждестранна помощ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3687",
+      "textSha256": "b2eb192fc08e9e1ef062b8765164e512e987d8c613acf0f10a77fecaadea5bfd",
+      "path": "materials/3687.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3688",
+      "title": "Закон за изменение и допълнение на Закона за кооперациите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3688",
+      "textSha256": "942dff8743c23bd870348f07fa8c4ba9f05f57b02ead1417909d2bee7b6f7c9f",
+      "path": "materials/3688.md",
+      "targetLawCodes": [
+        "ZK3"
+      ]
+    },
+    {
+      "idMat": "3689",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3689",
+      "textSha256": "135c5663a2021dee5b6824410b762172fb8fbd6e5b2665d83ad8cc3dad75ddfe",
+      "path": "materials/3689.md",
+      "targetLawCodes": [
+        "ZVO",
+        "ZZ2",
+        "ZFVS",
+        "ZBAN"
+      ]
+    },
+    {
+      "idMat": "3690",
+      "title": "Закон за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3690",
+      "textSha256": "90019244a4ff5d2fabef0bc760b34279c6169aa2fb9113b8777b6c7d41ece50b",
+      "path": "materials/3690.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3691",
+      "title": "Указ № 152 за награждаване на Тончо Русев Русев с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3691",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3692",
+      "title": "Указ № 153 за награждаване на Марин Кръстев Чонев с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3693",
+      "title": "Указ № 154 за награждаване на Елена Цветкова Стефанова с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3694",
+      "title": "Указ № 155 за награждаване на Антраник Шаварш Арабаджиян Астор с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3695",
+      "title": "Указ № 156 за награждаване на Николай Савов Казмуков с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3696",
+      "title": "Указ № 157 за награждаване на Богомил Георгиев Стоилов с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3696",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3697",
+      "title": "Указ № 158 за награждаване на Спас Михайлов Карафезов с орден “Св. св. Кирил и Методий” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3697",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3699",
+      "title": "Постановление № 109 от 11 май 2007 г. за определяне районите на действие и седалищата на областните дирекции “Полиция” на Национална служба “Полиция” на Министерството на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3699",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3700",
+      "title": "Постановление № 110 от 14 май 2007 г. за приемане на Наредба за формата, съдържанието, условията и реда за издаване на сертификати за произход на електрическа енергия, произведена от възобновяеми енергийни източници и/или по комбиниран начин",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3701",
+      "title": "Решение № 328 от 11 май 2007 г. за еднократно обявяване на 15 август 2007 г. (сряда) за официален празник за работещите на територията на община Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3701",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3698",
+      "title": "Постановление № 108 от 11 май 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет в изпълнение на Резолюция 1727 на Съвета за сигурност на ООН от 15 декември 2006 г. и Обща позиция 2007/92 на Съвета на ЕС от 12 февруари 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3698",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3702",
+      "title": "Правилник за дейността на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия и на нейната администрация",
+      "issuer": "Комисия за разкриване на документите и за обявяване на принадлежност на български граждани към ДС и разузнавателните служби на БНА",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3702",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3703",
+      "title": "Наредба за изменение и допълнение на Наредба № 13а-10403 от 1959 г. за пределните размери на естествените фири, брака и липсите на стоково-материалните ценности при съхраняването и транспортирането им",
+      "issuer": "Министерство на транспорта, Министерство на финансите, МЗГ, Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3703",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3704",
+      "title": "Наредба № 21 от 11 май 2007 г. за правилата за изграждане на мобилни далекосъобщителни мрежи и съоръжения",
+      "issuer": "Държавна агенция за информационни технологии и съобщения, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3704",
+      "targetLawCodes": []
+    }
+  ]
+}

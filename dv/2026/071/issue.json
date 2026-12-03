@@ -1,0 +1,98 @@
+{
+  "number": 71,
+  "year": 2026,
+  "publishedAt": "2026-08-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "245132",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245132",
+      "textSha256": "4925bac824ca27bbb2d3c98017b05fbcdce3e6404f631417d021817076977ca6",
+      "path": "materials/245132.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "245129",
+      "title": "Закон за ратифициране на Поръчка за придобиване („Acquisition order“) към Рамково споразумение № УД-04-29 от 19 юни 2025 г. между Министерството на отбраната на Република България и Министерството на отбраната на Френската република чрез Генералната дирекция по въоръженията (DGA) във връзка с реализацията на Проект „Придобиване на нови трикоординатни радари“, подписана на 12 юни 2026 г. в Париж, Франция, и на 22 юни 2026 г. в София, Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245131",
+      "title": "Закон за изменение и допълнение на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245131",
+      "textSha256": "8bd2c75ec122ad8a4dcf1469817776471308d827898f96b938392c37fc2fe428",
+      "path": "materials/245131.md",
+      "targetLawCodes": [
+        "ZDKISD",
+        "ZBNB",
+        "ZPFI",
+        "ZKI",
+        "ZKFN",
+        "ZPUPS",
+        "ZPPCK",
+        "ZPMSPZ",
+        "ZPK",
+        "ZDSSIC",
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "245130",
+      "title": "Закон за ратифициране на Споразумението за заем по SAFE между Европейския съюз и Република България и на Оперативните договорености между Европейската комисия и Република България по SAFE",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245216",
+      "title": "Указ № 278 за насрочване на частичен избор за кмет на кметство Яворово, община Стара Загора, област Стара Загора, на 18 октомври 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245216",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245114",
+      "title": "Наредба № 5 от 23 юли 2026 г. за условията и реда за определяне на особени представители",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245114",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245077",
+      "title": "Наредба № 6 от 28 юли 2026 г. за документите за преценка на допустимия риск при избор от осигурено лице на подфонд в универсален пенсионен фонд",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245077",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245084",
+      "title": "Наредба № 60 от 28 юли 2026 г. за документите, необходими за издаване на пенсионна лицензия, разрешения и одобрения по Кодекса за социално осигуряване",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245084",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245080",
+      "title": "Наредба № 63 от 28 юли 2026 г. за изискванията към съдържанието, периодичността на изготвяне и сроковете за представяне на отчетите за надзорни цели на пенсионноосигурителните дружества и управляваните от тях фондове и подфондове",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245080",
+      "targetLawCodes": []
+    }
+  ]
+}

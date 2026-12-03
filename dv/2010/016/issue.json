@@ -1,0 +1,114 @@
+{
+  "number": 16,
+  "year": 2010,
+  "publishedAt": "2010-02-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "30382",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30382",
+      "textSha256": "9f671975179d6ce114df57d514a069964277d3a39243cdd2f64d0f1af8ee6a01",
+      "path": "materials/30382.md",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "ZVO",
+        "ZDRVZ",
+        "ZZKI",
+        "ZIT",
+        "ZDDFL",
+        "ZVV"
+      ]
+    },
+    {
+      "idMat": "30236",
+      "title": "Постановление № 20 от 19 февруари 2010 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30236",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30413",
+      "title": "Постановление № 21 от 19 февруари 2010 г. за изменение и допълнение на Устройствения правилник на Българския спортен тотализатор, приет с Постановление № 163 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30413",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30043",
+      "title": "Решение № 69 от 15 февруари 2010 г. за определяне на спечелилия неприсъствен конкурс кандидат за конце­сионер за добив на подземни богатства по чл. 2, ал. 1, т. 1 и 2 от Закона за подземните богатства – метални полезни изкопаеми – железни руди и индустриални минерали – баритна суровина, от находище „Кремиковци“, кв. Кремиковци, Столична община, област София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29938",
+      "title": "Конвенция за опазване на подводното културно наследство",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29938",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30015",
+      "title": "Спогодба между правителството на Република България и Кабинета на министрите на Украйна за военнотехническо сътрудничество",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29939",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защата на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30014",
+      "title": "Наредба № Із-169 от 3 февруари 2010 г. за условията и реда за формиране на допълнително възнаграждение за резултати в служебната дейност",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29984",
+      "title": "Наредба за изменение и допълнение на Наредба № 39 от 2007 г. за принципите и изискванията за добрата дистрибуторска практика",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29984",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30057",
+      "title": "Наредба № 6 от 5 февруари 2010 г. за придобиване на квалификация по професията „Ресторантьор“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30057",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29985",
+      "title": "Наредба № 1 от 12 февруари 2010 г. за състава, задачите и дейността на педагогическия съвет към поправителния дом",
+      "issuer": "Министерство на правосъдието, Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29985",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28916",
+      "title": "Наредба за изменение и допълнение на Наредба № 40 от 2004 г. за условията и реда за извършване на автомобилен превоз на опасни товари",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията, Министерство на вътрешните работи, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28916",
+      "targetLawCodes": []
+    }
+  ]
+}

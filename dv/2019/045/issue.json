@@ -1,0 +1,191 @@
+{
+  "number": 45,
+  "year": 2019,
+  "publishedAt": "2019-06-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "138116",
+      "title": "Закон за признаване, изпълнение и изпращане на съдебни актове за налагане на наказание лишаване от свобода или на мерки, включващи лишаване от свобода",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138116",
+      "textSha256": "609b4df6463e9158ab1de6421dcb23ae9123da9e0bf85171acc82eebf4cbc532",
+      "path": "materials/138116.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138115",
+      "title": "Закон за изменение и допълнение на Закона за дейностите по предоставяне на услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138115",
+      "textSha256": "3b734f29c4bd45e19276924e9c96180283d883835912fe76caaf1c9e40f9d3af",
+      "path": "materials/138115.md",
+      "targetLawCodes": [
+        "ZDPU",
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "138344",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138344",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138345",
+      "title": "Решение за промяна в състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138346",
+      "title": "Решение за попълване състава на Комисията по взаимодействието с неправителствените организации и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138347",
+      "title": "Решение за промяна в състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138348",
+      "title": "Решение за попълване състава на Комисията по икономическа политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138349",
+      "title": "Решение за промяна в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138349",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138350",
+      "title": "Решение за промяна в състава на Комисията по транспорт, информационни технологии и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138350",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138351",
+      "title": "Решение за промяна в състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138351",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138352",
+      "title": "Решение за попълване състава на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138353",
+      "title": "Решение за попълване състава и ръководството на Комисията по земеделието и храните",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138388",
+      "title": "Указ № 140 за награждаване на г-н Ерик Сет Рубин – извънреден и пълномощен посланик на Съединените американски щати в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138388",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138070",
+      "title": "Десети допълнителен протокол към Устава на Всемирния пощенски съюз",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138070",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138071",
+      "title": "Втори допълнителен протокол към Общия правилник на Всемирния пощенски съюз",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138071",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138072",
+      "title": "Допълнителен протокол към Всемирната пощенска конвенция",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138072",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138073",
+      "title": "Заключителен протокол към Допълнителния протокол към Всемирната пощенска конвенция",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138073",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138250",
+      "title": "Наредба за изменение и допълнение на Наредба № 41 от 2001 г. за достъп и използване на железопътната инфраструктура",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138250",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138111",
+      "title": "Наредба № 4 от 28 май 2019 г. за условията и реда за използване на незадължителния термин за качество „планински продукт“ и за осъществяването на контрол върху неговата употреба",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138111",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138244",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2011 г. за реда и условията за провеждане на конкурси за полски инспектори",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138244",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137969",
+      "title": "Наредба № 14 от 22 май 2019 г. за придобиване на квалификация по професията „Съдебен служител“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137969",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138217",
+      "title": "Наредба за допълнение на Наредба № 3 от 2005 г. за реда за подбор, квалификация и контрол върху синдиците",
+      "issuer": "Министерство на правосъдието, Министерство на икономиката, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138217",
+      "targetLawCodes": []
+    }
+  ]
+}

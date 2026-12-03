@@ -1,0 +1,46 @@
+{
+  "law_code": "ZFSAKM",
+  "law_title": "Закон за фискален съвет и автоматични корективни механизми",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2015-04-21",
+      "path": "versions/2015-04-21.md"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2015-04-21_to_2016-06-07.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-02-16",
+      "path": "versions/2018-02-16.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-02-16.diff"
+    },
+    {
+      "date": "2019-02-12",
+      "path": "versions/2019-02-12.md",
+      "diff_from_prev": "diffs/2018-02-16_to_2019-02-12.diff"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2019-02-12_to_2026-02-10.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+    },
+    {
+      "date": "2026-07-31",
+      "path": "versions/2026-07-31.md",
+      "diff_from_prev": "diffs/2026-06-05_to_2026-07-31.diff"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "number": 20,
+  "year": 2018,
+  "publishedAt": "2018-03-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123505",
+      "title": "Закон за изменение и допълнение на Закона за омбудсмана",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123505",
+      "textSha256": "8e48ce79c9546cb0b917d1488a61cdb07983ed9b8e094cf617235b7b897715b5",
+      "path": "materials/123505.md",
+      "targetLawCodes": [
+        "ZO"
+      ]
+    },
+    {
+      "idMat": "123581",
+      "title": "Закон за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123581",
+      "textSha256": "20778dbf2434d66e923c19f0a945ae1352d1dd539930788c5636d66e48554973",
+      "path": "materials/123581.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123504",
+      "title": "Закон за изменение на Закона за филмовата индустрия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123504",
+      "textSha256": "85c2451487f63e20bd4b7c4971c4192569d1eafdfce988c387a6c09a18e65d87",
+      "path": "materials/123504.md",
+      "targetLawCodes": [
+        "ZFI"
+      ]
+    },
+    {
+      "idMat": "123418",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123418",
+      "textSha256": "cd68cdb30ae66c5beec5b0af4fdad4f6b29fd30b3e48e10f26f7166c38bfa829",
+      "path": "materials/123418.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123419",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123419",
+      "textSha256": "0bda2fd06467d2d6275260cfcd57edff8fdb17ff75e27fbf71c1a87e73136b98",
+      "path": "materials/123419.md",
+      "targetLawCodes": [
+        "ZOBVVP"
+      ]
+    },
+    {
+      "idMat": "123656",
+      "title": "Указ № 53 за освобождаване на генерал-майор Данчо Димитров Дяков от длъжността съветник на Върховния главнокомандващ на въоръжените сили по военната сигурност и от военна служба",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123656",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123657",
+      "title": "Указ № 54 за назначаване на Валентин Петров Модев – извънреден и пълномощен посланик на Република България в Мексиканските съединени щати, и за извънреден и пълномощен посланик на Република България в Белиз със седалище в гр. Мексико, Мексикански съединени щати",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123657",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123945",
+      "title": "Указ № 62 за назначаване на Данчо Димитров Дяков на длъжността началник на Националната служба за охрана и за удостояването му с висше офицерско звание „генерал-майор“, считано от 7 март 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123925",
+      "title": "Постановление № 31 от 1 март 2018 г. за изменение на Наредбата за таксите за използване на летищата за обществено ползване и за аеронавигационно обслужване в Република България, приета с Постановление № 280 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123588",
+      "title": "Двугодишно споразумение за сътрудничество между Министерството на здравеопазването на Република България и Регионалния офис на Световната здравна организация за Европа 2018 – 2019 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123588",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123624",
+      "title": "Наредба за изменение и допълнение на Наредба № I-45 от 2000 г. за регистриране, отчет, пускане в движение и спиране от движение на моторните превозни средства и ремаркета, теглени от тях, и реда за предоставяне на данни за регистрираните пътни превозни средства",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123605",
+      "title": "Инструкция № И-2 от 19 февруари 2018 г. за организация на взаимодействието между служба „Военна полиция“ и Държавна агенция „Национална сигурност“",
+      "issuer": "Държавна агенция \"Национална сигурност\" , Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123605",
+      "targetLawCodes": []
+    }
+  ]
+}

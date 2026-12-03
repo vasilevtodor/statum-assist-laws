@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167023",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167023",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-654-01-50.pdf",
+    "filename": "52-654-01-50.pdf",
+    "expectedSignature": "52-654-01-50",
+    "pdfSha256": "8428968f549eaecf35be78c5bf2e624e086624eb68784023a178b03b257def6e",
+    "pageCount": 13,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "40c460127e07f24223eb7d4b3cbc21388b7e45ee1b59bf127fce32d7858072e0",
+    "normalizedTextHash": "40c460127e07f24223eb7d4b3cbc21388b7e45ee1b59bf127fce32d7858072e0",
+    "parliamentTitle": "Законопроект за българския език",
+    "primaryLawCode": "_STANDALONE",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T20:20:22.789Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект цели да утвърди статута на българския език като официален и да въведе ясни правила за неговото опазване и употреба в публичния живот. Основната идея е да се гарантира, че държавните институции и обществените пространства използват правилно книжовния български език и кирилицата.\n\n* **Задължителна употреба:** Държавните органи, съдебната власт, образователните и здравните институции ще бъдат длъжни да работят изцяло на български книжовен език.\n* **Публични надписи:** Всички официални съобщения, табели и надписи в публичното пространство трябва да бъдат на кирилица. Латиницата се допуска само като допълнение (транслитерация) или в специфични търговски и туристически дейности.\n* **Подкрепа за езика:** Държавата се ангажира да финансира научни изследвания, да насърчава медиите да популяризират правилното владеене на езика и да защитава кирилицата като културно наследство.\n* **Дигитална среда:** Предвижда се държавна подкрепа за използването на специфични български шрифтове на кирилица в електронните устройства и интернет.",
+    "en": "This legislative proposal aims to reinforce the status of the Bulgarian language as the official language and establish clear rules for its preservation and use in public life. The primary goal is to ensure that state institutions and public spaces consistently use standard Bulgarian and the Cyrillic script.\n\n* **Mandatory Usage:** State authorities, the judiciary, educational institutions, and healthcare providers will be required to conduct their operations exclusively in standard Bulgarian.\n* **Public Signage:** All official notices, signs, and public inscriptions must be written in Cyrillic. Latin script is permitted only as a transliteration or for specific commercial and tourism-related activities.\n* **Language Promotion:** The state commits to funding linguistic research, encouraging media to promote proper language usage, and protecting the Cyrillic alphabet as a key part of cultural heritage.\n* **Digital Environment:** The bill mandates state support for the integration and use of authentic Bulgarian Cyrillic fonts in electronic devices and digital platforms."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

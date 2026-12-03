@@ -1,0 +1,165 @@
+{
+  "number": 62,
+  "year": 2017,
+  "publishedAt": "2017-08-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "116446",
+      "title": "Закон за изменение и допълнение на Закона за военните паметници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116446",
+      "textSha256": "ac188a63121e1a651e3d93dfe98d78245fd9ec8f846971cf02379b7a413bdbd8",
+      "path": "materials/116446.md",
+      "targetLawCodes": [
+        "ZVP2"
+      ]
+    },
+    {
+      "idMat": "116447",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116447",
+      "textSha256": "b5bb1ba0405a39d28cf7627b50b71c362968cab099415eed17b2feb5432d703b",
+      "path": "materials/116447.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "KZ",
+        "ZPFI",
+        "ZOZ",
+        "ZDKISD",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "116704",
+      "title": "Решение по Доклада за дейността на Временната комисия за установяване на факти и обстоятелства при разходване на средства, предоставени целево на НДК за подготовка на Българското председателство на Съвета на Европейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116704",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116705",
+      "title": "Решение за избиране на управител на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116705",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116710",
+      "title": "Решение за избиране на председател и член на Комисията за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116710",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116708",
+      "title": "Решение за избиране на заместник-председател и член на Комисията за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116708",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116706",
+      "title": "Решение за избиране на член на Комисията за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116706",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116707",
+      "title": "Решение за избиране на член на Комисията за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116707",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116709",
+      "title": "Решение за избиране на член на Комисията за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116709",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116713",
+      "title": "Решение за приемане на Календар на Парламентарното измерение на Българското председателство на Съвета на Европейския съюз, 1 януари – 30 юни 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116713",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116639",
+      "title": "Декларация относно подписването на Договор за приятелство, добросъседство и сътрудничество между Република България и Република Македония",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116639",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116569",
+      "title": "Указ № 162 за насрочване на частичен избор за кмет на кметство Нивянин, община Борован, област Враца, на 8 октомври 2017 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116569",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116611",
+      "title": "Споразумение между правителството на Република България и правителството на Република Сърбия за изменение на Споразумението между правителството на Република България и правителството на Република Сърбия за полицейско сътрудничество",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116612",
+      "title": "Наредба за изменение и допълнение на Наредба № I-45 от 2000 г. за регистриране, отчет, пускане в движение и спиране от движение на моторните превозни средства и ремаркета, теглени от тях, и реда за предоставяне на данни за регистрираните пътни превозни средства",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116612",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116613",
+      "title": "Наредба за изменение и допълнение на Наредба № І-51 от 2001 г. за условията и реда за предоставяне на полицейска закрила на детето",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116613",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116584",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2001 г. за движение на извънгабаритни и/или тежки пътни превозни средства",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116584",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116597",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2004 г. за корабните документи",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116610",
+      "title": "Решение № 4845-НС от 27 юли 2017 г. относно обявяване на Даниела Добрева Димитрова за народен представител от Осми изборен район – Добрички",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116610",
+      "targetLawCodes": []
+    }
+  ]
+}

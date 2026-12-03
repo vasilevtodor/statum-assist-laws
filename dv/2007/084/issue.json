@@ -1,0 +1,80 @@
+{
+  "number": 84,
+  "year": 2007,
+  "publishedAt": "2007-10-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4304",
+      "title": "Закон за съсловната организация на ветеринарните лекари в България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4304",
+      "textSha256": "ae33165b4d0c2d9bea469062cc37597c1c97f39f93c4626b220e95a90aedcd86",
+      "path": "materials/4304.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4305",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на производството и търговията с оптични дискове, матрици и други носители, съдържащи обекти на авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4305",
+      "textSha256": "fa69ce2612d80a613963c4a6f3ebe34a285d163632d6bf512d52cd087d87e0c4",
+      "path": "materials/4305.md",
+      "targetLawCodes": [
+        "ZZRK"
+      ]
+    },
+    {
+      "idMat": "4306",
+      "title": "Закон за изменение и допълнение на Закона за статистика на вътрешнообщностната търговия със стоки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4306",
+      "textSha256": "1eb26eac9af85723ee72d3bdb8f978588165a788b20990ee09e08897a118eb83",
+      "path": "materials/4306.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4307",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Организацията на обединените нации и правителството на Република България за предоставяне на ресурси на Временните сили на ООН в Ливан (ЮНИФИЛ) и на Споразумението за общите условия за дългосрочно предоставяне на военноморски услуги, ангажиращи държавни материални активи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4307",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4308",
+      "title": "Решение по Доклада за дейността на омбудсмана на Република България за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4308",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4309",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4309",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4310",
+      "title": "Постановление № 246 от 10 октомври 2007 г. за приемане на Устройствен правилник на Държавна агенция “Архиви”, за одобряване на Тарифа за таксите, които се събират от Държавна агенция “Архиви”, и за определяне цени на услугите, предоставяни от Държавна агенция “Архиви”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4310",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4311",
+      "title": "Програма за сътрудничество в областта на образованието, науката и културата между правителството на Република България и правителството на Великото херцогство Люксембург за периода 2007 - 2010 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4311",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 47,
+  "year": 2025,
+  "publishedAt": "2025-06-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "235166",
+      "title": "Закон за изменение на Закона за признаване, изпълнение и изпращане на актове за конфискация или отнемане и решения за налагане на финансови санкции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235166",
+      "textSha256": "99db963e9ea929e06a2e29b3c3527dccf5f14e3c9930b66b61823e7ba1951180",
+      "path": "materials/235166.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235177",
+      "title": "Закон за ратифициране на Споразумение за изпълнение на Програмата (Interreg VI-A) ИПП България – Северна Македония 2021 – 2027 (CCI 2021TC16IPCB006)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235177",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235176",
+      "title": "Закон за ратифициране на Меморандума за изпълнение – договорености между държавите членки, участващи в Програмата Интеррег VI-A Румъния – България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235176",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235299",
+      "title": "Закон за изменение и допълнение на Закона за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235299",
+      "textSha256": "60d2d8de1ccac5c78d8db39d3bf3d04421e8042cbfe206aef9c7ab5a4bd0b1d7",
+      "path": "materials/235299.md",
+      "targetLawCodes": [
+        "ZEVI",
+        "ZE",
+        "ZEE",
+        "ZUT",
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "235321",
+      "title": "Решение за промяна в ръководството на Комисията по земеделието, храните и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235322",
+      "title": "Решение за промени в ръководството на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235322",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235323",
+      "title": "Решение за промени в състава и ръководството на Комисията по електронно управление и информационни технологии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235323",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235324",
+      "title": "Решение за промени в ръководството на Комисията по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235324",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235325",
+      "title": "Решение за промени в състава и ръководството на Комисията по демографската политика, децата и семейството",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235325",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235326",
+      "title": "Решение за увеличаване на числеността и избиране на секретари на Петдесет и първото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235326",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235327",
+      "title": "Решение за избиране на секретар на Петдесет и първото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235327",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235316",
+      "title": "Указ № 87 за освобождаване на Пламен Кирилов Тончев от длъжността председател на Държавна агенция „Национална сигурност“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235316",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235345",
+      "title": "Постановление № 82 от 6 юни 2025 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2025 г. за компенсиране на извършените от родителите разходи за периода 1 март – 30 април 2025 г. за отглеждането и обучението на децата, които не са приети в държавни или общински детски градини или училища поради липса на свободни места",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235346",
+      "title": "Постановление № 83 от 6 юни 2025 г. за одобряване на допълнителни разходи за 2025 г. по бюджета на Държавен фонд „Земеделие“ за финансиране на разходи за данък върху добавената стойност на общини по одобрени за подпомагане проекти по Програмата за развитие на селските райони за периода 2014 – 2020 г., по Програмата за морско дело и рибарство за периода 2014 – 2020 г. и по Програмата за морско дело, рибарство и аквакултури за периода 2021 – 2027 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235347",
+      "title": "Постановление № 84 от 6 юни 2025 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235348",
+      "title": "Постановление № 85 от 6 юни 2025 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235349",
+      "title": "Решение № 371 от 6 юни 2025 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – варовици, от находище „Кралево – 2“, разположено в землището на с. Кралево, община Търговище, област Търговище, на „Автомагистрали – Черно море“ АД – гр. Шумен",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235349",
+      "targetLawCodes": []
+    }
+  ]
+}

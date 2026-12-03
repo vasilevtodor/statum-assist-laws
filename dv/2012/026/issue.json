@@ -1,0 +1,198 @@
+{
+  "number": 26,
+  "year": 2012,
+  "publishedAt": "2012-03-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "62818",
+      "title": "Закон за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62818",
+      "textSha256": "700e3129a7cf328e543157a494a870851f63fc7b03b3c8cf2e93d792b6c01432",
+      "path": "materials/62818.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63041",
+      "title": "Решение за създаване на Временна анкетна комисия за изясняване на изнесените в медийното пространство факти и обстоятелства относно лобисткия скандал, свързан с управлението на Тройната коалиция и предоставените 1,5 милиона евро на австрийския лобист Петер Хохегер",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63041",
+      "textSha256": "dea2ce18fbe98d18d6a4a0630b18c2fdc329ad42deaee486f5159b431abe7f7b",
+      "path": "materials/63041.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63042",
+      "title": "Решение за създаване на Временна анкетна комисия за проучване на причините, довели до повишаване цените на определени групи лекарствени продукти, заплащани със средства от бюджета на НЗОК и/или републиканския бюджет, и предлагане на възможни мерки за намаляване на публичните разходи",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63042",
+      "textSha256": "0389af27c0328f3101c0ffa9dcf612d120b54f248e686a44ca4558bd7c338f58",
+      "path": "materials/63042.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63043",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63043",
+      "textSha256": "f957d29937ae93b0085662d517c8f6febe3d226f9b553e94860d88fa1ce2f42a",
+      "path": "materials/63043.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63005",
+      "title": "Указ № 111 за освобождаване на Венцислав Ангелов Иванов от длъжността извънреден и пълномощен посланик на Република България в Боливарска република Венесуела",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63005",
+      "textSha256": "0c87a1d267aabfaa0200c5cad744aa3df61bcb55bcc66e2c8f459569cba74bf7",
+      "path": "materials/63005.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63006",
+      "title": "Указ № 112 за освобождаване на Петьо Димитров Петев от длъжността извънреден и пълномощен посланик на Република България в Естония",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63006",
+      "textSha256": "811a37ba1c56420459834c6416676f6494ab6af8cbe22c09c90847a7f1ea372e",
+      "path": "materials/63006.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63007",
+      "title": "Указ № 113 за освобождаване на Иван Пенчев Данчев от длъжността извънреден и пълномощен посланик на Република България в Република Литва",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63007",
+      "textSha256": "d2287bdcd8b6d913efa8826a1db1b357cbcd75447966067e745b3a4b680084d8",
+      "path": "materials/63007.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63008",
+      "title": "Указ № 114 за освобождаване на Валери Иванов Йотов от длъжността извънреден и пълномощен посланик на Република България в Република Чили",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63008",
+      "textSha256": "e21e96b6c4290c982298710aaeb460f9c9142020ba3f2498227576542617f185",
+      "path": "materials/63008.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63009",
+      "title": "Указ № 115 за освобождаване на Бойко Христов Мирчев от длъжността извънреден и пълномощен посланик на Република България в Република Сингапур, в Малайзия и в Бруней Даруссалам със седалище в Джакарта, Република Индонезия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63009",
+      "textSha256": "b9d67ac87d59701b0f65bf443b69dccbeca286ef85e4e05a260257d5d1a7dec4",
+      "path": "materials/63009.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63058",
+      "title": "Указ № 119 за назначаване на Ангел Александров Ангелов за извънреден и пълномощен посланик на Република България в Босна и Херцеговина",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63058",
+      "textSha256": "e39969c4ba22e53b96c5f2f625ce71841162455396850f36205fe6313ff92210",
+      "path": "materials/63058.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63059",
+      "title": "Указ № 120 за назначаване на Румен Петров Петров за извънреден и пълномощен посланик на Република България в Арабска република Египет",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63059",
+      "textSha256": "4062c78489b62d2b1fd07cacb53b82a6fd2873909c88e9b8905215c5df65c20c",
+      "path": "materials/63059.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63060",
+      "title": "Указ № 121 за назначаване на Ангел Симеонов Димитров за извънреден и пълномощен посланик на Република България в Република Сърбия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63060",
+      "textSha256": "45cb89176fdaa33268b1902c844112c9c81f04ea90511d199d43b410aa6eb0d1",
+      "path": "materials/63060.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63000",
+      "title": "Решение № 3 от 21 март 2012 г. по конституционно дело № 12 от 2011 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63000",
+      "textSha256": "473d66ed467d5af4a1c41b25f0dac686642e5a72636e54022cac84983bfa02ce",
+      "path": "materials/63000.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62999",
+      "title": "Постановление № 64 от 22 март 2012 г. за изменение и допълнение на Правилника за прилагане на Закона за насърчаване на заетостта, приет с Постановление № 131 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62999",
+      "textSha256": "5ff9a3a7da00909f02b03188b2ee1a90234b4827abe1d621a95430ac738a452a",
+      "path": "materials/62999.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63044",
+      "title": "Постановление № 65 от 23 март 2012 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Морска администрация“, приет с Постановление № 210 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63044",
+      "textSha256": "23858b33b9d3f5ea6c1d4fbeb04cf52a39bd3381cde629e9952b002b7bc3c851",
+      "path": "materials/63044.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63045",
+      "title": "Решение № 223 от 23 март 2012 г. за отчуждаване на части от имоти – частна собственост, за държавна нужда за изграждане на обект „Реконструкция и електрификация на жп линията Пловдив – Свиленград – турска/гръцка граница и оптимизиране на трасето за скорост 160 км/ч“, Фаза 2: Първомай – Свиленград",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63045",
+      "textSha256": "e55573ff613500c770889be185b85f2b525b6b45990f7ec2936c169621220e7b",
+      "path": "materials/63045.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62831",
+      "title": "Споразумение между правителството на Република България и правителството на Китайската народна република за взаимно освобождаване от изискването за виза за притежатели на дипломатически и служебни паспорти",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62831",
+      "textSha256": "9b41bfbc683af7b05d4b360796d97ef20a9f1e1a9c22324380826f2ebe7fc4ac",
+      "path": "materials/62831.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62936",
+      "title": "Споразумение между Министерството на отбраната на Република България и Министерството на отбраната на Република Албания относно безвъзмездно предоставяне на право на ползване на софтуерен продукт „Национален кодификационен инструмент „Булкод“",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62936",
+      "textSha256": "5fc27954470cddfc3151edabe7db2f1bdf3e18f2a2e8e9947a99901b68a27015",
+      "path": "materials/62936.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63098",
+      "title": "Решение № 1733-НС от 26 март 2012 г. за обявяване за избран за народен представител в Двадесет и трети многомандатен избирателен район – София, Ивайло Ангелов Московски от листата на ПП „ГЕРБ“ на мястото на Валентин Алексиев Николов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63098",
+      "textSha256": "3eac92d58b63f8bb204a7339d9e2e90172798a77ee281f918a21d07a56796111",
+      "path": "materials/63098.md",
+      "targetLawCodes": []
+    }
+  ]
+}

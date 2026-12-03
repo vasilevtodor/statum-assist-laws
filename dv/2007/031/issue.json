@@ -1,0 +1,122 @@
+{
+  "number": 31,
+  "year": 2007,
+  "publishedAt": "2007-04-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3512",
+      "title": "Закон за изменение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3512",
+      "textSha256": "31d1abd2e342b05b32b63ff478087cff3d75092a63c97d0c5ebaa6801cd28daa",
+      "path": "materials/3512.md",
+      "targetLawCodes": [
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "3513",
+      "title": "Закон за изменение и допълнение на Закона за частните съдебни изпълнители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3513",
+      "textSha256": "68656f2484bbeb9a5b4cc1a2c64e3799c56a74daeb053d8c3a0b778159a0d8f0",
+      "path": "materials/3513.md",
+      "targetLawCodes": [
+        "ZQSI"
+      ]
+    },
+    {
+      "idMat": "3514",
+      "title": "Закон за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3514",
+      "textSha256": "a6186e62db221bef57848fadee5ca2985b57ffd2f2a1c83c2e7b3eeb81f26f37",
+      "path": "materials/3514.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3515",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3515",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3516",
+      "title": "Решение във връзка с Великденската ваканция на Народното събрание за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3516",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3517",
+      "title": "Решение за избиране на членове на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3517",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3518",
+      "title": "Решение за определяне на Комисия за одитиране на годишния финансов отчет на Сметната палата за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3518",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3519",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3520",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3521",
+      "title": "Постановление № 71 от 2 април 2007 г. за приемане на Наредба за условията и реда за издаване на лицензии и сертификати при внос и износ на земеделски и преработени земеделски продукти и контрола върху вноса и износа на земеделски и преработени земеделски продукти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3522",
+      "title": "Спогодба между Република България и Румъния за социална сигурност",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3523",
+      "title": "Правилник за организацията и дейността на домовете за деца",
+      "issuer": "Министерство на труда и социалната политика, Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3523",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3524",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Центъра за информационно осигуряване на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3524",
+      "targetLawCodes": []
+    }
+  ]
+}

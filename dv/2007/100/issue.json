@@ -1,0 +1,70 @@
+{
+  "number": 100,
+  "year": 2007,
+  "publishedAt": "2007-11-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4484",
+      "title": "Закон за допълнение на Закона за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4484",
+      "textSha256": "977f2c5c90f93800ad95814d643f54c086a9fc2d7c0194b5579a9b4bd6354bb0",
+      "path": "materials/4484.md",
+      "targetLawCodes": [
+        "ZS2",
+        "KZ",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "4485",
+      "title": "Постановление № 270 от 12 ноември 2007 г. за приемане на Наредба за условията и реда за работа на Комисията по цените на лекарствените продукти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4485",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4486",
+      "title": "Постановление № 280 от 22 ноември 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4486",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4487",
+      "title": "Постановление № 281 от 22 ноември 2007 г. за изменение на Тарифа № 12 за таксите, които се събират в системата на Министерството на финансите по Закона за държавните такси, одобрена с Постановление № 55 на Министерския съвет от 1993 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4487",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4488",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националния център за информация и документация",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4488",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4489",
+      "title": "Правилник за изменение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4489",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4490",
+      "title": "Наредба за изменение на Наредба № 20 от 2006 г. за изискванията към дейностите, извършвани на всички етапи от събирането до обезвреждането на странични животински продукти и на продукти, получени от тях, както и тяхната употреба, пускане на пазара и транзитно преминаване",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4490",
+      "targetLawCodes": []
+    }
+  ]
+}

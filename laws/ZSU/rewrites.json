@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2025-12-30",
+    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force, and the decisions of the Constitutional Court noted. The version taken from a consolidated text was a hint, not the source."
+  },
+  {
+    "date": "2025-12-30",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-08-11",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-12-31",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2021-02-17",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2023-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2024-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-04-11",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-12-30",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: a closing quotation mark and a full stop were printed twice („в““, „г..“). The words of the law are otherwise unchanged."
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "number": 5,
+  "year": 2026,
+  "publishedAt": "2026-01-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "240632",
+      "title": "Указ № 6 за възлагане на кандидата за министър-председател Надежда Георгиева Йорданова да състави правителство",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240632",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240597",
+      "title": "Постановление № 1 от 12 януари 2026 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240581",
+      "title": "Постановление № 2 от 12 януари 2026 г. за изменение на Тарифата за таксите, които се събират по Закона за държавната собственост, приета с Постановление № 26 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240582",
+      "title": "Постановление № 3 от 12 януари 2026 г. за изменение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240582",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240585",
+      "title": "Постановление № 5 от 12 януари 2026 г. за изменение и допълнение на Наредбата за разработване на планове за управление на защитени територии, приета с Постановление № 7 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240380",
+      "title": "Наредба № 128 от 29 декември 2025 г. за придобиване на квалификация по професията „Железопътна техника – локомотиви и вагони“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240436",
+      "title": "Наредба № 1 от 5 януари 2026 г. за придобиване на квалификация по професията „Електрообзавеждане на релсов транспорт“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240436",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240437",
+      "title": "Наредба № 2 от 5 януари 2026 г. за придобиване на квалификация по професията „Железопътна механизация“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240437",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240481",
+      "title": "Наредба № 3 от 5 януари 2026 г. за придобиване на квалификация по професията „Контрол на качеството и безопасност на храните“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240481",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240482",
+      "title": "Наредба № 4 от 5 януари 2026 г. за придобиване на квалификация по професията „Производство на растителни масла и маслопродукти“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240482",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240483",
+      "title": "Наредба № 5 от 5 януари 2026 г. за придобиване на квалификация по професията „Производство на безалкохолни и алкохолни напитки“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240483",
+      "targetLawCodes": []
+    }
+  ]
+}

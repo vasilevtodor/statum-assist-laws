@@ -1,0 +1,94 @@
+{
+  "number": 110,
+  "year": 2008,
+  "publishedAt": "2008-12-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "13721",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Съединените американски щати за сътрудничество в областта на предотвратяване разпространението на оръжия за масово унищожение",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13721",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13745",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Министерството на вътрешните работи на Република България и Департамента по енергетика на Съединените американски щати за сътрудничество в предотвратяването на незаконния трафик на ядрени и други радиоактивни материали",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13745",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13763",
+      "title": "Закон за държавния бюджет на Република България за 2009 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13763",
+      "textSha256": "9ae696c850e1f0914b5290a10f1de6b7297e5c374a074c103484139d71d34465",
+      "path": "materials/13763.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13747",
+      "title": "Закон за изменение и допълнение на Закона за медицинските изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13747",
+      "textSha256": "5c76e1b43cee964b7a0c918bf18e56a0c8043e1b135f62ac0cfdfe42dc166320",
+      "path": "materials/13747.md",
+      "targetLawCodes": [
+        "ZMI"
+      ]
+    },
+    {
+      "idMat": "13748",
+      "title": "Закон за изменение и допълнение на Закона за военноинвалидите и военнопострадалите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13748",
+      "textSha256": "65f4326cf14dbe8214556bd7bac365d90e46b33449e7247fafdda60954b30ad1",
+      "path": "materials/13748.md",
+      "targetLawCodes": [
+        "ZVV"
+      ]
+    },
+    {
+      "idMat": "13764",
+      "title": "Закон за изменение и допълнение на Закона за потребителския кредит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13764",
+      "textSha256": "9bfd7fa97a75d46959e47275ce6ba11482e2a8e7e3647b725b9a1b7c2eb3896e",
+      "path": "materials/13764.md",
+      "targetLawCodes": [
+        "ZPK2"
+      ]
+    },
+    {
+      "idMat": "13722",
+      "title": "Решение за изменение и допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13746",
+      "title": "Решение за избиране на постоянно действащата подкомисия към Комисията по въпросите на държавната администрация, която осъществява проверки за установяване на конфликт на интереси, съгласно чл. 25, ал. 1 и ал. 2, т. 1 от Закона за предотвратяване и разкриване на конфликт на интереси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13746",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13749",
+      "title": "Постановление № 320 от 19 декември 2008 г. за предоставяне на допълнителни средства по бюджета на Българската академия на науките за участие в съвместен награден фонд с Държавния университет в Айова - Съединените американски щати, учреден на името на Джон Атанасов",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13749",
+      "targetLawCodes": []
+    }
+  ]
+}

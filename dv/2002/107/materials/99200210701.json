@@ -1,0 +1,12 @@
+{
+  "idMat": "99200210701",
+  "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZO"
+  ],
+  "textSha256": "094b40bf8c3356a95af661f88fca60d46cd59e5d8fb3f8de5979a0a15a72998d",
+  "path": "materials/99200210701.md"
+}

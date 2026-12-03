@@ -1,0 +1,17 @@
+{
+  "idMat": "99077",
+  "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99077",
+  "textSha256": "2c5fa468f254fabdf37ba196ce0e568a0f6cf1ca0febb43466ac908bd34acd6c",
+  "path": "materials/99077.md",
+  "targetLawCodes": [
+    "ZKPO",
+    "ZDDFL",
+    "ZMDT",
+    "ZDDS",
+    "ZNAP",
+    "ZOPB"
+  ]
+}

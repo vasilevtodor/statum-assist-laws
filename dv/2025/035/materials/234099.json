@@ -1,0 +1,15 @@
+{
+  "idMat": "234099",
+  "title": "Закон за изменение и допълнение на Закона за електронните съобщителни мрежи и физическа инфраструктура",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234099",
+  "textSha256": "842b4977d8d7ae7a17c72bbd5296278413dca7ad7ab865f29d754cfd80f2cd35",
+  "path": "materials/234099.md",
+  "targetLawCodes": [
+    "ZESMFI",
+    "ZG",
+    "ZUT",
+    "ZES"
+  ]
+}

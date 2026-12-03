@@ -1,0 +1,114 @@
+{
+  "number": 27,
+  "year": 2005,
+  "publishedAt": "2005-03-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "15108",
+      "title": "Закон за изменение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15108",
+      "textSha256": "091d3a9ccaca19ebc08464c9d39b068126ac6303526c9309da8c0c3fb029cbc6",
+      "path": "materials/15108.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "15125",
+      "title": "Закон за защита срещу домашното насилие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15125",
+      "targetLawCodes": [],
+      "textSha256": "220ba84883bf674c8cfdbb0c5d7aac5e61bcf6240c8404210ef29ece64a3c229",
+      "path": "materials/15125.md"
+    },
+    {
+      "idMat": "15109",
+      "title": "Закон за военноинвалидите и военнопострадалите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15109",
+      "targetLawCodes": [],
+      "textSha256": "a11daff2df7611c91a2adf021f05ed21406584245c8426f3d340b83919250fd1",
+      "path": "materials/15109.md"
+    },
+    {
+      "idMat": "15110",
+      "title": "Закон за генетично модифицирани организми",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15110",
+      "targetLawCodes": [],
+      "textSha256": "e9006b7e72f3fa7e473bf4b72d3595124e67e6024f7b9c77359fa916c66d0cf3",
+      "path": "materials/15110.md"
+    },
+    {
+      "idMat": "15111",
+      "title": "Указ № 47 за насрочване на нов избор за кмет на кметство с. Ястреб, община Кърджали, област Кърджали, на 4 юни 2005 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15111",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15112",
+      "title": "Постановление № 43 от 18 март 2005 г. за приемане на Наредба за образуване на средствата за работна заплата в търговските дружества с над 50 на сто държавно или общинско участие през 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15112",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15113",
+      "title": "Постановление № 44 от 21 март 2005 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15113",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15114",
+      "title": "Постановление № 45 от 21 март 2005 г. за определяне района на действие и седалището на териториалните служби на Министерството на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15114",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15115",
+      "title": "Постановление № 47 от 21 март 2005 г. за предоставяне на средства от републиканския бюджет за 2005 г. по бюджета на Министерския съвет за изграждане на малки обекти с регионално значение",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15115",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15126",
+      "title": "Постановление № 48 от 21 март 2005 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15116",
+      "title": "Решение № 196 от 21 март 2005 г. за продължаване срока на разрешение за търсене и проучване на нефт и газ - подземни богатства по чл. 2, т. 3 от Закона за подземните богатства, в блок “В-Голица”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15116",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15117",
+      "title": "Решение № 2535 от 21 март 2005 г. по административно дело № 9355 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15117",
+      "targetLawCodes": []
+    }
+  ]
+}

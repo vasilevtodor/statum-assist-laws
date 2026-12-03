@@ -1,0 +1,267 @@
+{
+  "number": 85,
+  "year": 2020,
+  "publishedAt": "2020-10-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "151884",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151884",
+      "textSha256": "7b65a9f6088ecea939a30b3f8b60eafa1ceb06c384172600e4097d16c843239a",
+      "path": "materials/151884.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZK",
+        "ZEU"
+      ]
+    },
+    {
+      "idMat": "151885",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151885",
+      "textSha256": "a1bd2e61e088c058a36bad7fc701123ed4143324aa8b434714b92a76266e54f3",
+      "path": "materials/151885.md",
+      "targetLawCodes": [
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "151917",
+      "title": "Закон за изменение и допълнение на Закона за съсловните организации на медицинските сестри, акушерките и асоциираните медицински специалисти, на зъботехниците и на помощник-фармацевтите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151917",
+      "textSha256": "f8d358235e4a41717f016e59667520b297bd3214f8071330390eef1fcfdf6780",
+      "path": "materials/151917.md",
+      "targetLawCodes": [
+        "ZSOM"
+      ]
+    },
+    {
+      "idMat": "151918",
+      "title": "Закон за изменение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151918",
+      "textSha256": "04a77bef9b34ee7b115a1025ed88dc01a542a3bc8a33ecb654d0b36e8bc412cd",
+      "path": "materials/151918.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZPP3"
+      ]
+    },
+    {
+      "idMat": "151939",
+      "title": "Указ № 190 за награждаване на г-н Стефано Балди – извънреден и пълномощен посланик на Италианската република в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151953",
+      "title": "Указ № 193 за освобождаване на генерал-майор Цанко Иванов Стойков от длъжността Командир на Военновъздушните сили, назначаването му на длъжността Заместник-началник на отбраната и удостояването му с висше офицерско звание „генерал-лейтенант“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151953",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151954",
+      "title": "Указ № 194 за освобождаване на бригаден генерал Димитър Христов Петров от длъжността Командир на 3-та авиационна база, назначаването му на длъжността Командир на Военновъздушните сили и удостояването му с висше офицерско звание „генерал-майор“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151954",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151955",
+      "title": "Указ № 195 за назначаване на полковник Николай Русев Русев на длъжността Командир на 3-та авиационна база и удостояването му с висше офицерско звание „бригаден генерал“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151955",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151956",
+      "title": "Указ № 196 за удостояване на полковник Иван Георгиев Маламов с висше офицерско звание „бригаден генерал“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151956",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151957",
+      "title": "Указ № 197 за насрочване на частичен избор за кмет на кметство Слънчево, община Аксаково, област Варна, на 28 февруари 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151958",
+      "title": "Указ № 198 за насрочване на частичен избор за кмет на община Мъглиж, област Стара Загора, на 28 февруари 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151958",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151959",
+      "title": "Указ № 199 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Изборния кодекс, приет от 44-то Народно събрание на 17 септември 2020 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151959",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152043",
+      "title": "Указ № 204 за насрочване на частичен избор за кмет на кметство Боян, община Венец, област Шумен, на 28 февруари 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152057",
+      "title": "Указ № 205 за освобождаване на бригаден генерал Стайко Петков Прокопиев от длъжността директор на дирекция „Стратегическо планиране“, назначаването му на длъжността директор на Щаба на отбраната и удостояването му с висше офицерско звание „генерал-майор“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152057",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151934",
+      "title": "Решение № 13 от 24 септември 2020 г. по конституционно дело № 5 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151934",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151912",
+      "title": "Постановление № 267 от 25 септември 2020 г. за одобряване на Тарифа за таксите за издаване и подновяване на лиценз за предоставяне на социални услуги",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151912",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151913",
+      "title": "Постановление № 268 от 25 септември 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151914",
+      "title": "Постановление № 269 от 25 септември 2020 г. за изменение и допълнение на Устройствения правилник на Министерството на отбраната, приет с Постановление № 5 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151915",
+      "title": "Постановление № 270 от 25 септември 2020 г. за изменение и допълнение на Постановление № 90 на Министерския съвет от 2018 г. за българските неделни училища в чужбина",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151818",
+      "title": "Международeн кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151819",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151819",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151820",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151821",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151822",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151823",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151824",
+      "title": "Изменения към Международния кодекс за спасителни средства (LSA Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152047",
+      "title": "Наредба за изменение на Наредба № 6 от 2018 г. за условията и реда за предоставяне на финансова помощ по Национална програма за подпомагане на лозаро-винарския сектор за периода 2019 – 2023 г.",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152047",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151886",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2016 г. за предучилищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151886",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151897",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2016 г. за организация на дейностите в училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151813",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-4 от 2012 г. за характеризиране на повърхностни води",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151813",
+      "targetLawCodes": []
+    }
+  ]
+}

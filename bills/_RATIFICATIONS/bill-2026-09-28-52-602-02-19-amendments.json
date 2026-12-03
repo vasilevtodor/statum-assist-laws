@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167573",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167573",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-19.rtf",
+    "filename": "52-602-02-19.rtf",
+    "expectedSignature": "52-602-02-19",
+    "pdfSha256": "8e1ebe5a1e6681b922fcfada049cf2f1e4bece895cb41f628d7a374374ac12d2",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "c4e50d1ba4b515417371f52a1b6cead75843b7552480399c004f1479bb43dae3",
+    "normalizedTextHash": "56f890167182db89c9805ecc4ae8df0a997d6cba2672018b4ae601c1b0006ca2",
+    "parliamentTitle": "Законопроект за ратифициране на Споразумението между Международната банка за икономическо сътрудничество (МБИС) и правителството на Република България за окончателно уреждане на взаимните претенции и задължения във връзка с оттеглянето на Република България от Споразумението за организацията и дейността на МБИС и от членството в МБИС",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-29T07:58:57.392Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното приключване на отношенията между България и Международната банка за икономическо сътрудничество (МБИС). С него се ратифицира споразумение, което урежда всички финансови и правни въпроси, произтичащи от излизането на страната ни от тази международна институция. Основните точки включват: \n\n* **Окончателно уреждане на сметките**: Прекратяват се всички взаимни финансови претенции и задължения между държавата и банката.\n* **Формално оттегляне**: Документът финализира процеса по напускане на МБИС, като гарантира, че България вече няма да бъде обвързана с дейността на организацията.\n* **Финансова яснота**: С подписването на това споразумение се слага край на членството на страната, което е важна стъпка за преустановяване на ангажиментите ни към тази институция.",
+    "en": "This legislative proposal aims to officially conclude the relationship between Bulgaria and the International Bank for Economic Co-operation (IBEC). It ratifies an agreement that settles all financial and legal matters arising from the country's withdrawal from this international institution. Key aspects include:\n\n* **Final financial settlement**: All mutual claims and obligations between the state and the bank are formally resolved and terminated.\n* **Formal withdrawal**: The document finalizes the process of leaving the IBEC, ensuring that Bulgaria is no longer bound by the organization's activities.\n* **Financial closure**: Signing this agreement marks the end of Bulgaria's membership, serving as a necessary step to cease all future commitments to this institution."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

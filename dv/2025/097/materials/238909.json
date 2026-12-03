@@ -1,0 +1,16 @@
+{
+  "idMat": "238909",
+  "title": "Закон за изменение и допълнение на Закона за енергийната ефективност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238909",
+  "textSha256": "4f1e3d5ce5fa4b41fb00478e32d5ff3ed9739caa3c6c88214c94e7e7d3643870",
+  "path": "materials/238909.md",
+  "targetLawCodes": [
+    "ZEE",
+    "ZEVI",
+    "ZKPO",
+    "ZOD",
+    "ZDDFL"
+  ]
+}

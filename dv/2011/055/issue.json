@@ -1,0 +1,117 @@
+{
+  "number": 55,
+  "year": 2011,
+  "publishedAt": "2011-07-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "54415",
+      "title": "Закон за изменение на Закона за българските лични документи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54415",
+      "textSha256": "a9a8eb5841db7938a01130368559a8926c95dedbf7e80ec3fde29d90339d66a0",
+      "path": "materials/54415.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54416",
+      "title": "Закон за изменение и допълнение на Закона за екстрадицията и Европейската заповед за арест",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54416",
+      "textSha256": "82efd686971cdde83f20b020677391332f7a5c6f8edd943f17326c7525b65983",
+      "path": "materials/54416.md",
+      "targetLawCodes": [
+        "ZEEZA",
+        "ZDT"
+      ]
+    },
+    {
+      "idMat": "54417",
+      "title": "Закон за изменение и допълнение на Закона за признаване, изпълнение и изпращане на решения за конфискация или отнемане и решения за налагане на финансови санкции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54417",
+      "textSha256": "1aeb2a8d51379a53e492b5669456d8ffa5e5d1f38d6f523a763a792b8c3b7eb1",
+      "path": "materials/54417.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54514",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54514",
+      "textSha256": "5b3ee4e9eedf22502329fff49c40f196c9151565764ca8004eee670201d5c6fa",
+      "path": "materials/54514.md",
+      "targetLawCodes": [
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "54512",
+      "title": "Постановление № 198 от 11 юли 2011 г. за приемане на Наредба за условията и реда за издаване на визи и определяне на визовия режим",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54512",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54513",
+      "title": "Постановление № 199 от 11 юли 2011 г. за приемане на Методика за изчисляване на нетните разходи от извършване на универсалната пощенска услуга",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54513",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54315",
+      "title": "Споразумение за сътрудничество в областта на туризма между правителството на Република България и правителството на Тунизийската република",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54315",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54810",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-8 от 2005 г. за съдържанието, сроковете, начина и реда за подаване и съхранение на данни от работодателите, осигурителите за осигурените при тях лица, както и от самоосигуряващите се лица",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54810",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54515",
+      "title": "Наредба за изменение и допълнение на Нaрeдба № 13 от 2009 г. за прилагането на международен номер на банкова сметка и за банковите кодове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54515",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54670",
+      "title": "Наредба за изменение и допълнение на Наредба № 42 от 2010 г. за изграждането и поддържането на информационна система за оценка, управление и контрол на риска, в т.ч. за издаване на полици по задължителните застраховки по чл. 249, т. 1 от Кодекса за застраховането",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54546",
+      "title": "Задължителни правила за изменение и допълнение на Задължителните правила за морските пристанища на Република България",
+      "issuer": "Изпълнителна агенция \"Морска администрация\"",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54791",
+      "title": "Поправка в Договора за ползване на Европейската система CleanSeaNet за сателитен мониторинг на нефтеното замърсяване и идентифициране на корабите замърсители между правителството на Република България и Европейската агенция за морска безопасност (EMSA) (ДВ, бр. 51 от 2011 г.)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54791",
+      "targetLawCodes": []
+    }
+  ]
+}

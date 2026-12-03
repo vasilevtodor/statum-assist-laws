@@ -1,0 +1,102 @@
+{
+  "number": 13,
+  "year": 2019,
+  "publishedAt": "2019-02-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "134501",
+      "title": "Закон за изменение и допълнение на Закона за финансовото управление и контрол в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134501",
+      "textSha256": "41d9b77887bad2f509dc16105ae65da4476b7c8a4fa393ac9b4d6ab10b8fb54a",
+      "path": "materials/134501.md",
+      "targetLawCodes": [
+        "ZFUKPS",
+        "ZVOPS",
+        "ZNAP",
+        "ZS3",
+        "ZQOD",
+        "ZFSAKM"
+      ]
+    },
+    {
+      "idMat": "134525",
+      "title": "Закон за изменение и допълнение на Закона за животновъдството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134525",
+      "textSha256": "cc62542095f3b430596cc17521a200b07f273266cd1392e0a155f66cc0cafc60",
+      "path": "materials/134525.md",
+      "targetLawCodes": [
+        "ZJ"
+      ]
+    },
+    {
+      "idMat": "134524",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134524",
+      "textSha256": "306be7d2e151b1e729bad203b489d2f13e238d7eb38f3454d051e9d1d03a3288",
+      "path": "materials/134524.md",
+      "targetLawCodes": [
+        "ZARIDS",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "134534",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134534",
+      "textSha256": "16816146da2af9eb657b86200bcf24ff431df9e39d2b7eba59b44ba33011267c",
+      "path": "materials/134534.md",
+      "targetLawCodes": [
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "134674",
+      "title": "Постановление № 24 от 7 февруари 2019 г. за одобряване на допълнителни разходи по бюджета на Държавната комисия по сигурността на информацията за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "134675",
+      "title": "Постановление № 25 от 7 февруари 2019 г. за изменение на Постановление № 65 на Министерския съвет от 2016 г. за определяне възнаграждението за звание на офицерите и сержантите в Националната служба за охрана",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "134711",
+      "title": "Решение № 58 от 8 февруари 2019 г. за признаване на Кооперация „Национална потребителна кооперация на слепите в България“ за представителна организация на национално равнище в Националния съвет за хората с увреждания",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134711",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "134647",
+      "title": "Наредба № 1 от 4 февруари 2019 г. за треньорските кадри",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134647",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "134549",
+      "title": "Наредба № 1 от 1 февруари 2019 г. за придобиване на юридическа правоспособност",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134549",
+      "targetLawCodes": []
+    }
+  ]
+}

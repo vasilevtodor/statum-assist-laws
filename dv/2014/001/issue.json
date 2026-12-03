@@ -1,0 +1,179 @@
+{
+  "number": 1,
+  "year": 2014,
+  "publishedAt": "2014-01-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "81540",
+      "title": "Закон за ратифициране Изменението на Заемното споразумение (Втори проект за улесняване на търговията и транспорта) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81587",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81587",
+      "textSha256": "d5c77b0cf059ee51a7dd86104c3f8dd7125274418dceb6730c6e79af80cf0ae6",
+      "path": "materials/81587.md",
+      "targetLawCodes": [
+        "KT",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "81588",
+      "title": "Закон за изменение и допълнение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81588",
+      "textSha256": "2c7213b71284e0af18d9a61d6ce5fe3d6d6f622bb361528ff43a5693b174c556",
+      "path": "materials/81588.md",
+      "targetLawCodes": [
+        "ZH",
+        "ZMSIP",
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "81589",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81589",
+      "textSha256": "9d8ffa94bddf9490ecf05c9a0b6e601c17dc2d92b01268277e88595d1b0ee660",
+      "path": "materials/81589.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZZO",
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "81590",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81590",
+      "textSha256": "704de17fb063547664ccea5cdd76dcacd77b2cee541cb5e4d443227a5c23de69",
+      "path": "materials/81590.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "81591",
+      "title": "Закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, свързаните с тях лица и техните действителни собственици",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81591",
+      "textSha256": "20d2c0993ff2b91b65cb3c6d6ceb8f68d37fd0582deb2064e629cd327d75d6e8",
+      "path": "materials/81591.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81592",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81592",
+      "textSha256": "6aa2594578d33df823797b62765cba6875cde2f1a5925996a04431f95b8df3a9",
+      "path": "materials/81592.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "81584",
+      "title": "Решение за изменение и допълнение на Решение за създаване на Временна анкетна комисия за проверка и установяване на всички случаи на грубо партизирано кадруване в държавната администрация и в други държавни структури и предприятия, извършено в периода август 2009 – март 2013 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81584",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81543",
+      "title": "Указ № 260 за насрочване на частичен избор за кмет на кметство Богданов дол, община Перник, област Перник",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81543",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81585",
+      "title": "Указ № 261 за освобождаване на Андрей Димитров Техов от длъжността постоянен представител на Република България при Съвета на Европа със седалище в Страсбург, Френската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81586",
+      "title": "Указ № 262 за назначаване на Красимира Цонева Бешкова за постоянен представител на Република България при Съвета на Европа със седалище в Страсбург, Френската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81544",
+      "title": "Указ № 263 за награждаване на г-н Уошингтон Луис Перейра де Соуза Нето – извънреден и пълномощен посланик на Федеративна република Бразилия в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81544",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81545",
+      "title": "Указ № 264 за награждаване на Н. В. Пр. Монсеньор Януарюш Болонек – апостолически нунций в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81545",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81560",
+      "title": "Решение № 14 от 18 декември 2013 г. по конституционно дело № 17 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81556",
+      "title": "Решение № 15 от 19 декември 2013 г. по конституционно дело № 19 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81411",
+      "title": "Договор за правна помощ по наказателни дела между Република България и Кралство Мароко",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81411",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81412",
+      "title": "Договор за екстрадиция между Република България и Кралство Мароко",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81412",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81368",
+      "title": "Програма за сътрудничество в областта на културата, образованието и науката между правителството на Република България и правителството на Руската федерация за периода 2012 – 2014 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81368",
+      "targetLawCodes": []
+    }
+  ]
+}

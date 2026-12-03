@@ -1,0 +1,98 @@
+{
+  "number": 79,
+  "year": 2005,
+  "publishedAt": "2005-10-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "890",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=890",
+      "textSha256": "e5e0f35285d6f5891c16922e55fe03dbf6cace7e2ad0cb6950cf61eb579385c1",
+      "path": "materials/890.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "891",
+      "title": "Закон за правната помощ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=891",
+      "targetLawCodes": [],
+      "textSha256": "302c6179d09e6857151fcf6c84a2da239dbdcb45e8eb828cfd41ea35f4e46a86",
+      "path": "materials/891.md"
+    },
+    {
+      "idMat": "892",
+      "title": "Закон за изменение и допълнение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=892",
+      "textSha256": "703a8eb56624d86a777eabce9c3331e249b942d85692eb75c939d35ad4855953",
+      "path": "materials/892.md",
+      "targetLawCodes": [
+        "ZH"
+      ]
+    },
+    {
+      "idMat": "893",
+      "title": "Закон за изменение и допълнение на Закона за административните нарушения и наказания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=893",
+      "textSha256": "19ac363deb3f85747d49c024859d1affb49a2750a140177371b738008ea72562",
+      "path": "materials/893.md",
+      "targetLawCodes": [
+        "ZANN"
+      ]
+    },
+    {
+      "idMat": "894",
+      "title": "Закон за изменение и допълнение на Закона за контрол върху наркотичните вещества и прекурсорите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=894",
+      "textSha256": "a54ebe463c3b0bc62abab6b59cf6d9a6f291251e528911ee8354d5565028c4b6",
+      "path": "materials/894.md",
+      "targetLawCodes": [
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "895",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "896",
+      "title": "Указ № 299 за награждаване на г-н Хосе Росадо Амадор - временно управляващ посолството на Република Куба в Република България, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "897",
+      "title": "Наредба № 10 от 19 септември 2005 г. за реда на контрол и отчетност на складовете за съхранение на изкупено при намеса на пазара зърно",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "898",
+      "title": "Решение № 8260 от 26 септември 2005 г. по административно дело № 2886 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=898",
+      "targetLawCodes": []
+    }
+  ]
+}

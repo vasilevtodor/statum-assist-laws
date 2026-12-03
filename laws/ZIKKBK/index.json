@@ -1,0 +1,51 @@
+{
+  "law_code": "ZIKKBK",
+  "law_title": "Закон за изпълнение на конвенцията по касетъчните боеприпаси и конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2015-12-08",
+      "path": "versions/2015-12-08.md"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2015-12-08_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-01-03",
+      "path": "versions/2018-01-03.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-01-03.diff"
+    },
+    {
+      "date": "2018-01-30",
+      "path": "versions/2018-01-30.md",
+      "diff_from_prev": "diffs/2018-01-03_to_2018-01-30.diff"
+    },
+    {
+      "date": "2019-05-07",
+      "path": "versions/2019-05-07.md",
+      "diff_from_prev": "diffs/2018-01-30_to_2019-05-07.diff"
+    },
+    {
+      "date": "2019-07-01",
+      "path": "versions/2019-07-01.md",
+      "diff_from_prev": "diffs/2019-05-07_to_2019-07-01.diff"
+    },
+    {
+      "date": "2019-12-13",
+      "path": "versions/2019-12-13.md",
+      "diff_from_prev": "diffs/2019-07-01_to_2019-12-13.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2019-12-13_to_2024-05-10.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-16.diff"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "number": 50,
+  "year": 2025,
+  "publishedAt": "2025-06-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "235337",
+      "title": "Закон за лицата, обслужващи кредити, и купувачите на кредити",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235337",
+      "textSha256": "6ec43244a1414184cb3a7943f3ddc83584967bbd1e868b6aebf254c6a40f64dd",
+      "path": "materials/235337.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235581",
+      "title": "Решение за приемане на Процедурни правила за условията и реда за предлагане на кандидати за управител и подуправител на Националния осигурителен институт, представяне и публично оповестяване на документите и изслушването на кандидатите в Комисията по труда и социалната политика, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235580",
+      "title": "Решение за изменение и допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235580",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235485",
+      "title": "Решение № 7 от 12 юни 2025 г. по конституционно дело № 26 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235485",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235504",
+      "title": "Определение № 4 от 12 юни 2025 г. по конституционно дело № 2 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235582",
+      "title": "Постановление № 93 от 18 юни 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2025 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235582",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235386",
+      "title": "Правилник за допълнение на Правилника за устройството и дейността на Националния исторически музей – София",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235386",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235546",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2016 г. за организация на дейностите в училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235531",
+      "title": "Поправка в Наредбата за изменение и допълнение на Наредба № 8121з-647 от 2014 г. за правилата и нормите за пожарна безопасност при експлоатация на обектите (ДВ, бр. 43 от 2025 г.)",
+      "issuer": "Министерство на вътрешните работи, Министерство на регионалното развитие и благуостройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235531",
+      "targetLawCodes": []
+    }
+  ]
+}

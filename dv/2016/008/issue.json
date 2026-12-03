@@ -1,0 +1,101 @@
+{
+  "number": 8,
+  "year": 2016,
+  "publishedAt": "2016-01-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "100235",
+      "title": "Закон за изменение и допълнение на Закона за регистър БУЛСТАТ",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100235",
+      "textSha256": "d92e2b10f2d4c65ebd66eb938e4958a535bfc117d8aea47f0963391869f5ef96",
+      "path": "materials/100235.md",
+      "targetLawCodes": [
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "100236",
+      "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100236",
+      "textSha256": "907a875c2ea770e4c94d2325fc6df6abd06ac731a57fdda219f062017a1c1a1e",
+      "path": "materials/100236.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "100183",
+      "title": "Закон за ратифициране на Допълнителния протокол към Европейската харта за местно самоуправление за правото на участие в делата на местната власт",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100183",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100585",
+      "title": "Закон за изменение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100585",
+      "textSha256": "5f9350cdf87f5e5effe8a83f817860bc78d654191f12fd3ad73cb7bcf8928608",
+      "path": "materials/100585.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "100498",
+      "title": "Постановление № 14 от 22 януари 2016 г. за приемане на Наредба за Административния регистър",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100498",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100587",
+      "title": "Постановление № 15 от 27 януари 2016 г. за изменение и допълнение на Наредбата за определяне на реда за установяване наличието на критериите за представителност на организациите на работниците и служителите и на работодателите, приета с Постановление № 152 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100587",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100481",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за данък върху добавената стойност",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100481",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99879",
+      "title": "Наредба № 23 от 29 декември 2015 г. за условията и реда за мониторинг на пазара на зърно",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99879",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100212",
+      "title": "Наредба № Н-17 от 22 декември 2015 г. за условията и реда за приемане на сержанти (старшини) и войници (матроси) за обучение в професионалните сержантски (старшински) колежи",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100212",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99963",
+      "title": "Наредба № РД-02-20-2 от 21 декември 2015 г. за технически правила и норми за проектиране на пътни тунели",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99963",
+      "targetLawCodes": []
+    }
+  ]
+}

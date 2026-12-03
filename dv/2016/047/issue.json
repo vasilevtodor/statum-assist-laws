@@ -1,0 +1,115 @@
+{
+  "number": 47,
+  "year": 2016,
+  "publishedAt": "2016-06-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104680",
+      "title": "Закон за допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104680",
+      "textSha256": "c96598cae364e2444b0373eacddb5a4a7a34e9b3616e5e4367c98c92189757f0",
+      "path": "materials/104680.md",
+      "targetLawCodes": [
+        "ZOBVVP"
+      ]
+    },
+    {
+      "idMat": "104651",
+      "title": "Закон за изменение и допълнение на Закона за ратифициране на Конвенция № 102 на Международната организация на труда за социална сигурност (минимални стандарти), 1952 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104651",
+      "textSha256": "2c2d3808b50bbb9d4b4ac242983a4acc7a9e230b11bd87055a60000b9a61efaf",
+      "path": "materials/104651.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104681",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104681",
+      "textSha256": "bb5e57a4eaac80b45dcf376c7e05e042212c5e2e7de19434fe2755a22fe0832e",
+      "path": "materials/104681.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "104684",
+      "title": "Закон за ратифициране на Гаранционното споразумение за заем за Фонда за гарантиране на влоговете в банките в България между Република България и Европейската банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104685",
+      "title": "Закон за ратифициране на Гаранционното споразумение (Проект за укрепване на гарантирането на влоговете) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104685",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104879",
+      "title": "Решение за промени в ръководството на постоянната делегация на Народното събрание в Парламентарната асамблея на Черноморското икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104879",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104839",
+      "title": "Указ № 181 за награждаване на проф. Камен Димов Велев с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104839",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104814",
+      "title": "Решение № 6 от 14 юни 2016 г. по конституционно дело № 1 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104875",
+      "title": "Постановление № 145 от 16 юни 2016 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на младежта и спорта за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104875",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104683",
+      "title": "Протокол между Министерството на отбраната на Република България и Министерството на отбраната на Република Сърбия за сътрудничество в областта на осигуряването с географски материали и информация",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104653",
+      "title": "Наредба № РД-02-20-2 от 8 юни 2016 г. за проектиране, изпълнение, контрол и приемане на хидроизолационни системи на строежите",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104653",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104733",
+      "title": "Наредба за изменение и допълнение на Наредба № І-4 от 2015 г. за кариерното развитие в Държавна агенция „Национална сигурност“",
+      "issuer": "Държавна агенция \"Национална сигурност\"",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104733",
+      "targetLawCodes": []
+    }
+  ]
+}

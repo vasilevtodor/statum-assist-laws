@@ -1,0 +1,15 @@
+{
+  "idMat": "35303",
+  "title": "Закон за изменение и допълнение на Кодекса на труда",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35303",
+  "textSha256": "ea6983c295dad1c2d721015d87d359a029682698dbe134caacb01571a6a6c8b6",
+  "path": "materials/35303.md",
+  "targetLawCodes": [
+    "KT",
+    "ZDS3",
+    "ZZBUT",
+    "ZZO"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "number": 91,
+  "year": 2018,
+  "publishedAt": "2018-11-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "131144",
+      "title": "Закон за изменение и допълнение на Закона за съсловната организация на медицинските сестри, акушерките и асоциираните медицински специалисти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131144",
+      "textSha256": "c7aa68a521c85079ca91dd7a8c165d87303fd9bf4eccbd75da56d5d80de571e6",
+      "path": "materials/131144.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "KT",
+        "ZLPHM",
+        "ZPPK",
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "131142",
+      "title": "Закон за изменение и допълнение на Закона за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131142",
+      "textSha256": "81b1b0ada0bde075c9c4913b7c0c7b2fdc0aaa960581516565bda59bf3084e4c",
+      "path": "materials/131142.md",
+      "targetLawCodes": [
+        "ZEVI",
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "131141",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131141",
+      "textSha256": "c1f117e595cc3c3969821df0872c19f770e5ffc0ff1b400ee58d108940c8e15f",
+      "path": "materials/131141.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "131143",
+      "title": "Закон за предприятията на социалната и солидарна икономика",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131143",
+      "textSha256": "6d5fc0e20511d439762b467d9978840b474ff0ec3ca679f7270821cc5131e276",
+      "path": "materials/131143.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131542",
+      "title": "Указ № 244 за назначаване на Атанас Марков Семов за съдия в Конституционния съд на Република България",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131542",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131438",
+      "title": "Постановление № 230 от 29 октомври 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на регионалното развитие и благоустройството за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131438",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131553",
+      "title": "Постановление № 231 от 31 октомври 2018 г. за изменение и допълнение на Правилника за структурата, дейността и организацията на работа на Агенция „Пътна инфраструктура“, приет с Постановление № 295 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131553",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131439",
+      "title": "Решение № 769 от 29 октомври 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Златни пясъци“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131440",
+      "title": "Решение № 770 от 29 октомври 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Созопол – централен“, община Созопол, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131441",
+      "title": "Решение № 774 от 29 октомври 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Слънчев бряг – централен“, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131441",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131292",
+      "title": "Наредба № 11 от 22 октомври 2018 г. за здравни норми и изисквания при работа в среда на йонизиращи лъчения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130870",
+      "title": "Наредба № 21 от 9 октомври 2018 г. за придобиване на квалификация по професията „Минен техник“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130870",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130929",
+      "title": "Инструкция № 8121з-1276 от 11 октомври 2018 г. за реда и организацията за издаване на документи и удостоверения по Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз, кoито не са български граждани, и членовете на техните семейства",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131375",
+      "title": "Правила за изменение и допълнение на Правилата за организацията и реда за провеждане на изпитите на кандидатите за младши съдии, младши прокурори и младши следователи в края на обучението в Националния институт на правосъдието",
+      "issuer": "Висш съдебен съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131473",
+      "title": "Решение № 1 от 26 октомври 2018 г. за избор за съдии в Конституционния съд на Република България",
+      "issuer": "Върховен касационен съд, Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131473",
+      "targetLawCodes": []
+    }
+  ]
+}

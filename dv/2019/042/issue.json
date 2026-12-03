@@ -1,0 +1,195 @@
+{
+  "number": 42,
+  "year": 2019,
+  "publishedAt": "2019-05-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "137774",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137774",
+      "textSha256": "292fc27e17f11a31b9c88a3aa03f28c14669396ff3285d30813d5d2fe6bd681f",
+      "path": "materials/137774.md",
+      "targetLawCodes": [
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "137772",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137772",
+      "textSha256": "6e5018debb80decf577b04fe8131f737d0df23f9bbde67c4784ecbcd18749396",
+      "path": "materials/137772.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZA",
+        "ZKFN",
+        "ZKI",
+        "ZPUPS",
+        "ZH"
+      ]
+    },
+    {
+      "idMat": "137773",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137773",
+      "textSha256": "51599f1274d5a3a24d4708f1ba1b4cb6165b83c7eb0993f2b30758feb2b5ed65",
+      "path": "materials/137773.md",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "KZ",
+        "ZPUO"
+      ]
+    },
+    {
+      "idMat": "137895",
+      "title": "Указ № 119 за освобождаване на Петър Димитров Андонов от длъжността извънреден и пълномощен посланик на Република България в Република Корея",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137896",
+      "title": "Указ № 120 за назначаване на Петко Неделчев Драганов за извънреден и пълномощен посланик на Република България в Република Корея със седалище в Сеул",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137982",
+      "title": "Указ № 124 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за държавната собственост, приет от 44-то Народно събрание на 15 май 2019 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137982",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137860",
+      "title": "Постановление № 123 от 20 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2019 г. за изплащане на държавна парична награда за проявена лична доблест при изпълнение на обществен и граждански дълг",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137860",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137861",
+      "title": "Постановление № 124 от 20 май 2019 г. за одобряване на допълнителни разходи за 2019 г. по бюджета на Държавен фонд „Земеделие“ за финансиране на разходи за данък върху добавената стойност на общини по одобрени за подпомагане проекти по Програмата за развитие на селските райони за периода 2007 – 2013 г. и 2014 – 2020 г. и по Програмата за морско дело и рибарство за периода 2014 – 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137861",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137862",
+      "title": "Постановление № 125 от 20 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137941",
+      "title": "Постановление № 126 от 22 май 2019 г. за изменение на Устройствения правилник на Министерството на икономиката, приет с Постановление № 447 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137942",
+      "title": "Постановление № 127 от 22 май 2019 г. за приемане на Устройствен правилник на Дирекцията за национален строителен контрол",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137724",
+      "title": "Правилник за изменение и допълнение на Правилника на Фонд „Научни изследвания“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137722",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2016 г. за информацията и документите за системата на предучилищното и училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137690",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2014 г. за условията и реда за внос, износ и обмен на органи, тъкани и клетки",
+      "issuer": "Министерство на здравеопазването, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137651",
+      "title": "Наредба за изменение на Наредба № 16-437 от 2007 г. за условията и реда за извършване на дейности с токсичните химически вещества и техните прекурсори",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137651",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137725",
+      "title": "Наредба за отменяне на Наредба № 6 от 2018 г. за реда за лицензиране на спортните организации в Република България",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137725",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137794",
+      "title": "Наредба № 66 от 16 май 2019 г. относно допълнителните изисквания във връзка с класифицирането на инвестиционни застрахователни продукти като несложни по смисъла на чл. 342, ал. 5 от Кодекса за застраховането",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137812",
+      "title": "Наредба за изменение и допълнение на Наредба № 28 от 2006 г. за условията и реда за провеждане на изпит за професионална квалификация на застрахователните брокери и за признаване на квалификация, придобита в държава членка",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137812",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137703",
+      "title": "Задължителни правила за изменение и допълнение на Задължителните правила за морските пристанища на Република България",
+      "issuer": "Изпълнителна агенция \"Морска администрация\"",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137703",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137922",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137923",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137923",
+      "targetLawCodes": []
+    }
+  ]
+}

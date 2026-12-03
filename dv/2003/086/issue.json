@@ -1,0 +1,136 @@
+{
+  "number": 86,
+  "year": 2003,
+  "publishedAt": "2003-09-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "118709",
+      "title": "Закон за ратифициране на Финансовия договор между Република България и Европейската инвестиционна банка за финансиране на проект „България - Транзитни пътища IV\" - първа фаза",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118709",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118710",
+      "title": "Закон за ратифициране на Конвенцията за опазване и използване на трансграничните водни течения и международните езера",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118710",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118711",
+      "title": "Закон за защита срещу дискриминацията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118711",
+      "textSha256": "c4d2922a8bdcd0a66e689f348d2f9c0de179edf27693a2817ce158eba52cce96",
+      "path": "materials/118711.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118712",
+      "title": "Закон за управление на отпадъците",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118712",
+      "targetLawCodes": [],
+      "textSha256": "b148f3288bc4d7576e1906084d723a424de23587d94792b9ceacd47e3178a411",
+      "path": "materials/118712.md"
+    },
+    {
+      "idMat": "118713",
+      "title": "Закон за допълнение на Закона за ордените и медалите на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118713",
+      "textSha256": "212dacb721fc3a194bdea77f702e09a6e8747f239196e79b1e1adf652df65df3",
+      "path": "materials/118713.md",
+      "targetLawCodes": [
+        "ZOMRB"
+      ]
+    },
+    {
+      "idMat": "118715",
+      "title": "Указ № 428 за назначаване на Драговест Горанов Горанов за извънреден и пълномощен посланик на Република България в Република Индия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118715",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118716",
+      "title": "Указ № 429 за освобождаване на Людмил Петков Спасов от длъжността извънреден и пълномощен посланик на Република България във Великата социалистическа народна Либийска арабска Джамахирия и назначаване на Здравко Георгиев Велев за извънреден и пълномощен посланик на Република България във Великата социалистическа народна Либийска арабска Джамахирия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118717",
+      "title": "Указ № 434 за назначаване на Евгени Петров Танчев за съдия в Конституционния съд на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118717",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118718",
+      "title": "Определение № 9 от 29 септември 2003 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118719",
+      "title": "Постановление № 207 от 23 септември 2003 г. за изменение и допълнение на Постановление № 137 на Министерския съвет от 2003 г. за определяне на таксите за кандидатстване и обучение в държавните висши училища за учебната 2003 - 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118720",
+      "title": "Постановление № 208 от 23 септември 2003 г. за приемане на Наредба за условията и реда за въвеждане и прилагане на автономни мерки за суспендиране на митата",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118721",
+      "title": "Постановление 209 от 23 септември 2003 г. за създаване и закриване на административни структури към министъра на външните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118721",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118723",
+      "title": "Решение № 664 от 23 септември 2003 г. за изменение и допълнение на Решение № 265 на Министерския съвет от 2003 г. за приемане Списък на физическите лица, юридическите лица, групите и организациите, спрямо които се прилагат мерките по Закона за мерките срещу финансирането на тероризма",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118722",
+      "title": "Решение № 638 от 11 септември 2003 г. за административно-териториални промени в границите на община Цар Калоян, област Разград, и община Иваново, област Русе",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118724",
+      "title": "Решение № 667 от 23 септември 2003 г. за предоставяне на концесия върху част от минералната вода, обект изключителна държавна собственост, от малмоваланжки водоносен хоризонт - участък „Варна\", гр. Варна, община Варна, област Варна, разкрита чрез сондаж Р 110 х",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118724",
+      "targetLawCodes": []
+    }
+  ]
+}

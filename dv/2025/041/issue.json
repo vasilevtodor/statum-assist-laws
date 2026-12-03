@@ -1,0 +1,140 @@
+{
+  "number": 41,
+  "year": 2025,
+  "publishedAt": "2025-05-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "234710",
+      "title": "Закон за изменение и допълнение на Закона за Националната система за спешни повиквания с единен европейски номер 112",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234710",
+      "textSha256": "3f0edb4038aa47230cc92e870e58ceed3a284d9449e07f917ebe3c946eaae844",
+      "path": "materials/234710.md",
+      "targetLawCodes": [
+        "ZNSSPE"
+      ]
+    },
+    {
+      "idMat": "234845",
+      "title": "Решение за избиране на заместник-председател на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234845",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234846",
+      "title": "Решение за избиране на член на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234846",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234847",
+      "title": "Решение за избиране на член на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234847",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234899",
+      "title": "Указ № 73 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за енергията от възобновяеми източници, приет от 51-вото Народно събрание на 8 май 2025 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234900",
+      "title": "Указ № 75 за назначаване на Бойка Ивайлова Чернева за член на Комисията за защита от дискриминация",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234901",
+      "title": "Указ № 76 за назначаване на Иво Христов Петков за член на Комисията за защита от дискриминация",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234901",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234902",
+      "title": "Указ № 77 за назначаване на Лазар Манолов Лазаров за член на Комисията за защита от дискриминация",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234903",
+      "title": "Указ № 78 за назначаване на Наско Руменов Атанасов за член на Комисията за защита от дискриминация",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234850",
+      "title": "Постановление № 57 от 15 май 2025 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2025 г. за закупуване на познавателни книжки, учебници, електронно четими учебници, учебни комплекти и учебни помагала за децата и за учениците от I до ХII клас включително в общинските детски градини и училища за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234850",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234851",
+      "title": "Постановление № 58 от 15 май 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234851",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234873",
+      "title": "Постановление № 59 от 15 май 2025 г. за определяне на правила за верифициране и отчитане на допустимите разходи и за извършване на плащания по Инвестиционната програма за общински проекти, одобрена със Закона за държавния бюджет на Република България за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234873",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234874",
+      "title": "Постановление № 60 от 15 май 2025 г. за одобряване на допълнителен трансфер по бюджета на Министерството на регионалното развитие и благоустройството за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234874",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234875",
+      "title": "Постановление № 61 от 15 май 2025 г. за изменение и допълнение на Постановление № 79 на Министерския съвет от 2016 г. за осигуряване за безвъзмездно ползване на познавателни книжки, учебници и учебни комплекти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234875",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234876",
+      "title": "Постановление № 62 от 15 май 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта и съобщенията за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234876",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234837",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националния център за информация и документация",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234837",
+      "targetLawCodes": []
+    }
+  ]
+}

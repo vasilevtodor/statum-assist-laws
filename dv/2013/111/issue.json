@@ -1,0 +1,152 @@
+{
+  "number": 111,
+  "year": 2013,
+  "publishedAt": "2013-12-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "81521",
+      "title": "Закон за изменение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81521",
+      "textSha256": "7ae39c3270786b2c4362403474daabf1668ebb35f6766e22560300e91e7566f8",
+      "path": "materials/81521.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "81522",
+      "title": "Закон за изменение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81522",
+      "textSha256": "ccb3cd0bec3f69d181b419325eac9c73039d87b9ece88224557290c8daec0c78",
+      "path": "materials/81522.md",
+      "targetLawCodes": [
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "81537",
+      "title": "Решение за избор на Националното бюро за контрол на специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81537",
+      "textSha256": "ae69bac5fb4c08c78973cc08bf61ec919efc000726838f73b6191fca664afc42",
+      "path": "materials/81537.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81539",
+      "title": "Решение за приемане на процедурни правила за издигане на кандидатури, представяне и публично оповестяване на документи, изслушване на кандидати и подготовка за избор на главен инспектор в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81539",
+      "textSha256": "79b2903347af1201e14aa5fb2ab95d87ddbebb1c001210a2ad177d98cf5135a3",
+      "path": "materials/81539.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81538",
+      "title": "Решение за създаване на Временна комисия за обсъждане и приемане на нов Изборен кодекс",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81538",
+      "textSha256": "15c69b46bc77cdbc299207ad46fd3d23b9f64c82e90ccc86444f95c71b8d61ca",
+      "path": "materials/81538.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81489",
+      "title": "Постановление № 299 от 20 декем­ври 2013 г. за одобряване на допълнителни бюджетни кредити по бюджета на Националната разузнавателна служба за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81489",
+      "textSha256": "00245579801c7b2759e39bb6e5fdcc2110bb4036c8d78f83782d7d18dca0e804",
+      "path": "materials/81489.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81546",
+      "title": "Постановление № 300 от 21 декември 2013 г. за изменение на Постанов­ление № 27 на Министерския съвет от 2013 г. за предоставяне на допълнителни бюджетни кредити на Министерството на регионалното развитие за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81546",
+      "textSha256": "37908853bf3bb8f183e80ed6d8ab97650b917ef0a4978dcb4cee1c1cf0751fe2",
+      "path": "materials/81546.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81547",
+      "title": "Постановление № 301 от 21 декември 2013 г. за одобряване на допълнителни бюджетни средства по бюджета на община Септември за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81547",
+      "textSha256": "db6e8d0f302ab90e134dbdd34ecad87647be7c7c1a210d8c264738e5089b0a1c",
+      "path": "materials/81547.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81548",
+      "title": "Постановление № 302 от 21 декември 2013 г. за одобряване на целева субсидия за капиталови разходи по бюджета на община Перник за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81548",
+      "textSha256": "2105af34d634924f359982353490d4b43cb775c81877f231ee1145753fdaf796",
+      "path": "materials/81548.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81371",
+      "title": "Наредба за изменение и допълнение на Наредба № 40 от 2004 г. за определяне на основния пакет от здравни дейности, гарантиран от бюджета на НЗОК",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81371",
+      "textSha256": "641c24d5d90c581c1072871db13c104d1f06d26a4738743b57f824c8ddf8eb03",
+      "path": "materials/81371.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81409",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-02-20-19 от 2011 г. за проектиране на строителните конструкции на строежите чрез прилагане на европейската система за проектиране на строителни конструкции",
+      "issuer": "Министерство на инвестиционното проектиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81409",
+      "textSha256": "7d1a4cece82aa8eb25010966561779b51022c018ba071fe5c293be679397c679",
+      "path": "materials/81409.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81523",
+      "title": "Наредба № 7 от 19 декември 2013 г. за реда и начина за изчисляване и определяне размера на обезпеченията и отчисленията, изисквани при депониране на отпадъци",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81523",
+      "textSha256": "d571d92b872094366f9f26c35e9e3742fc76ba6df1f3b6bd8fc7e551621c6388",
+      "path": "materials/81523.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81488",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2005 г. за реда за подбор, квалификация и контрол върху синдиците",
+      "issuer": "Министерство на правосъдието, Министерство на икономиката и енергетиката, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81488",
+      "textSha256": "80830f2f7a19b93ae4d6821672cde68c23e9af5353d58b7f3a3ef916c2b12000",
+      "path": "materials/81488.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81542",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане на продажби в търговските обекти чрез фискални устройства",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81542",
+      "textSha256": "98ad5d8f8e2118cdfe2282e861464efe24f4f856a956d5c01a8a76e5e774689c",
+      "path": "materials/81542.md",
+      "targetLawCodes": []
+    }
+  ]
+}

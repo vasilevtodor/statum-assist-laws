@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167209",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167209",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-9.rtf",
+    "filename": "52-602-02-9.rtf",
+    "expectedSignature": "52-602-02-9",
+    "pdfSha256": "9c0a8763ea5e738119a5b45079db8c059a0dd5e0cdc8e72d153cc2649e7a431e",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "0322ff0385b285d159338379ba66a02b4d670634ee92c98948273e11a3a862e8",
+    "normalizedTextHash": "5dd767fc76a949e6c499fb6c048aaafd270bd9722baae36deac300d881386b7e",
+    "parliamentTitle": "Законопроект за ратифициране със закон на Споразумението за ниво на обслужване, стандартен пакет, продължаване на услуги между Държавна агенция „Национална сигурност“ на Република България и Организацията на обединените нации, представлявана от Службата на ООН по наркотиците и престъпността (UNODC), Отдел за управление (DM), Служба за информационни технологии (ITS), относно предоставяне на услуги за информационно-комуникационни технологии, свързани с продължаването на използването и поддръжката на приложението goAML на ООН, подписано на 11 февруари 2026 г. за Службата по наркотиците и престъпността на ООН и на 16 февруари 2026 г. за Държавна агенция „Национална сигурност“",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:32:50.687Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект цели официалното ратифициране на споразумение между Държавна агенция „Национална сигурност“ (ДАНС) и Службата на ООН по наркотиците и престъпността. Документът осигурява продължаването на техническата поддръжка на специализирания софтуер **goAML**, който се използва за борба с изпирането на пари и други финансови престъпления.\n\n* **Осигуряване на софтуерна поддръжка:** Гарантира, че българските служби ще продължат да получават необходимите ИТ услуги за работа с приложението **goAML**.\n* **Международно сътрудничество:** Засилва партньорството с ООН в областта на киберсигурността и финансовия мониторинг.\n* **Превенция на престъпността:** Поддържането на тази система е критично за ефективното разкриване на **финансови злоупотреби** и незаконни парични потоци в страната.",
+    "en": "This legislative proposal seeks to formally ratify an agreement between the State Agency for National Security (SANS) and the UN Office on Drugs and Crime. The agreement ensures the continued technical support and maintenance of the **goAML** software, which is essential for monitoring and preventing money laundering and financial crimes.\n\n* **Software Continuity:** Ensures that Bulgarian authorities maintain access to critical IT services required to operate the **goAML** platform.\n* **International Cooperation:** Strengthens the partnership with the United Nations regarding cybersecurity and financial oversight.\n* **Crime Prevention:** Maintaining this infrastructure is vital for the effective detection of **financial misconduct** and illicit money flows within the country."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

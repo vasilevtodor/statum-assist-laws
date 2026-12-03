@@ -1,0 +1,19 @@
+{
+  "idMat": "42157",
+  "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42157",
+  "textSha256": "0c415840782a55c1aea322af7e9d749f860b0bd3ccc067f1fa6da994900799bc",
+  "path": "materials/42157.md",
+  "targetLawCodes": [
+    "ZPUPS",
+    "ZBNB",
+    "ZKI",
+    "ZPPCK",
+    "ZDD",
+    "ZPU",
+    "ZMSIP",
+    "ZGVB"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "number": 86,
+  "year": 2018,
+  "publishedAt": "2018-10-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "130598",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130598",
+      "textSha256": "429ced370d9b7c83ec069ab80f7b75cc0710e8da2cc40ab99c0f1042f687f49e",
+      "path": "materials/130598.md",
+      "targetLawCodes": [
+        "ZOP",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "130637",
+      "title": "Закон за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130637",
+      "targetLawCodes": [],
+      "textSha256": "f68ad7fca862de2f8247d717f5c815078c347f1ab8911f91aaca644930f16955",
+      "path": "materials/130637.md"
+    },
+    {
+      "idMat": "130812",
+      "title": "Наредба за изменение и допълнение на Наредба № 102 от 2006 г. за мерките за профилактика, ограничаване и ликвидиране на болестта африканска чума по свинете и за условията и реда за прилагането им",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130812",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130813",
+      "title": "Наредба за изменение на Наредба № 21 от 2016 г. за условията и реда за регистрацията, етикетирането и контрола на торове, подобрители на почвата, биологично активни вещества и хранителни субстрати",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130813",
+      "targetLawCodes": []
+    }
+  ]
+}

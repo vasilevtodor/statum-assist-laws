@@ -1,0 +1,51 @@
+{
+  "number": 19,
+  "year": 2021,
+  "publishedAt": "2021-03-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "156145",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156145",
+      "textSha256": "17411b9580aadc80ea995a0495c34ea0d110e68773cdd00c5e65aefbbbcc5435",
+      "path": "materials/156145.md",
+      "targetLawCodes": [
+        "ZS3",
+        "ZRB",
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "156144",
+      "title": "Закон за изменение и допълнение на Закона за управление на отпадъците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156144",
+      "textSha256": "8b70ea15cb244199d57594f9e01627bfb1d263209af8f5608d0d8ddd72aaa80d",
+      "path": "materials/156144.md",
+      "targetLawCodes": [
+        "ZUO",
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "156353",
+      "title": "Постановление № 68 от 26 февруари 2021 г. за изменение и допълнение на Наредбата за ползване на студентските общежития и столове, приета с Постановление № 235 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156274",
+      "title": "Наредба № 3 от 23 февруари 2021 г. за утвърждаване на медицински стандарт „Нефрология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156274",
+      "targetLawCodes": []
+    }
+  ]
+}

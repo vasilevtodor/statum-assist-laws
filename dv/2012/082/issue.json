@@ -1,0 +1,192 @@
+{
+  "number": 82,
+  "year": 2012,
+  "publishedAt": "2012-10-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "69472",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69472",
+      "textSha256": "2994b01889ec5640aded92bf53be4605f1e4f10b112d8ab584dfed91ce356c4b",
+      "path": "materials/69472.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69470",
+      "title": "Закон за изменение на Закона за администрацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69470",
+      "textSha256": "10e9c445aa341afafc6e8b20865b7cb763cae7404c3c47bc7de5e596dc352f48",
+      "path": "materials/69470.md",
+      "targetLawCodes": [
+        "ZA2",
+        "ZDS3",
+        "KT",
+        "ZFI",
+        "ZK2",
+        "ZSVDZN",
+        "ZOP",
+        "ZNS",
+        "ZPP2",
+        "ZVD",
+        "ZH",
+        "ZEZ"
+      ]
+    },
+    {
+      "idMat": "69471",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69471",
+      "textSha256": "4d005a8c9503ac484f4a8c7c4d111583e9e320312e9cde542cfa5d4065bf608b",
+      "path": "materials/69471.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZRR",
+        "ZZKI",
+        "ZBIYE",
+        "ZV3",
+        "ZG",
+        "ZGV",
+        "ZDS2",
+        "ZES",
+        "ZE",
+        "ZZ2",
+        "ZKS",
+        "ZKAIIP",
+        "ZKN",
+        "ZLR",
+        "ZOARAK",
+        "ZOOS",
+        "ZUES",
+        "ZUZSO",
+        "ZUQK"
+      ]
+    },
+    {
+      "idMat": "69428",
+      "title": "Закон за ратифициране на Допълнителния протокол от Нагоя – Куала Лумпур за отговорността и обезщетяването към Протокола от Картахена по биологична безопасност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69428",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69668",
+      "title": "Решение по Годишния доклад за дейността на Комисията за защита на конкуренцията за 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69727",
+      "title": "Решение за приемане на Процедурни правила за избор на главен инспектор в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69727",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69728",
+      "title": "Решение за приемане на Процедурни правила за издигане на кандидатури, представяне и публично оповестяване на документи, изслушване на кандидати и подготовка за избор на главен инспектор в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69728",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69622",
+      "title": "Решение № 13 от 13 октомври 2012 г. по конституционно дело № 6 от 2012 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69622",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69729",
+      "title": "Постановление № 257 от 19 октомври 2012 г. за предоставяне на допълнителни средства по бюджета на Министерството на образованието, младежта и науката за 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69729",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69730",
+      "title": "Постановление № 258 от 19 октомври 2012 г. за приемане на Специализирана методика за оценяване на енергийните спестявания след газификация",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69730",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69731",
+      "title": "Постановление № 259 от 19 октомври 2012 г. за приемане на Тарифа за таксите, събирани за регистрация за извършване на посредническа дейност по наемане на работа по Закона за насърчаване на заетостта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69731",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69732",
+      "title": "Постановление № 260 от 19 октом­ври 2012 г. за предоставяне на допъл­нителни средства по бюджета на Ми­нистерския съвет за 2012 г. за подготовка на терен за изграждане на Временен приемателен център в гр. Харманли",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69732",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69733",
+      "title": "Постановление № 261 от 19 октомври 2012 г. за изменение на Постановление № 367 на Министерския съвет от 2011 г. за изпълнението на държавния бюджет на Република България за 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69733",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69734",
+      "title": "Постановление № 262 от 22 октомври 2012 г. за приемане на Наредба за прехвърляне на пенсионни права от и към пенсионните схеми на Европейския съюз, на Европейската централна банка и на Европейската инвестиционна банка",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69735",
+      "title": "Решение № 855 от 19 октом­ври 2012 г. за административно-териториална про­мянa в oбщина Бойница, област Видин – закриване на населено място",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69735",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69663",
+      "title": "Меморандум за разбирателство между Министерството на здравеопазването на Република България и Световната здравна организация чрез нейния Регионален офис за Европа",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69664",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2006 г. за здравните изисквания към лицата, работещи в детските заведения, специализираните институции за деца и възрастни, водоснабдителните обекти, предприятията, които произвеждат или търгуват с храни, бръснарските, фризьорските и козметичните салони",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69556",
+      "title": "Протокол между Министерството на вътрешните работи на Република България и Министерството на вътрешните работи на Република Македония за прилагане на Споразумението между Европейската общност и Бивша югославска република Македония за обратно приемане на незаконно пребиваващи лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69556",
+      "targetLawCodes": []
+    }
+  ]
+}

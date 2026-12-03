@@ -1,0 +1,88 @@
+{
+  "number": 40,
+  "year": 2012,
+  "publishedAt": "2012-05-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "64775",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64775",
+      "textSha256": "6605578b382ff08d479d79c1075bc261ff101d9797ab3ceac47108e0b80d3d35",
+      "path": "materials/64775.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZDDFL",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "64728",
+      "title": "Закон за статистика на вътрешнообщностната търговия със стоки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64728",
+      "targetLawCodes": [],
+      "textSha256": "4504e6d5b6f02ccdb413db14688d24a2419e47b12290e30728c971e8d6c9cbe2",
+      "path": "materials/64728.md"
+    },
+    {
+      "idMat": "64734",
+      "title": "Указ № 185 за назначаване на Светла Цветанова Стефанова за извънреден и пълномощен посланик на Република България в Република Куба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64735",
+      "title": "Указ № 186 за назначаване на Василий Христов Такев за извънреден и пълномощен посланик на Република България в Република Полша",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64735",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64736",
+      "title": "Указ № 190 за назначаване на Георги Атанасов Карастаматов за извънреден и пълномощен посланик на Република България в Република Армения",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64738",
+      "title": "Постановление № 96 от 17 май 2012 г. за утвърждаване на таксите за кандидатстване и за обучение в държавните висши училища за учебната 2012 – 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64738",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64704",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията и дейността на Висшия съвет по фармация",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64704",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64838",
+      "title": "Наредба за изменение на Наредба № 21 от 2007 г. за търговия на посевен материал от зърнени култури на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64838",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64689",
+      "title": "Наредба № РД-02-20-8 от 11 май 2012 г. за създаване и поддържане на публичен регистър на сдруженията на собствениците в сгради в режим на етажна собственост",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64689",
+      "targetLawCodes": []
+    }
+  ]
+}

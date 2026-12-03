@@ -1,0 +1,12 @@
+{
+  "idMat": "99569",
+  "title": "Закон за изменение и допълнение на Конституцията на Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99569",
+  "textSha256": "b46e643f8997e83161862e75fa9e94144f6c5a0d69c9546d00307f6116bbaf38",
+  "path": "materials/99569.md",
+  "targetLawCodes": [
+    "KRB"
+  ]
+}

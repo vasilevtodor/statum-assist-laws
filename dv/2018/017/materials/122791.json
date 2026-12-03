@@ -1,0 +1,20 @@
+{
+  "idMat": "122791",
+  "title": "Закон за изменение на Закона за държавните такси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122791",
+  "textSha256": "a212e4c8323362b41897c5c32a80775a2a6aad8bb5497350da3d9e856366c146",
+  "path": "materials/122791.md",
+  "targetLawCodes": [
+    "ZDT",
+    "ZVO",
+    "ZZO",
+    "ZJT",
+    "ZZJ",
+    "ZLOD",
+    "ZVD",
+    "ZDP",
+    "ZUZSO"
+  ]
+}

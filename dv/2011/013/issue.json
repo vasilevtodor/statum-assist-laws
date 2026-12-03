@@ -1,0 +1,180 @@
+{
+  "number": 13,
+  "year": 2011,
+  "publishedAt": "2011-02-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "43958",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43958",
+      "textSha256": "f039ef7a13709359e6a90ed46fd8d7b5d5220f39ba5485b661f834f1314049f7",
+      "path": "materials/43958.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "44305",
+      "title": "Решение за персонална промяна в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44305",
+      "textSha256": "341e9a4a93812e4035731f7ba6c5f9a6ac66e7ebd265d4c326727cda0de68c6c",
+      "path": "materials/44305.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44306",
+      "title": "Решение за изменение на Решение на Народното събрание от 27 юли 2009 г. за приемане на структура на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44306",
+      "textSha256": "7d02c430a3c95e2990d3877fe61813554d903c982e415a1edb83051ab0e87c52",
+      "path": "materials/44306.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44475",
+      "title": "Постановление № 21 от 3 февруари 2011 г. за изменение и допълнение на Постановление № 214 на Министерския съвет от 2010 г. за създаване на процедура за провеждане на избор на кандидат за съдия в Съда на Европейския съюз и в Общия съд",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44475",
+      "textSha256": "33fdc0b6bf7516712b0b2934d1040704062a2b1b11019c896cb00e6ccfd39aa5",
+      "path": "materials/44475.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44476",
+      "title": "Постановление № 22 от 3 февруари 2011 г. за допълнение на Наредбата за условията и реда за осъществяване на дейностите, свързани с оръжията, боеприпасите, взривните вещества и пиротехническите изделия и контрола над тях във и от въоръжените сили на Република България, приета с Постановление № 278 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44476",
+      "textSha256": "5021cec39eeb76dee5fd4891c4b4f5019f60aa5d259ed118660f98943506fa24",
+      "path": "materials/44476.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44477",
+      "title": "Постановление № 23 от 3 февруари 2011 г. за изменение и допълнение на Наредбата за обществено осигу­ряване на самоосигуряващите се лица, българските граждани на работа в чужбина и морските лица, приета с Постановление № 30 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44477",
+      "textSha256": "013ec140544a603ee39cfa3d71a4c89f9999b8d89da2bb80c97623dbf2bee9aa",
+      "path": "materials/44477.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44478",
+      "title": "Постановление № 24 от 3 февруари 2011 г. за изменение и допълнение на Наредбата за отпускане и изплащане на паричните обезщетения за безработица, приета с Постановление № 32 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44478",
+      "textSha256": "0763cc4c97877892147b4aeaad0627ea321380d39fd3eff3e405e9db29c3bb3f",
+      "path": "materials/44478.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44479",
+      "title": "Постановление № 25 от 3 февруари 2011 г. за изменение и допълнение на Наредбата за пенсиите и осигурителния стаж, приета с Постановление № 30 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44479",
+      "textSha256": "081c6487bb2f39027f01e2a708272303180bb6f9d9559cebf28b73539bfcff35",
+      "path": "materials/44479.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44480",
+      "title": "Постановление № 26 от 3 февруари 2011 г. за одобряване на Тарифа за таксите, които се събират по Закона за държавната собственост",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44480",
+      "textSha256": "8b53c15ca3e36758652d1e0875682aa273721b5153972bb0a66e48ae47f0523a",
+      "path": "materials/44480.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44481",
+      "title": "Постановление № 27 от 3 февруари 2011 г. за изменение и допълнение на Правилника за устройството и дейността на болница „Лозенец“, приет с Постановление № 147 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44481",
+      "textSha256": "afeac83ffcaca7a2b56fa8440f34669ad495e75346d735810ce938e2183186b5",
+      "path": "materials/44481.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44482",
+      "title": "Решение № 69 от 3 февруари 2011 г. за издаване на разрешение за търсене и проучване на нефт и природен газ – подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в Блок 1-14 Силистар, разположен в континенталния шелф и изключителната икономическа зона на Република България в Черно море",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44482",
+      "textSha256": "38ce0e64242e558a9fbf0ba98eeffef73d22ab66d06daf36c3197aa2a4675244",
+      "path": "materials/44482.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44195",
+      "title": "Споразумение между правителството на Република България и правителството на Япония за приемане на безвъзмездна помощ за културата",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44195",
+      "textSha256": "479e312832757bf714cef45b9ddd82030785fb0d06ac661ee041c4a293c5d6a0",
+      "path": "materials/44195.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44381",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на център за спешна медицинска помощ",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44381",
+      "textSha256": "7be086e43e9c64ebfbe3519120ab52f7a631d642ac37369465c7de95fb5d9592",
+      "path": "materials/44381.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44382",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на центровете за трансфузионна хематология",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44382",
+      "textSha256": "69b188823b8746e81671e474dd03cd25ccc8c56d70dbefbdffbe8ef30ec47051",
+      "path": "materials/44382.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44383",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на лечебните заведения за стационарна психиатрична помощ по чл. 5, ал. 1 от Закона за лечебните заведения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44383",
+      "textSha256": "37e1e4e857c6707235cecb3e9209db7ff5bcc37dc7c12a81a730e011e955e519",
+      "path": "materials/44383.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44596",
+      "title": "Наредба за изменение на Наредба № 38 от 2004 г. за определяне на списъка на заболяванията, за чието домашно лечение Националната здравноосигурителна каса заплаща лекарства, медицински изделия и диетични храни за специални медицински цели напълно или частично",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44596",
+      "textSha256": "9a2b6694daded8301f70d3605946afc54cbbfe60ca4fbb9334723f9bb407f5c3",
+      "path": "materials/44596.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44121",
+      "title": "Наредба за изменение и допълнение на Наредба № 33 от 1999 г. за обществен превоз на пътници и товари на територията на Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44121",
+      "textSha256": "70a8ef3c275cd4b9b0d6323c5b4995f01d0d27d2a2695ac82af923208c91dd65",
+      "path": "materials/44121.md",
+      "targetLawCodes": []
+    }
+  ]
+}

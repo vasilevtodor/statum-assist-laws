@@ -1,0 +1,145 @@
+{
+  "number": 93,
+  "year": 2017,
+  "publishedAt": "2017-11-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "119833",
+      "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119833",
+      "textSha256": "656bd10fb31e8d04ff54c894c9e37c8bd4f72329162a4d7f7516ef8da1bf4826",
+      "path": "materials/119833.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "119834",
+      "title": "Закон за изменение и допълнение на Кодекса на търговското корабоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119834",
+      "textSha256": "e7404da08116c4a5e851386cde96c3487cce0ae8bf3231a6d98cf4eeb4de699e",
+      "path": "materials/119834.md",
+      "targetLawCodes": [
+        "ZIKRSM"
+      ]
+    },
+    {
+      "idMat": "119973",
+      "title": "Решение за промяна в състава на Комисията по взаимодействието с неправителствените организации и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119974",
+      "title": "Решение за промяна в състава на Комисията по икономическа политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119974",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119993",
+      "title": "Решение за приемане на процедурни правила за избиране на председател на Четиридесет и четвъртото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119994",
+      "title": "Решение за избиране на председател на Четиридесет и четвъртото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119994",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119921",
+      "title": "Указ № 234 за назначаване на Богдан Любомиров Коларов за извънреден и пълномощен посланик на Република България в Обединените арабски емирства със седалище в Абу Даби",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120037",
+      "title": "Указ № 237 за насрочване на частичен избор за кмет на кметство Кочово, община Велики Преслав, област Шумен, на 18 февруари 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120037",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119950",
+      "title": "Постановление № 252 от 16 ноември 2017 г. за одобряване на допълнителни разходи/трансфери за 2017 г. за отбелязване на 100 години от Първата световна война и на участието на България в нея",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119950",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119951",
+      "title": "Постановление № 253 от 16 ноември 2017 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119951",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119996",
+      "title": "Постановление № 254 от 17 ноември 2017 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на финансите за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119996",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119997",
+      "title": "Постановление № 255 от 17 ноември 2017 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119998",
+      "title": "Постановление № 256 от 17 ноември 2017 г. за изменение и допълнение на Наредбата за условията, реда за получаване и размерите на възнагражденията на доброволците за обучение и за изпълнение на задачи за защита при бедствия, приета с Постановление № 143 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119897",
+      "title": "Правилник за изменение на Устройствения правилник на регионалните дирекции по горите",
+      "issuer": "Изпълнителна агенция по горите към Министерството на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119880",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2004 г. за енергийна ефективност на сгради",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119880",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119905",
+      "title": "Решение № 9393 от 14 юли 2017 г. по административно дело № 2207 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119905",
+      "targetLawCodes": []
+    }
+  ]
+}

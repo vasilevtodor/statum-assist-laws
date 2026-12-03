@@ -1,0 +1,66 @@
+{
+  "law_code": "ZIFODR",
+  "law_title": "Закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, контролираните от тях лица и техните действителни собственици (загл. изм. - дв, бр. 48 от 2016 г., в сила от 01.07.2016 г.)",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md"
+    },
+    {
+      "date": "2015-03-24",
+      "path": "versions/2015-03-24.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2015-03-24.diff"
+    },
+    {
+      "date": "2015-12-29",
+      "path": "versions/2015-12-29.md",
+      "diff_from_prev": "diffs/2015-03-24_to_2015-12-29.diff"
+    },
+    {
+      "date": "2016-07-01",
+      "path": "versions/2016-07-01.md",
+      "diff_from_prev": "diffs/2015-12-29_to_2016-07-01.diff"
+    },
+    {
+      "date": "2017-12-01",
+      "path": "versions/2017-12-01.md",
+      "diff_from_prev": "diffs/2016-07-01_to_2017-12-01.diff"
+    },
+    {
+      "date": "2018-02-16",
+      "path": "versions/2018-02-16.md",
+      "diff_from_prev": "diffs/2017-12-01_to_2018-02-16.diff"
+    },
+    {
+      "date": "2018-03-27",
+      "path": "versions/2018-03-27.md",
+      "diff_from_prev": "diffs/2018-02-16_to_2018-03-27.diff"
+    },
+    {
+      "date": "2018-11-13",
+      "path": "versions/2018-11-13.md",
+      "diff_from_prev": "diffs/2018-03-27_to_2018-11-13.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2018-11-13_to_2024-05-10.diff"
+    },
+    {
+      "date": "2024-09-17",
+      "path": "versions/2024-09-17.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2024-09-17.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2024-09-17_to_2026-06-16.diff"
+    },
+    {
+      "date": "2026-08-07",
+      "path": "versions/2026-08-07.md",
+      "diff_from_prev": "diffs/2026-06-16_to_2026-08-07.diff"
+    }
+  ]
+}

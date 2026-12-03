@@ -1,0 +1,135 @@
+{
+  "number": 65,
+  "year": 2018,
+  "publishedAt": "2018-08-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "129001",
+      "title": "Закон за изменение и допълнение на Закона за опазване на обществения ред при провеждането на спортни мероприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129001",
+      "textSha256": "6fa18b49ee87d5e93c0c971bf7ebedc22b5ad44fbc44f167d7774f9e1a297526",
+      "path": "materials/129001.md",
+      "targetLawCodes": [
+        "ZOORPS"
+      ]
+    },
+    {
+      "idMat": "129003",
+      "title": "Закон за изменение и допълнение на Закона за дружествата със специална инвестиционна цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129003",
+      "textSha256": "24b07410f5c66fb40b41fdf87c5a56710bc96191f0c5dcd00b49621c80562570",
+      "path": "materials/129003.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129004",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129004",
+      "textSha256": "06a51f1def7934c36db20dab8812eb34ab5a9ba6066995edb44a7fe1e84b889b",
+      "path": "materials/129004.md",
+      "targetLawCodes": [
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "129002",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129002",
+      "textSha256": "240eb37cd654bbe41897a1b5b98e29a6d46bd7e28cc5468e0f5ddffcf582f332",
+      "path": "materials/129002.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "129054",
+      "title": "Решение № 12 от 27 юли 2018 г. по конституционно дело № 1 от 2018 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129054",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129022",
+      "title": "Решение № 13 от 27 юли 2018 г. по конституционно дело № 3 от 2018 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129022",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129099",
+      "title": "Постановление № 160 от 2 август 2018 г. за изменение на Устройствения правилник на Министерството на икономиката, приет с Постановление № 447 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129099",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129027",
+      "title": "Решение № 531 от 30 юли 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Китен – Атлиман“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129027",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129026",
+      "title": "Решение № 532 от 30 юли 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Созопол – централен“, община Созопол, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129026",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129060",
+      "title": "Решение № 533 от 31 юли 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Златни пясъци“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129060",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129061",
+      "title": "Решение № 534 от 31 юли 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Приморско – север“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129061",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128997",
+      "title": "Правилник за устройството и дейността на Централното военно окръжие",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128999",
+      "title": "Наредба № 8121з-862 от 24 юли 2018 г. за условията и реда за подпомагане с парични средства на служителите и членовете на семействата на загиналите при изпълнение на служебните си задължения държавни служители в Министерството на вътрешните работи, изпаднали в тежко материално положение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129018",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2005 г. за реда за заплащане от републиканския бюджет на лечението на българските граждани за заболявания, извън обхвата на задължителното здравно осигуряване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129018",
+      "targetLawCodes": []
+    }
+  ]
+}

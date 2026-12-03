@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167526",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167526",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-16.rtf",
+    "filename": "52-602-02-16.rtf",
+    "expectedSignature": "52-602-02-16",
+    "pdfSha256": "8487821aa284d616e1af6936c29fdc02d5be18096fc63558ddc31fd4d6cf8ab3",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "a950efc50156660657c7bf9ec0f84a63bc98a2793caa1b650639ec832202b3a2",
+    "normalizedTextHash": "5641d50d33705985b7e51d63824f2d1e184edffbe11c8c106bdf1ef04930ea18",
+    "parliamentTitle": "Законопроект за допълнение на Закона за ратифициране на Конвенцията за взаимно административно сътрудничество по данъчни въпроси, изменена с Протокола за изменение на Конвенцията за взаимно административно сътрудничество по данъчни въпроси, влязъл в сила на 1 юни 2011 г. (ДВ, бр. 14 от 2016 г.)",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:18:31.253Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект актуализира списъка с данъци, обхванати от международната Конвенция за взаимно административно сътрудничество по данъчни въпроси. Целта е България да може да обменя информация с други държави относно новите видове данъци, свързани с глобалното минимално облагане на големи мултинационални компании.\n\n* Включват се **три нови вида данъци** в обхвата на международното сътрудничество: първичен, вторичен и национален допълнителен данък.\n* Промяната гарантира, че данъчните власти ще могат да си сътрудничат ефективно и да прилагат правилата за **глобално минимално данъчно облагане**.\n* Тези мерки са част от усилията за предотвратяване на избягването на данъци и осигуряване на честна конкуренция.",
+    "en": "This bill updates the list of taxes covered by the international Convention on Mutual Administrative Assistance in Tax Matters. The goal is to allow Bulgaria to exchange information with other countries regarding new taxes related to the global minimum taxation of large multinational corporations.\n\n* **Three new types of taxes** are added to the scope of international cooperation: primary, secondary, and national top-up taxes.\n* The change ensures that tax authorities can cooperate effectively to enforce **global minimum tax rules**.\n* These measures are part of international efforts to prevent tax avoidance and ensure **fair tax competition**."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

@@ -1,0 +1,278 @@
+{
+  "number": 39,
+  "year": 2011,
+  "publishedAt": "2011-05-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "49617",
+      "title": "Закон за изменение и допълнение на Закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49617",
+      "textSha256": "698b02eddeaf5b376e67496963c156a9dafc9a463a1d6e571897ba158807b68f",
+      "path": "materials/49617.md",
+      "targetLawCodes": [
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "49618",
+      "title": "Закон за ратифициране на Меморандума за разбирателство за сътрудничество и подкрепа по отношение на Секретариата на Конвенцията за полицейско сътрудничество в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49615",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49615",
+      "textSha256": "044834bc2aa8b27c3b413e22a21d5bb60956759f16a91e8d5d89c45fa52813a5",
+      "path": "materials/49615.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "49616",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49616",
+      "textSha256": "044b3a1343862e6bc6209d8ff637e94bb18002a28523ccb9c9e3abd88b11d82b",
+      "path": "materials/49616.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "50126",
+      "title": "Закон за ратифициране на Допълнителния протокол към Договора между правителството на Република България и правителството на Кралство Мароко за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50212",
+      "title": "Закон за изменение и допълнение на Закона за медицинските изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50212",
+      "textSha256": "05ac4f37f7f4408f6d4a310a8d42f92af544f2251d24743840e16103a87e92d7",
+      "path": "materials/50212.md",
+      "targetLawCodes": [
+        "ZMI"
+      ]
+    },
+    {
+      "idMat": "50214",
+      "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50214",
+      "textSha256": "91929fe6642e8d0893aab7ff3e2d987fbf0365d376741958c58178292d1b8b00",
+      "path": "materials/50214.md",
+      "targetLawCodes": [
+        "ZANN",
+        "ZDOI",
+        "ZZLD",
+        "ZZB",
+        "ZZDI",
+        "ZI",
+        "ZKIR",
+        "ZPPM",
+        "ZSBT",
+        "ZSOLLD",
+        "ZUB"
+      ]
+    },
+    {
+      "idMat": "50213",
+      "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50213",
+      "textSha256": "b6e94e2202d67d49d9273b28e0d0fb0849972c27bfa7015be9a8b54654494b55",
+      "path": "materials/50213.md",
+      "targetLawCodes": [
+        "ZOZZ",
+        "ZS",
+        "ZMDT",
+        "ZLOD"
+      ]
+    },
+    {
+      "idMat": "50315",
+      "title": "Решение за избиране на трима членове от квотата на Народното събрание, в т.ч. и председател на Комисията за предотвратяване и установяване на конфликт на интереси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50315",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50575",
+      "title": "Решение за освобождаване на управителя на Националния осигурителен институт",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50575",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50379",
+      "title": "Решение № 6 от 16 май 2011 г. по конституционно дело № 3 от 2011 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50199",
+      "title": "Постановление № 127 от 12 май 2011 г. за утвърждаване на таксите за кандидатстване и за обучение в държавните висши училища за учебната 2011 – 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50200",
+      "title": "Постановление № 128 от 12 май 2011 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на външните работи за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50201",
+      "title": "Постановление № 129 от 12 май 2011 г. за приемане на Наредба за реда за достъп до Националната визова информационна система на Република България и до Визовата информационна система на Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50202",
+      "title": "Постановление № 130 от 12 май 2011 г. за определяне размера на еднократната целева помощ за ученици, записани в първи клас на държавно или общинско училище, за покриване на част от разходите в началото на учебната 2011 – 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50202",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50284",
+      "title": "Постановление № 131 от 12 май 2011 г. за предоставяне на допълнителни средства по бюджета на Министерството на отбраната за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50285",
+      "title": "Постановление № 132 от 12 май 2011 г. за приемане на Наредба за условията и реда за воденето, поддържането и ползването на Административния регистър",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50286",
+      "title": "Постановление № 133 от 12 май 2011 г. за изменение и допълнение на Устройствения правилник на Държавен фонд „Земеделие“, приет с Постановление № 255 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50287",
+      "title": "Постановление № 134 от 12 май 2011 г. за изменение на Устройствения правилник на Авиоотряд 28, приет с Постановление № 261 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50288",
+      "title": "Постановление № 135 от 12 май 2011 г. за приемане на Устройствен правилник на Министерството на отбраната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50289",
+      "title": "Постановление № 136 от 13 май 2011 г. за приемане на Тарифа за таксите, които се събират в системата на Министерството на околната среда и водите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50366",
+      "title": "Постановление № 137 от 13 май 2011 г. за предоставяне на допълнителни средства от централния бюджет за 2011 г. чрез бюджета на Министерството на образованието, младежта и науката по самостоятелните бюджети на държавните висши училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50336",
+      "title": "Постановление № 138 от 13 май 2011 г. за изменение и допълнение на Устройствения правилник на Държавната комисия по сигурността на информацията и на нейната администрация, приет с Постановление № 50 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50337",
+      "title": "Постановление № 139 от 13 май 2011 г. за изменение и допълнение на Правилника за прилагане на Закона за собствеността и ползуването на земеделските земи, приет с Постановление № 74 на Министерския съвет от 1991 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49937",
+      "title": "Решение № 286 от 10 май 2011 г. за предоставяне на концесия за добив на неметални полезни изкопаеми – индустриални минерали – халцедонови силицити – подземни богатства по чл. 2, ал. 1, т. 2 от Закона за подземните богатства, от находище „Беленища“, разположено в землището на община Опака, област Търговище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50035",
+      "title": "Наредба № Iз-1053 от 19 април 2011 г. за правилата и нормите за пожарна безопасност при извършване на дейности в земеделските земи",
+      "issuer": "Министерство на вътрешните работи, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50035",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50195",
+      "title": "Наредба № 3 от 11 май 2011 г. за изискванията за физическа годност към водачите на моторни превозни средства и условията и реда за извършване на медицинските прегледи за установяване на физическата годност за водачите от различните категории",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50175",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2002 г. за изискванията към използване на добавки в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50175",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49896",
+      "title": "Наредба № 6 от 5 май 2011 г. за специфичните изисквания при осъществяване на официалния контрол върху употребата на защитени географски означения и храни с традиционно специфичен характер",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49896",
+      "targetLawCodes": []
+    }
+  ]
+}

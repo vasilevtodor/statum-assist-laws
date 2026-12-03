@@ -1,0 +1,102 @@
+{
+  "number": 35,
+  "year": 2024,
+  "publishedAt": "2024-04-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "212722",
+      "title": "Закон за изменение и допълнение на Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212722",
+      "textSha256": "7c72142b43be3a57e01f03ad852c13a19e8c335a81f5d5e307058a9162e1128d",
+      "path": "materials/212722.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "212721",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212721",
+      "textSha256": "1faf28b1a585830ae26fbada88f7e9f4f5543a4d8f894caf0e25ae154d20856c",
+      "path": "materials/212721.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "213200",
+      "title": "Решение за определяне на военни формирования и структури за допълване на въоръжените сили във военно време и за определяне числеността на запаса за въоръжените сили",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=213200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "213224",
+      "title": "Решение за предсрочно прекратяване на мандата на управителя на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=213224",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "213400",
+      "title": "Решение за изменение и допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=213400",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "213140",
+      "title": "Указ № 111 за награждаване на г-жа Лаура Матарела с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=213140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "212820",
+      "title": "Решение № 5 от 9 април 2024 г. по конституционно дело № 20 от 2022 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "212460",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Военномедицинската академия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212460",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "212620",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 16 юли 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212620",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "212600",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "213220",
+      "title": "Поправка в Наредба № РД-02-20-1 от 1.04.2024 г. за условията и реда за използване на ограничителни системи за пътища и изискванията към тях (ДВ, бр. 33 от 2024 г.)",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=213220",
+      "targetLawCodes": []
+    }
+  ]
+}

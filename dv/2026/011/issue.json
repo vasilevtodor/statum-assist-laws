@@ -1,0 +1,40 @@
+{
+  "number": 11,
+  "year": 2026,
+  "publishedAt": "2026-01-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "240815",
+      "title": "Наредба № 26 от 16 януари 2026 г. за придобиване на квалификация по професията „Сладкарство и пекарство“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240816",
+      "title": "Наредба № 27 от 16 януари 2026 г. за придобиване на квалификация по професията „Ресторантьорство и кетъринг“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240816",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240817",
+      "title": "Наредба № 28 от 16 януари 2026 г. за придобиване на квалификация по професията „Готварство“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240817",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240819",
+      "title": "Наредба № 29 от 19 януари 2026 г. за придобиване на квалификация по професията „Охранител – гражданска, корпоративна сигурност и опазване на обществения ред“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240819",
+      "targetLawCodes": []
+    }
+  ]
+}

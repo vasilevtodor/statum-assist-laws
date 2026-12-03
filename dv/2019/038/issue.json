@@ -1,0 +1,110 @@
+{
+  "number": 38,
+  "year": 2019,
+  "publishedAt": "2019-05-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "137198",
+      "title": "Закон за допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137198",
+      "textSha256": "f547d70cd0edb460d8b62263549c17a1d6c00493fec7dcb377574248ee9dd758",
+      "path": "materials/137198.md",
+      "targetLawCodes": [
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "137218",
+      "title": "Закон за изменение и допълнение на Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137218",
+      "textSha256": "b6feddce3d34dfd9eddd4d7c757f8ff0cd1863f8cc519ac360c9834eb1b9cfd5",
+      "path": "materials/137218.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137219",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и Международната банка за възстановяване и развитие („Световна банка“) за предоставяне на подкрепа за офис на Световната банка в Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137347",
+      "title": "Указ № 92 за освобождаване на Ангел Николаев Ганев от длъжността извънреден и пълномощен посланик на Република България в Република Беларус",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137348",
+      "title": "Указ № 93 за назначаване на Георги Константинов Василев за извънреден и пълномощен посланик на Република България в Република Беларус със седалище в гр. Минск",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137336",
+      "title": "Постановление № 106 от 3 май 2019 г. за изменение и допълнение на Правилника за прилагане на Закона за семейни помощи за деца, приет с Постановление № 139 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137272",
+      "title": "Правилник за устройството и дейността на Централното военно окръжие",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137275",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-9 от 2011 г. за военнопочивното дело",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137273",
+      "title": "Наредба за изменение на Наредба № Н-3 от 2017 г. за психологическо осигуряване и полифизиографски изследвания в служба „Военна информация“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137278",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията и дейността на Националния осигурителен институт",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137274",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2007 г. за условията и реда за признаване на организации на производители на плодове и зеленчуци и на техните асоциации и за условията и реда за одобряване и изменение на одобрените оперативни програми",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137276",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 4 от 2010 г. за противоградовата защита в Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137276",
+      "targetLawCodes": []
+    }
+  ]
+}

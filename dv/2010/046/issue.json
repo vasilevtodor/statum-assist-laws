@@ -1,0 +1,258 @@
+{
+  "number": 46,
+  "year": 2010,
+  "publishedAt": "2010-06-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "33702",
+      "title": "Закон за допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33702",
+      "textSha256": "b1f4ba1b1838b0f724705f0e319531af1c76c62ee3dc3fc713a1b34e04623cef",
+      "path": "materials/33702.md",
+      "targetLawCodes": [
+        "ZDS3",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "33783",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33783",
+      "textSha256": "b884d9fca1b29bedc9d565cd93668f57cd42806a7426c05a0f72e41ac667ebdf",
+      "path": "materials/33783.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "33837",
+      "title": "Решение за промяна в ръководството на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33837",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33838",
+      "title": "Решение за откриване на частно вис­ше училище с наименование „Европейски политехнически университет“ със седалище Перник",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33838",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33839",
+      "title": "Решение за попълване състава на Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33839",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33880",
+      "title": "Решение за промени в ръководството и състава на Комисията по икономическата политика, енергетика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33880",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33889",
+      "title": "Решение за промени в състава на Временната комисия за изработване на Изборен кодекс",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33889",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33890",
+      "title": "Решение за промяна в ръководството на Комисията по регионална политика и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33891",
+      "title": "Решение за промени в ръководството и състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33892",
+      "title": "Решение за промяна в ръководството на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33893",
+      "title": "Решение за промени в състава на Комисията по образованието, науката и въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33893",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33881",
+      "title": "Решение за промяна в ръководството на Комисията по транспорт, информационни технологии и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33881",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33894",
+      "title": "Решение за попълване състава на Комисията по културата, гражданското общество и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33894",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33895",
+      "title": "Решение за промяна в ръководството на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33896",
+      "title": "Решение за промени в ръководството на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33897",
+      "title": "Решение за промени в ръководството на Комисията по външна политика и отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34091",
+      "title": "Решение за избиране на председател на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34091",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34094",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34094",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33827",
+      "title": "Указ № 139 за награждаване на Христо Костадинов Ганев с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33827",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33828",
+      "title": "Указ № 140 за награждаване на Недялко Асенов Йорданов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33828",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33829",
+      "title": "Указ № 141 за награждаване на проф. Константин Атанасов Джидров с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33829",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33858",
+      "title": "Указ № 142 за награждаване на Юлий Людмилов Стоянов с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33858",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33830",
+      "title": "Указ № 143 за награждаване на арх. Стефан Петков Стайнов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33830",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33831",
+      "title": "Указ № 144 за награждаване на Стеф­ка Динева Съботинова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33831",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33859",
+      "title": "Указ № 145 за награждаване на Юлия Симеонова Юрдекова с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33859",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33832",
+      "title": "Указ № 146 за награждаване на Янка Крумова Такева с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33832",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33833",
+      "title": "Указ № 147 за награждаване на Стоян Ганчев Стоянов с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33833",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33834",
+      "title": "Указ № 148 за награждаване на Николай Димитров Овчаров с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33834",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33835",
+      "title": "Указ № 149 за награждаване на Михаил Иванов Белчев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33835",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33836",
+      "title": "Указ № 150 за награждаване на Боян Радев Александров с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33836",
+      "targetLawCodes": []
+    }
+  ]
+}

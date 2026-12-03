@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167517",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167517",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-14.rtf",
+    "filename": "52-602-02-14.rtf",
+    "expectedSignature": "52-602-02-14",
+    "pdfSha256": "28d401e6f71866843339f95c30cc52877404803ba910b6224da638f581cf5889",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "a3200177f1c104e0bec2cdad40ad2b66d4a4a73748c26e62ac80dc4a0b3a7286",
+    "normalizedTextHash": "fe42101daf5c3c615a103c0049f474b244d371e89e8fad1357ae65a742525452",
+    "parliamentTitle": "Законопроект за ратифициране на Спогодбата за въздушни съобщения между правителството на Република България и правителството на Монголия, подписана на 21 ноември 2025 г. в гр. София",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:19:43.519Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното приемане на споразумение за въздушен транспорт между България и Монголия. В момента липсва правна рамка, която да позволява извършването на редовни полети между двете държави. \n\n* **Създаване на правна основа:** Ратифицирането на спогодбата позволява на авиокомпаниите да оперират редовни международни въздушни линии.\n* **Разширяване на достъпа:** Премахват се пречките пред превозвачите за достъп до пазарите на двете страни, което може да доведе до по-добри възможности за пътуване и бизнес.\n* **Безопасност и стандарти:** Споразумението въвежда съвременни международни изисквания за **техническа безопасност, сигурност и икономическа ефективност** при извършването на полети.",
+    "en": "This legislative proposal seeks to formally ratify an air services agreement between Bulgaria and Mongolia. Currently, there is no legal framework in place to facilitate regular flight operations between the two nations.\n\n* **Establishing a legal foundation:** Ratification provides the necessary legal basis for airlines to operate scheduled international air routes.\n* **Market access:** The agreement removes existing barriers for air carriers, potentially opening up new opportunities for travel and commercial exchange.\n* **Safety and standards:** The document incorporates modern international requirements regarding **technical safety, security, and economic efficiency** for civil aviation services."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

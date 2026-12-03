@@ -1,0 +1,55 @@
+{
+  "number": 23,
+  "year": 2020,
+  "publishedAt": "2020-03-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "146941",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146941",
+      "textSha256": "343c20cd474dcbb9935271f211ba93072ceb1a7de6a6b3448b3e3a3248a21dc1",
+      "path": "materials/146941.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "146942",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146942",
+      "textSha256": "5692f4408d131295d96a72d0fd3b14fb32d729ac51c916764bc04944c721740c",
+      "path": "materials/146942.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146940",
+      "title": "Решение за избор на управител на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146892",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Комисията за енергийно и водно регулиране и на нейната администрация",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146937",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за водене, съхраняване и достъп до търговския регистър и до регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146937",
+      "targetLawCodes": []
+    }
+  ]
+}

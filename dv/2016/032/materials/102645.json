@@ -1,0 +1,15 @@
+{
+  "idMat": "102645",
+  "title": "Закон за допълнение на Закона за местните данъци и такси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102645",
+  "textSha256": "37bd979fce5df1a255a34db8e7698bc50433ce45e3be3b149d8596a0522ea4a4",
+  "path": "materials/102645.md",
+  "targetLawCodes": [
+    "ZMDT",
+    "ZDDFL",
+    "ZKPO",
+    "ZAP"
+  ]
+}

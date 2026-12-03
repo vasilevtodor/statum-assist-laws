@@ -1,0 +1,107 @@
+{
+  "number": 86,
+  "year": 2023,
+  "publishedAt": "2023-10-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "200114",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200114",
+      "textSha256": "004ddc772fb8847a79c8f51a69fa70060d332479543fa502478ece1c720f8e85",
+      "path": "materials/200114.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "200116",
+      "title": "Закон за изменение и допълнение на Закона за контрол по прилагане на ограничителните мерки с оглед на действията на Русия, дестабилизиращи положението в Украйна",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200116",
+      "textSha256": "9978d2fad42570dc42560b0e922cc5ca41a67498516026c73d598e40120d8c89",
+      "path": "materials/200116.md",
+      "targetLawCodes": [
+        "ZKPOMO",
+        "ZARIDS",
+        "ZKPO",
+        "ZZNN",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "200211",
+      "title": "Закон за изменение и допълнение на Закона за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200211",
+      "textSha256": "23c7112768a9eada67b85e1878ccc085f7350f65019d4d186ec710644e60ca66",
+      "path": "materials/200211.md",
+      "targetLawCodes": [
+        "ZEVI",
+        "ZE",
+        "ZEE",
+        "ZOZZ",
+        "ZIP",
+        "ZUQK",
+        "ZUT",
+        "ZOP",
+        "ZPB",
+        "ZV3",
+        "ZBIYE",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "200425",
+      "title": "Решение за приемане на Пътна карта за климатична неутралност на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200425",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200260",
+      "title": "Споразумение за сигурност между правителството на Република България и Организацията за сътрудничество в областта на въоръженията за защита на класифицираната информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200372",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2023 г. за условията и реда за предоставяне на спешна финансова помощ на земеделски стопани, отглеждащи слънчоглед",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200394",
+      "title": "Наредба № 1 от 6 октомври 2023 г. за финансово подпомагане на изграждането и обновяването на спортни обекти – държавна и общинска собственост",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200394",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200298",
+      "title": "Наредба за изменение на Наредба № Н-15 от 2010 г. за условията, размерите и реда за изплащане на допълнителни възнаграждения за специфични условия при изпълнение на военната служба на военнослужещите и за специфични условия на труд на цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200321",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-08-20 от 14.01.1999 г. за събиране на статистическа информация за гражданското въздухоплаване в Република България",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200321",
+      "targetLawCodes": []
+    }
+  ]
+}

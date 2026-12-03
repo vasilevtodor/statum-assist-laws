@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "166966",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/166966",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-1.rtf",
+    "filename": "52-602-02-1.rtf",
+    "expectedSignature": "52-602-02-1",
+    "pdfSha256": "e424d17bdabbfc05a367f53d30d65f2276a71e6b4ed55217ca48abf82157ae2f",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "e427a674908e89db87414897937055f038ffcd2926459ea309297052405cb87c",
+    "normalizedTextHash": "0c22194d49ffb3ad1febc2b6e63bfdbd65540f1b74a5e1f40dcb7e5fff4bcbdc",
+    "parliamentTitle": "Законопроект за ратифициране на Споразумението в рамките на Конвенцията на Организацията на обединените нации по морско право за опазването и устойчивото използване на морското биологично разнообразие в зоните, разположени извън националните юрисдикции",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T21:00:40.047Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното приемане от страна на България на международно споразумение на ООН, насочено към опазване на живота в океаните извън териториалните води на отделните държави. Документът установява правила за устойчиво използване на морските ресурси в открития океан, където досега липсваше строг контрол.\n\n* **Ратификация на споразумението:** България официално се присъединява към глобалните усилия за защита на морското биоразнообразие в международни води.\n* **Защита на данните:** Държавата поставя условие, че правилата за споделяне на генетични ресурси и цифрови данни ще се прилагат само за дейности, извършени след влизането на споразумението в сила, без да се отнасят със задна дата.\n* **Екологичен принос:** Участието в тази инициатива е ключово за **опазването на световния океан** и гарантирането, че морските ресурси се използват отговорно и в интерес на бъдещите поколения.",
+    "en": "This legislative proposal seeks to formally ratify a UN agreement aimed at protecting marine life in areas beyond national jurisdiction. It establishes a framework for the sustainable use of biological resources in the high seas, where regulatory oversight has historically been limited.\n\n* **Formal Ratification:** Bulgaria officially commits to international efforts to preserve **marine biodiversity** in international waters.\n* **Non-retroactive application:** The government has included a specific declaration ensuring that regulations regarding genetic resources and digital sequence data apply only to activities conducted after the agreement comes into effect, preventing retroactive legal obligations.\n* **Environmental Impact:** Participation in this treaty is essential for the **global conservation of ocean ecosystems**, ensuring that marine resources are managed responsibly for the benefit of all."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

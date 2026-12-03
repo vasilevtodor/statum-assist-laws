@@ -1,0 +1,20 @@
+{
+  "idMat": "42158",
+  "title": "Закон за изменение и допълнение на Закона за развитието на академичния състав в Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42158",
+  "textSha256": "bbd445f451d30788bfad0bd0493b7abecfad287070f8d34a0ccffd31f6c07041",
+  "path": "materials/42158.md",
+  "targetLawCodes": [
+    "ZRASRB",
+    "ZVO",
+    "KT",
+    "ZBAN",
+    "ZOVSRB",
+    "ZKN",
+    "ZA",
+    "ZSOM",
+    "ZRT"
+  ]
+}

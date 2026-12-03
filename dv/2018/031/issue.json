@@ -1,0 +1,122 @@
+{
+  "number": 31,
+  "year": 2018,
+  "publishedAt": "2018-04-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "124967",
+      "title": "Закон за изменение и допълнение на Закона за ограничаване на плащанията в брой",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124967",
+      "textSha256": "e2e283df88c421dae35e05418f2ca6b222caa6b187302c23a3286c61cb8f638c",
+      "path": "materials/124967.md",
+      "targetLawCodes": [
+        "ZOPB",
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "124968",
+      "title": "Закон за изменение и допълнение на Закона за устройството и застрояването на Столичната община",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124968",
+      "textSha256": "3c0dac40d3dc7738df306b7ce286eb9e4787ab39e348f50c147859ddf9c9f0f2",
+      "path": "materials/124968.md",
+      "targetLawCodes": [
+        "ZUZSO",
+        "ZTDSOG"
+      ]
+    },
+    {
+      "idMat": "125233",
+      "title": "Решение за попълване състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125234",
+      "title": "Решение за промяна в състава на Комисията по икономическа политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125234",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125249",
+      "title": "Решение във връзка с разискванията по питане от народните представители Тacкo Ерменков, Кристина Сидорова, Любомир Бонев и Станислав Владимиров към министъра на енергетиката Теменужка Петкова относно политика на Министерството на енергетиката в областта на топлоснабдяването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125043",
+      "title": "Постановление № 47 от 29 март 2018 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125087",
+      "title": "Решение № 200 от 2 април 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Св. св. Константин и Елена – голям плаж“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125087",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125088",
+      "title": "Решение № 201 от 2 април 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Албена“, община Балчик, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125088",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125089",
+      "title": "Решение № 202 от 2 април 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Приморско – централен“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125089",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125019",
+      "title": "Правилник за изменение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125019",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125020",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2015 г. за фитосанитарния контрол",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125020",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125033",
+      "title": "Наредба за изменение и допълнение на Наредба № 52 от 2016 г. за реда и начина за отчисляване на инвестиционната такса, събирана от пенсионноосигурителните дружества при управлението на фондовете за допълнително задължително пенсионно осигуряване",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125033",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125147",
+      "title": "Условия и ред за изменение и допълнение на Условия и ред за сключване на договори за отпускане и заплащане на лекарствени продукти по чл. 262, ал. 6, т. 1 от Закона за лекарствените продукти в хуманната медицина, на медицински изделия и на диетични храни за специални медицински цели, заплащани напълно или частично от НЗОК",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125147",
+      "targetLawCodes": []
+    }
+  ]
+}

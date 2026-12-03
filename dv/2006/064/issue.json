@@ -1,0 +1,165 @@
+{
+  "number": 64,
+  "year": 2006,
+  "publishedAt": "2006-08-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2324",
+      "title": "Закон за изменение и допълнение на Закона за гарантиране на влоговете в банките",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2324",
+      "textSha256": "b55eeea70931cfb7c0197d937e8cf622c91021d749e5375622ab4342fd2aa329",
+      "path": "materials/2324.md",
+      "targetLawCodes": [
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "2325",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2325",
+      "textSha256": "d373bc5d22f81c346ccca7fa6dc558ce57bc947d3d61ed27f9e0ec70736b7da4",
+      "path": "materials/2325.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP",
+        "ZVOPS",
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "2326",
+      "title": "Закон за изменение и допълнение на Закона за патентите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2326",
+      "textSha256": "dd3c7f4aee3aeed868606eac5b10c9aef2995d088145df934c9ee40da22ea207",
+      "path": "materials/2326.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2327",
+      "title": "Указ № 308 за награждаване на г-н Авраам Шарон - извънреден и пълномощен посланик на Държавата Израел в Република България, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2327",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2328",
+      "title": "Указ № 311 за освобождаване на Венелин Тодоров Цачевски от длъжността извънреден и пълномощен посланик на Република България в Република Финландия и от длъжността извънреден и пълномощен посланик на Република България в Република Естония",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2328",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2329",
+      "title": "Постановление № 188 от 28 юли 2006 г. за предоставяне на допълнителни средства по бюджета на Министерството на културата и на Министерството на държавната администрация и административната реформа за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2329",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2330",
+      "title": "Постановление № 189 от 28 юли 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2331",
+      "title": "Постановление № 190 от 28 юли 2006 г. за предоставяне на средства по бюджета на Министерството на външните работи за придобиване на недвижим имот за нуждите на Мисията на Република България към Европейските общности в Брюксел",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2332",
+      "title": "Постановление № 191 от 28 юли 2006 г. за предоставяне на допълнителни средства по бюджета на Държавната агенция за младежта и спорта за 2006 г. за подготовката на кандидатурата на София за ХХII Олимпийски зимни игри през 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2332",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2333",
+      "title": "Постановление № 192 от 28 юли 2006 г. за увеличаване щатната численост на Министерството на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2333",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2334",
+      "title": "Постановление № 193 от 28 юли 2006 г. за изменение на Тарифата за таксите, които се събират от Националната служба за растителна защита при Министерството на земеделието и горите, приета с Постановление № 226 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2335",
+      "title": "Постановление № 194 от 28 юли 2006 г. за изменение на Постановление № 197 на Министерския съвет от 2005 г. за създаване на Държавна агенция за младежта и спорта към Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2336",
+      "title": "Наредба № 84 от 18 юли 2006 г. за изготвяне на планове за ликвидиране на бруцелозата по говедата, туберкулозата по говедата и ензоотичната левкоза по говедата",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2337",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 2001 г. за борба срещу листозавивачките по карамфила",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2338",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 2005 г. за минималните изисквания за защита и хуманно отношение при отглеждане на свине",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2338",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2339",
+      "title": "Инструкция № 85 от 24 юли 2006 г. за образуване на средствата за работна заплата в държавните дивечовъдни станции през 2006 г.",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2339",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2340",
+      "title": "Наредба за изменение и допълнение на Наредба № 71 от 2003 г. за одобряване типа на нови моторни превозни средства и техните ремаркета по отношение на спирачните уредби и за одобряване типа на резервни комплекти спирачни накладки",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2340",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2341",
+      "title": "Наредба № 6 от 24 юли 2006 г. за условията и реда за даване на разрешения за работа на лица, ненавършили 18 години",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2341",
+      "targetLawCodes": []
+    }
+  ]
+}

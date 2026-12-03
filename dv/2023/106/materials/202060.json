@@ -1,0 +1,12 @@
+{
+  "idMat": "202060",
+  "title": "Закон за изменение и допълнение на Конституцията на Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202060",
+  "textSha256": "1e3b445aa6a9b0a959a9d96a56d8d15b71b88341e9326bf09f72843845cf1c10",
+  "path": "materials/202060.md",
+  "targetLawCodes": [
+    "KRB"
+  ]
+}

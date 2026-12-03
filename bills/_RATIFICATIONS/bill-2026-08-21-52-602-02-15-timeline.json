@@ -1,0 +1,81 @@
+{
+  "billId": "167518",
+  "lastScraped": "2026-11-10",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-08-21",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-08-27",
+      "subEvents": [
+        {
+          "date": "2026-09-03",
+          "committee": "Комисия по иновациите и дигиталната трансформация"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-09-24",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-09-24",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-09-24",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 92/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по иновациите и дигиталната трансформация",
+      "leading": true,
+      "id": "3809"
+    },
+    {
+      "name": "Комисия по икономическа политика, инвестиции и индустрия",
+      "leading": false,
+      "id": "3794"
+    },
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": false,
+      "id": "3793"
+    },
+    {
+      "name": "Комисия по правни въпроси",
+      "leading": false,
+      "id": "3816"
+    }
+  ]
+}

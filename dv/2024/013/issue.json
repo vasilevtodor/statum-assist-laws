@@ -1,0 +1,104 @@
+{
+  "number": 13,
+  "year": 2024,
+  "publishedAt": "2024-02-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "205541",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=205541",
+      "textSha256": "3d23df5f4600162d25de79bef8ef68d4a4dc4cb7f44d0d5dcb5eb6d297fb626b",
+      "path": "materials/205541.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "205801",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=205801",
+      "textSha256": "15678dd070e6225ea5142e00f607e9f03a0b1c974a4f763e40457728e990e6bf",
+      "path": "materials/205801.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "205800",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=205800",
+      "textSha256": "e2723572fa3be02a3b02fec0b6edb41aa78860c104f4a76ace350f49c47ba43b",
+      "path": "materials/205800.md",
+      "targetLawCodes": [
+        "ZOBVVP",
+        "ZEKPSO"
+      ]
+    },
+    {
+      "idMat": "205900",
+      "title": "Закон за Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=205900",
+      "targetLawCodes": [],
+      "textSha256": "7c50b14881aba1a6e479dc582ebf9674aace9eb501e80c15047ee851bde63c1b",
+      "path": "materials/205900.md"
+    },
+    {
+      "idMat": "206460",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Парламентарната асамблея на Организацията за сигурност и сътрудничество в Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206460",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206500",
+      "title": "Решение за създаване на Временна комисия за проверка на факти и обстоятелства, свързани с дейността на групата около Мартин Божанов",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206500",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206601",
+      "title": "Решение за определяне на Комисия за одитиране на годишните финансови отчети на Сметната палата за 2019 г., 2020 г., 2021 г., 2022 г. и 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206200",
+      "title": "Решение № 2 от 6 февруари 2024 г. по конституционно дело № 8 от 2023 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206421",
+      "title": "Постановление № 19 от 7 февруари 2024 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2024 г. за компенсиране на извършените от родителите разходи за периода от 1 ноември до 31 декември 2023 г. за отглеждане, възпитание и обучение на децата, които не са приети в общински детски ясли или яслени групи в общински или държавни детски градини поради липса на свободни места",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206421",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206422",
+      "title": "Постановление № 20 от 7 февруари 2024 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2024 г. за компенсиране на извършените от родителите разходи за периода от 1 ноември до 31 декември 2023 г. за отглеждането и обучението на децата, които не са приети в държавни или общински детски градини или училища поради липса на свободни места",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206422",
+      "targetLawCodes": []
+    }
+  ]
+}

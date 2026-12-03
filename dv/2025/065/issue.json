@@ -1,0 +1,136 @@
+{
+  "number": 65,
+  "year": 2025,
+  "publishedAt": "2025-08-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "236503",
+      "title": "Закон за допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236503",
+      "textSha256": "e3e75d95e4d174dc3c5dfe2080f5ac7dbddf85f41d435b65a0396195ee43c0d5",
+      "path": "materials/236503.md",
+      "targetLawCodes": [
+        "ZNAP"
+      ]
+    },
+    {
+      "idMat": "236504",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236504",
+      "textSha256": "16ad536b72be3286b63a5bcb54f6e22d055dba241a7c93632e9c3ccc0b617f17",
+      "path": "materials/236504.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "236508",
+      "title": "Закон за изменение и допълнение на Закона за признаване на професионални квалификации",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236508",
+      "textSha256": "c1de2cd1802998985cd84dadacc9542a21e5e7be854dcfa4d696b601b900ebd6",
+      "path": "materials/236508.md",
+      "targetLawCodes": [
+        "ZPPK"
+      ]
+    },
+    {
+      "idMat": "236528",
+      "title": "Закон за изменение и допълнение на Закона за въвеждане на еврото в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236528",
+      "textSha256": "ad4e9c0b8e072d329f9dfd83bfe09a03393b764fb6cad1a2bc3b80b5610d759f",
+      "path": "materials/236528.md",
+      "targetLawCodes": [
+        "ZVERB"
+      ]
+    },
+    {
+      "idMat": "236659",
+      "title": "Постановление № 149 от 6 август 2025 г. за одобряване на допълнителни разходи по бюджета на Комисията за защита на личните данни за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236660",
+      "title": "Постановление № 150 от 6 август 2025 г. за одобряване на промени по бюджета на Министерството на земеделието и храните за 2025 г. във връзка с образуване на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236661",
+      "title": "Постановление № 151 от 6 август 2025 г. за изменение и допълнение на Наредбата за реда за определяне на цени на земеделските земи, приета с Постановление № 118 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236662",
+      "title": "Решение № 497 от 24 юли 2025 г. за признаване на Сдружение „Национална организация „Малки български хора“ за национално представителна организация на хора с увреждания",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236662",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236663",
+      "title": "Решение № 518 от 30 юли 2025 г. за отказ за признаване на Кооперативен съюз „Национален съюз на трудово-производителните кооперации“ за национално представителна организация",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236492",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-422 от 16 април 2015 г. за организацията и дейността на звената „Общинска полиция“",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236492",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236601",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2016 г. за оценяване на резултатите от обучението на учениците",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236442",
+      "title": "Наредба за изменение и допълнение на наредби на Комисията за финансов надзор",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236442",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236490",
+      "title": "Правила за изменение и допълнение на Правилата за работа на организиран борсов пазар на „Газов Хъб Балкан“ – ЕАД (ГХБ)",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236490",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236509",
+      "title": "Решение № 12566 от 20 ноември 2024 г. по административно дело № 5339 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236509",
+      "targetLawCodes": []
+    }
+  ]
+}

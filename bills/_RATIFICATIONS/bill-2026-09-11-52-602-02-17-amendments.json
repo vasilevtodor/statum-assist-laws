@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167549",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167549",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-17.rtf",
+    "filename": "52-602-02-17.rtf",
+    "expectedSignature": "52-602-02-17",
+    "pdfSha256": "d446f30f8e72a4ce3a15889c930a459d8dd035d6b3e92080230f6d7788d22aac",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "15019848eb3468c17e2b69fd0132649b7698a9fafa923d841580c208b2433775",
+    "normalizedTextHash": "b2825353a2861fdbc2a01c937ea02cd991f2c3b4ea4671550445464f15834436",
+    "parliamentTitle": "Законопроект за ратифициране на Изменение № 1 към Рамковото споразумение между Министерството на икономиката на Република България и Lockheed Martin Global INC относно Програмата за индустриално сътрудничество F-16 блок 70, подписано на 1 юни 2026 г. в София, Република България, и на 15 юни 2026 г. във Вашингтон, Съединени американски щати",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:13:23.025Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение на промени в споразумението между Министерството на икономиката и компанията Lockheed Martin. Тези корекции са част от дългосрочната програма за индустриално сътрудничество, свързана с придобиването на изтребители **F-16 блок 70**.\n\nОсновни акценти:\n* **Ратифициране на Изменение № 1**: Официално се приема първата промяна към рамковото споразумение, подписано през юни 2026 г.\n* **Индустриално сътрудничество**: Целта е да се актуализират условията по съвместните проекти с американската компания, които имат за цел да развият българския отбранителен и индустриален сектор.\n* **Поверителност**: Предвижда се текстът на самото изменение да не бъде публикуван в „Държавен вестник“, което е стандартна практика при специфични международни договори, касаещи **националната сигурност**.",
+    "en": "This legislative proposal seeks the formal ratification of changes to the existing agreement between the Ministry of Economy and Lockheed Martin. These updates are part of the ongoing industrial cooperation program related to the procurement of **F-16 Block 70** fighter jets.\n\nKey points:\n* **Ratification of Amendment No. 1**: The bill formally adopts the first modification to the framework agreement signed in June 2026.\n* **Industrial Cooperation**: The goal is to update the terms of joint projects with the American company, which are designed to support the development of the Bulgarian defense and industrial sectors.\n* **Confidentiality**: The bill stipulates that the text of the amendment will not be published in the State Gazette, a standard procedure for specific international agreements involving **national security** matters."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

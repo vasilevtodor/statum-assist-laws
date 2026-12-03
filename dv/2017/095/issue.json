@@ -1,0 +1,146 @@
+{
+  "number": 95,
+  "year": 2017,
+  "publishedAt": "2017-11-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "120011",
+      "title": "Закон за изменение и допълнение на Закона за Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120011",
+      "textSha256": "a7a5a5a4c785d4a94032f5bac2b738bc973e57b8d2286bcac9f8efed6ca21c57",
+      "path": "materials/120011.md",
+      "targetLawCodes": [
+        "ZKFN",
+        "ZDKISD",
+        "ZPPCK",
+        "ZPMSPZ",
+        "ZPFI",
+        "KZ",
+        "ZDNFK"
+      ]
+    },
+    {
+      "idMat": "120159",
+      "title": "Решение за промяна в състава на Комисията по земеделието и храните",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120159",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120160",
+      "title": "Решение за промяна в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120160",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120161",
+      "title": "Решение за промяна в състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120161",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120162",
+      "title": "Решение за промяна в състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120162",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120163",
+      "title": "Решение за промяна в състава на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120163",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120164",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120164",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120165",
+      "title": "Решение за попълване състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120165",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120208",
+      "title": "Решение за предприемане необходимите действия за приключване на Дело COMP/В1/АТ.39849 – БЕХ Газ",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120208",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120203",
+      "title": "Постановление № 260 от 24 ноември 2017 г. за одобряване на допълнителни разходи/трансфери за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120214",
+      "title": "Постановление № 261 от 24 ноември 2017 г. за одобряване на допълнителни трансфери за 2017 г. за изплащане на допълнително възнаграждение за постигнати резултати от труда на директорите на общинските детски градини, училища, центрове за подкрепа за личностно развитие и центрове за специална образователна подкрепа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120214",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120215",
+      "title": "Постановление № 262 от 24 ноември 2017 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2017 г. за финансово осигуряване на дейности по Национална програма „Оптимизация на училищната мрежа“, одобрена с Решение № 216 на Министерския съвет от 2017 г. за одобряване на национални програми за развитие на образованието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120215",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120216",
+      "title": "Постановление № 263 от 24 ноември 2017 г. за изменение и допълнение на Правилника за легализациите, заверките и преводите на документи и други книжа, утвърден с Постановление № 184 на Министерския съвет от 1958 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120216",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120092",
+      "title": "Наредба за изменение на Наредба № РД-02-20-1 от 2015 г. за условията и реда за влагане на строителни продукти в строежите на Република България",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120179",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 2006 г. за обработка и превоз на опасни и/или замърсяващи товари по море и на опасни товари по вътрешни водни пътища",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120179",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120076",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2004 г. за воденето и съхраняването на регистрите от Комисията за финансов надзор и за подлежащите на вписване обстоятелства",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120076",
+      "targetLawCodes": []
+    }
+  ]
+}

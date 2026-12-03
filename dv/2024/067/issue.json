@@ -1,0 +1,114 @@
+{
+  "number": 67,
+  "year": 2024,
+  "publishedAt": "2024-08-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "224080",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224080",
+      "textSha256": "22bf7ee39295e128c720832a5f34358654530b56b0dd2a500a0b5beb8b7eae32",
+      "path": "materials/224080.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "223984",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2024 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223984",
+      "textSha256": "72e72e786dfbeee58ba05dd66c92478b02f580951a9c4bf2b1ae12c9d75d92fc",
+      "path": "materials/223984.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "224247",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224247",
+      "textSha256": "ca5cd8fcfac54e18fc9e5ab107f4d2b769a306184ce3039f2a0a16b0a0b6eae5",
+      "path": "materials/224247.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "224800",
+      "title": "Указ № 196 за насрочване на частичен избор за кмет на район „Одесос“, община Варна, област Варна, на 20 октомври 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224801",
+      "title": "Указ № 197 за награждаване на Георги Йорданов Момчев с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "223781",
+      "title": "Решение № 14 от 26 юли 2024 г. по конституционно дело № 10 от 2023 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223781",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224540",
+      "title": "Постановление № 273 от 5 август 2024 г. за одобряване на допълнителни разходи/трансфери по бюджетите на Министерството на образованието и науката, на Министерството на здравеопазването, на Министерството на околната среда и водите и на Министерството на земеделието и храните за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224740",
+      "title": "Постановление № 274 от 7 август 2024 г. за определяне на минималните основни заплати за най-ниската академична длъжност и за лицата по чл. 53, ал. 1 от Закона за висшето образование в държавните висши училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224740",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224700",
+      "title": "Поправка във връзка с допусната техническа грешка в Постановление № 269 на Министерския съвет от 31 юли 2024 г. за създаване на районен център за трансфузионна хематология (ДВ, бр. 66 от 2024 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224140",
+      "title": "Конвенция за движението по пътищата",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "224410",
+      "title": "Споразумение между правителството на Република България и правителството на Държавата Израел за сътрудничество в областта на водите, подписано на 24 март 2021 г. в гр. София",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=224410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "223900",
+      "title": "Наредба за изменение на Наредба № 15 от 2019 г. за статута и професионалното развитие на учителите, директорите и другите педагогически специалисти",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223900",
+      "targetLawCodes": []
+    }
+  ]
+}

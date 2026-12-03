@@ -1,0 +1,133 @@
+{
+  "number": 44,
+  "year": 2018,
+  "publishedAt": "2018-05-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "126659",
+      "title": "Закон за изменение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126659",
+      "textSha256": "d3859b5ccb85eb51677d1a8275efb1b95838e83167d0c5a5ce79f453021a9d75",
+      "path": "materials/126659.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "126660",
+      "title": "Закон за допълнение на Закона за ратифициране на Конвенцията за премахване на изискването за легализация на чуждестранни публични актове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126660",
+      "textSha256": "25ce83c95e354cb874d9142a133bfc0cbef778e6540c9ce0d5fbffd7e48f66c0",
+      "path": "materials/126660.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126752",
+      "title": "Закон за изменение и допълнение на Закона за защита на лица, застрашени във връзка с наказателно производство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126752",
+      "textSha256": "f832ed8a9f72c667f7e482f2145f1bc000117cf8e5a9843a64af615518974f24",
+      "path": "materials/126752.md",
+      "targetLawCodes": [
+        "ZZLZVN",
+        "ZZKI"
+      ]
+    },
+    {
+      "idMat": "126772",
+      "title": "Указ № 130 за назначаване на Красимир Димитров Стефанов – извънреден и пълномощен посланик на Република България в Република Южна Африка, и за извънреден и пълномощен посланик на Република България в Република Ангола със седалище в гр. Претория, Република Южна Африка",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126772",
+      "textSha256": "dfd53777b209e2c660acb98cd852c95004ddf06e366aaaadc0b2e3b1b15e6c46",
+      "path": "materials/126772.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126775",
+      "title": "Постановление № 83 от 22 май 2018 г. за приемане на Наредба за изи­скванията за определяне на финансово-икономическите елементи на концесията",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126775",
+      "textSha256": "c02fe02a4ac9c6cdd16ccce174f08001abf6771ac791c5ce3fc1894624f3ed00",
+      "path": "materials/126775.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126842",
+      "title": "Постановление № 85 от 23 май 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2018 г. за изплащане на минимални диференцирани размери на паричните средства за физическо възпитание и спорт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126842",
+      "textSha256": "03254d4cb38b43eecbc97ca5e33bf2bb1a6082acdfe901e2783eb42a97619617",
+      "path": "materials/126842.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126843",
+      "title": "Постановление № 86 от 23 май 2018 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на младежта и спорта за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126843",
+      "textSha256": "57104e881599eda2ddbbd376228613dcd713a1d0b6077d7bebe0a5ec9064979d",
+      "path": "materials/126843.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126844",
+      "title": "Постановление № 87 от 23 май 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126844",
+      "textSha256": "07e4b383449d869ce1593e6f9351fbdf0d93c60e656f56d66a3f1971a79e05b7",
+      "path": "materials/126844.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126845",
+      "title": "Постановление № 88 от 23 май 2018 г. за одобряване на допълнителни плащания по бюджета на Министерството на здравеопазването за 2018 г. за предоставяне на безлихвена възмездна финансова помощ на „Многопрофилна болница за активно лечение – Христо Ботев“ – АД – гр. Враца, и на „Многопрофилна болница за активно лечение – Проф. д-р Параскев Стоянов“ – АД – гр. Ловеч",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126845",
+      "textSha256": "789efe0e88c0f1661bc2f9c1c5a7cceea6c5b70dcfcb44eedb512dd89a301e80",
+      "path": "materials/126845.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126796",
+      "title": "Наредба № Н-3 от 22 май 2018 г. за определяне на правилата за плащания, за верификация и сертификация на разходите, за възстановяване и отписване на неправомерни разходи и за осчетоводяване, както и сроковете и правилата за приключване на счетоводната година по оперативните програми и програмите за европейско териториално сътрудничество",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126796",
+      "textSha256": "1e8fc84ed8a600e918bdbad330c6bbd14a4f0957cdc7db3521fe48ad9eb712ad",
+      "path": "materials/126796.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126741",
+      "title": "Инструкция № И-4 от 14 май 2018 г. относно реда и показателите за предоставяне на информация за разследванията, провеждани от военните разследващи полицаи",
+      "issuer": "Прокуратура на Република България, Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126741",
+      "textSha256": "10ebb36f66b922bc023fcf0fad7f7db8459012d0c5c1d11d41480856468d58f0",
+      "path": "materials/126741.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126777",
+      "title": "Решение № 6677 от 22 май 2018 г. по административно дело № 864 от 2018 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126777",
+      "textSha256": "557ffaf756dc31cd139f0c6603819ce187447d674fb7c1cf69a1b677d6dab577",
+      "path": "materials/126777.md",
+      "targetLawCodes": []
+    }
+  ]
+}

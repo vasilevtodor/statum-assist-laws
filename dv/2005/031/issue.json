@@ -1,0 +1,214 @@
+{
+  "number": 31,
+  "year": 2005,
+  "publishedAt": "2005-04-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "15129",
+      "title": "Закон за паричните преводи, електронните платежни инструменти и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15129",
+      "textSha256": "7ff5e0791d54fc39fca3dbdfdefe9b3b7fa06f8d7bd37e0ebffcf036e0f5ca83",
+      "path": "materials/15129.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15163",
+      "title": "Закон за изменение и допълнение на Закона за убежището и бежанците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15163",
+      "textSha256": "5ed10fe1c2d77b74984c6522f1aba39fa5e4bd05a555a153dc393918cfb3e802",
+      "path": "materials/15163.md",
+      "targetLawCodes": [
+        "ZUB"
+      ]
+    },
+    {
+      "idMat": "15130",
+      "title": "Закон за изменение на Закона за гарантиране на влоговете в банките",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15130",
+      "textSha256": "b047ccc125e33ef6bb612c1c7f37a52e3f4fbfb7e6e1b1c2c3d906c00adb3ee2",
+      "path": "materials/15130.md",
+      "targetLawCodes": [
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "15164",
+      "title": "Закон за ратифициране на Споразумението за техническо сътрудничество между правителството на Република България и правителството на Япония",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15164",
+      "textSha256": "db977ea520c704bfd92684a3ea485a7caa8dde1f9f4bcf560b57b20b8897a079",
+      "path": "materials/15164.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15165",
+      "title": "Закон за изменение и допълнение на Закона за “Държавен вестник”",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15165",
+      "textSha256": "6e881f35cc448e7160510b976711dbc5a7133ba4ac1756c36cdd51775dc85ae2",
+      "path": "materials/15165.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "15132",
+      "title": "Решение за приемане на Концепцията за участие на Република България с военни контингенти в операции зад граница",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15132",
+      "textSha256": "9ab17fc9668ad84e6287a3235a9af90ecd93692b54ac00a1799e6e512f95683c",
+      "path": "materials/15132.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15166",
+      "title": "Решение за разрешаване изпращането на български военен кораб с щатното му въоръжение и екипаж и водолазна група с оръжие и екипировка извън територията на страната и за разрешаване пребиваването на чуждестранни военни кораби с щатното им въоръжение и екипаж в морските пространства на Република България и във Военноморска база - Бургас, във връзка с второто развръщане на четвъртата активация на Оперативната група за военноморско сътрудничество в Черно море (BLACKSEAFOR)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15166",
+      "textSha256": "ce8068dc7d13b40f5dd195018b051ed06b3f7fc9b83773fb4074d9062f981786",
+      "path": "materials/15166.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15167",
+      "title": "Постановление № 51 от 29 март 2005 г. за определяне на нов месечен размер на гарантирания минимален доход и размера на еднократната целева помощ за ученици, записани в първи клас на държавно или общинско училище, за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15167",
+      "textSha256": "cdef887a0810113282bb34755625e27f3868bad216cfe1a202e26262079a5694",
+      "path": "materials/15167.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15133",
+      "title": "Постановление № 52 от 29 март 2005 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15133",
+      "textSha256": "1201cb9aee51fd3a1b1632f089eac4e78023a9d57093bc8eef136fc359640a52",
+      "path": "materials/15133.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15168",
+      "title": "Постановление № 53 от 29 март 2005 г. за предоставяне на допълнителни средства за инвестиционни разходи по бюджета на Министерството на здравеопазването за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15168",
+      "textSha256": "62ec482db7315b02b258dc32f78e07bb1f14a5f93a5ddb10813a60ba098adbc2",
+      "path": "materials/15168.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15169",
+      "title": "Постановление № 54 от 29 март 2005 г. за обявяване на 4 април за Ден на атлантическата солидарност, за отбелязване на 9 май - Деня на Европа, и за издигане флага на НАТО и знамето на Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15169",
+      "textSha256": "488e8ba7169759ab5d6e3d7d87514597240ef9a80040a80b16b319c9604f1dce",
+      "path": "materials/15169.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15170",
+      "title": "Постановление № 55 от 29 март 2005 г. за приемане на Наредба за реда и начина за нанасяне на специфичната маркировка за идентификация на радиосъоръженията",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15170",
+      "textSha256": "b7ae8f393232c7913d106f1704f2b74d7af67ac3636773db1b991a668546edc5",
+      "path": "materials/15170.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15171",
+      "title": "Постановление № 56 от 30 март 2005 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15171",
+      "textSha256": "d5c8e4fc75fca05c260c0c3c57d2a25611ad973b5fef3e55e5c85cd8b45f1ceb",
+      "path": "materials/15171.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15172",
+      "title": "Постановление № 57 от 30 март 2005 г. за изменение и допълнение на Правилника за прилагане на Закона за държавните помощи, приет с Постановление № 117 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15172",
+      "textSha256": "e4b896dcf815b04d629464a55a6bd2ad6bce7341f3ffe2667244f5a82c1c5bc0",
+      "path": "materials/15172.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15134",
+      "title": "Постановление № 59 от 1 април 2005 г. за изпълнение на Резолюция 1572 на Съвета за сигурност на ООН от 15 ноември 2004 г. относно налагане на ограничения в пътуванията и финансовите активи спрямо Кот д’Ивоар",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15134",
+      "textSha256": "5a819b01c4f567a7b98b319fd51d5adbdbc9b9de4d5ab65d671c735db05d7882",
+      "path": "materials/15134.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15173",
+      "title": "Решение № 211 от 29 март 2005 г. за изменение и допълнение на Националния план за разпределение на радиочестотния спектър на радиочестоти и радиочестотни ленти за граждански нужди, за нуждите на националната сигурност и отбраната, както и за съвместно ползване между тях, приет с Решение № 545 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15173",
+      "textSha256": "7a9a77585cc63f298b9bd60b87b37caf2dcd362b9400bb39567b85af7062d757",
+      "path": "materials/15173.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15174",
+      "title": "Решение № 246 от 7 април 2005 г. за определяне на спечелилия неприсъствения конкурс кандидат за концесионер на гражданско летище за обществено ползване Бургас и гражданско летище за обществено ползване Варна - публична държавна собственост, и за изменение на Решение № 647 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15174",
+      "textSha256": "adfbce24b9bb1d5752cc99d58bad44220a113215cb967b59cc5f0c7bb9ee7b00",
+      "path": "materials/15174.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15175",
+      "title": "Международна конвенция за вахтената служба и нормите за подготовка и освидетелстване на моряците, 1978 г.",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15175",
+      "textSha256": "b2b8d665e94c8f10202a09d43bff07d1f16410ee73a18276399dcd745c172dcb",
+      "path": "materials/15175.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15176",
+      "title": "Наредба № 8 от 14 февруари 2005 г. за придобиване на квалификация по професия “Оператор на компютър”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15176",
+      "textSha256": "96e631ee551e900b5c58d4cd8089ca2d1817f992191b0bc9017e537628ddc973",
+      "path": "materials/15176.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15177",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 1 от 2000 г. за събиране на данни от осигурителите за осигурените при тях лица и от самоосигуряващите се лица",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15177",
+      "textSha256": "36e32bde3443ab158bae172691e8a5fa795fa7b0535bb018fa35473b20e2b780",
+      "path": "materials/15177.md",
+      "targetLawCodes": []
+    }
+  ]
+}

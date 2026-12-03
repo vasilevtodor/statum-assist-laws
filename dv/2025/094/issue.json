@@ -1,0 +1,97 @@
+{
+  "number": 94,
+  "year": 2025,
+  "publishedAt": "2025-11-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "238573",
+      "title": "Закон за изменение на Закона за Държавна агенция „Разузнаване“",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238573",
+      "textSha256": "1f1925e924a64a9a2caf486f715f364aff836c5c54de1cae8e06653e69a54ee4",
+      "path": "materials/238573.md",
+      "targetLawCodes": [
+        "ZUFSZN",
+        "ZOBVVP"
+      ]
+    },
+    {
+      "idMat": "238572",
+      "title": "Закон за изменение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238572",
+      "textSha256": "e204781324dd52192cc66bb659be511a8ca01b9dad9ccfc590d6fb96bf98c757",
+      "path": "materials/238572.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "238592",
+      "title": "Указ № 199 за насрочване на частичен избор за кмет на кметство Вълчанка, община Кирково, област Кърджали",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238592",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238566",
+      "title": "Постановление № 224 от 30 октомври 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238567",
+      "title": "Постановление № 225 от 30 октомври 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на енергетиката за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238567",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238568",
+      "title": "Постановление № 226 от 30 октомври 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238569",
+      "title": "Постановление № 227 от 30 октомври 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2025 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238569",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238570",
+      "title": "Постановление № 228 от 30 октомври 2025 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2025 г. за компенсиране на разходите, извършени от родителите за отглеждане, възпитание и обучение на децата, които не са приети в общински детски ясли или яслени групи в общински или държавни детски градини поради липса на свободни места, за периода от 1 юли до 31 август 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238570",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238444",
+      "title": "Наредба за изменение на Наредба № 3 от 19.09.2019 г. за приемане на фармако-терапевтично ръководство по клинична хематология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238444",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238443",
+      "title": "Наредба за изменение на Наредба № 5 от 19.09.2019 г. за приемане на фармако-терапевтично ръководство по очни болести",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238443",
+      "targetLawCodes": []
+    }
+  ]
+}

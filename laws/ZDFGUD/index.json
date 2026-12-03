@@ -1,0 +1,40 @@
+{
+  "law_code": "ZDFGUD",
+  "law_title": "Закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2008-11-14",
+      "path": "versions/2008-11-14.md"
+    },
+    {
+      "date": "2010-01-01",
+      "path": "versions/2010-01-01.md",
+      "diff_from_prev": "diffs/2008-11-14_to_2010-01-01.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2010-01-01_to_2014-01-01.diff"
+    },
+    {
+      "date": "2015-08-14",
+      "path": "versions/2015-08-14.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2015-08-14.diff"
+    },
+    {
+      "date": "2017-11-14",
+      "path": "versions/2017-11-14.md",
+      "diff_from_prev": "diffs/2015-08-14_to_2017-11-14.diff"
+    },
+    {
+      "date": "2017-12-28",
+      "path": "versions/2017-12-28.md"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-12-28_to_2018-01-01.diff"
+    }
+  ]
+}

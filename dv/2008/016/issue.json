@@ -1,0 +1,182 @@
+{
+  "number": 16,
+  "year": 2008,
+  "publishedAt": "2008-02-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4777",
+      "title": "Закон за изменение и допълнение на Закона за паричните преводи, електронните платежни инструменти и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4777",
+      "textSha256": "4ef219836a0a5f62419839ca807548daa79fadbf4fd0ca96b6bea96b46d3f722",
+      "path": "materials/4777.md",
+      "targetLawCodes": [
+        "ZOARAK",
+        "ZMSIP"
+      ]
+    },
+    {
+      "idMat": "4778",
+      "title": "Закон за изменение и допълнение на Закона за отнемане в полза на държавата на имущество, придобито от престъпна дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4778",
+      "textSha256": "37805ee05cc518c4644e04bd340a5f27f25ddc801fad425b41bcb1621f3fbbaa",
+      "path": "materials/4778.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4779",
+      "title": "Закон за изменение и допълнение на Закона за “Държавен вестник”",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4779",
+      "textSha256": "73f4eb7e91c8002e41a038dcb594c8de64da09e55b0314032caba702b7d73859",
+      "path": "materials/4779.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4780",
+      "title": "Закон за изменение и допълнение на Закона за съхранение и търговия със зърно",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4780",
+      "textSha256": "e0665a9730d16ccac5ff9af0b1bd467842f71510d0b0d7209e1e9f8bd164a976",
+      "path": "materials/4780.md",
+      "targetLawCodes": [
+        "ZPZP",
+        "ZDP2"
+      ]
+    },
+    {
+      "idMat": "4781",
+      "title": "Решение за приемане на Доклада за прилагането на закона и дейността на Върховния административен съд през 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4781",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4782",
+      "title": "Указ № 13 за награждаване на Павел Иванов Герджиков с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4782",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4783",
+      "title": "Указ № 14 за награждаване на Калина Петрова Тасева с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4784",
+      "title": "Указ № 15 за награждаване на Елена Димитрова Божкова с орден “Св. св. Кирил и Методий” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4784",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4785",
+      "title": "Указ № 21 за назначаване на Анюта Руменова Асенова за член на Съвета за електронни медии",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4785",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4786",
+      "title": "Постановление № 15 от 1 февруари 2008 г. за изпълнението на държавния бюджет на Република България за 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4787",
+      "title": "Постановление № 16 от 5 февруари 2008 г. за приемане на Наредба за отдаване под наем и за разпореждане с имоти от ведомствения жилищен фонд на Министерството на отбраната и за изплащане на компенсационни суми на кадровите военнослужещи, които ползват жилище при условията на свободно договаряне",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4787",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4788",
+      "title": "Споразумение за икономическо сътрудничество между правителството на Република България и правителството на Социалистическа република Виетнам",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4788",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4789",
+      "title": "Допълнителен протокол между правителството на Република България и правителството на Китайската народна република към Договора между правителството на Народна република България и правителството на Китайската народна република относно взаимно насърчаване и защита на инвестициите",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4789",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4790",
+      "title": "Допълнение към т. 1 от Приложение I към Акта относно условията за присъединяване на Република България и Румъния и промените в Учредителните договори на Европейския съюз от 2005 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4791",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на регионалните инспекции по околната среда и водите, издаден от министъра на околната среда и водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4792",
+      "title": "Устройствен правилник на Българо-германски център за професионално обучение в Смолян",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4792",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4793",
+      "title": "Наредба № 10 от 4 декември 2007 г. за придобиване на квалификация по професия “Работник в обувно и кожено-галантерийно производство”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4794",
+      "title": "Наредба № 11 от 4 декември 2007 г. за придобиване на квалификация по професия “Обущар”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4795",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2003 г. за условията и реда за изразходване на средствата, отпуснати целево от държавния бюджет за присъщата на висшите училища научна или художественотворческа дейност",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4795",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4796",
+      "title": "Решение № 4405 от 4 май 2007 г. по административно дело № 11026 от 2006 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4796",
+      "targetLawCodes": []
+    }
+  ]
+}

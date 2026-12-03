@@ -1,0 +1,109 @@
+{
+  "number": 11,
+  "year": 2017,
+  "publishedAt": "2017-01-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "111481",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111481",
+      "textSha256": "a290f6c1fff7c79b75b76679b30ddc8ee430b10f0e670e7adf94e3454514f30e",
+      "path": "materials/111481.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "111561",
+      "title": "Указ № 62 за определяне на представители на президента на Републиката в Съвета по сигурността към Министерския съвет",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111645",
+      "title": "Указ № 64 за промяна в Указ № 58 от 24 януари 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111645",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111555",
+      "title": "Постановление № 20 от 25 януари 2017 г. за приемане на Наредба за разделно събиране на биоотпадъци и третиране на биоразградимите отпадъци",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111606",
+      "title": "Постановление № 21 от 26 януари 2017 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111606",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111607",
+      "title": "Постановление № 22 от 26 януари 2017 г. за определяне на нов размер на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111607",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111608",
+      "title": "Постановление № 23 от 26 януари 2017 г. за определяне размера на линията на бедност за страната за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111609",
+      "title": "Постановление № 24 от 26 януари 2017 г. за приемане на Наредба за процедурата за определяне на състава и дейността на одитните комитети в организациите от публичния сектор",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111610",
+      "title": "Постановление № 25 от 26 януари 2017 г. за одобряване на допълнителен трансфер за Българската национална телевизия за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111611",
+      "title": "Постановление № 26 от 26 януари 2017 г. за изменение и допълнение на Наредбата за условията и реда за уведомяване на Агенцията за ядрено регулиране за събития в ядрени съоръжения и обекти с източници на йонизиращи лъчения, приета с Постановление № 188 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111480",
+      "title": "Наредба № РД-02-20-1 от 19 януари 2017 г. за планиране и проектиране на строежи, предназначени за производство, съхранение и търговия на оръжия, боеприпаси, взривни вещества и пиротехнически изделия",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111480",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111513",
+      "title": "Решение № 8959 от 18 юли 2016 г. по административно дело № 2946 от 2016 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111513",
+      "targetLawCodes": []
+    }
+  ]
+}

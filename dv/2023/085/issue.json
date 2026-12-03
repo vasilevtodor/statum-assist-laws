@@ -1,0 +1,153 @@
+{
+  "number": 85,
+  "year": 2023,
+  "publishedAt": "2023-10-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "199995",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199995",
+      "textSha256": "95a6db42b5c940743bb27bb15d4d14b81fc69ea304d58c786947a936cc5a5fb2",
+      "path": "materials/199995.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3",
+        "ZZ",
+        "ZUTOSS"
+      ]
+    },
+    {
+      "idMat": "199994",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199994",
+      "textSha256": "4cadb4af710415c994c75afe8f8285baee22307ef11af6ca307e754a35ea98e4",
+      "path": "materials/199994.md",
+      "targetLawCodes": [
+        "ZKFN",
+        "ZDKISD",
+        "ZPFI",
+        "KZ",
+        "ZKI",
+        "ZVPKII",
+        "ZKNIP"
+      ]
+    },
+    {
+      "idMat": "200288",
+      "title": "Постановление № 175 от 4 октомври 2023 г. за приемане на Програма на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2023 година",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200289",
+      "title": "Постановление № 176 от 4 октомври 2023 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2023 г. за изплащане на стипендии",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200290",
+      "title": "Постановление № 177 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Държавна агенция „Държавен резерв и военновременни запаси“ за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200290",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200291",
+      "title": "Постановление № 178 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200291",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200292",
+      "title": "Постановление № 179 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200293",
+      "title": "Постановление № 180 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200293",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200294",
+      "title": "Постановление № 181 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200295",
+      "title": "Постановление № 182 от 4 октомври 2023 г. за одобряване на допълнителни разходи по бюджета на Министерството на финансите за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200295",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200296",
+      "title": "Постановление № 183 от 4 октомври 2023 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200296",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200297",
+      "title": "Постановление № 184 от 4 октомври 2023 г. за допълнение на Наредбата за реда за класифициране на растенията и веществата като наркотични, приета с Постановление № 293 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200297",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200345",
+      "title": "Постановление № 185 от 5 октомври 2023 г. за изменение и допълнение на Устройствения правилник на Министерството на здравеопазването, приет с Постановление № 55 на Министерския съвет от 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200144",
+      "title": "Меморандум за разбирателство между Министерството на младежта и спорта на Република България и Министерството на гражданските въпроси на Босна и Херцеговина за сътрудничество в областта на младежта и спорта",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200144",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200282",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2009 г. за условията и реда за предписване и отпускане на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200182",
+      "title": "Наредба за изменение и допълнение на Наредба № 42 от 2008 г. за изискванията към ветеринарните лечебни заведения и видът и обемът на ветеринарномедицинската дейност, която може да се извършва в тях",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200182",
+      "targetLawCodes": []
+    }
+  ]
+}

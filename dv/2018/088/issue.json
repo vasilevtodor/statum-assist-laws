@@ -1,0 +1,233 @@
+{
+  "number": 88,
+  "year": 2018,
+  "publishedAt": "2018-10-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "130770",
+      "title": "Закон за изменение и допълнение на Закона за защита на класифицираната информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130770",
+      "textSha256": "fa9a3634aeb59b1c87badce254a5b3ec7946f39ade2aba8ca40f9bdf1770c1e5",
+      "path": "materials/130770.md",
+      "targetLawCodes": [
+        "ZZKI",
+        "ZVR",
+        "ZEU"
+      ]
+    },
+    {
+      "idMat": "130768",
+      "title": "Закон за изменение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130768",
+      "textSha256": "45f7c49f9710d644c55e1a5b682c93bca73ab2d8be65db499195e37ca405df3c",
+      "path": "materials/130768.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130771",
+      "title": "Закон за изменение и допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130771",
+      "textSha256": "0a2195e18b104474b1c333f0dab8e46b66affd46261a278736b7eaba3b087f09",
+      "path": "materials/130771.md",
+      "targetLawCodes": [
+        "ZZRK",
+        "ZFI"
+      ]
+    },
+    {
+      "idMat": "130773",
+      "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130773",
+      "textSha256": "df778f86acc1e660775568508c7dc3de2d543ad1d9dbab7176c7cc22757b9bbd",
+      "path": "materials/130773.md",
+      "targetLawCodes": [
+        "ZSPD"
+      ]
+    },
+    {
+      "idMat": "130918",
+      "title": "Решение по Годишен доклад за дейността на Държавна агенция „Национална сигурност“ за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130918",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130919",
+      "title": "Решение по Годишен доклад за дейността на Служба „Военна информация“ през 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130919",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130920",
+      "title": "Решение по Доклад за дейността на Държавна агенция „Разузнаване“ през 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130920",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131132",
+      "title": "Решение за приемане на Годишен доклад за състоянието на националната сигурност през 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131133",
+      "title": "Решение за попълване състава на Комисията за наблюдение на приходните агенции и борба със сивата икономика и контрабандата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131133",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131134",
+      "title": "Решение за промяна в състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131135",
+      "title": "Решение за попълване състава на Комисията по взаимодействието с неправителствените организации и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131136",
+      "title": "Решение за попълване състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131137",
+      "title": "Решение за попълване състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131138",
+      "title": "Решение за попълване състава и ръководството на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131139",
+      "title": "Решение за промяна в състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131139",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131140",
+      "title": "Решение за попълване състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130928",
+      "title": "Указ № 230 за връщане за ново обсъждане в Народното събрание на Закона за изменение на Закона за държавната собственост, приет от 44-то Народно събрание на 10 октомври 2018 г. и мотивите към него",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130945",
+      "title": "Постановление № 222 от 17 октомври 2018 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на външните работи за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130946",
+      "title": "Постановление № 223 от 17 октомври 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта, информационните технологии и съобщенията за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130947",
+      "title": "Постановление № 224 от 17 октомври 2018 г. за изменение и допълнение на Правилника за прилагане на Закона за лова и опазване на дивеча, приет с Постановление № 151 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130947",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130948",
+      "title": "Постановление № 225 от 17 октомври 2018 г. за допълнение на Наредбата за реда за класифициране на растенията и веществата като наркотични, приета с Постановление № 293 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130948",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130949",
+      "title": "Постановление № 226 от 18 октомври 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130949",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130950",
+      "title": "Постановление № 227 от 18 октомври 2018 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130950",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130862",
+      "title": "Наредба за изменение на Наредба № 8 от 2013 г. за условията и реда за одобряване и издаване на разрешения за вземане на проби от семена от физически лица (пробовземачи) и за условията и реда за одобряване на лаборатории за извършване на лабораторни анализи за посевни качества на семената и на лаборатории за определяне здравното състояние на семената и посадъчния материал",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130666",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за водене, съхраняване и достъп до търговския регистър и до регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130829",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2004 г. за корабните документи",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130829",
+      "targetLawCodes": []
+    }
+  ]
+}

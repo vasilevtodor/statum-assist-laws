@@ -1,0 +1,238 @@
+{
+  "number": 96,
+  "year": 2018,
+  "publishedAt": "2018-11-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "131930",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131930",
+      "textSha256": "1bc35905114234febd9aa536d73b50e5d1a61df8a30c231a6f5898a6c9e25967",
+      "path": "materials/131930.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131902",
+      "title": "Закон за ратифициране на Споразумението относно прехвърлянето и взаимното използване на вноски в Единния фонд за преструктуриране",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131902",
+      "textSha256": "6023ddeb55c261bea26ac6b61a7ebad433a32c131ebfeb3efa72447e88bed19b",
+      "path": "materials/131902.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132094",
+      "title": "Постановление № 243 от 15 ноември 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132094",
+      "textSha256": "d0b4f8751a93be7b78689e8952bc6d467c3e91c15f157992fc0ab356f60be482",
+      "path": "materials/132094.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132095",
+      "title": "Постановление № 244 от 15 ноември 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на земеделието, храните и горите за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132095",
+      "textSha256": "5252d728eb4886c821a8a167d805bcc9ba0922b37673c93d0b8116d5b6ee8431",
+      "path": "materials/132095.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132096",
+      "title": "Постановление № 245 от 15 ноември 2018 г. за одобряване на допълнителни разходи и/или трансфери по бюджета на Министерството на вътрешните работи за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132096",
+      "textSha256": "3c94fc4a77b947a7e8a992b3cc60436b1e472fbc898a2fbd0acbc48c13d2b1d2",
+      "path": "materials/132096.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132097",
+      "title": "Постановление № 246 от 15 ноември 2018 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132097",
+      "textSha256": "07a1d683045142b1173765d5ee10b09e37d9dc4a22aa65a3c4ee0893fc08af48",
+      "path": "materials/132097.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132098",
+      "title": "Постановление № 247 от 15 ноември 2018 г. за приемане на Тарифа за таксите, които се събират от Комисията за регулиране на съобщенията по реда на Закона за електронните съобщителни мрежи и физическа инфраструктура",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132098",
+      "textSha256": "457ea697cd60dfe12ce4d0c5a65d47b1da1f425caf739f2a7de4709d222da91c",
+      "path": "materials/132098.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131786",
+      "title": "Изменения към Конвенциятa за международните правила за предпазване от сблъскване на море, 1972 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131786",
+      "textSha256": "3b2a68f927fe67ea5da4f2c6f468bcfbebc47bae481aa0cc1a7a15d8f810a26d",
+      "path": "materials/131786.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131787",
+      "title": "Изменения към Анекса към Протокола от 1978 г., отнасящ се до Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131787",
+      "textSha256": "8d99b3acee9681e8c7c5096c0f9a6075ce1ceb05fad9e4f8ae090b0632883802",
+      "path": "materials/131787.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131788",
+      "title": "Изменения към Анекса към Протокола от 1997 г., отнасящ се до измененията на Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г., както е поправена от Протокола от 1978 г., отнасящ се към нея",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131788",
+      "textSha256": "4b4f86a5e31a270e202e2f070baa5552ab908f1141367ccc5f046a89c4a20538",
+      "path": "materials/131788.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131789",
+      "title": "Изменения към Международната конвенция за товарните водолинии – 1966 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131789",
+      "textSha256": "7539563ce37ae5ae24f43779b4cf123307a42215edb61d7f7bf3faff927cfc73",
+      "path": "materials/131789.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131790",
+      "title": "Изменения към Международната конвенция за товарните водолинии – 1966 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131790",
+      "textSha256": "87e1a5f606231a95a2381f88f829932814cf3fbca8a75c4a256fad268c895d83",
+      "path": "materials/131790.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131791",
+      "title": "Изменения към Международната конвенция за товарните водолинии – 1966 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131791",
+      "textSha256": "5460c52809816d0e525e97e181ccbba635598dd3316efc63c0d4275ebec0ddae",
+      "path": "materials/131791.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131792",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131792",
+      "textSha256": "e130d80037acc4f12a68572f9f0df0391bdde6948bc199fa5da92fa4bd4f1bf7",
+      "path": "materials/131792.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131793",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131793",
+      "textSha256": "c9bbb370e7d800e44755f809e443f50493d210b01242c2adf868d401f0a30772",
+      "path": "materials/131793.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131794",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131794",
+      "textSha256": "52396dbb4de018f6f54636bdb8de96a684a2197d874f207af6900ee4bbf5724e",
+      "path": "materials/131794.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131795",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131795",
+      "textSha256": "c9d74f5c7a3c2c0d12ca953abeaec1c2a882e5e0600108a1de2363b97fd0cd25",
+      "path": "materials/131795.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131796",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131796",
+      "textSha256": "89fe58641c77574a104f19d9c7ec695c320e6c2949ba21461d02e37966a7047a",
+      "path": "materials/131796.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131797",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131797",
+      "textSha256": "1d4e089e0ef35899611de8955363f90e775fe72ffae9b375d80024b89d2b438f",
+      "path": "materials/131797.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131798",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г., с измененията и допълненията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131798",
+      "textSha256": "01a19a952c68321a5b6c652e13f982edb1cb5ea2970e2620eaa6ead81c8ed9d5",
+      "path": "materials/131798.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131958",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2005 г. за установяване на владеенето на български език и професионалната терминология на български език от чужденците за упражняване на медицинска професия в Република България",
+      "issuer": "Министерство на здравеопазването, Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131958",
+      "textSha256": "8fe3219d669b3aa7797a1eaa144671224b414dd970da832150dd2f3b070dede0",
+      "path": "materials/131958.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131937",
+      "title": "Наредба № 25 от 7 ноември 2018 г. за придобиване на квалификация по професията „Асистент на лекар по дентална медицина“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131937",
+      "textSha256": "242ac2f83321cae97b92c8e07cd245b940d85a3e26a66ba6e7f24b71da2bd3b6",
+      "path": "materials/131937.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "131940",
+      "title": "Наредба за изменение на Наредба № Н-15 от 2010 г. за условията, размерите и реда за изплащане на допълнителни възнаграждения за специфични условия при изпълнение на военната служба на военнослужещите и за специфични условия на труд на цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131940",
+      "textSha256": "eaea5ffdc052295ed6e0793778ab17d891953add81a566dbb2bbd25a8b4d31c8",
+      "path": "materials/131940.md",
+      "targetLawCodes": []
+    }
+  ]
+}

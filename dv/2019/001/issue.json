@@ -1,0 +1,166 @@
+{
+  "number": 1,
+  "year": 2019,
+  "publishedAt": "2019-01-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "133335",
+      "title": "Закон за изменение и допълнение на Закона за културното наследство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133335",
+      "textSha256": "e5c38aff6ec9d67fe60dd5f461b76e2ea8d95ba01e0d24c0b98a5ff187063b62",
+      "path": "materials/133335.md",
+      "targetLawCodes": [
+        "ZKN"
+      ]
+    },
+    {
+      "idMat": "133336",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133336",
+      "textSha256": "b97e9db5b49f798a525a283ecaeb3ce4a8e03d9b56bd9ff3e31d8df6698c8db0",
+      "path": "materials/133336.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZG",
+        "ZUO",
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "133337",
+      "title": "Закон за изменение на Закона за преминаването през и пребиваването на територията на Република България на съюзнически и на чужди въоръжени сили",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133337",
+      "textSha256": "e16039c0b658dcd34dda31c1a5eddff299c3f294a533f8b607ea6add43e200fc",
+      "path": "materials/133337.md",
+      "targetLawCodes": [
+        "ZPPPTR",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "133385",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133385",
+      "textSha256": "38f0cb5fbe949c7e870d9dbefca26813c465d2ee1fb5c361e41623f3f7b19dec",
+      "path": "materials/133385.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "133383",
+      "title": "Закон за изменение и допълнение на Закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133383",
+      "textSha256": "d1bc4c0661707afe816fb4fbf6dc2da5ccfe714e5d4030c77dc5c5a5013a910c",
+      "path": "materials/133383.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133384",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133384",
+      "textSha256": "a0a6513677e2786373941f627a6193a7370cc4cedf4ec20a4dd76b921a773793",
+      "path": "materials/133384.md",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZTIP",
+        "ZOOS",
+        "ZUO",
+        "ZZT"
+      ]
+    },
+    {
+      "idMat": "133393",
+      "title": "Указ № 312 за назначаване на полковник Стайко Петков Прокопиев на длъжността директор на дирекция „Стратегическо планиране“ на Министерството на отбраната и удостояването му с висше офицерско звание „бригаден генерал“, считано от 1 януари 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133393",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133394",
+      "title": "Указ № 313 за освобождаване на бри­гаден генерал Радостин Илиев Илиев от длъжността директор на Щаба на отбраната и назначаването му на длъжността директор на дирекция „От­бранителна политика и планиране“, считано от 1 януари 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133394",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133395",
+      "title": "Указ № 314 за освобождаване на бри­гаден генерал Красимир Маринов Кънев от длъжността директор на дирекция „Стратегическо планиране“, назначаването му на длъжността директор на Щаба на отбраната и удостояването му с висше офицерско звание „генерал-майор“, считано от 1 януари 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133395",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133458",
+      "title": "Указ № 323 за освобождаване на Пламен Георгиев Шукюр­лиев от длъжността извънреден и пълномощен посланик на Република България в Корейската народно-демократична република",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133459",
+      "title": "Указ № 324 за назначаване на Григор Калинов Порожанов – извънреден и пълномощен посланик на Република България в Китайската народна република, и за извънреден и пълномощен посланик на Република България в Корейската народно-демократична република със седалище в Пекин, Китайската народна република",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133459",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133460",
+      "title": "Указ № 325 за награждаване на акад. Минчо Банков Хаджийски с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133460",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133454",
+      "title": "Постановление № 349 от 27 декември 2018 г. за изменение и допълнение на Постановление № 315 на Министерския съвет от 2018 г. за одобряване на допълнителни разходи/трансфери за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133454",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133455",
+      "title": "Постановление № 350 от 28 декември 2018 г. за уреждане на правоотношенията във връзка със закриването на Министерството за Българското председателство на Съвета на Европейския съюз 2018",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133456",
+      "title": "Решение № 951 от 28 декември 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Балчик – централен“, община Балчик, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133456",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133457",
+      "title": "Решение № 952 от 28 декември 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Слънчев бряг – централен“, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133457",
+      "targetLawCodes": []
+    }
+  ]
+}

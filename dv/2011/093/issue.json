@@ -1,0 +1,139 @@
+{
+  "number": 93,
+  "year": 2011,
+  "publishedAt": "2011-11-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "58632",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58632",
+      "textSha256": "eb07237fa0551897c025f7c7d57cd817dfc7baf04264248db6b14c7b4e217470",
+      "path": "materials/58632.md",
+      "targetLawCodes": [
+        "ZOP",
+        "ZOD"
+      ]
+    },
+    {
+      "idMat": "58634",
+      "title": "Закон за изменение и допълнение на Указ № 904 от 1963 г. за борба с дребното хулиганство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58634",
+      "textSha256": "ada595a7ae032e6041823544a153bcc6e3987a20af4efefc091ff091bb0065e2",
+      "path": "materials/58634.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58633",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58633",
+      "textSha256": "fd8cb6c3409acbd3f061fd3dba3048c8db61532b9f83eec377c9f983f0978f7e",
+      "path": "materials/58633.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58851",
+      "title": "Решение за приемане на Годишен док­лад на Държавната комисия по сигурността на информацията относно цялостната дейност по състоянието на защитата на класифицираната информация в Република България за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58851",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58833",
+      "title": "Решение № 10 от 15 ноември 2011 г. по конституционно дело № 6 от 2011 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58833",
+      "textSha256": "be831d543013f141f064da8ad7424ff6f134a0549762356eab6c33f02dce0c81",
+      "path": "materials/58833.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58788",
+      "title": "Постановление № 306 от 17 ноември 2011 г. за допълнение на Постанов­ление № 66 на Министерския съвет от 1996 г. за кадрово осигуряване на някои дейности в бюджетните организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58788",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58789",
+      "title": "Постановление № 307 от 17 ноември 2011 г. за изменение и допълнение на Наредбата за изискванията за етикетиране и предоставяне на стандартна информация за продукти, свързани с енергопотреблението, по отношение на консумацията на енергия и на други ресурси, приета с Постановление № 140 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58789",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58846",
+      "title": "Постановление № 308 от 17 ноември 2011 г. за преобразуване на Техническия колеж – Ямбол, в структурата на Тракийския университет – Стара Загора, във факултет „Техника и технологии“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58846",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58847",
+      "title": "Постановление № 309 от 17 ноември 2011 г. за изменение на Постанов­ление № 322 на Министерския съвет от 2008 г. за определяне на условията, реда и механизма за функциониране на Информационната система за управление и наблюдение на средствата от Структурните фондове и Кохезион­ния фонд на Европейския съюз в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58847",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58848",
+      "title": "Постановление № 310 от 18 ноември 2011 г. за изменение на Постанов­ление № 334 на Министерския съвет от 2010 г. за изпълнението на държавния бюджет на Република България за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58848",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58849",
+      "title": "Постановление № 311 от 18 ноември 2011 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на вътрешните работи за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58849",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58850",
+      "title": "Постановление № 312 от 18 ноември 2011 г. за компенсирани промени между елементите на кредитите по бюджета на Министерството на отбраната за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58850",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58790",
+      "title": "Решение № 834 от 17 ноември 2011 г. за разместване на почивни дни през 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58898",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2003 г. за установяване и обезопасяване на участъците с концентрация на пътнотранспортни произшествия по пътищата",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58898",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "58721",
+      "title": "Наредба за изменение и допълнение на Наредба № 18 от 2005 г. за контрол върху качеството на банкнотите и монетите в налично-паричното обращение",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58721",
+      "targetLawCodes": []
+    }
+  ]
+}

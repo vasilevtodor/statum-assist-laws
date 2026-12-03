@@ -1,0 +1,33 @@
+{
+  "number": 52,
+  "year": 2026,
+  "publishedAt": "2026-06-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "243854",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243854",
+      "textSha256": "637a599b591ac72263d159090eac1b1c16f892f3e62da7da95e7a0605524c3ab",
+      "path": "materials/243854.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZRVKU"
+      ]
+    },
+    {
+      "idMat": "243855",
+      "title": "Закон за изменение и допълнение на Закона за събирането на приходи и извършването на разходи през 2026 г. до приемането на Закона за държавния бюджет на Република България за 2026 г., Закона за бюджета на държавното обществено осигуряване за 2026 г. и Закона за бюджета на Националната здравноосигурителна каса за 2026 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243855",
+      "textSha256": "ac35ff5dd762d99d7e9d08a58054bce00fb16cde4803c4eaf957d5d4b8ee208b",
+      "path": "materials/243855.md",
+      "targetLawCodes": [
+        "ZSPIRP2"
+      ]
+    }
+  ]
+}

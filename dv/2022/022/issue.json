@@ -1,0 +1,90 @@
+{
+  "number": 22,
+  "year": 2022,
+  "publishedAt": "2022-03-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "170980",
+      "title": "Закон за допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170980",
+      "textSha256": "d99418dc44fb32942e79391552dd0fe5f92a1a402a8f4985380290825ef28294",
+      "path": "materials/170980.md",
+      "targetLawCodes": [
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "170981",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170981",
+      "textSha256": "68f750ffc8af3ecc220748281799e2e49d4f4cc259395c23da48468715946dd3",
+      "path": "materials/170981.md",
+      "targetLawCodes": [
+        "ZBBR",
+        "ZBG",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "171200",
+      "title": "Решение за приемане на Процедурни правила за условията и реда за предлагане на кандидати за управител на Българската народна банка, представяне и публично оповестяване на документите и изслушването на кандидатите в Комисията по бюджет и финанси, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171130",
+      "title": "Указ № 84 за насрочване на частичен избор за кмет на кметство Секулово, община Дулово, област Силистра, на 3 юли 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170671",
+      "title": "Изменения към Международния кодекс за конструкцията и оборудването на кораби, превозващи опасни химикали в наливно състояние (IBC Code) (Изменения на глави 1, 15, 16, 17, 18, 19 и 21)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171129",
+      "title": "Правилник за изменение на Устройствения правилник на Патентното ведомство на Република България",
+      "issuer": "Патентно ведомство на Република България",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170990",
+      "title": "Инструкция № 1 от 9 март 2022 г. за водене, поддържане и предоставяне на достъп до държавните регистри и до досиетата на обектите на индустриална собственост",
+      "issuer": "Патентно ведомство на Република България",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170990",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171093",
+      "title": "Наредба № Н-1 от 7 март 2022 г. за определяне на нормативи за заплащане на разходите по предоставяне на обществена информация",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171093",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171029",
+      "title": "Наредба за изменение и допълнение на Наредба № 31 от 4.10.2007 г. за сетълмент на държавни ценни книжа",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171029",
+      "targetLawCodes": []
+    }
+  ]
+}

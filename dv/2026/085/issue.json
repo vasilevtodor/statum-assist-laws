@@ -1,0 +1,81 @@
+{
+  "number": 85,
+  "year": 2026,
+  "publishedAt": "2026-09-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "245803",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245803",
+      "textSha256": "040a58f82b847cf22141b5200417dbb46747c92b3da3a4c3ae69defb74634ab4",
+      "path": "materials/245803.md",
+      "targetLawCodes": [
+        "ZVO",
+        "ZPUO"
+      ]
+    },
+    {
+      "idMat": "245860",
+      "title": "Закон за ратифициране на Меморандума за разбирателство относно изпълнението на Норвежкия финансов механизъм 2021 – 2028 г. между Република България и Кралство Норвегия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245860",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245886",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245886",
+      "textSha256": "1665990f2aa501481bb6eb3a1be7aac696f4317e67f98f8bc4eff5b6fa4c87a1",
+      "path": "materials/245886.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "245883",
+      "title": "Указ № 299 за награждаване на проф. Владимир Георгиев Пенчев с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245883",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245898",
+      "title": "Постановление № 140 от 10 септември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на икономиката, инвестициите и индустрията за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245898",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245899",
+      "title": "Постановление № 141 от 10 септември 2026 г. за приемане на Наредба за Регистъра и издаване на решения по Механизма за корекция на въглеродните емисии на границите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245925",
+      "title": "Постановление № 142 от 10 септември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245856",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2018 г. за определяне на Методика за начина за разпределяне на разходите при определяне на цени за предоставяне на достъп до и съвместно ползване на физическа инфраструктура и право на преминаване по Закона за електронните съобщителни мрежи и физическа инфраструктура",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245856",
+      "targetLawCodes": []
+    }
+  ]
+}

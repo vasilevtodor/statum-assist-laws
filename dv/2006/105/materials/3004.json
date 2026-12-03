@@ -1,0 +1,14 @@
+{
+  "idMat": "3004",
+  "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуалeн кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3004",
+  "textSha256": "9edf674f9626a7f78841a99d3dbc081f0d5b20424dd19925719770fa25d86935",
+  "path": "materials/3004.md",
+  "targetLawCodes": [
+    "ZMSIP",
+    "ZNAP",
+    "KT"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "number": 63,
+  "year": 2017,
+  "publishedAt": "2017-08-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "116448",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116448",
+      "textSha256": "05d52507db7ccc68331be5757771072a3235f48efd9e83aaf5eff3fc5bd21f5e",
+      "path": "materials/116448.md",
+      "targetLawCodes": [
+        "ZDDFL",
+        "ZKI",
+        "KZ",
+        "ZOPB",
+        "ZOP",
+        "ZADS",
+        "ZRA",
+        "ZUT",
+        "ZH2",
+        "ZKNVP",
+        "ZLOD",
+        "ZRT",
+        "ZQOD",
+        "ZKS"
+      ]
+    },
+    {
+      "idMat": "116687",
+      "title": "Закон за изменение и допълнение на Закона за Българската банка за развитие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116687",
+      "textSha256": "d6436402e5187996c59079285e2c800565cf008432ec95646afeb09d2c13f060",
+      "path": "materials/116687.md",
+      "targetLawCodes": [
+        "ZBBR"
+      ]
+    },
+    {
+      "idMat": "116789",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116789",
+      "textSha256": "fc207a78410cc15460383bd418188fce6b4ca3f0ecbb58c1e77360a8586fb24b",
+      "path": "materials/116789.md",
+      "targetLawCodes": [
+        "ZANN",
+        "ZSRS",
+        "ZINZPS",
+        "ZSV",
+        "ZPFKPP",
+        "ZPP2"
+      ]
+    },
+    {
+      "idMat": "116640",
+      "title": "Постановление № 152 от 27 юли 2017 г. за приемане Списък на продуктите, свързани с отбраната и Списък на изделията и технологиите с двойна употреба, които подлежат на контрол при внос",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116640",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116711",
+      "title": "Постановление № 153 от 28 юли 2017 г. за одобряване на допълнителни разходи/трансфери за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116711",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116752",
+      "title": "Постановление № 154 от 31 юли 2017 г. за изменение и допълнение на Постановление № 110 на Министерския съвет от 2010 г. за създаване на Съвет за развитие при Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116753",
+      "title": "Постановление № 155 от 31 юли 2017 г. за изменение и допълнение на Постановление № 192 на Министерския съвет от 2009 г. за създаване на Съвет за административната реформа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116753",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116733",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2006 г. за лицензите, одобренията и разрешенията, издавани от Българската народна банка по Закона за кредитните институции",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116733",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116734",
+      "title": "Наредба за изменение на Наредба № 8 от 2014 г. за капиталовите буфери на банките",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116734",
+      "targetLawCodes": []
+    }
+  ]
+}

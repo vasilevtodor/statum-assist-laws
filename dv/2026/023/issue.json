@@ -1,0 +1,146 @@
+{
+  "number": 23,
+  "year": 2026,
+  "publishedAt": "2026-02-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "241619",
+      "title": "Закон за ратифициране на Многостранното споразумение между компетентните органи за автоматичен обмен на информация съгласно Рамката за предоставяне на информация за криптоактиви и на Допълнението към Многостранното споразумение между компетентните органи за автоматичен обмен на информация за финансови сметки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241619",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241618",
+      "title": "Закон за ратифициране на Международен договор (Letter of Оffer and Аcceptance – LOA) BU-P-AAL „Придобиване на мобилна ракетна (NSM) система за брегова отбрана (CDS) и свързаните с нея оборудване, резервни части, обучение и свързаната с тях поддръжка“ и на Международен договор (Letter of Offer and Acceptance – LOA) BU-P-LBR „Мултифункционална система за разпространение на информация – Съвместна тактическа радиосистема (MIDS JTRS) и свързаната с нея поддръжка и оборудване“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241537",
+      "title": "Закон за изменение и допълнение на Закона за закрила на детето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241537",
+      "textSha256": "d280e388033849bf609277740ff7d7e1f9c9f5f1342a4e704240537cadd696c1",
+      "path": "materials/241537.md",
+      "targetLawCodes": [
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "241669",
+      "title": "Закон за изменение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241669",
+      "textSha256": "00f15dc6951c0b6e5345003fe42cfc8f7872025fd8ad4a5d1eba208de5b9c83a",
+      "path": "materials/241669.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "241690",
+      "title": "Решение за приемане на Процедурни правила за условията и реда за предлагането на кандидат за подуправител – ръководител на управление „Емисионно“, на Българската народна банка, представяне и публично оповестяване на документите и изслушването на кандидата в Комисията по бюджет и финанси, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241688",
+      "title": "Указ № 64 за насрочване на частичен избор за кмет на кметство Бата, община Поморие, област Бургас, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241688",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241689",
+      "title": "Указ № 65 за прекратяване на правомощията на главния секретар на Министерството на вътрешните работи главен комисар Мирослав Атанасов Рашков и освобождаването му от длъжност",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241689",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241569",
+      "title": "Решение № 3 от 19 февруари 2026 г. по конституционно дело № 15 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241569",
+      "textSha256": "4774c95c13c7b0ab4b4d19610b3223dd1cdc577583eb477749d0fd3c660a9b43",
+      "path": "materials/241569.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241568",
+      "title": "Определение № 2 от 19 февруари 2026 г. по конституционно дело № 13 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241646",
+      "title": "Постановление № 38 от 23 февруари 2026 г. за приемане на план-сметка за разходите/трансферите по подготовката и произвеждането на изборите за народни представители на 19 април 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241646",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241647",
+      "title": "Постановление № 39 от 23 февруари 2026 г. за изменение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241647",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241455",
+      "title": "Наредба за изменение на Наредба № 8121з-1006 от 2015 г. за реда за осъществяване на пожарогасителната и спасителната дейност от органите за пожарна безопасност и защита на населението на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241454",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Гаранционния фонд",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241454",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241489",
+      "title": "Решение № 1520 от 18 февруари 2025 г. по административно дело № 5042 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241489",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241594",
+      "title": "Решение № 1582 от 19 февруари 2025 г. по административно дело № 10811 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241594",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241595",
+      "title": "Решение № 1900 от 18 февруари 2026 г. по административно дело № 7190 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241595",
+      "targetLawCodes": []
+    }
+  ]
+}

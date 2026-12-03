@@ -1,0 +1,169 @@
+{
+  "number": 105,
+  "year": 2016,
+  "publishedAt": "2016-12-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "110584",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110584",
+      "textSha256": "3104b204aaaef41f11ef186dfc93c053bdfcec9f6d2d94d9ecfbe30f7fcdfd36",
+      "path": "materials/110584.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3",
+        "ZPUO",
+        "ZPMSPZ"
+      ]
+    },
+    {
+      "idMat": "110585",
+      "title": "Закон за изменение и допълнение на Закона за особените залози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110585",
+      "textSha256": "8a42a75359dcd1ce3a2826435077c5a02b6522b96837f5639b81e99e9c72fc0d",
+      "path": "materials/110585.md",
+      "targetLawCodes": [
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "110561",
+      "title": "Закон за ратифициране на Споразумението за засилено партньорство и сътрудничество между Европейския съюз и неговите държави членки, от една страна, и Република Казахстан, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110618",
+      "title": "Закон за изменение и допълнение на Закона за ветераните от войните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110618",
+      "textSha256": "8b471dfc7cb7a37f8e25f6df803ebf4fd96c5aa624aeb116539381d2e1c452f9",
+      "path": "materials/110618.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110621",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110621",
+      "textSha256": "fe08bdadb46deee6ad69d33f0203f5928be58219193683e10bc81e7d3a1aac80",
+      "path": "materials/110621.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "110620",
+      "title": "Закон за изменение и допълнение на Закона за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110620",
+      "textSha256": "34b4ebe7e42dcde394d9e588a71d03ba05a8b0fa0e57011bd53ec65cfc5729c4",
+      "path": "materials/110620.md",
+      "targetLawCodes": [
+        "ZEE",
+        "ZUT",
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "110619",
+      "title": "Закон за изменение и допълнение на Закона за управление на отпадъците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110619",
+      "textSha256": "10933a25796eb601bd933c0a9e4da84075a5872861128a067d13879bf2e49c96",
+      "path": "materials/110619.md",
+      "targetLawCodes": [
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "110622",
+      "title": "Закон за изменение и допълнение на Закона за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110622",
+      "textSha256": "f6dc23f5c1222996639970336bf9e9844312052d552a0c6a6acc974f89e81e38",
+      "path": "materials/110622.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110626",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на консултантски услуги между Министерството на образованието и науката и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110626",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110625",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на консултантски услуги между Министерството на земеделието и храните на Република България и Международната банка за възстановяване и развитие (с регистрационен индекс РД 50-127/26.09.2016 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110623",
+      "title": "Закон за ратифициране на Споразумението между Министерството на туризма на Република България и Световната организация по туризъм (COT) за провеждането на Международен конгрес на световните цивилизации и модерния туризъм",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110623",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110624",
+      "title": "Закон за ратифициране на Гаранция, платима при първо поискване, предоставена от Република България, представлявана от министъра на финансите на Република България (гарант), от 23 август 2016 г. в полза на Кредитанщалт фюр Видерауфбау (КфВ) във връзка с Договор за кредит № 27691 в размер до 100 000 000 евро, сключен между КфВ и Българската банка за развитие на 16 август 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110656",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110656",
+      "textSha256": "f9438c69e19183e5c802c24e9ad7a594b2e55454f9ee78e17b3947e39c6d55d8",
+      "path": "materials/110656.md",
+      "targetLawCodes": [
+        "ZNAP"
+      ]
+    },
+    {
+      "idMat": "110636",
+      "title": "Наредба № 22 от 21 декември 2016 г. за реда за воденето на регистър на тютюнопроизводителите и регистър на лицата, които притежават разрешение за изкупуване на суров тютюн",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110636",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110676",
+      "title": "Наредба № 4 от 21 декември 2016 г. за обхвата и съдържанието на документации за извършване на консервационно-реставрационни дейности на недвижими културни ценности",
+      "issuer": "Министерство на културата, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110691",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2013 г. за регулиране на цените на природния газ",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110691",
+      "targetLawCodes": []
+    }
+  ]
+}

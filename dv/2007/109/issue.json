@@ -1,0 +1,60 @@
+{
+  "number": 109,
+  "year": 2007,
+  "publishedAt": "2007-12-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4576",
+      "title": "Закон за Държавна агенция “Национална сигурност”",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4576",
+      "textSha256": "1cceac790d24e90ff68e838ab606cc05fb8870e9e84b7035c6e1bda736e2b589",
+      "path": "materials/4576.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4577",
+      "title": "Закон за изменение и допълнение на Закона за задължителните запаси от нефт и нефтопродукти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4577",
+      "textSha256": "7e1c44aed58cd33e1ae3c63bc0d578ae3f363297f0cfe23085d45effbc507b76",
+      "path": "materials/4577.md",
+      "targetLawCodes": [
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "4578",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4578",
+      "textSha256": "c2393ebc4318b5eabfbe1d4cc969e11c7fa619c352a9355febd576acf7c4027d",
+      "path": "materials/4578.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZNAP",
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "4579",
+      "title": "Решение № 398 от 14 декември 2007 г. за обявяване за избран за народен представител в 8. многомандатен избирателен район - Добрички, Никола Гочев Проданов от листата на “Коалиция за България - БСП, ПБС, ПД - Социалдемократи, ДСХ, П. “Рома”, КПБ, БЗНС - Ал. Стамболийски, ЗПБ” на мястото на Ясен Стоянов Пенчев",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4579",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4580",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2007 г. за процедурите по сертификация и/или одобрение на произвеждания и търгуван посевен материал от групите земеделски растения - зърнени, маслодайни и влакнодайни, фуражни, зеленчукови, картофи и цвекло",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4580",
+      "targetLawCodes": []
+    }
+  ]
+}

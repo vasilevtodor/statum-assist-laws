@@ -1,0 +1,227 @@
+{
+  "number": 85,
+  "year": 2017,
+  "publishedAt": "2017-10-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "118838",
+      "title": "Закон за изменение и допълнение на Закона за електронния документ и електронния подпис",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118838",
+      "textSha256": "6c5477a3ffd6b63e5ec08624225cdf9dd1082a1be955fab3687618a04b8d7455",
+      "path": "materials/118838.md",
+      "targetLawCodes": [
+        "KT",
+        "KZ",
+        "ZM2",
+        "ZQOD",
+        "ZMGO",
+        "ZSBT",
+        "ZDOI",
+        "ZZLD",
+        "ZZ2",
+        "ZES",
+        "ZS3",
+        "ZPD",
+        "ZZO",
+        "ZGR",
+        "ZQAV",
+        "ZOP",
+        "ZLZ",
+        "ZT2",
+        "ZUO",
+        "ZDDS",
+        "ZLPHM",
+        "ZSV",
+        "ZVD",
+        "ZPPK",
+        "ZRB",
+        "ZZD3",
+        "ZSP2",
+        "IK"
+      ]
+    },
+    {
+      "idMat": "119035",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119035",
+      "textSha256": "f93db83f9bcf484fa03db91b5c2b20112f6a5ebdf1a8a3f03054b3334b111a02",
+      "path": "materials/119035.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "118839",
+      "title": "Закон за изменение и допълнение на Закона за администрацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118839",
+      "textSha256": "e5d4c870e50253d3c675d2716bf0ffc962e806b97f5b5ba8086a22b0a460552c",
+      "path": "materials/118839.md",
+      "targetLawCodes": [
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "118878",
+      "title": "Закон за държавните помощи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118878",
+      "textSha256": "a0684787e1b6bc3e612a4ed1543b69a6cc8098deead872f3b28dfda87f7b6f86",
+      "path": "materials/118878.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118932",
+      "title": "Закон за изменение и допълнение на Закона за управление на средствата от Европейските структурни и инвестиционни фондове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118932",
+      "textSha256": "16c0c6bc25a4240c0374e3edf7f5ff60e5a70b0c29a4cc7d851d1f2c2baf6179",
+      "path": "materials/118932.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119006",
+      "title": "Решение за избор на генерален директор на Българската телеграфна агенция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119006",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119160",
+      "title": "Указ № 209 за назначаване на Цветан Петров Китов за председател на Държавна агенция „Технически операции“, считано от 23 октомври 2017 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119160",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119138",
+      "title": "Постановление № 228 от 20 октомври 2017 г. за изменение и допълнение на Постановление № 67 на Министерския съвет от 2010 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119139",
+      "title": "Постановление № 229 от 20 октомври 2017 г. за изменение и допълнение на Тарифата за таксите, които се събират от Българския институт по метрология, приета с Постановление № 95 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119139",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119140",
+      "title": "Постановление № 230 от 20 октомври 2017 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2017 г. за финансово осигуряване на дейности по национални програми „Оптимизация на училищната мрежа“ и „Без свободен час“, одобрени с Решение № 216 на Министерския съвет от 2017 г. за одобряване на национални програми за развитие на образованието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119141",
+      "title": "Постановление № 231 от 20 октомври 2017 г. за изменение и допълнение на Правилника за издаване на българските лични документи, приет с Постановление № 13 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118967",
+      "title": "Решение № 614 от 17 октомври 2017 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Росенец-север“, община Бургас, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118967",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118968",
+      "title": "Решение № 615 от 17 октомври 2017 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Св. Влас – болницата“, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118968",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118918",
+      "title": "Наредба № 8121з-1225 от 27 септември 2017 г. за видовете обекти по чл. 23, ал. 1 от Закона за противодействие на тероризма, чиито собственици и ползватели разработват и прилагат мерки за противодействие на тероризма, минималните изисквания към тези мерки и реда за упражняване на контрол",
+      "issuer": "Министерство на вътрешните работи, Държавна агенция „Национална сигурност“",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118918",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118919",
+      "title": "Наредба № 8121з-1226 от 27 септември 2017 г. за взаимодействие, упражняването на контрол, съхранението и унищожаването на преписките по прилагането на превантивните мерки по чл. 25, ал. 1 от Закона за противодействие на тероризма",
+      "issuer": "Министерство на вътрешните работи, Държавна агенция „Национална сигурност“",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118919",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118897",
+      "title": "Наредба № 6 от 10 октомври 2017 г. за придобиване на квалификация по професията „Плетач“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118935",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2004 г. за корабните документи",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118936",
+      "title": "Наредба за допълнение на Наредба № 18 от 2004 г. за регистрация на пристанищните оператори в Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118937",
+      "title": "Наредба за изменение и допълнение на Наредба № 19 от 2004 г. за регистрация на пристанищата на Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118938",
+      "title": "Наредба за изменение на Наредба № 57 от 2004 г. за постигане на оперативна съвместимост на националната железопътна система с железопътната система в рамките на Европейския съюз",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118938",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118939",
+      "title": "Наредба за изменение на Наредба № 9 от 2013 г. за изискванията за експлоатационна годност на пристанищата и специализираните пристанищни обекти",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "118933",
+      "title": "Наредба за изменение на Наредба № Н-1 от 2016 г. за условията и реда за извършване на изследване за професионална и психологическа пригодност при назначаване и повишаване в длъжност в Агенция „Митници“",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118933",
+      "targetLawCodes": []
+    }
+  ]
+}

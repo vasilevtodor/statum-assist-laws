@@ -1,0 +1,20 @@
+{
+  "idMat": "132108",
+  "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132108",
+  "textSha256": "09ddb212835bcd8ea930bd32c8973ad2a67f233ef29be1d0dd05ea82e501d040",
+  "path": "materials/132108.md",
+  "targetLawCodes": [
+    "ZOOS",
+    "ZBR",
+    "ZQAV",
+    "ZUO",
+    "ZV3",
+    "ZP",
+    "ZRA",
+    "ZPB",
+    "ZZ2"
+  ]
+}

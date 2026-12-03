@@ -1,0 +1,98 @@
+{
+  "number": 106,
+  "year": 2008,
+  "publishedAt": "2008-12-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "13086",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13086",
+      "textSha256": "5150f2e7df9001d6365c6325448a2633e47adb02a766bde25286c2bf75937c5c",
+      "path": "materials/13086.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "13123",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13123",
+      "textSha256": "5d424ff0d6e1ad8165d70e1adcdb406654f35c41ee8a0f5e2901851e11b76cf8",
+      "path": "materials/13123.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "13124",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13124",
+      "textSha256": "79998250851aff58a6bbb94a5ac326ca1afffdde9a3d1f658303c6e6546a0376",
+      "path": "materials/13124.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "13087",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13087",
+      "textSha256": "63d7e06a4d63824d1eec8ab305d5fd95fb34efc0ec691969ad5149febcb69b55",
+      "path": "materials/13087.md",
+      "targetLawCodes": [
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "13284",
+      "title": "Указ № 348 за назначаване на Георги Димитров Стоименов за член на Съвета за електронни медии",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13011",
+      "title": "Постановление № 294 от 4 декември 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12904",
+      "title": "Наредба № 27 от 28 ноември 2008 г. за признаване на организациите за защита правата на пациентите за представителни организации",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12951",
+      "title": "Наредба № 40 от 2 декември 2008 г. за условията за отглеждане на селскостопански животни, съобразени с техните физиологически и поведенчески особености",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12951",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12954",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка “Модернизиране на земеделските стопанства” от Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12954",
+      "targetLawCodes": []
+    }
+  ]
+}

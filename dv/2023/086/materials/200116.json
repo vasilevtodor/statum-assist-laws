@@ -1,0 +1,16 @@
+{
+  "idMat": "200116",
+  "title": "Закон за изменение и допълнение на Закона за контрол по прилагане на ограничителните мерки с оглед на действията на Русия, дестабилизиращи положението в Украйна",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200116",
+  "textSha256": "9978d2fad42570dc42560b0e922cc5ca41a67498516026c73d598e40120d8c89",
+  "path": "materials/200116.md",
+  "targetLawCodes": [
+    "ZKPOMO",
+    "ZARIDS",
+    "ZKPO",
+    "ZZNN",
+    "ZADS"
+  ]
+}

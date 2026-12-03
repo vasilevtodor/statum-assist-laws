@@ -1,0 +1,82 @@
+{
+  "number": 88,
+  "year": 2026,
+  "publishedAt": "2026-09-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "245997",
+      "title": "Закон за ратифициране на актовете на 28-ия конгрес на Всемирния пощенски съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245999",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245999",
+      "textSha256": "cd181f3b5fbea5d40bbd21432e1ab7c1146631f7a6b28cc0390300d7eb5aa4c1",
+      "path": "materials/245999.md",
+      "targetLawCodes": [
+        "ZPZP",
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "245998",
+      "title": "Закон за изменение и допълнение на Закона за равнопоставеност на жените и мъжете",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245998",
+      "textSha256": "eda81de8ade359c96c1514a381775728e26b20201b5159142c46b0767673e9a9",
+      "path": "materials/245998.md",
+      "targetLawCodes": [
+        "ZRJM",
+        "ZPPCK"
+      ]
+    },
+    {
+      "idMat": "246059",
+      "title": "Постановление № 148 от 18 септември 2026 г. за одобряване на допълнителни разходи/трансфери по бюджетите на Министерството на образоването и науката, на Министерството на младежта и спорта и на общините за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246059",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246060",
+      "title": "Постановление № 149 от 18 септември 2026 г. за изменение и допълнение на Наредбата за условията и реда за задължително застраховане в проектирането и строителството, приета с Постановление № 38 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246060",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245931",
+      "title": "Национален рамков договор № РД-НС-01-00-4 от 9 септември 2026 г. за медицинските дейности между Националната здравноосигурителна каса и Българския лекарски съюз за 2026 – 2028 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245931",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246000",
+      "title": "Национален рамков договор № РД-НС-01-00-5 от 16 септември 2026 г. за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2026 – 2028 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246000",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246077",
+      "title": "Решение № 271-ПВР от 24 септември 2026 г. относно обнародване на кандидатските листи в изборите за президент и вицепрезидент на републиката на 25 октомври 2026 г.",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246077",
+      "targetLawCodes": []
+    }
+  ]
+}

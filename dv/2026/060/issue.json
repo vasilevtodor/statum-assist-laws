@@ -1,0 +1,29 @@
+{
+  "number": 60,
+  "year": 2026,
+  "publishedAt": "2026-07-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "244426",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244426",
+      "textSha256": "d9a0cfc5c9957db4c84ad301962831b495a3ff8162d5de70ea17cd691eaab2cf",
+      "path": "materials/244426.md",
+      "targetLawCodes": [
+        "ZSV",
+        "KEPBPS"
+      ]
+    },
+    {
+      "idMat": "244329",
+      "title": "Решение № 8 от 23 юни 2026 г. по конституционно дело № 19 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244329",
+      "targetLawCodes": []
+    }
+  ]
+}

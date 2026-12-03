@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167518",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167518",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-15.rtf",
+    "filename": "52-602-02-15.rtf",
+    "expectedSignature": "52-602-02-15",
+    "pdfSha256": "bf8d1b1c6d59476ed6a95d979183b41af4a592cd22522da66f101d702715c9fa",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "16595a7085abb3ba1d6a644153858a39e38752fdcace9817b3a9fe192e9ad214",
+    "normalizedTextHash": "a1e0b33fe21dbc3caa976c4f2c34177d13c387a84066e8baa81dcb87c561f2f9",
+    "parliamentTitle": "Законопроект за ратифициране на Пето споразумение за изменение и допълнение на Рамковото споразумение между правителството на Република България и Европейския инвестиционен фонд относно изпълнението на инициативата JEREMIE в Република България и на Пето споразумение за изменение и допълнение на Финансовото споразумение между правителството на Република България и Европейския инвестиционен фонд относно изпълнението на инициативата JEREMIE в Република България",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:19:57.756Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение (ратификация) на промени в споразуменията между България и Европейския инвестиционен фонд относно инициативата **JEREMIE**. Програмата е насочена към подкрепа на малкия и средния бизнес чрез по-лесен достъп до финансиране. \n\n*   **Актуализация на условията:** Внасят се корекции в рамковото и финансовото споразумение, които регулират начина, по който се управляват средствата по инициативата.\n*   **Продължаване на подкрепата:** Целта е да се осигури непрекъснатост на финансовите инструменти, които помагат на предприемачите да получават кредити, гаранции или дялови инвестиции при по-изгодни условия.\n*   **Международна ангажираност:** Ратификацията е необходима стъпка, за да влязат в сила договорените промени и да се гарантира съответствието с европейските изисквания за управление на фондовете.",
+    "en": "This legislative proposal seeks the formal ratification of amendments to the agreements between Bulgaria and the European Investment Fund regarding the **JEREMIE** initiative. This program is designed to support small and medium-sized enterprises by improving their access to financing. \n\n*   **Updated Terms:** The bill introduces adjustments to the framework and financial agreements that govern how funds under this initiative are managed.\n*   **Continued Support:** The changes aim to ensure the continuity of financial instruments that help entrepreneurs obtain loans, guarantees, or equity investments under more favorable conditions.\n*   **International Compliance:** Ratification is a required step to bring the agreed-upon changes into effect and ensure alignment with European standards for fund management."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

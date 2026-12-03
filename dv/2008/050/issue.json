@@ -1,0 +1,113 @@
+{
+  "number": 50,
+  "year": 2008,
+  "publishedAt": "2008-05-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "5256",
+      "title": "Закон за регионалното развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5256",
+      "textSha256": "fc92f55c15da8cb3b8a8fd3330e06c98010a135902dd7e49d1bdcd5a07d82d44",
+      "path": "materials/5256.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5257",
+      "title": "Закон за изменение и допълнение на Закона за търговския регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5257",
+      "textSha256": "eb5a1d2df90e1bb3fd892be4ff29e6d53e635e551fb4f217aeec67e00912c44b",
+      "path": "materials/5257.md",
+      "targetLawCodes": [
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "5258",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5258",
+      "textSha256": "56854bb9016723426fa3ab8f4a6b06ee552976e5e2a1c84d28e6bf0a6e17bd00",
+      "path": "materials/5258.md",
+      "targetLawCodes": [
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "5259",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5259",
+      "textSha256": "5661e357f4d7d2b891c4cad6a2e3f2b9f5a846c5ab25cc9de5181ba316725435",
+      "path": "materials/5259.md",
+      "targetLawCodes": [
+        "ZK2",
+        "ZZD"
+      ]
+    },
+    {
+      "idMat": "5260",
+      "title": "Закон за изменение и допълнение на Закона за народната просвета",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5260",
+      "textSha256": "df5e1a583414bb0d37fed6b7100d7f480c37ce5b57f9d84b18c671be2a3fe5de",
+      "path": "materials/5260.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5261",
+      "title": "Постановление № 108 от 19 май 2008 г. за предоставяне на средства от централния бюджет за 2008 г. по бюджета на Министерството на външните работи за финансиране на краткосрочни наблюдатели от Република България на парламентарните избори в Грузия на 21 май 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5262",
+      "title": "Постановление № 109 от 22 май 2008 г. за приемане на Наредба за условията и реда за финансово подпомагане на общини с обективен структурен дефицит през 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5263",
+      "title": "Постановление № 110 от 26 май 2008 г. за изменение на Тарифата за таксите, събирани по Закона за рибарството и аквакултурите, приета с Постановление № 133 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5263",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5264",
+      "title": "Постановление № 111 от 26 май 2008 г. за допълнение на Тарифата за държавните такси, които се събират от съдилищата по Гражданския процесуален кодекс (ГПК), приета с Постановление № 38 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5264",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41013",
+      "title": "Поправка в Постановление № 87 от 2008 г. за наблюдение на финансовото състояние на държавни предприятия и търговски дружества с над 50 на сто държавно участие в капитала и на дружества, които те контролират (ДВ, бр. 46 от 2008 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5265",
+      "title": "Наредба № Н-4 от 20 май 2008 г. за определяне броя на учениците в паралелка, делението на паралелките на групи и индивидуалното обучение в училищата по изкуствата и училищата по културата",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5265",
+      "targetLawCodes": []
+    }
+  ]
+}

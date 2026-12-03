@@ -1,0 +1,36 @@
+{
+  "number": 32,
+  "year": 2026,
+  "publishedAt": "2026-04-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "242222",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242222",
+      "textSha256": "c3755f5d7d9cb2269c629709705deeca0d98f4bdcb7649bc4095db9e221768ed",
+      "path": "materials/242222.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242220",
+      "title": "Закон за обществения транспорт",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242220",
+      "targetLawCodes": [],
+      "textSha256": "b730be941aaad79ff857834d99b53fc3a60c3cc5f58fee68403d7f14459b0fa3",
+      "path": "materials/242220.md"
+    },
+    {
+      "idMat": "242426",
+      "title": "Указ № 137 за насрочване на частичен избор за кмет на кметство Гроздьово, община Долни чифлик, област Варна, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242426",
+      "targetLawCodes": []
+    }
+  ]
+}

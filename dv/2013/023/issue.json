@@ -1,0 +1,94 @@
+{
+  "number": 23,
+  "year": 2013,
+  "publishedAt": "2013-03-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "73795",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73795",
+      "textSha256": "d17afbec32816a50ffa29dbb0817add374977504f9df1db49252909d7932eb80",
+      "path": "materials/73795.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "73796",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Конфедерация Швейцария за избягване на двойното данъчно облагане на доходите и имуществото",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73796",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "74085",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=74085",
+      "textSha256": "a558bd5690bbc31dae37ad1cbae8a9b5b11101b8c7d51e76f982bea534c1560f",
+      "path": "materials/74085.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZDDFL",
+        "ZKPO",
+        "ZZO",
+        "ZAP",
+        "ZE",
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "73927",
+      "title": "Указ № 33 за назначаване на Катя Илиева Делева – извънреден и пълномощен посланик на Република България в Република Южна Африка, и за извънреден и пълномощен посланик на Република България в Република Ботсуана със седалище в Претория",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "74010",
+      "title": "Указ № 45 за възлагане на парламентарната група на Движение за права и свободи да посочи кандидат за министър-председател",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=74010",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73937",
+      "title": "Определение № 2 от 4 март 2013 г. за обявяване за избран за председател на Конституционния съд на Република България Димитър Великов Токушев",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73611",
+      "title": "Решение № 123 от 21 февруари 2013 г. за приемане на Отчета за изпълнението на Националната статистическа програма и за дейността на Националния статистически институт през 2012 г. и за приемане на Националната статистическа програма за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "74023",
+      "title": "Решение № 139 от 5 март 2013 г. за обявяване на 6 март 2013 г. за Ден на национален траур",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=74023",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73866",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2011 г. за специалните изисквания за участие в одобрените схеми за национални доплащания и за специфично подпомагане",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73866",
+      "targetLawCodes": []
+    }
+  ]
+}

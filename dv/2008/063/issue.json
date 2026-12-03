@@ -1,0 +1,106 @@
+{
+  "number": 63,
+  "year": 2008,
+  "publishedAt": "2008-07-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "6259",
+      "title": "Решение № 3 от 8 юли 2008 г. по конституционно дело № 3 от 2008 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6259",
+      "textSha256": "d24f0de80098f34b437e64039d97e029ef41633eb3e223684bf903127c44361d",
+      "path": "materials/6259.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6260",
+      "title": "Решение № 4 от 8 юли 2008 г. по конституционно дело № 4 от 2008 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6281",
+      "title": "Постановление № 159 от 7 юли 2008 г. за изменение и допълнение на Правилника за дейността на Съвета по националния радиочестотен спектър, приет с Постановление № 288 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6171",
+      "title": "Договор за сътрудничество в областта на туризма между правителството на Република България и правителството на Чешката република",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6171",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6172",
+      "title": "Меморандум за сътрудничество в областта на туризма между правителството на Република България и правителството на Ислямска република Иран",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6172",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6173",
+      "title": "Меморандум за разбирателство в областта на туризма между Държавната агенция по туризъм на Република България и Министерството на културата, спорта и туризма на Република Корея",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6173",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6181",
+      "title": "Спогодба между правителството на Република България и правителството на Република Армения за обратно приемане на незаконно пребиваващи лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6181",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6027",
+      "title": "Правилник за работата на Съвета за координация на контрола към Националния съвет по безопасност на храните",
+      "issuer": "Министерство на здравеопазването, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6027",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6028",
+      "title": "Наредба № 15 от 2 юли 2008 г. за придобиване на специалност “обща медицина” от общопрактикуващите лекари",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6028",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6137",
+      "title": "Наредба № Н-8 от 27 юни 2008 г. за условията и реда за извършване на превоз на пътници и товари за собствена сметка",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6138",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2004 г. за воденето и съхраняването на регистрите от Комисията за финансов надзор и за подлежащите на вписване обстоятелства",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6174",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2005 г. за паричните преводи и платежните системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6174",
+      "targetLawCodes": []
+    }
+  ]
+}

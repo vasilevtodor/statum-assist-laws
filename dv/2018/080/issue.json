@@ -1,0 +1,104 @@
+{
+  "number": 80,
+  "year": 2018,
+  "publishedAt": "2018-09-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "130146",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130146",
+      "textSha256": "4e40e83a92be31b03415b29566f50769f8e8264ce994aabde14670a5ebd621fb",
+      "path": "materials/130146.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZA2",
+        "ZM3",
+        "ZOP",
+        "ZAP"
+      ]
+    },
+    {
+      "idMat": "130370",
+      "title": "Решение за приемане на Годишен доклад на Държавната комисия по сигурността на информацията относно цялостната дейност по състоянието на защитата на класифицираната информация в Република България през 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130330",
+      "title": "Постановление № 204 от 19 септември 2018 г. за приемане на Списък на продуктите, свързани с отбраната и на Списък на изделията и технологиите с двойна употреба, които подлежат на контрол при внос",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130371",
+      "title": "Постановление № 207 от 25 септември 2018 г. за изменение и допълнение на Постановление № 136 на Министерския съвет от 2015 г. за създаване на Национален съвет по антикорупционни политики",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130372",
+      "title": "Постановление № 208 от 25 септември 2018 г. за приемане на Наредба за задължителното застраховане на лицата, упражняващи медицинска професия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130375",
+      "title": "Договор № РД-НС-01-2-2 от 21 септември 2018 г. за изменение и допълнение на Националния рамков договор за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2018 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "129995",
+      "title": "Наредба № 14 от 27 август 2018 г. за придобиване на квалификация по професията „Инструктор по фитнес“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=129995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130042",
+      "title": "Наредба № 15 от 27 август 2018 г. за придобиване на квалификация по професията „Помощник-инструктор по фитнес“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130334",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2015 г. за общообразователната подготовка",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130272",
+      "title": "Наредба за изменение и допълнение на Наредба № 13 от 2016 г. за гражданското, здравното, екологичното и интеркултурното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "130338",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане на продажби в търговските обекти чрез фискални устройства",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130338",
+      "targetLawCodes": []
+    }
+  ]
+}

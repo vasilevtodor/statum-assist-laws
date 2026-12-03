@@ -1,0 +1,152 @@
+{
+  "number": 87,
+  "year": 2005,
+  "publishedAt": "2005-11-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "979",
+      "title": "Закон за ратифициране на Рамковата конвенция за контрол на тютюна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=979",
+      "textSha256": "45183214dc850bc442409b7d96a308421e279ab422870a002f5cfbf6bc998600",
+      "path": "materials/979.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "980",
+      "title": "Закон за изменение и допълнение на Закона за устройството на държавния бюджет",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=980",
+      "textSha256": "d235705227f35d22b139155321781f26884f3083624c34725baa48b2d6e52446",
+      "path": "materials/980.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "981",
+      "title": "Закон за допълнение на Закона за лекарствата и аптеките в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=981",
+      "textSha256": "3559aa1ec7aa394f63b6fbed549aa2f48c72eb5decb9de227eb7e63e2d8fbfc9",
+      "path": "materials/981.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "982",
+      "title": "Закон за ветеринарномедицинската дейност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=982",
+      "textSha256": "3ed53b4d0e6c6431f180bafaa356e33397b8b82d257b449529c85ec2bcae289e",
+      "path": "materials/982.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "983",
+      "title": "Закон за изменение и допълнение на Кодекса на търговското корабоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=983",
+      "textSha256": "4dc7e6e289cc5df93ba8ae05beb39cbda2e99a4c5b3643fb6e81481e4797be86",
+      "path": "materials/983.md",
+      "targetLawCodes": [
+        "KTKI",
+        "ZMPVVP",
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "984",
+      "title": "Указ № 332 за освобождаване на Николай Стоянов Марин от длъжността извънреден и пълномощен посланик на Република България в Монголия и за назначаване на Мирчо Георгиев Иванов за извънреден и пълномощен посланик на Република България в Монголия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=984",
+      "textSha256": "9bc9c00a291e210225bd5a589e5360837cc1576a9642eac56ea2c53a883a5a96",
+      "path": "materials/984.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "987",
+      "title": "Решение № 818 от 20 октомври 2005 г. за даване на разрешение за прехвърляне на права и задължения по Договора за търсене и проучване на нефт и газ в площта “В - Голица” от “Болкан Експлорърс (България) Лимитид” на “Джей Кей Екс България Лимитид”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=987",
+      "textSha256": "75415998bafa8ec19975c603dc1b83a701c66c03af2e6069c799540c5ad62c5f",
+      "path": "materials/987.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "988",
+      "title": "Решение № 819 от 20 октомври 2005 г. за даване на разрешение за прехвърляне на права и задължения по Договора за търсене и проучване на нефт и газ в площта “В1 - Голица”, разположена на територията на областите Варна, Шумен, Търговище и Сливен, от “Болкан Експлорърс (България) Лимитид” на “Джей Кей Екс България Лимитид”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=988",
+      "textSha256": "4124eb00198510e0ce55a49ee40db6344288d8a330ffd5fe3f75dcceb2f7252a",
+      "path": "materials/988.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "985",
+      "title": "Постановление № 222 от 21 октомври 2005 г. за изменение и допълнение на Правилника за устройството и дейността на Националния съвет за сътрудничество по етническите и демографските въпроси към Министерския съвет, приет с Постановление № 333 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=985",
+      "textSha256": "70ced72cebedaee0064191010c0b43b4018db5ba4eb6eff66e0ce1d8f6b4b34f",
+      "path": "materials/985.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "986",
+      "title": "Постановление № 223 от 21 октомври 2005 г. за изменение и допълнение на Наредбата за държавните изисквания за придобиване на висше образование по специалността “Ветеринарна медицина”, приета с Постановление № 136 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=986",
+      "textSha256": "3693324ed91beaead16c6413ac3ffbde09d058b53be668fd40913d1a0b02700e",
+      "path": "materials/986.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62775",
+      "title": "Поправка на Министерския съвет в Решение № 654 от 2005 г. за отчуждаване на имоти - частна собственост, за държавна нужда за изграждане на Национален инфраструктурен обект Автомагистрала “Тракия” Оризово - Бургас ЛОТ 3, участък “Нова Загора - Ямбол” (ДВ, бр. 59 от 2005 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62775",
+      "textSha256": "45f1dad790406c7edf30f3d298c47698a50d4584cf0f408e040eda2c39d4cd19",
+      "path": "materials/62775.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "989",
+      "title": "Споразумение между правителството на Република България и правителството на Федеративна република Бразилия за частична отмяна на изискванията за визи",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=989",
+      "textSha256": "f4c3f098f726e57388a375fe92db946ade30a53afb19733eee537e7a6485c6f6",
+      "path": "materials/989.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "990",
+      "title": "Правилник за организацията и дейността на Съвета по продуктите за растителна защита",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=990",
+      "textSha256": "e56a110b6aaa22697fbbff859d2b0ec9fd452a6d578f799d63f4d9e57c8acfa8",
+      "path": "materials/990.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "991",
+      "title": "Наредба № 14 от 18 октомври 2005 г. за дейностите при изпълнение на кадрова военна служба във въоръжените сили, за които поради тяхното естество или условията, при които се осъществяват, полът е съществено и определящо професионално изискване по смисъла на чл. 7, ал. 1, т. 2 от Закона за защита срещу дискриминацията",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=991",
+      "textSha256": "7159824d9cd2a996506d2b9f9896da20dbd5eb9c458e02afb709a6ed22b27dd3",
+      "path": "materials/991.md",
+      "targetLawCodes": []
+    }
+  ]
+}

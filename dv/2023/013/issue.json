@@ -1,0 +1,118 @@
+{
+  "number": 13,
+  "year": 2023,
+  "publishedAt": "2023-02-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "185640",
+      "title": "Закон за допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185640",
+      "textSha256": "5ced39bb451b6e1790e6c910bb50ac8349775bde4ae3e5aca934195ee5467edc",
+      "path": "materials/185640.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "185641",
+      "title": "Закон за изменение и допълнение на Закона за ратифициране на Протокола за предварително изпълнение на Споразумението относно Единния патентен съд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185641",
+      "textSha256": "9e9dc892b56e4d5aa4e43457f63b2005a9a3f551700ff272fc793fe9c06536b9",
+      "path": "materials/185641.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185900",
+      "title": "Декларация във връзка с ескалиращите агресивни антибългарски прояви в Република Северна Македония",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185823",
+      "title": "Решение за приемане на Годишния доклад за дейността на Служба „Военно разузнаване“ през 2021 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185822",
+      "title": "Решение за приемане на Годишния доклад за дейността на Държавна агенция „Национална сигурност“ за 2021 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185821",
+      "title": "Решение за приемане на Годишния доклад за дейността на Държавната комисия по сигурността на информацията относно цялостната дейност по състоянието на защитата на класифицираната информация в Република България през 2021 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185820",
+      "title": "Решение за приемане на Годишния доклад за дейността на Държавна агенция „Разузнаване“ през 2021 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185901",
+      "title": "Решение за обявяване на Големия глад – Гладомор, в Украйна през 1932 – 1933 г. за геноцид",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185901",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185902",
+      "title": "Решение за промяна в състава на постоянната делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185905",
+      "title": "Постановление № 17 от 2 февруари 2023 г. за изменение и допълнение на Правилника за устройството и дейността на Министерството на вът­решните работи, приет с Постанов­ление № 207 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185905",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185840",
+      "title": "Решение № 96 от 1 февруари 2023 г. за изменение на Решение № 642 на Министерския съвет от 2016 г. за утвърждаване на образци на регистрационни карти, които се издават от Държавната агенция за бежанците при Министерския съвет, изменено с Решение № 242 на Министерския съвет от 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185840",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185540",
+      "title": "Наредба № 1 от 25 януари 2023 г. за условията и реда за извършване на национално одобряване на типа за ремаркета и сменяема прикачна техника и за издаване на сертификат за национално одобряване на типа",
+      "issuer": "Министерство на земеделието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185886",
+      "title": "Решение № 1588-НС от 2 февруари 2023 г. относно утвърждаване на образци на изборни книжа за произвеждане на изборите за Народно събрание на 2 април 2023 г.",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185886",
+      "targetLawCodes": []
+    }
+  ]
+}

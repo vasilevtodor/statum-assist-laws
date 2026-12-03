@@ -1,0 +1,13 @@
+{
+  "idMat": "111583",
+  "title": "Закон за изменение и допълнение на Закона за правната помощ",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111583",
+  "textSha256": "e0ef9c8e60f9f8656a43acbbe35fdc8548a52949d8c0589408b675500cc2d809",
+  "path": "materials/111583.md",
+  "targetLawCodes": [
+    "ZPP2",
+    "ZSV"
+  ]
+}

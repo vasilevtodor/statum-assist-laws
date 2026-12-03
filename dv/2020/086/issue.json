@@ -1,0 +1,229 @@
+{
+  "number": 86,
+  "year": 2020,
+  "publishedAt": "2020-10-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "151989",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151989",
+      "textSha256": "85e0c4a14893d996949a199958c41eefe7f74b1b20347654edab8a10ceb321e2",
+      "path": "materials/151989.md",
+      "targetLawCodes": [
+        "ZSV",
+        "ZQSI"
+      ]
+    },
+    {
+      "idMat": "152084",
+      "title": "Решение за промени в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152084",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152083",
+      "title": "Решение за промени в състава на Комисията по транспорт, информационни технологии и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152083",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152082",
+      "title": "Решение за промени в състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152082",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152081",
+      "title": "Решение за промени в състава на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152081",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152080",
+      "title": "Решение за промени в състава на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152080",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152079",
+      "title": "Решение за промени в състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152079",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152078",
+      "title": "Решение за промени в състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152078",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152077",
+      "title": "Решение за промени в състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152077",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152076",
+      "title": "Решение за промени в състава и ръководството на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152076",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152103",
+      "title": "Решение за създаване на Временна комисия за разглеждане на проект на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151985",
+      "title": "Определение № 1 от 29 септември 2020 г. по конституционно дело № 8 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151985",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151995",
+      "title": "Постановление № 271 от 30 септември 2020 г. за одобряване на допълнителни разходи/трансфери за 2020 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2020 г., приета с Постановление № 50 на Министерския съвет от 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152073",
+      "title": "Постановление № 272 от 1 октомври 2020 г. за изменение и допълнение на Наредбата за предоставяне на речни информационни услуги по вътрешните водни пътища на Република България, приета с Постановление № 329 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152073",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152074",
+      "title": "Постановление № 273 от 1 октомври 2020 г. за изменение и допълнение на Тарифа № 4 за таксите, които се събират в системата на Министерството на вътрешните работи по Закона за държавните такси, приета с Постановление № 53 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152074",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "152098",
+      "title": "Постановление № 274 от 1 октомври 2020 г. за изменение и допълнение на Постановление № 382 на Министерския съвет от 2015 г. за приемане на План за развитие на въоръжените сили до 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152098",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151852",
+      "title": "Международен кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151852",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151853",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151853",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151854",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151854",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151855",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151855",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151856",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151856",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151857",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151857",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151858",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151858",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151859",
+      "title": "Изменения към Международния кодекс за системите за пожарна безопасност (FSS Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151859",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151887",
+      "title": "Наредба № 4 от 23 септември 2020 г. за надзор и мониторинг на зоонозите при профилактиката, ограничаването и ликвидирането им",
+      "issuer": "Министерство на земеделието, храните и горите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151936",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2014 г. за класификация на отпадъците",
+      "issuer": "Министерство на околната среда и водите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "151960",
+      "title": "Наредба № РД-02-20-2 от 28 септември 2020 г. за условията и реда за проектиране, изграждане, въвеждане в експлоатация и контрол на станции за зареждане на автомобили, задвижвани с гориво водород",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на транспорта, информационните технологии и съобщенията, Министерство на вътрешните работи, Министерство на икономиката, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=151960",
+      "targetLawCodes": []
+    }
+  ]
+}

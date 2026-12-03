@@ -1,0 +1,67 @@
+{
+  "billId": "166986",
+  "lastScraped": "2026-10-08",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-05-07",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-06-08",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-10-07",
+      "outcome": "Отхвърлено",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "skipped",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по вътрешна сигурност и обществен ред",
+      "leading": true,
+      "id": "3800"
+    },
+    {
+      "name": "Комисия по иновациите и дигиталната трансформация",
+      "leading": false,
+      "id": "3809"
+    },
+    {
+      "name": "Комисия по икономическа политика, инвестиции и индустрия",
+      "leading": false,
+      "id": "3794"
+    }
+  ]
+}

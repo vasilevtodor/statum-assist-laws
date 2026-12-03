@@ -1,0 +1,225 @@
+{
+  "number": 109,
+  "year": 2008,
+  "publishedAt": "2008-12-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "13516",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2009 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13516",
+      "textSha256": "d7119cab8d75ef599d29a9df1b4374c29d68761fbe6d1cf966daf3169c2d7c83",
+      "path": "materials/13516.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13583",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2009 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13583",
+      "targetLawCodes": [],
+      "textSha256": "dc04dada5856bd2ddea2a76adf2e398b61d353d30b1dc9f09331cfb53d9a637b",
+      "path": "materials/13583.md"
+    },
+    {
+      "idMat": "13664",
+      "title": "Закон за изменение и допълнение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13664",
+      "textSha256": "14ebbc44d51966856944c3f0f3e63bc5e9e7f67081361135e1198e5f707867da",
+      "path": "materials/13664.md",
+      "targetLawCodes": [
+        "ZSRS",
+        "ZZKI"
+      ]
+    },
+    {
+      "idMat": "13638",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13638",
+      "textSha256": "107223b35b85045913c24669eaa81f99dce84a931fe716e159968fb409e70469",
+      "path": "materials/13638.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "13639",
+      "title": "Закон за изменение на Закона за собствеността",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13639",
+      "textSha256": "858b5fcdb480e9bb475859cca80cca189144108df0c939f89f81654f2d438fca",
+      "path": "materials/13639.md",
+      "targetLawCodes": [
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "13665",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13665",
+      "textSha256": "c72e08bd25d80453063c3dffd871c92953a173f8248a5499e80ca3a7f4cdd05a",
+      "path": "materials/13665.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "13648",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Япония за предоставяне на заем от Японската банка за международно сътрудничество за проект “Изграждане и развитие на нови контейнерни терминали на пристанищата Варна и Бургас” и на Споразумението за заем между Република България и Японската банка за международно сътрудничество за проект “Изграждане и развитие на нови контейнерни терминали на пристанищата Варна и Бургас”",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13648",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13744",
+      "title": "Закон за изменение и допълнение на Закона за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13744",
+      "textSha256": "0e7dac6185b5fe75a4b351ca5ac715ab9302f9bbbcc9167735d8adbcfee590f6",
+      "path": "materials/13744.md",
+      "targetLawCodes": [
+        "ZPU"
+      ]
+    },
+    {
+      "idMat": "13649",
+      "title": "Решение за отмяна на Стратегията за приватизация на “Булгартабак холдинг” - АД, София",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13649",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13666",
+      "title": "Декларация на Народното събрание на Република България по повод 60-ата годишнина от приемането на Всеобщата декларация за правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13523",
+      "title": "Постановление № 308 от 11 декември 2008 г. за одобряване на допълнителни бюджетни кредити за 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13523",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13398",
+      "title": "Постановление № 311 от 11 декември 2008 г. за предоставяне на допълнителни средства от централния бюджет за 2008 г. по бюджета на Министерството на външните работи за поемане на разходи, свързани със защитата на българската държава по дело № 25 О 206/07 на Окръжния съд - ­Берлин",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13398",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13439",
+      "title": "Постановление № 313 от 12 декември 2008 г. за предоставяне на средства от централния бюджет за 2008 г. за финансиране изграждането на елементи на общинска, пътна и В и К техническа инфраструктура за индустриална зона в с. Гара Елин Пелин, община Елин Пелин",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13440",
+      "title": "Постановление № 314 от 12 декември 2008 г. за предоставяне на средства от централния бюджет за 2008 г. за финансиране изграждането на елементи на общинска, пътна и В и К инфраструктура за производствената зона в гр. Костинброд, община Костинброд",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13441",
+      "title": "Постановление № 315 от 12 декември 2008 г. за предоставяне на средства от централния бюджет за 2008 г. за финансиране изграждането на елементи на общинска, пътна и В и К техническа инфраструктура за източната индустриална зона в Перник, община Перник",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13441",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13442",
+      "title": "Постановление № 316 от 12 декември 2008 г. за приемане на Тарифа за таксите, които се събират от Комисията за регулиране на съобщенията за 2009 г. по Закона за електронните съобщения",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13442",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13443",
+      "title": "Постановление № 317 от 12 декември за 2008 г. приемане на Наредба за публичния регистър на операторите, които извършват дейностите по приложение № 1 към чл. 3, т. 1 от Закона за отговорността за предотвратяване и отстраняване на екологични щети",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13590",
+      "title": "Постановление № 318 от 16 декември 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13590",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13591",
+      "title": "Постановление № 319 от 16 декември 2008 г. за изменение и допълнение на Постановление № 55 на Министерския съвет от 2007 г. за условията и реда за определяне на изпълнител от страна на бенефициенти на договорена безвъзмездна финансова помощ от Структурните фондове на Европейския съюз и от Програма ФАР на Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13591",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13342",
+      "title": "Наредба № 28 от 9 декември 2008 г. за устройството, реда и организацията на работата на аптеките и номенклатурата на лекарствените продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13342",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13341",
+      "title": "Наредба № 29 от 9 декември 2008 г. за условията и реда за организация на работата в дрогерията",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13341",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13332",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2004 г. за условията и реда за сортоизпитване, признаване, вписване и отписване на сортовете растения в и от официалната сортова листа на Република България",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13332",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13408",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 13 от 2000 г. за прилагане на Наредбата за категоризиране на труда при пенсиониране",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13408",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13423",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 5 от 2005 г. за приемане и съхраняване на разплащателните ведомости на прекратени осигурители без правоприемни",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13423",
+      "targetLawCodes": []
+    }
+  ]
+}

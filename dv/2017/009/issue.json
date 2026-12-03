@@ -1,0 +1,134 @@
+{
+  "number": 9,
+  "year": 2017,
+  "publishedAt": "2017-01-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "111384",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111384",
+      "textSha256": "e665529f1b3b5129c87fc550714760d1f775657399d6a78f30dd44b33f3a65fe",
+      "path": "materials/111384.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "111385",
+      "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111385",
+      "textSha256": "7f274094b423087b4581c684e685ee96da6defc210a742bf0dbd4d7c8b545627",
+      "path": "materials/111385.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "111386",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111386",
+      "textSha256": "2ca2daa80f68a52f555416f0e388ba98dc8c82a5b8ef23937bb41390f9016e69",
+      "path": "materials/111386.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZVSN"
+      ]
+    },
+    {
+      "idMat": "111483",
+      "title": "Указ № 43 за възлагане правомощия на вицепрезидента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111483",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111539",
+      "title": "Указ № 58 за назначаване на служебно правителство",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111539",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111540",
+      "title": "Указ № 59 за разпускане на 43-то Народно събрание на 27 януари 2017 г. и насрочване на избори за Народно събрание на 26 март 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111541",
+      "title": "Указ № 60 за определяне на номерацията, наименованията и границите на изборните райони за произвеждане на избори за народни представители на 26 март 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111439",
+      "title": "Постановление № 15 от 19 януари 2017 г. за одобряване на допълнителни разходи за 2017 г. за подготовка и провеждане на Българското председателство на Съвета на Европейския съюз през 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111440",
+      "title": "Постановление № 16 от 20 януари 2017 г. за приемане на Методика за определяне цената на услугата „Доставяне на вода за напояване“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111471",
+      "title": "Постановление № 17 от 20 януари 2017 г. за изменение на Наредбата за излезлите от употреба моторни превозни средства, приета с Постановление № 11 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111471",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111472",
+      "title": "Постановление № 18 от 20 януари 2017 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111472",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111508",
+      "title": "Постановление № 19 от 24 януари 2017 г. за изменение и допълнение на Постановление № 36 на Министерския съвет от 2001 г. за изграждане на Комплексната автоматизирана система за управление при извънредно положение, военно положение или положение на война (КАС)",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111447",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-02-20-14 от 2011 г. за обхвата и съдържанието на оценката на въздействието върху пътната безопасност и на одита за пътна без­опасност, условията и реда за извършването им и за придобиване и признаване на професионална квалификация „одитор по пътна безопасност“",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111447",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111423",
+      "title": "Наредба за отменяне на Наредба № 2 от 2002 г. за условията и реда за издаване на разрешения за извършване на дейност на свободна практика от чужденци в Република България",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111423",
+      "targetLawCodes": []
+    }
+  ]
+}

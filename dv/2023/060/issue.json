@@ -1,0 +1,86 @@
+{
+  "number": 60,
+  "year": 2023,
+  "publishedAt": "2023-07-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "196883",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196883",
+      "textSha256": "1d55270a2838666375d46ea600e9ce0d26ef694cb762597dd7cf693c15b54673",
+      "path": "materials/196883.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZRB",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "197102",
+      "title": "Решение по Предложение за произвеждане на национален референдум, внесено от Инициативен комитет на 7 април 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197102",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197180",
+      "title": "Решение относно процесуалното представителство на българската държава по международни арбитражни дела",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197180",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197097",
+      "title": "Постановление № 97 от 7 юли 2023 г. за одобряване на допълнителни плащания по бюджета на Министерството на транспорта и съобщенията за 2023 г. за предоставяне на заем на „Български пощи“ – ЕАД",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197097",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197098",
+      "title": "Постановление № 98 от 7 юли 2023 г. за изменение и допълнение на Наредбата за финансирането на институциите в системата на предучилищното и училищното образование, приета с Постановление № 219 на Министерския съвет от 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197098",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197099",
+      "title": "Решение № 469 от 7 юли 2023 г. за приемане на Списък на иновативните училища в Република България за учебната 2023/2024 година",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197099",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197043",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 10.12.2019 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197015",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 20 юни 2006 г. за обработка и превоз на опасни и/или замърсяващи товари по море и на опасни товари по вътрешни водни пътища",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197085",
+      "title": "Наредба за изменениe и допълнение на Наредба № РД-06-51 от 27.08.2021 г. за условията и реда за осигуряване на безвъзмездна преводаческа услуга на български жестов език",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197085",
+      "targetLawCodes": []
+    }
+  ]
+}

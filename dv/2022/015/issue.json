@@ -1,0 +1,99 @@
+{
+  "number": 15,
+  "year": 2022,
+  "publishedAt": "2022-02-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "169449",
+      "title": "Закон за изменение и допълнение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169449",
+      "textSha256": "9cde882a4b05cfa8b025f9bbed071d63d9cdd2d2ba132fccdfe405430e1d190d",
+      "path": "materials/169449.md",
+      "targetLawCodes": [
+        "ZEU",
+        "ZK",
+        "ZDOI",
+        "ZDPD",
+        "ZES",
+        "ZET",
+        "ZEI",
+        "ZPUGDV",
+        "ZNAF",
+        "ZPT",
+        "ZSV",
+        "ZOVSRB",
+        "ZDPU",
+        "ZESMFI",
+        "ZGK",
+        "ZUFSZN"
+      ]
+    },
+    {
+      "idMat": "169396",
+      "title": "Указ № 58 за насрочване на частичен избор за кмет на община Ракитово, област Пазарджик, на 3 юли 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169396",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169510",
+      "title": "Указ № 59 за утвърждаване на длъжностите във Въоръжените сили на Република България и Националната служба за охрана, изискващи висши офицерски звания",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169511",
+      "title": "Указ № 60 за назначаване на Мария Павлова Цоцоркова-Каймакчиева – извънреден и пълномощен посланик на Република България в Република Южна Африка, и за извънреден и пълномощен посланик на Република България в Република Зимбабве със седалище в гр. Претория, Република Южна Африка",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169469",
+      "title": "Определение № 1 ПМ от 17 февруари 2022 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169469",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169455",
+      "title": "Постановление № 15 от 16 февруари 2022 г. за определяне на условията и реда за назначаване на български и чуждестранни граждани в съвместните структури и за определяне на системата за осъществяване на първо ниво на контрол по програмите за териториално сътрудничество на Европейския съюз, в които Република България участва за периода 2021 – 2027 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169233",
+      "title": "Изменения на Международния кодекс за превоз на опасни товари по море (IMDG code)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169251",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 11.02.2003 г. за медицинското обслужване на корабите",
+      "issuer": "Министерство на транспорта и съобщенията, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169212",
+      "title": "Наредба за изменение на Наредба № 1 от 4.02.2019 г. за треньорските кадри",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169212",
+      "targetLawCodes": []
+    }
+  ]
+}

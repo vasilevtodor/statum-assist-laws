@@ -1,0 +1,123 @@
+{
+  "number": 67,
+  "year": 2023,
+  "publishedAt": "2023-08-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "197941",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197941",
+      "textSha256": "fa5f080722913c1dea85a4b3a6943b392ad31bf51c91bb9052d82862fc606f27",
+      "path": "materials/197941.md",
+      "targetLawCodes": [
+        "ZQRB",
+        "ZEEZA",
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "197700",
+      "title": "Закон за изменение и допълнение на Закона за контрол по прилагане на ограничителните мерки с оглед на действията на Русия, дестабилизиращи положението в Украйна",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197700",
+      "textSha256": "6be0d6f6bda9928c94e1eee50364d8a97370e0c4c258e86e340f7ef8ca02cd9a",
+      "path": "materials/197700.md",
+      "targetLawCodes": [
+        "ZKPOMO"
+      ]
+    },
+    {
+      "idMat": "198062",
+      "title": "Закон за изменение и допълнение на Закона за горите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198062",
+      "textSha256": "94c6045c3755bda509efae376718c78efa1a3cda3a3559b35568dc20a7d367b8",
+      "path": "materials/198062.md",
+      "targetLawCodes": [
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "198063",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198063",
+      "textSha256": "d7dd17a38dbed5b01421bdc86a16f2514978306ac82c8668bf507bdf489a3736",
+      "path": "materials/198063.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "198080",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198080",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198125",
+      "title": "Указ № 146 за насрочване на избори за общински съветници и за кметове на 29 октомври 2023 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198125",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198127",
+      "title": "Указ № 147 за връщане за ново обсъждане в Народното събрание Закона за допълнение на Закона за съдебната власт, приет от 49-ото Народно събрание на 21 юли 2023 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197840",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2018 г. за условията и реда за извършване на дезинфекции, дезинсекции и дератизации",
+      "issuer": "Министерство на здравеопазването, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197840",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197760",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-4 от 14.09.2012 г. за характеризиране на повърхностните води",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198014",
+      "title": "Наредба № 1 от 27 юли 2023 г. за воденето на регистъра на сигналите по чл. 18 от Закона за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения и за препращане на вътрешни сигнали към Комисията за защита на личните данни",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197945",
+      "title": "Наредба за допълнение на Наредба № 58 от 28.02.2018 г. за изискванията за защита на финансовите инструменти и паричните средства на клиенти, за управление на продукти и за предоставяне или получаване на възнаграждения, комисиони, други парични или непарични облаги",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197891",
+      "title": "Решение № 6467 от 15 юни 2023 г. по административно дело № 7094 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197891",
+      "targetLawCodes": []
+    }
+  ]
+}

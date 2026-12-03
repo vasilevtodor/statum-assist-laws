@@ -1,0 +1,16 @@
+{
+  "idMat": "5324",
+  "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5324",
+  "textSha256": "72ccd38fd785c6e891be0a5ca64f4fabbfe3465709321589cefc1930d3bbc8e1",
+  "path": "materials/5324.md",
+  "targetLawCodes": [
+    "ZOS",
+    "ZMSMA",
+    "ZUT",
+    "ZDS2",
+    "ZS"
+  ]
+}

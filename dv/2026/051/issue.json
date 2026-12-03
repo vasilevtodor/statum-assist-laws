@@ -1,0 +1,42 @@
+{
+  "number": 51,
+  "year": 2026,
+  "publishedAt": "2026-06-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "243769",
+      "title": "Закон за противодействие на корупцията сред лица, заемащи публични длъжности",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243769",
+      "textSha256": "66cf82bd6d4eefc23f913679313ec21d26f18455e3f7464a6995a886d3c80e3b",
+      "path": "materials/243769.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243780",
+      "title": "Указ № 171 за назначаване на Георги Петров Воденски – извънреден и пълномощен посланик на Репуб­лика България в Република Казахстан, и за извънреден и пълномощен посланик на Репуб­лика България в Киргизката република със седалище в гр. Астана, Република Казахстан",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243780",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243791",
+      "title": "Наредба за изменение на Наредба № 1 от 1 декември 2022 г. за приемане на фармако-терапевтично ръководство по акушерство и гинекология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243821",
+      "title": "Правила за изменение и допълнение на Правилата за управление и технически правила на газопреносните мрежи",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243821",
+      "targetLawCodes": []
+    }
+  ]
+}

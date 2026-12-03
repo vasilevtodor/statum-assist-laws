@@ -1,0 +1,149 @@
+{
+  "number": 95,
+  "year": 2009,
+  "publishedAt": "2009-12-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "27220",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27220",
+      "textSha256": "f70660390f3b4e9aa19d2a1c53869a274ad26704744d71f54bb5e773f5ae827a",
+      "path": "materials/27220.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "27387",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27387",
+      "textSha256": "aa9544e02128318994e9581965fa2dd699cac047171595b811bb019c94fd9c3b",
+      "path": "materials/27387.md",
+      "targetLawCodes": [
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "27404",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27404",
+      "textSha256": "3f19f8b9b50bff7e5bb379676a78ce5bc2af89ce144e95caa11bea584c4bb244",
+      "path": "materials/27404.md",
+      "targetLawCodes": [
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "27405",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27405",
+      "textSha256": "a26ce21392c54f702f8b132babe426cce04c9d2c2b35cead1e69a07f42b391f5",
+      "path": "materials/27405.md",
+      "targetLawCodes": [
+        "ZDDFL",
+        "ZDP2"
+      ]
+    },
+    {
+      "idMat": "27407",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27407",
+      "textSha256": "13d16106f3cb55f502788eee5ff9550d1c26ec47b6fb970ff8b4df50cc364646",
+      "path": "materials/27407.md",
+      "targetLawCodes": [
+        "ZKPO",
+        "ZDP2",
+        "ZS3",
+        "ZRB",
+        "ZNAP",
+        "ZS2",
+        "ZPFI"
+      ]
+    },
+    {
+      "idMat": "27388",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27388",
+      "textSha256": "bb0b77fde20d8937fb8a6bc14b890be87cf70c378da3ca6925d1160837f04bae",
+      "path": "materials/27388.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZM3",
+        "ZVD",
+        "ZKI",
+        "ZPFI",
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "27305",
+      "title": "Решение за попълване състава на Комисията по образованието, науката и въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27305",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27264",
+      "title": "Постановление № 275 от 23 ноември 2009 г. за приемане на детайлни правила за допустимост на разходите по Програмата за трансгранично сътрудничество между Република България и Република Турция по Инструмента за предприсъединителна помощ за програмния период 2007 – 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27264",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27318",
+      "title": "Поправка към Постановление № 268 на Министерския съвет от 12 ноември 2009 г. за приемане на Устройствен правилник на Министерството на икономиката, енергетиката и туризма (ДВ, бр. 93 от 2009 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27318",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27275",
+      "title": "Международни правила за предпазване от сблъскване на море, 1972 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27225",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2009 г. за условията и реда за провеждане и оценяване на стажа за приспособяване и на изпита за правоспособност",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27225",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27265",
+      "title": "Наредба за изменение и допълнение на Наредба № ДВ-103 от 2006 г. за мер­ките за профилактика, ограничаване и ликвидиране на болестта инфлуенца (грип) по птиците",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27265",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27154",
+      "title": "Решение № 10321 от 6 август 2009 г. по административно дело № 5103 от 2009 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27154",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "billId": "167513",
+  "lastScraped": "2026-11-10",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-08-10",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-08-11",
+      "subEvents": [
+        {
+          "date": "2026-08-25",
+          "committee": "Комисия по отбрана"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-08-26",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-08-26",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-08-26",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 81/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по отбрана",
+      "leading": true,
+      "id": "3799"
+    },
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": false,
+      "id": "3793"
+    }
+  ]
+}

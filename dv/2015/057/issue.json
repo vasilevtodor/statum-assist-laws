@@ -1,0 +1,126 @@
+{
+  "number": 57,
+  "year": 2015,
+  "publishedAt": "2015-07-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "96015",
+      "title": "Закон за закриване на Националната служба по зърното",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96015",
+      "targetLawCodes": [],
+      "textSha256": "761c2e9657a73b1e7d693f08e65aa8ac6eaaada4ce654a0d013d14490acd6d43",
+      "path": "materials/96015.md"
+    },
+    {
+      "idMat": "96014",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96014",
+      "textSha256": "64685eaf1a72bcb01ab770aa440aaf90ab881ad4f19fb715ddf3c5b0085c15f4",
+      "path": "materials/96014.md",
+      "targetLawCodes": [
+        "ZZP",
+        "ZPUPS",
+        "ZPK2",
+        "ZPFUR",
+        "ZET"
+      ]
+    },
+    {
+      "idMat": "96060",
+      "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96060",
+      "textSha256": "5b06c748452d1977a62a2ff83fd2c9535e941fdcaaf0dcfb53bf666011a52025",
+      "path": "materials/96060.md",
+      "targetLawCodes": [
+        "ZSPD"
+      ]
+    },
+    {
+      "idMat": "96190",
+      "title": "Решение за откриване на Филиал – Шумен, в структурата на Медицинския университет „Проф. д-р Параскев Иванов Стоянов“ – Варна",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96192",
+      "title": "Решение за изменение на Решение на Народното събрание от 29 април 2015 г. за възлагане на Сметната палата да извърши одит на изпълнението: Ефективност и ефикасност на банковия надзор, осъществяван от Българската народна банка за периода 1 януари 2012 г. до 31 декември 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96193",
+      "title": "Решение за приемане на Решение на Съвета от 26 май 2014 г. относно системата на собствените ресурси на Европейския съюз (2014/335/ЕС, Евратом)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96070",
+      "title": "Постановление № 187 от 20 юли 2015 г. за одобряване на допълнителни разходи/трансфери за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96070",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96078",
+      "title": "Постановление № 188 от 20 юли 2015 г. за приемане на Наредба за паричните обезщетения и помощи от държавното обществено осигуряване",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96078",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96112",
+      "title": "Постановление № 189 от 20 юли 2015 г. за изменение и допълнение на Постановление № 79 на Министерския съвет от 2014 г. за създаване на комитети за наблюдение на Споразумението за партньорство на Република България и на програмите, съфинансирани от Европейските структурни и инвестиционни фондове, за програмен период 2014 – 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96112",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96177",
+      "title": "Постановление № 190 от 22 юли 2015 г. за приемане на детайлни правила за допустимост на разходите по Фонд „Убежище, миграция и интеграция“ и Фонд „Вътрешна сигурност“ за периода от 2014 г. до 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96177",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96178",
+      "title": "Постановление № 191 от 22 юли 2015 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96178",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96025",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-30 от 2010 г. за издаване, водене на отчет и унищожаване на служебните карти на военнослужещите",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96025",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96071",
+      "title": "Наредба за отменяне на Наредба № 2 от 2006 г. за условията и реда за предоставяне на средства за компенсиране на намалените приходи от прилагането на цени за пътуване по автомобилния транспорт, предвидени в нормативни актове за определени категории пътници и Наредба № 3 от 2005 г. за условията и реда за предоставяне на средства за субсидиране на превоза на пътниците по нерентабилни автобусни линии във вътрешноградския транспорт и транспорта в планински и други райони",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96071",
+      "targetLawCodes": []
+    }
+  ]
+}

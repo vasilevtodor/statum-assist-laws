@@ -1,0 +1,41 @@
+{
+  "law_code": "ZPPPTR",
+  "law_title": "Закон за преминаването през и пребиваването на територията на република България на съюзнически и на чужди въоръжени сили",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2005-12-20",
+      "path": "versions/2005-12-20.md"
+    },
+    {
+      "date": "2009-05-12",
+      "path": "versions/2009-05-12.md",
+      "diff_from_prev": "diffs/2005-12-20_to_2009-05-12.diff"
+    },
+    {
+      "date": "2011-03-22",
+      "path": "versions/2011-03-22.md",
+      "diff_from_prev": "diffs/2009-05-12_to_2011-03-22.diff"
+    },
+    {
+      "date": "2016-02-16",
+      "path": "versions/2016-02-16.md",
+      "diff_from_prev": "diffs/2011-03-22_to_2016-02-16.diff"
+    },
+    {
+      "date": "2016-12-09",
+      "path": "versions/2016-12-09.md",
+      "diff_from_prev": "diffs/2016-02-16_to_2016-12-09.diff"
+    },
+    {
+      "date": "2018-02-13",
+      "path": "versions/2018-02-13.md",
+      "diff_from_prev": "diffs/2016-12-09_to_2018-02-13.diff"
+    },
+    {
+      "date": "2019-01-03",
+      "path": "versions/2019-01-03.md",
+      "diff_from_prev": "diffs/2018-02-13_to_2019-01-03.diff"
+    }
+  ]
+}

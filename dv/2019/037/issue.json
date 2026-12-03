@@ -1,0 +1,122 @@
+{
+  "number": 37,
+  "year": 2019,
+  "publishedAt": "2019-05-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "137217",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137217",
+      "textSha256": "dcf0c44718f36de51df73c11b6d51dae90ec224cbf5b7ec458550b43ebf7afb6",
+      "path": "materials/137217.md",
+      "targetLawCodes": [
+        "ZOBVVP",
+        "ZSRS",
+        "ZIKKBK",
+        "ZMSIP",
+        "ZLOD"
+      ]
+    },
+    {
+      "idMat": "137241",
+      "title": "Закон за изменение и допълнение на Закона за възстановяване и преструктуриране на кредитни институции и инвестиционни посредници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137241",
+      "textSha256": "884a4c441190d14b99047b6b304a01b3075f72a3f6a7bf44f1275013991dfa02",
+      "path": "materials/137241.md",
+      "targetLawCodes": [
+        "ZVPKII",
+        "ZBNB",
+        "ZGVB",
+        "ZS3",
+        "ZKPO",
+        "ZPUPS",
+        "ZKI"
+      ]
+    },
+    {
+      "idMat": "137279",
+      "title": "Постановление № 101 от 2 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137280",
+      "title": "Постановление № 102 от 2 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137281",
+      "title": "Постановление № 103 от 2 май 2019 г. за одобряване на допълнителен трансфер за Университета за национално и световно стопанство – София, за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137282",
+      "title": "Постановление № 104 от 2 май 2019 г. за изменение и допълнение на Наредбата за условията и реда за осъществяване на мерки за предотвратяване изоставянето на деца и настаняването им в институции, както и за тяхната реинтеграция, приета с Постановление № 181 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137283",
+      "title": "Постановление № 105 от 2 май 2019 г. за одобряване на допълнителни разходи/трансфери за държавните висши училища и научни организации за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137220",
+      "title": "Споразумение между Република България и Република Македония за сътрудничество при бедствия",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137177",
+      "title": "Наредба № 3 от 2 април 2019 г. за реда за финансово подпомагане на дейности в областта на физическата активност, физическото възпита­ние, спорта и спортно-туристическата дейност",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137177",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137148",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2017 г. за конкурсите за магистрати и за избор на административни ръководители в органите на съдебната власт",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137148",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137149",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2018 г. за организацията и дейността на Съвета за партньорство към Висшия съдебен съвет",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137149",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137303",
+      "title": "Решение № 15528 от 12 декември 2018 г. по административно дело № 11647/2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137303",
+      "targetLawCodes": []
+    }
+  ]
+}

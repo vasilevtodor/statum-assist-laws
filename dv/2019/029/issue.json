@@ -1,0 +1,142 @@
+{
+  "number": 29,
+  "year": 2019,
+  "publishedAt": "2019-04-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "136280",
+      "title": "Закон за изменение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136280",
+      "textSha256": "59c6eec38ae03364eb2742f73ff19aba8aeb988767f5906c02d0dbfd0e1103e5",
+      "path": "materials/136280.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "136281",
+      "title": "Закон за допълнение на Закона за управление на средствата от Европейските структурни и инвестиционни фондове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136281",
+      "textSha256": "13a44ad31296ae06ca71c8025670ede6ad563132fd384466559ecd8579b05d84",
+      "path": "materials/136281.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136285",
+      "title": "Закон за изменение и допълнение на Закона за вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136285",
+      "textSha256": "7eb0e26967aae0d676dc71627fdb23502aa097f70f2c11439699ef4a08316754",
+      "path": "materials/136285.md",
+      "targetLawCodes": [
+        "ZV2"
+      ]
+    },
+    {
+      "idMat": "136282",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136282",
+      "textSha256": "9750254d278eed0f8a3b45c565eba32b8bbf52c5330093e89b07c96a7400e84e",
+      "path": "materials/136282.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "136551",
+      "title": "Решение за приватизация на обособени части от имуществото на „Вазовски машиностроителни заводи“ – ЕАД, Сопот",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136588",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136588",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136507",
+      "title": "Указ № 60 за освобождаване на бригаден генерал Илко Димитров Йорданов от длъжността командир на Националната гвардейска част и от военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136508",
+      "title": "Указ № 61 за изменение на Указ № 85 от 28 февруари 2012 г. за утвърждаване на длъжностите във Въоръжените сили на Република България и Националната служба за охрана, изискващи висши офицерски звания",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136566",
+      "title": "Постановление № 69 от 4 април 2019 г. за одобряване на допълнителни трансфери по бюджетите на общините за възстановяване на транспортните разходи или на разходите за наем на педагогическите специалисти в институциите в системата на предучилищното и училищното образование за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136567",
+      "title": "Постановление № 70 от 4 април 2019 г. за изменение и допълнение на Наредбата за условията, реда за получаване и размерите на възнагражденията на доброволците за обучение и за изпълнение на задачи за защита при бедствия, приета с Постановление № 143 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136567",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136503",
+      "title": "Решение № 177 от 3 април 2019 г. за приемане на Списък на защитени зони за опазване на дивите птици и на Списък на защитени зони за опазване на природните местообитания и на дивата флора и фауна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136312",
+      "title": "Правилник за изменение на Правилника за организацията, задачите и функциите на специализиран орган на Министерството на транспорта, информационните технологии и съобщенията за технически надзор на съоръженията с повишена опасност",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136312",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136589",
+      "title": "Наредба № 3 от 5 април 2019 г. за медицинските дейности извън обхвата на задължителното здравно осигуряване, за които Министерството на здравеопазването субсидира лечебни заведения, и за критериите и реда за субсидиране на лечебни заведения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136589",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136502",
+      "title": "Наредба № 39 от 28 март 2019 г. за номиналната стойност, съдържанието, формата и дизайна на банкнотите и монетите, пускани в обращение",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136406",
+      "title": "Поправка в Споразумението между Република България и Върховното Главно Командване на Обединените Въоръжени Сили в Европа и Щаба на Върховния съюзен главнокомандващ по трансформацията за допълнение към Парижкия протокол (ДВ, бр. 87 от 2017 г.)",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136406",
+      "targetLawCodes": []
+    }
+  ]
+}

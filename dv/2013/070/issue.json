@@ -1,0 +1,127 @@
+{
+  "number": 70,
+  "year": 2013,
+  "publishedAt": "2013-08-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "77880",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77880",
+      "textSha256": "48268f7fa37001ee790b441e2849651797104c89f6126326bc2de5e9dd8fbe51",
+      "path": "materials/77880.md",
+      "targetLawCodes": [
+        "ZNZ",
+        "ZQRB",
+        "ZPOO"
+      ]
+    },
+    {
+      "idMat": "77881",
+      "title": "Закон за изменение и допълнение на Закона за допълнителния надзор върху финансовите конгломерати",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77881",
+      "textSha256": "9a1f7c9e6f5a1abaa1eec282bdf5f5414b30e03a6cc49426979cbc0cb6902663",
+      "path": "materials/77881.md",
+      "targetLawCodes": [
+        "ZDNFK",
+        "ZKI",
+        "KZ",
+        "ZPFI"
+      ]
+    },
+    {
+      "idMat": "78053",
+      "title": "Закон за изменение и допълнение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78053",
+      "textSha256": "80388bf5ab90976faa493e35a939adf4abb2e1e86c52cb2e32bfd3ac4c03a9be",
+      "path": "materials/78053.md",
+      "targetLawCodes": [
+        "ZSRS",
+        "ZMVR",
+        "ZANN",
+        "ZZKI",
+        "ZES",
+        "ZOBVVP",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "78096",
+      "title": "Указ № 162 за освобождаване на Валери Рачев Рачев от длъжността извънреден и пълномощен посланик на Република България в Република Ирак",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78096",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78157",
+      "title": "Указ № 164 за назначаване на Иван Стоянов Сираков за извънреден и пълномощен посланик на Република България в Република Словения",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78157",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78156",
+      "title": "Указ № 168 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за държавния бюджет на Република България за 2013 г., приет от ХLIІ Народно събрание на 1 август 2013 г., и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78156",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78014",
+      "title": "Постановление № 159 от 2 август 2013 г. за изменение и допълнение на Правилника за прилагане на Закона за интеграция на хората с увреждания, приет с Постановление № 343 от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78015",
+      "title": "Постановление № 160 от 2 август 2013 г. за изменение и допълнение на Правилника за прилагане на Закона за Министерството на вътрешните работи, приет с Постановление № 126 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78042",
+      "title": "Постановление № 161 от 2 август 2013 г. за приемане на Устройствен правилник на Министерството на регионалното развитие и Устройствен правилник на Министерството на инвестиционното проектиране",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78002",
+      "title": "Споразумение за изменение и допълнение на Споразумението за предоставяне на безвъзмездна помощ по Програма „Укрепване на националната програма по туберкулоза в България“ между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78144",
+      "title": "Наредба за изменение и допълнение на Наредба № 18 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Добавяне на стойност към земеделски и горски продукти“ по Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78144",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77994",
+      "title": "Инструкция № Iз-1455 от 31 юли 2013 г. за способите и организацията за осъществяване наблюдението на държавната граница на Република България",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77994",
+      "targetLawCodes": []
+    }
+  ]
+}

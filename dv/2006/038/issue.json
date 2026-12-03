@@ -1,0 +1,153 @@
+{
+  "number": 38,
+  "year": 2006,
+  "publishedAt": "2006-05-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1850",
+      "title": "Закон за изменение и допълнение на Закона за контрол над взривните вещества, огнестрелните оръжия и боеприпасите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1850",
+      "textSha256": "843fca5da390b7c8f7d3b840bdb002805cc54803d7321a6523991c691ca7cd9c",
+      "path": "materials/1850.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1851",
+      "title": "Закон за изменение и допълнение на Закона за закрила на детето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1851",
+      "textSha256": "d2becf48dda42c24c01339774994ae769e1c43f0476aa54f2d7ed5f56a7c20bb",
+      "path": "materials/1851.md",
+      "targetLawCodes": [
+        "ZZD3",
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "1852",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1852",
+      "textSha256": "ece80699cba79f0b0de5164d1f93d79240c4fe9bb8b56f482c648ae4d4286bed",
+      "path": "materials/1852.md",
+      "targetLawCodes": [
+        "ZULNC"
+      ]
+    },
+    {
+      "idMat": "1853",
+      "title": "Закон за изменение на Закона за публичност на имуществото на лица, заемащи висши държавни длъжности",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1853",
+      "textSha256": "9f40c107117527c8b8303c46ec8781ac9de9efb78afa98db11fb63601e629ca7",
+      "path": "materials/1853.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1854",
+      "title": "Обръщение на Народното събрание на Република България по повод 130-годишнината от Априлското въстание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1854",
+      "textSha256": "e2725a1cb609013a0578cad6d65075fcc2255726aa9bc9bd11c7a31a9676e327",
+      "path": "materials/1854.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1855",
+      "title": "Постановление № 97 от 27 април 2006 г. за изменение и допълнение на Устройствения правилник на Агенцията по заетостта, приет с Постановление № 125 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1855",
+      "textSha256": "7db372ae5f29f90ecf85f0726040f966efa521b0daab9e12eb671578474052cc",
+      "path": "materials/1855.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1856",
+      "title": "Решение № 313 от 28 април 2006 г. за отказване признаването на Съюза на синдикатите в обединение “Промяна” за представителна организация на работниците и служителите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1856",
+      "textSha256": "d138170b4ab907cd73ec0b3cbc1e349d717c503e704029dfa62e9af46402daa8",
+      "path": "materials/1856.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1857",
+      "title": "Наредба № 3 от 25 април 2006 г. за изискванията за създаването, поддържането и съдържанието на регистрите на агломерациите, основните пътища, железопътни линии и летища в страната",
+      "issuer": "Министерство на здравеопазването, Министерство на регионалното развитие и благоустройството, Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1857",
+      "textSha256": "1bc3e56e9bb3e9a69bcaebcacfa71c5a549845db749978f5f1bb6758a60284dd",
+      "path": "materials/1857.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1858",
+      "title": "Наредба № 39 от 10 април 2006 г. за строителство в горите и земите от горския фонд",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на земеделието и горите, Министерство на околната среда и води",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1858",
+      "textSha256": "0c7e40ab0007a5256cfe41e2ae1ff685c61d33fc92452f8cd72980f41becd024",
+      "path": "materials/1858.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1859",
+      "title": "Наредба № 131 от 31 март 2006 г. за одобряване типа на нови моторни превозни средства по отношение на предните им повърхности за защита при удар на пешеходците и на другите участници в движението по пътищата",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1859",
+      "textSha256": "6037375f2698c11b18d3ce921a22f55475121370dcbc76f2ed6f96c7bb73ac66",
+      "path": "materials/1859.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1860",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 1998 г. за реда за писмено деклариране на стоки пред митническите учреждения",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1860",
+      "textSha256": "688c0c2921da076b8ff84c4eb8ef8e94e74ee643c06618ba98878c1f85924ac5",
+      "path": "materials/1860.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1861",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 2004 г. за условията и реда за провеждането на изпитите на кандидати за придобиване на правоспособност за управление на моторно превозно средство и реда за провеждане на проверочните изпити",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1861",
+      "textSha256": "d838dc1983427b4e705eb12d15e464595db6b7694ebd24dc42ab71bfce8a733a",
+      "path": "materials/1861.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1862",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2002 г. за условията и реда за придобиване, изплащане и търговия с държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1862",
+      "textSha256": "fe9864b388a7b06ec1d130984f653296ff563ae9058a870762d97d4154321ad5",
+      "path": "materials/1862.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1863",
+      "title": "Наредба за изменение на Наредба № 15 от 2002 г. за контрол върху сделките с безналични държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1863",
+      "textSha256": "18a74a2cbb1b5e4fb7b096f0c2b3b0a8ce787c3a5e98f544284011b7940fb200",
+      "path": "materials/1863.md",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 13,
+  "year": 2017,
+  "publishedAt": "2017-02-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "111583",
+      "title": "Закон за изменение и допълнение на Закона за правната помощ",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111583",
+      "textSha256": "e0ef9c8e60f9f8656a43acbbe35fdc8548a52949d8c0589408b675500cc2d809",
+      "path": "materials/111583.md",
+      "targetLawCodes": [
+        "ZPP2",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "111584",
+      "title": "Закон за изменение и допълнение на Законa за изпълнение на наказанията и задържането под стража",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111584",
+      "textSha256": "245c49be4478fcbc1418d1b4edd9de53b2b2388577f72c377c20bdd595c82526",
+      "path": "materials/111584.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111585",
+      "title": "Закон за изменение и допълнение на Закона за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111585",
+      "textSha256": "9856507c7da006887d7810bd0fad239fcaafa337e323b55480e7483d48a2829e",
+      "path": "materials/111585.md",
+      "targetLawCodes": [
+        "ZDRDOP"
+      ]
+    },
+    {
+      "idMat": "111586",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111586",
+      "textSha256": "8fa3ec03a3086ff0d18b9a74c596eedccee0257b2bf1827d5a3d528f6d3c6c38",
+      "path": "materials/111586.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZKS",
+        "ZZB",
+        "ZMVR",
+        "ZUO",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "111587",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111587",
+      "textSha256": "4d5266f82cf6ab334d7783717a3f0181635469d8cf87c19b7ce7f916a5d0f35f",
+      "path": "materials/111587.md",
+      "targetLawCodes": [
+        "ZDS2",
+        "ZOS",
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "111588",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111588",
+      "textSha256": "d3611231a3e4a35e09f639b0f72f94ccf6b80c9c165c54f4a5889e1a51063de2",
+      "path": "materials/111588.md",
+      "targetLawCodes": [
+        "ZS",
+        "ZPZP",
+        "ZAZ"
+      ]
+    },
+    {
+      "idMat": "111589",
+      "title": "Закон за допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111589",
+      "textSha256": "03688147d8dc6b79e92c3503cf38b440c6c8a29dc33465c47811bc58814fbf04",
+      "path": "materials/111589.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111590",
+      "title": "Закон за допълнение на Закона за регио­налното развитие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111590",
+      "textSha256": "7f6fb557c009087202e433ae476acb5b7dc269980ba7042d7a1e5ff72b336083",
+      "path": "materials/111590.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111591",
+      "title": "Закон за ратифициране на Споразумението за обезщетяване между правителството на Република България и Консорциум IBERDROLA INGENIERIA Y CONSTRUCCION S.A.U и BELGOPROCESS NV",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111591",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111792",
+      "title": "Указ № 66 за връщане за ново обсъждане в Народното събрание на Закона за концесиите, приет от 43-то Народно събрание на 24 януари 2017 г., и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111792",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111793",
+      "title": "Указ № 76 за насрочване на частичен избор за кмет на кметство Гара Орешец, община Димово, област Видин, на 30 април 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111794",
+      "title": "Указ № 77 за насрочване на частичен избор за кмет на кметство Люляково, община Кърджали, област Кърджали, на 30 април 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111568",
+      "title": "Правилник за устройството и функциите на регионалните управления на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111630",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията и дейността на Съвета по продуктите за растителна защита",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111640",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111640",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111639",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2013 г. за условията и изискванията за изграждане и експлоатация на депа и други съоръжения и инсталации за оползотворяване и обезвреждане на отпадъци",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111639",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111622",
+      "title": "Решение № 4401 от 13 април 2016 г. по административно дело № 4639 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111622",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111623",
+      "title": "Решение № 13804 от 15 декември 2016 г. по административно дело № 13047 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111623",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111753",
+      "title": "Решение № 4180-МИ от 1 февруари 2017 г. относно поправка на техническа грешка в Решение № 3346-МИ от 5 август 2016 г.",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111753",
+      "targetLawCodes": []
+    }
+  ]
+}

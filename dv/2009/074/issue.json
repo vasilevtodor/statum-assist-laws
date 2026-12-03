@@ -1,0 +1,120 @@
+{
+  "number": 74,
+  "year": 2009,
+  "publishedAt": "2009-09-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "25033",
+      "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25033",
+      "textSha256": "7c603d5086d29486a21f744e7d80a7c5ba482ad6c0cdb65bc3e8b292fa9b49c1",
+      "path": "materials/25033.md",
+      "targetLawCodes": [
+        "ZPOO",
+        "ZVO",
+        "ZKSD",
+        "ZPPK",
+        "ZBIYE",
+        "ZBTH",
+        "ZBG",
+        "ZV2",
+        "ZVD",
+        "ZGMO",
+        "ZGK",
+        "ZG",
+        "ZGR",
+        "ZDDS",
+        "ZDP",
+        "ZDT",
+        "ZDS3",
+        "ZJT",
+        "ZZRK",
+        "ZZD3",
+        "ZZB",
+        "ZZ2",
+        "ZINZPS",
+        "ZKNVP",
+        "ZKKK",
+        "ZMVR",
+        "ZNQ",
+        "ZNZ",
+        "ZOB",
+        "ZOVSRB",
+        "ZSP2",
+        "ZTIP",
+        "ZFVS",
+        "ZFI",
+        "ZH",
+        "ZH2",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "25013",
+      "title": "Решение по отчета за дейността на Агенцията за следприватизационен контрол за 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25030",
+      "title": "Решение за приемане на Годишния отчет за дейността на Комисията за защита на личните данни през 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25030",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25031",
+      "title": "Решение за приемане на Обобщен годишен доклад за дейността на Висшия съдебен съвет и за дейността на Инспектората към Висшия съдебен съвет през 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25031",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25032",
+      "title": "Решение за приемане на Доклад за прилагането на закона и за дейността на административните съдилища през 2008 г., внесен от Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25032",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "24866",
+      "title": "Наредба за изменение и допълнение на Наредба № 23 от 2001 г. за условията и изискванията за представяне на хранителната информация при етикетирането на храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=24866",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25023",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2003 г. за условията и реда за планиране, разпределение и разходване на средствата, отпускани целево от държавния бюджет за присъщата на висшите училища научна или художествено-творческа дейност",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25023",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25024",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2003 г. за начина и реда за оценка на активите и пасивите на фондовете за допълнително пенсионно осигуряване и на пенсионноосигурителното дружество, на стойността на нетните активи на фонда, за изчисляване и обявяване на стойността на един дял и за изискванията към воденето на индивидуалните партиди",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25024",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "24974",
+      "title": "Правила за събиране на данни, необходими за идентифициране на потребители на предплатени услуги преди 1 януари 2010 г.",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=24974",
+      "targetLawCodes": []
+    }
+  ]
+}

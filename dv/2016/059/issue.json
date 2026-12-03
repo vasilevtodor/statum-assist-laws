@@ -1,0 +1,276 @@
+{
+  "number": 59,
+  "year": 2016,
+  "publishedAt": "2016-07-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "106043",
+      "title": "Закон за кредитите за недвижими имоти на потребители",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106043",
+      "targetLawCodes": [],
+      "textSha256": "d6ee5136074b76e4b962d6678db42158f8463d4be8bffce3508a0dfb6def7a95",
+      "path": "materials/106043.md"
+    },
+    {
+      "idMat": "106060",
+      "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106060",
+      "textSha256": "3ff0f3839bc70049dedcc97e5be4b3fe54c37330cb2ad1a53dd9e115e8732c0b",
+      "path": "materials/106060.md",
+      "targetLawCodes": [
+        "ZPOO",
+        "ZPUO",
+        "ZAP",
+        "ZNZ",
+        "ZPPK",
+        "ZT2",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "106061",
+      "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106061",
+      "textSha256": "b0a06f10659d5f31b0468eaad8334b0baf387eabbfc239f08f4b72a7cbfe5193",
+      "path": "materials/106061.md",
+      "targetLawCodes": [
+        "ZPUPS",
+        "ZBNB",
+        "ZZP",
+        "ZKI",
+        "ZVPKII"
+      ]
+    },
+    {
+      "idMat": "106222",
+      "title": "Решение за избиране на председател на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106222",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106100",
+      "title": "Постановление № 183 от 22 юли 2016 г. за допълнение на Тарифа № 5 за таксите, които се събират в системата на Министерството на транспорта, информационните технологии и съобщенията, одобрена с Постановление № 81 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106100",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106101",
+      "title": "Постановление № 184 от 22 юли 2016 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта, информационните технологии и съобщенията за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106101",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106102",
+      "title": "Постановление № 185 от 22 юли 2016 г. за приемане на Тарифа за таксите, които се събират по реда на Закона за закрила на детето за разглеждане на документите за издаване на лиценз за предоставяне на социална услуга за деца и за подновяване на издаден лиценз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106102",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106103",
+      "title": "Постановление № 186 от 22 юли 2016 г. за изменение и допълнение на Постановление № 90 на Министерския съвет от 2000 г. за условията и реда за предоставяне на стипендии на студентите, докторантите и специализантите от държавните висши училища и научни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106104",
+      "title": "Постановление № 187 от 22 юли 2016 г. за изменение и допълнение на Наредбата за условията и реда за издаване и за отнемане на разрешения за промишлена обработка на тютюн и за производство на тютюневи изделия, приета с Постановление № 191 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106104",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106147",
+      "title": "Постановление № 188 от 25 юли 2016 г. за изменение и допълнение на Методиката за определяне на минималния размер на концесионното плащане за морските плажове – обекти на концесия, по реда на чл. 8, ал. 2 и 3 от Закона за устройството на Черноморското крайбрежие, приета с Постановление № 9 на Министерския съвет от 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106147",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106105",
+      "title": "Решение № 598 от 22 юли 2016 г. за изменение на списъците на защитени зони за опазване на природните местообитания и на дивата флора и фауна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106105",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106001",
+      "title": "Допълнение на Стокхолмската конвенция за устойчивите органични замърсители с добавяне на ново Приложение Ж",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106002",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106003",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106003",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106004",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106004",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106005",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106005",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106006",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106006",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106007",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106007",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106008",
+      "title": "Изменение и допълнение на Приложения А и В на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106008",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106009",
+      "title": "Изменение и допълнение на Приложение Б на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106010",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106010",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106011",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106012",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106013",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106014",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106015",
+      "title": "Изменение и допълнение на Приложения А и В на Стокхолмската конвенция за устойчивите органични замърсители",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106188",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106085",
+      "title": "Наредба № 4 от 22 юли 2016 г. за определяне на реда за съгласуване на проектите на документи по чл. 26, ал. 1 от Закона за управление на средствата от Европейските структурни и инвестиционни фондове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106085",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105913",
+      "title": "Решение № 1512 от 11 февруари 2016 г. по административно дело № 7493 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105914",
+      "title": "Решение № 8585 от 11 юли 2016 г. по административно дело № 5450 от 2016 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106113",
+      "title": "Поправка в Наредба № РД-02-20-2 от 2016 г. за проектиране, изпълнение, контрол и приемане на хидроизолационни системи на строежите (ДВ, бр. 47 от 2016 г.)",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106113",
+      "targetLawCodes": []
+    }
+  ]
+}

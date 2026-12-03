@@ -1,0 +1,111 @@
+{
+  "number": 32,
+  "year": 2010,
+  "publishedAt": "2010-04-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "32206",
+      "title": "Закон за ратифициране на Споразумението между Европейската общност и нейните държави членки, от една страна, и Република Южна Африка, от друга страна, за изменение на Споразумението за търговия, развитие и сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32206",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32207",
+      "title": "Закон за ратифициране на Заемното споразумение „Проект за развитие на общинската инфраструктура“ между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32207",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32347",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32347",
+      "textSha256": "14537c7ffea3719b6c3daa7c53747b2479732ceb9c5f3d4c62fb8e026c3cdd59",
+      "path": "materials/32347.md",
+      "targetLawCodes": [
+        "ZINZPS",
+        "ZSRS",
+        "ZPFKPP",
+        "ZPP2"
+      ]
+    },
+    {
+      "idMat": "32311",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32311",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32345",
+      "title": "Решение за освобождаване на членове на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32346",
+      "title": "Решение за предсрочно прекратяване на мандата на директора на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32132",
+      "title": "Постановление № 67 от 14 април 2010 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32257",
+      "title": "Постановление № 76 от 20 април 2010 г. за оптимизиране на месечното разпределение на разходите и трансферите/субсидиите по републиканския бюджет за 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32260",
+      "title": "Поправка в Постановление № 69 на Министерския съвет от 2010 г. за изменение и допълнение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2010 г. (ДВ, бр. 30 от 2010 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32265",
+      "title": "Наредба за изменение на Наредба № Н-5 от 2009 г. за реда за създаване на научни групи към музеите",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32265",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32123",
+      "title": "Наредба № Н-12 от 12 април 2010 г. за условията и реда за изплащане на възнагражденията и обезщетенията на военнослужещите",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31936",
+      "title": "Наредба за изменение на Наредба № 54 от 2004 г. за техническите изиск­вания и оценяване съответствието на оборудването на морските кораби",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31936",
+      "targetLawCodes": []
+    }
+  ]
+}

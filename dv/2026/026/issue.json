@@ -1,0 +1,32 @@
+{
+  "number": 26,
+  "year": 2026,
+  "publishedAt": "2026-03-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "241917",
+      "title": "Указ № 73 за награждаване на г-н Алехандро Сотнер Майер – извънреден и пълномощен посланик на Република Аржентина в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241917",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241798",
+      "title": "Наредба за изменение и допълнение на Наредба № 76 от 12.06.2025 г. за таксите, събирани от Комисията за финансов надзор",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241820",
+      "title": "Общи правила за условията за доставяне на пощенските пратки",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241820",
+      "targetLawCodes": []
+    }
+  ]
+}

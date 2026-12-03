@@ -1,0 +1,106 @@
+{
+  "number": 88,
+  "year": 2009,
+  "publishedAt": "2009-11-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "26301",
+      "title": "Закон за изменение и допълнение на Закона за контрол над взривните вещества, огнестрелните оръжия и боеприпасите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26301",
+      "textSha256": "9e339c0a15ca6bc96d2d84cb5b4ece5aacc9e91c5359dfcdb0af2f32cf916b7b",
+      "path": "materials/26301.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26302",
+      "title": "Закон за изменение и допълнение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26302",
+      "textSha256": "ba10c54cce36cc90659c16145f8345616e7a9be91c284ddd2deb45fcfb5742ea",
+      "path": "materials/26302.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "26266",
+      "title": "Закон за ратифициране на Спогод­бата за социална сигурност между Република България и Република Корея",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26266",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26691",
+      "title": "Закон за допълнение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26691",
+      "textSha256": "db58921c73e045a0d9edc259d5300302b9575db30a483d96bedfa305b4c4aba4",
+      "path": "materials/26691.md",
+      "targetLawCodes": [
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "26493",
+      "title": "Решение за промени в състава на Комисията по културата, гражданското общество и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26493",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26443",
+      "title": "Постановление № 256 от 28 октомври 2009 г. за приемане на Устройствен правилник на Министерството на здравеопазването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26401",
+      "title": "Решение № 821 от 27 октомври 2009 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 6 от Закона за подземните богатства – скалнооблицовъчни материали – гнайси, от находище „Нурмус“, разположено в землищата на с. Кобилино и с. Черни рид, община Ивайловград, област Хасково, на „Булгнайс“ – ООД, Ивайловград",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26401",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26444",
+      "title": "Решение № 823 от 28 октомври 2009 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – доломити, от находище „Дългия рид“, участък „Източен“ и участък „Западен“, разположено в землището на с. Полско Пъдарево, община Нова Загора, област Сливен, на „Арко импорт“ – ЕООД, Раднево",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26444",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26374",
+      "title": "Правилник за изменение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защата на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26374",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26432",
+      "title": "Решение № 9757 от 16 юли 2009 г. по административно дело № 4021 от 2009 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26432",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26647",
+      "title": "Поправка към Наредба за изменение и допълнение на Наредба № 7 от 2004 г. (ДВ, бр. 85 от 2009 г.)",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26647",
+      "targetLawCodes": []
+    }
+  ]
+}

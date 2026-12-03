@@ -1,0 +1,114 @@
+{
+  "number": 113,
+  "year": 2007,
+  "publishedAt": "2007-12-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4610",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4610",
+      "textSha256": "37b71c886763036f2e5bb15820e31220fa2f8d8c30c3d7d6845b2d26d245fcf2",
+      "path": "materials/4610.md",
+      "targetLawCodes": [
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "4611",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4611",
+      "textSha256": "6e40b6a9c06bc586a0cd44d75cbde067cb26af9688a5c785af53dd469931216b",
+      "path": "materials/4611.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "4612",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4612",
+      "targetLawCodes": [],
+      "textSha256": "0c26beb07ed7696f429a7f7a807b973b54799a3b899d7b0f59ca1f943b72d6a7",
+      "path": "materials/4612.md"
+    },
+    {
+      "idMat": "4613",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4613",
+      "textSha256": "72df7d11314cecded8615c5012d7ec82e1a6d00144ee4e545263176f935a96d0",
+      "path": "materials/4613.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4614",
+      "title": "Закон за изменение и допълнение на Закона за собствеността",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4614",
+      "textSha256": "7552eaa43b18f815a1c41ccdb5357fcd4a7a39eb17155dd2bf2ebab1c5898c77",
+      "path": "materials/4614.md",
+      "targetLawCodes": [
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "4615",
+      "title": "Закон за държавния бюджет на Република България за 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4615",
+      "textSha256": "f580880ec5e3c698fc19d207f8729f1f19bf23e26aeb81eef272e63fbcf9e2b2",
+      "path": "materials/4615.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4616",
+      "title": "Решение за избиране на председател и членове на Комисията за защита на личните данни",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4617",
+      "title": "Решение за избиране на инспектори в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4617",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4618",
+      "title": "Решение за избиране на главен инспектор в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4619",
+      "title": "Указ № 422 за назначаване на Петко Гаврилов Сертов за председател на Държавна агенция “Национална сигурност” за срок 5 години, считано от 1 януари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4619",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4620",
+      "title": "Постановление № 320 от 20 декември 2007 г. за изменение на Постановление № 86 на Министерския съвет от 2007 г. за предоставяне на средства от централния бюджет за 2007 г. за финансиране на дейностите по подготовката, организацията и координацията на българското национално участие в световното изложение ЕКСПО 2008 в Сарагоса, Испания",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4620",
+      "targetLawCodes": []
+    }
+  ]
+}

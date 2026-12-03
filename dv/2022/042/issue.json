@@ -1,0 +1,114 @@
+{
+  "number": 42,
+  "year": 2022,
+  "publishedAt": "2022-06-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "173682",
+      "title": "Закон за допълнение на Закона за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173682",
+      "textSha256": "488a537edd552abd19d4a1f988104f207818dc6e85b9557fff3f578391496213",
+      "path": "materials/173682.md",
+      "targetLawCodes": [
+        "ZEVI",
+        "ZUT",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "173681",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173681",
+      "textSha256": "14270dc96624886d5c02f911cb5636826a5030bdc0bcc97389bb74f4f4d38f44",
+      "path": "materials/173681.md",
+      "targetLawCodes": [
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "173842",
+      "title": "Решение за създаване на Временна комисия за установяване на всички факти и обстоятелства, свързани с подписания от правителството Меморандум за 1 млрд. долара с GЕMCORP и IP3 CORPORATION",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173842",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173876",
+      "title": "Указ № 140 за награждаване на проф. Божидар Асенов Божинов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173876",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173823",
+      "title": "Постановление № 110 от 1 юни 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173824",
+      "title": "Постановление № 111 от 1 юни 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173861",
+      "title": "Постановление № 112 от 2 юни 2022 г. за изменение и допълнение на Постановление № 138 на Министерския съвет от 2014 г. за създаване на Национален съвет по демографска политика към Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173861",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173862",
+      "title": "Постановление № 113 от 2 юни 2022 г. за одобряване на допълнителни разходи/трансфери по бюджета на Министерството на отбраната за 2022 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173674",
+      "title": "Наредба № 8 от 23 май 2022 г. за придобиване на квалификация по професията „Програмист на роботи“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173680",
+      "title": "Наредба № 9 от 23 май 2022 г. за придобиване на квалификация по професията „Кинолог“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173680",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173725",
+      "title": "Наредба № 10 от 23 май 2022 г. за придобиване на квалификация по професията „Куриер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173725",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173767",
+      "title": "Правила за минималните изисквания за сигурност на обществените електронни съобщителни мрежи и услуги и методи за управление на риска за тяхната сигурност",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173767",
+      "targetLawCodes": []
+    }
+  ]
+}

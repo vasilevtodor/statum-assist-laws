@@ -1,0 +1,135 @@
+{
+  "number": 25,
+  "year": 2019,
+  "publishedAt": "2019-03-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "135750",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135750",
+      "textSha256": "1326e18785e93e4e1fa624a83f4b9b1bf9189879e0b339769fa5c72925614dfa",
+      "path": "materials/135750.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZKS",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "135749",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135749",
+      "textSha256": "48bf5f1d139a48dc8d4e63c4fb88e19d0ed4fd48e2bbee47fe1482b485b67805",
+      "path": "materials/135749.md",
+      "targetLawCodes": [
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "135800",
+      "title": "Закон за изменение и допълнение на Закона за концесиите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135800",
+      "textSha256": "da7968d72a3a296435891c8521143059ac59aace69e14994bebd886019206a8e",
+      "path": "materials/135800.md",
+      "targetLawCodes": [
+        "ZK2",
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "136001",
+      "title": "Решение за попълване състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136002",
+      "title": "Решение за попълване състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136040",
+      "title": "Решение за освобождаване на подуправител – ръководител на управление „Банков надзор“ на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136039",
+      "title": "Решение за избиране на подуправител – ръководител на управление „Банков надзор“ на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136039",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136041",
+      "title": "Решение за приемане на процедурни правила за условията и реда за предлагането на кандидат за заместник-председател, ръководещ управление „Надзор на инвестиционната дейност“, и на кандидат за заместник-председател, ръководещ управление „Застрахователен надзор“, на Комисията за финансов надзор, представяне и публично оповестяване на документите и изслушването на кандидатите в Комисията по бюджет и финанси, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136041",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135970",
+      "title": "Постановление № 49 от 21 март 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "136003",
+      "title": "Постановление № 50 от 21 март 2019 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=136003",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135699",
+      "title": "Изменения към Протокола от 1988 г. към Международната конвенция за товарните водолинии – 1966 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135699",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135892",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135969",
+      "title": "Наредба за изменение и допълнение на Наредба № 47 от 2010 г. за организацията, дейността и условията и реда за финансиране на националните и републиканските консултанти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135969",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135709",
+      "title": "Наредба № 13 от 8 февруари 2019 г. за придобиване на квалификация по професията „Техник-технолог в дървообработването“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135709",
+      "targetLawCodes": []
+    }
+  ]
+}

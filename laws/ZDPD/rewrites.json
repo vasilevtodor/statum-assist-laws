@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2016-07-01",
+    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from an earlier reading was replaced."
+  },
+  {
+    "date": "2019-02-26",
+    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from an earlier reading was replaced."
+  },
+  {
+    "date": "2022-02-22",
+    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2026-06-16",
+    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from an earlier reading was replaced."
+  },
+  {
+    "date": "2016-07-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-02-26",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-02-22",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-06-16",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-02-22",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-06-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone. The words of the law are otherwise unchanged."
+  }
+]

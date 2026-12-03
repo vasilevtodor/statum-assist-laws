@@ -1,0 +1,143 @@
+{
+  "number": 17,
+  "year": 2020,
+  "publishedAt": "2020-02-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "146038",
+      "title": "Закон за допълнение на Закона за предприятията на социалната и солидарна икономика",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146038",
+      "textSha256": "e07f6ee3688900c0c1bdaf29df00b655ab97241f7774972a2a8297d1b881534f",
+      "path": "materials/146038.md",
+      "targetLawCodes": [
+        "ZPSSI"
+      ]
+    },
+    {
+      "idMat": "146039",
+      "title": "Закон за изменение и допълнение на Закона за туризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146039",
+      "textSha256": "e3033e21e62739de8b649741b971b27067357825b33f45fe25da75e013847fcc",
+      "path": "materials/146039.md",
+      "targetLawCodes": [
+        "ZT2",
+        "ZQRB",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "146064",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146064",
+      "textSha256": "f21b31745711c84f17b1507f6edb94b5000aa596acee3f7e91377d6aeec30583",
+      "path": "materials/146064.md",
+      "targetLawCodes": [
+        "ZVO",
+        "ZPUO",
+        "ZPOO",
+        "ZPPK",
+        "ZRASRB"
+      ]
+    },
+    {
+      "idMat": "146063",
+      "title": "Закон за изменение и допълнение на Закона за безопасно използване на ядрената енергия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146063",
+      "textSha256": "d9f63987899376e75aa43fbc95a0870fee3f071ec05c600383fe4234411516e5",
+      "path": "materials/146063.md",
+      "targetLawCodes": [
+        "ZBIYE",
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "146351",
+      "title": "Решение по Доклада за дейността на Временната анкетна комисия за изясняване на всички факти и обстоятелства около случая с източване на информация от електронната база данни на Националната агенция за приходите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146351",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146370",
+      "title": "Решение за приватизация на обособена част от имуществото на „Български морски квалификационен център“ – ЕАД, Варна",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146377",
+      "title": "Решение за избиране на заместник-председател на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146378",
+      "title": "Решение за избиране на член на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146379",
+      "title": "Решение за избиране на член на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146364",
+      "title": "Указ № 31 за награждаване на г-н Армен Саргсян – извънреден и пълномощен посланик на Република Армения в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146384",
+      "title": "Указ № 36 за насрочване на частичен избор за кмет на кметство Брезен, община Ардино, област Кърджали, на 14 юни 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146384",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146385",
+      "title": "Указ № 37 за насрочване на частичен избор за кмет на кметство Соколино, община Момчилград, област Кърджали, на 14 юни 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146385",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146356",
+      "title": "Постановление № 27 от 20 февруари 2020 г. за изменение и допълнение на Устройствения правилник на Агенцията за социално подпомагане, приет с Постановление № 25 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146356",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146312",
+      "title": "Наредба за изменение и допълнение на Наредба № 96 от 2006 г. за търговия на посевен материал от зеленчукови култури на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146312",
+      "targetLawCodes": []
+    }
+  ]
+}

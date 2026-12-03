@@ -1,0 +1,135 @@
+{
+  "number": 12,
+  "year": 2021,
+  "publishedAt": "2021-02-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "155768",
+      "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155768",
+      "textSha256": "78f154f02b5a2635f4743cb7687b0fd7200ac54502f85a5c463e33ea141416d5",
+      "path": "materials/155768.md",
+      "targetLawCodes": [
+        "ZKI",
+        "ZBN",
+        "ZPFI",
+        "ZGVB",
+        "ZBNB",
+        "ZPPCK",
+        "ZDKISD"
+      ]
+    },
+    {
+      "idMat": "155767",
+      "title": "Закон за изменение и допълнение на Закона за възстановяване и преструктуриране на кредитни институции и инвестиционни посредници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155767",
+      "textSha256": "a2101a002330a82164c47fdd919dbb8fe3748808914b754fece9258669b7d6d1",
+      "path": "materials/155767.md",
+      "targetLawCodes": [
+        "ZVPKII",
+        "ZPUPS"
+      ]
+    },
+    {
+      "idMat": "155871",
+      "title": "Решение за прекратяване на пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155871",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155887",
+      "title": "Указ № 41 за връщане за ново обсъждане в Народното събрание на Закона за допълнение на Наказателно-процесуалния кодекс, приет от 44-то Народно събрание на 29 януари 2021 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155816",
+      "title": "Постановление № 43 от 8 февруари 2021 г. за изменение и допълнение на Наредбата за Националния туристически регистър, приета с Постановление № 252 на Министерския съвет от 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155816",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155858",
+      "title": "Постановление № 44 от 9 февруари 2021 г. за изменение и допълнение на Устройствения правилник на Агенцията за ядрено регулиране, приет с Постановление № 278 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155858",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155773",
+      "title": "Решение № 98 от 4 февруари 2021 г. за откриване на процедура за възлагане на концесия за морски плаж „Стамополу – перла“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155773",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155873",
+      "title": "Поправка в Постановление № 31 на Министерския съвет за приемане на Наредба за общите технически и функционални изисквания към игралния софтуер и комуникационното оборудване за онлайн залагания и игрите чрез други електронни съобщителни средства (ДВ, бр. 10 от 5 февруари 2021 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155873",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155302",
+      "title": "Изменения и допълнения на Приложения „А“ и „В“ на Европейската спогодба за международен превоз на опасни товари по шосе (ADR)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155302",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155741",
+      "title": "Наредба за изменение и допълнение на Наредба № Е-РД-04-06 от 28.09.2016 г. за намаляване на тежестта, свързана с разходите за енергия от възобновяеми източници",
+      "issuer": "Министерство на енергетиката, Министерство на финансите, Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155741",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155730",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2017 г. за нормиране и заплащане на труда",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155730",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155689",
+      "title": "Наредба № РД-02-20-2 от 26 януари 2021 г. за определяне на изискванията за достъпност и универсален дизайн на елементите на достъпната среда в урбанизираната територия и на сградите и съоръженията",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155689",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155739",
+      "title": "Решение № 2266 от 12 февруари 2020 г. по административно дело № 5355 от 2019 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155739",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "155921",
+      "title": "Решение № 2009-НС от 10 февруари 2021 г. относно обявяване на Павел Михайлов Савов за народен представител в Двадесет и трети изборен район – София, в 44-то Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155921",
+      "targetLawCodes": []
+    }
+  ]
+}

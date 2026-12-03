@@ -1,0 +1,128 @@
+{
+  "number": 9,
+  "year": 2011,
+  "publishedAt": "2011-01-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "43355",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43355",
+      "textSha256": "3c0c5ad53d191709f542e6fea299f8500a2c9451499a3bfe621b333d29dbe481",
+      "path": "materials/43355.md",
+      "targetLawCodes": [
+        "ZQRB",
+        "ZGR",
+        "ZZ2",
+        "ZZO",
+        "ZNZ",
+        "ZLPHM",
+        "ZM",
+        "ZPP2",
+        "ZPPK",
+        "ZSP2",
+        "ZTOTK"
+      ]
+    },
+    {
+      "idMat": "43535",
+      "title": "Изборен кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43535",
+      "targetLawCodes": [],
+      "textSha256": "bc9e97e56236fd17c5b11a053fc37f84e2f0268baede5a5db01159c3bd95f1e9",
+      "path": "materials/43535.md"
+    },
+    {
+      "idMat": "43536",
+      "title": "Решение за избиране на председател на Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43536",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43537",
+      "title": "Решение за избиране на заместник-омбудсман",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43537",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43521",
+      "title": "Постановление № 9 от 20 януари 2011 г. за приемане на Наредба за условията и реда за участие на граждански специалисти от Република България в операции и мисии на международни организации за управление на кризи извън територията на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43522",
+      "title": "Постановление № 10 от 20 януари 2011 г. за приемане на Наредба за безплатното работно и униформено облекло",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43523",
+      "title": "Постановление № 11 от 20 януари 2011 г. за изменение на Постановление № 320 на Министерския съвет от 2010 г. за одобряване финансирането на проекти, свързани с изпълнението на неотложни мерки за присъединяването на Република България към Шенгенското пространство",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43523",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43557",
+      "title": "Постановление № 12 от 21 януари 2011 г. за изменение и допълнение на Устройствения правилник на Изпълнителната агенция по сортоизпитване, апробация и семеконтрол, приет с Постановление № 85 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43558",
+      "title": "Постановление № 13 от 21 януари 2011 г. за приемане на Устройствен правилник на Изпълнителната агенция по селекция и репродукция в животновъдството към министъра на земеделието и храните",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43524",
+      "title": "Решение № 37 от 20 януари 2011 г. за обявяване на 1 февруари за Ден на признателност и почит към жертвите на комунистическия режим",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43524",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43449",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2004 г. за условията и реда за сортоизпитване, признаване, вписване и отписване на сортовете растения в и от официалната сортова листа на Република България",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43449",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43452",
+      "title": "Наредба за изменение и допълнение на Наредба № 43 от 2006 г. за реда за водене на риболовен дневник",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43452",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43406",
+      "title": "Инструкция за изменение на Инструкция № Із-417 от 2010 г. за организацията и технологията на работа на структурите на МВР при издаване на българските лични документи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43406",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,3624 @@
+{
+  "generatedAt": "2026-12-02T16:02:56.436Z",
+  "aliases": {
+    "гпк": "GPK",
+    "граждански процесуален кодекс": "GPK",
+    "закон за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход": "ZARIDS",
+    "закон за безмитната търговия": "ZBT",
+    "закон за българската агенция по безопасност на храните": "ZBABH",
+    "закон за българската банка за развитие": "ZBBR",
+    "закон за българската телеграфна агенция": "ZBTA",
+    "закон за българския жестов език": "ZBJE",
+    "закон за бюджета на държавното обществено осигуряване за 2025 г.": "ZBDOO",
+    "закон за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
+    "закон за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
+    "закон за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закон за военната полиция": "ZVP",
+    "закон за военните паметници": "ZVP2",
+    "закон за военноинвалидите и военнопострадалите": "ZVV",
+    "закон за военното разузнаване": "ZVR",
+    "закон за въвеждане на еврото в република българия": "ZVERB",
+    "закон за възстановяване на надвнесен акциз за употребявани автомобили": "ZVNAUA",
+    "закон за генетично модифицирани организми": "ZGMO",
+    "закон за горите": "ZG",
+    "закон за данък върху добавената стойност": "ZDDS",
+    "закон за данъците върху доходите на физическите лица": "ZDDFL",
+    "закон за движението по пътищата": "ZDP",
+    "закон за дейностите по предоставяне на услуги": "ZDPU",
+    "закон за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране": "ZDKISD",
+    "закон за дипломатическата служба": "ZDS",
+    "закон за допълнителния надзор върху финансовите конгломерати": "ZDNFK",
+    "закон за достъп до пространствени данни": "ZDPD",
+    "закон за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към държавна сигурност и разузнавателните служби на българската народна армия": "ZDRDOP",
+    "закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация": "ZDSSIC",
+    "закон за държавната финансова инспекция": "ZDFI",
+    "закон за държавните помощи": "ZDP2",
+    "закон за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
+    "закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
+    "закон за европейската заповед за защита": "ZEZZ",
+    "закон за европейската заповед за разследване": "ZEZR",
+    "закон за екстрадицията и европейската заповед за арест": "ZEEZA",
+    "закон за електронната идентификация": "ZEI",
+    "закон за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
+    "закон за енергийната ефективност": "ZEE",
+    "закон за енергията от възобновяеми източници": "ZEVI",
+    "закон за закриване на агенцията за чуждестранна помощ": "ZZAQP",
+    "закон за запасите от нефт и нефтопродукти": "ZZNN",
+    "закон за защита на животните": "ZZJ",
+    "закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения": "ZZLPSI",
+    "закон за защита на потребителите": "ZZP",
+    "закон за защита на растенията": "ZZR",
+    "закон за защита на търговската тайна": "ZZTT",
+    "закон за защита при бедствия": "ZZB",
+    "закон за здравното осигуряване": "ZZO",
+    "закон за изискванията за достъпност на продукти и услуги": "ZIDPU",
+    "закон за изпълнение на конвенцията по касетъчните боеприпаси и конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване": "ZIKKBK",
+    "закон за изпълнение на наказанията и задържането под стража": "ZINZPS",
+    "закон за изпълнение на регламент (ес) 2019/125 на европейския парламент и на съвета от 16 януари 2019 г. относно търговията с някои стоки, които биха могли да бъдат използвани с цел изпълнение на смъртно наказание, изтезания или други форми на жестоко, нечовешко или унизително отношение или наказание": "ZIRE",
+    "закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, контролираните от тях лица и техните действителни собственици (загл. изм. - дв, бр. 48 от 2016 г., в сила от 01.07.2016 г.)": "ZIFODR",
+    "закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, свързаните с тях лица и техните действителни собственици": "ZIFODR",
+    "закон за индустриалните паркове": "ZIP",
+    "закон за инспектиране на труда": "ZIT",
+    "закон за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества": "ZIKRSM",
+    "закон за камарата на строителите": "ZKS",
+    "закон за киберсигурност": "ZK",
+    "закон за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
+    "закон за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна": "ZKPOMO",
+    "закон за концесиите": "ZK2",
+    "закон за кредитиране на студенти и докторанти": "ZKSD",
+    "закон за кредитирането": "ZKI",
+    "закон за кредитите за недвижими имоти на потребители": "ZKNIP",
+    "закон за кредитните институции": "ZKI",
+    "закон за лекарствените продукти в хуманната медицина": "ZLPHM",
+    "закон за марките и географските означения": "ZMGO",
+    "закон за маслодайната роза": "ZMR",
+    "закон за медицинските изделия": "ZMI",
+    "закон за меценатството": "ZM2",
+    "закон за министерството на вътрешните работи": "ZMVR",
+    "закон за младежта": "ZM4",
+    "закон за насърчаване на научните изследвания и иновациите": "ZNNII",
+    "закон за националната система за спешни повиквания с единен европейски номер 112": "ZNSSPE",
+    "закон за националната служба за охрана": "ZNSO",
+    "закон за националната стандартизация": "ZNS",
+    "закон за националния архивен фонд": "ZNAF",
+    "закон за независимите оценители": "ZNO",
+    "закон за обществените библиотеки": "ZOB",
+    "закон за обществените поръчки": "ZOP",
+    "закон за обществения транспорт": "ZOT",
+    "закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
+    "закон за ограничаване на плащанията в брой": "ZOPB",
+    "закон за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
+    "закон за отговорността за предотвратяване и отстраняване на екологични щети": "ZOPOEX",
+    "закон за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)": "ZONPI",
+    "закон за пазарите на криптоактиви": "ZPK",
+    "закон за пазарите на финансови инструменти": "ZPFI",
+    "закон за подпомагане и финансова компенсация на пострадали от престъпления": "ZPFKPP",
+    "закон за покритите облигации": "ZPO",
+    "закон за потребителския кредит": "ZPK2",
+    "закон за почвите": "ZP",
+    "закон за правната помощ": "ZPP2",
+    "закон за предоставяне на финансови услуги от разстояние": "ZPFUR",
+    "закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки": "ZPCSCU",
+    "закон за предприятията на социалната и солидарна икономика": "ZPSSI",
+    "закон за предучилищното и училищното образование": "ZPUO",
+    "закон за преминаването през и пребиваването на територията на република българия на съюзнически и на чужди въоръжени сили": "ZPPPTR",
+    "закон за признаване, изпълнение и изпращане на актове за конфискация или отнемане и решения за налагане на финансови санкции (загл. изм. - дв, бр. 56 от 2022 г.)": "ZPIIAK",
+    "закон за признаване, изпълнение и изпращане на актове за налагане на мерки за процесуална принуда, различни от мерките, изискващи задържане": "ZPIIAN",
+    "закон за признаване, изпълнение и изпращане на решения за конфискация или отнемане и решения за налагане на финансови санкции": "ZPIIAK",
+    "закон за признаване, изпълнение и изпращане на съдебни актове за налагане на наказание лишаване от свобода или на мерки, включващи лишаване от свобода": "ZPIISA",
+    "закон за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции": "ZPIISR",
+    "закон за признаване, изпълнение и постановяване на актове за обезпечаване на имущество или доказателства": "ZPIPIA",
+    "закон за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)": "ZPIPIA",
+    "закон за прилагане на разпоредби на закона за държавния бюджет на република българия за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.": "ZPRZDB",
+    "закон за прилагане на разпоредби на закона за държавния бюджет на република българия за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.": "ZPRZDB2",
+    "закон за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
+    "закон за противодействие на корупцията сред лица, заемащи публични длъжности": "ZPKSLZ",
+    "закон за противодействие на тероризма": "ZPT",
+    "закон за публичните предприятия": "ZPP3",
+    "закон за развитието на академичния състав в република българия": "ZRASRB",
+    "закон за регионалното развитие": "ZRR",
+    "закон за регистър булстат": "ZRB",
+    "закон за резерва на въоръжените сили на република българия": "ZRVSRB",
+    "закон за сметната палата": "ZSP",
+    "закон за социалните услуги": "ZSU",
+    "закон за счетоводството": "ZS3",
+    "закон за събирането на приходи и извършването на разходи през 2025 г. до приемането на закона за държавния бюджет на република българия за 2025 г., закона за бюджета на държавното обществено осигуряване за 2025 г. и закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZSPIRP",
+    "закон за събирането на приходи и извършването на разходи през 2026 г. до приемането на закона за държавния бюджет на република българия за 2026 г., закона за бюджета на държавното обществено осигуряване за 2026 г. и закона за бюджета на националната здравноосигурителна каса за 2026 г.": "ZSPIRP2",
+    "закон за съдебната власт": "ZSV",
+    "закон за съсловната организация на ветеринарните лекари в българия": "ZSOVLB",
+    "закон за съсловната организация на магистър-фармацевтите": "ZSOM",
+    "закон за съхранение на въглероден диоксид в земните недра": "ZSVDZN",
+    "закон за транслитерацията": "ZT",
+    "закон за трудовата миграция и трудовата мобилност": "ZTMTM",
+    "закон за туризма": "ZT2",
+    "закон за търговския регистър": "ZTRRUL",
+    "закон за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)": "ZTRRUL",
+    "закон за управление и функциониране на системата за защита на националната сигурност": "ZUFSZN",
+    "закон за управление на агрохранителната верига": "ZUAV",
+    "закон за управление на етажната собственост": "ZUES",
+    "закон за управление на отпадъците": "ZUO",
+    "закон за уреждане на някои трудови и осигурителни права на български граждани": "ZUNTOP",
+    "закон за установяване на трудов и осигурителен стаж по съдебен ред": "ZUTOSS",
+    "закон за устройството и застрояването на столичната община": "ZUZSO",
+    "закон за физическото възпитание и спорта": "ZFVS",
+    "закон за финансовото управление и контрол в публичния сектор": "ZFUKPS",
+    "закон за фискален съвет и автоматични корективни механизми": "ZFSAKM",
+    "закон за хазарта": "ZH",
+    "закон за хората с увреждания": "ZHU",
+    "закон за храните": "ZH2",
+    "закон за частната охранителна дейност": "ZQOD",
+    "закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход": "ZARIDS",
+    "закона за безмитната търговия": "ZBT",
+    "закона за българската агенция по безопасност на храните": "ZBABH",
+    "закона за българската банка за развитие": "ZBBR",
+    "закона за българската телеграфна агенция": "ZBTA",
+    "закона за българския жестов език": "ZBJE",
+    "закона за бюджета на държавното обществено осигуряване за 2025 г.": "ZBDOO",
+    "закона за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
+    "закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
+    "закона за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закона за военната полиция": "ZVP",
+    "закона за военните паметници": "ZVP2",
+    "закона за военноинвалидите и военнопострадалите": "ZVV",
+    "закона за военното разузнаване": "ZVR",
+    "закона за въвеждане на еврото в република българия": "ZVERB",
+    "закона за възстановяване на надвнесен акциз за употребявани автомобили": "ZVNAUA",
+    "закона за генетично модифицирани организми": "ZGMO",
+    "закона за горите": "ZG",
+    "закона за данък върху добавената стойност": "ZDDS",
+    "закона за данъците върху доходите на физическите лица": "ZDDFL",
+    "закона за движението по пътищата": "ZDP",
+    "закона за дейностите по предоставяне на услуги": "ZDPU",
+    "закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране": "ZDKISD",
+    "закона за дипломатическата служба": "ZDS",
+    "закона за допълнителния надзор върху финансовите конгломерати": "ZDNFK",
+    "закона за достъп до пространствени данни": "ZDPD",
+    "закона за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към държавна сигурност и разузнавателните служби на българската народна армия": "ZDRDOP",
+    "закона за дружествата със специална инвестиционна цел и за дружествата за секюритизация": "ZDSSIC",
+    "закона за държавната финансова инспекция": "ZDFI",
+    "закона за държавните помощи": "ZDP2",
+    "закона за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
+    "закона за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
+    "закона за европейската заповед за защита": "ZEZZ",
+    "закона за европейската заповед за разследване": "ZEZR",
+    "закона за екстрадицията и европейската заповед за арест": "ZEEZA",
+    "закона за електронната идентификация": "ZEI",
+    "закона за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
+    "закона за енергийната ефективност": "ZEE",
+    "закона за енергията от възобновяеми източници": "ZEVI",
+    "закона за закриване на агенцията за чуждестранна помощ": "ZZAQP",
+    "закона за запасите от нефт и нефтопродукти": "ZZNN",
+    "закона за защита на животните": "ZZJ",
+    "закона за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения": "ZZLPSI",
+    "закона за защита на потребителите": "ZZP",
+    "закона за защита на растенията": "ZZR",
+    "закона за защита на търговската тайна": "ZZTT",
+    "закона за защита при бедствия": "ZZB",
+    "закона за здравното осигуряване": "ZZO",
+    "закона за изискванията за достъпност на продукти и услуги": "ZIDPU",
+    "закона за изпълнение на конвенцията по касетъчните боеприпаси и конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване": "ZIKKBK",
+    "закона за изпълнение на наказанията и задържането под стража": "ZINZPS",
+    "закона за изпълнение на регламент (ес) 2019/125 на европейския парламент и на съвета от 16 януари 2019 г. относно търговията с някои стоки, които биха могли да бъдат използвани с цел изпълнение на смъртно наказание, изтезания или други форми на жестоко, нечовешко или унизително отношение или наказание": "ZIRE",
+    "закона за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, контролираните от тях лица и техните действителни собственици (загл. изм. - дв, бр. 48 от 2016 г., в сила от 01.07.2016 г.)": "ZIFODR",
+    "закона за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, свързаните с тях лица и техните действителни собственици": "ZIFODR",
+    "закона за индустриалните паркове": "ZIP",
+    "закона за инспектиране на труда": "ZIT",
+    "закона за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества": "ZIKRSM",
+    "закона за камарата на строителите": "ZKS",
+    "закона за киберсигурност": "ZK",
+    "закона за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
+    "закона за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна": "ZKPOMO",
+    "закона за концесиите": "ZK2",
+    "закона за кредитиране на студенти и докторанти": "ZKSD",
+    "закона за кредитирането": "ZKI",
+    "закона за кредитите за недвижими имоти на потребители": "ZKNIP",
+    "закона за кредитните институции": "ZKI",
+    "закона за лекарствените продукти в хуманната медицина": "ZLPHM",
+    "закона за марките и географските означения": "ZMGO",
+    "закона за маслодайната роза": "ZMR",
+    "закона за медицинските изделия": "ZMI",
+    "закона за меценатството": "ZM2",
+    "закона за министерството на вътрешните работи": "ZMVR",
+    "закона за младежта": "ZM4",
+    "закона за насърчаване на научните изследвания и иновациите": "ZNNII",
+    "закона за националната система за спешни повиквания с единен европейски номер 112": "ZNSSPE",
+    "закона за националната служба за охрана": "ZNSO",
+    "закона за националната стандартизация": "ZNS",
+    "закона за националния архивен фонд": "ZNAF",
+    "закона за независимите оценители": "ZNO",
+    "закона за обществените библиотеки": "ZOB",
+    "закона за обществените поръчки": "ZOP",
+    "закона за обществения транспорт": "ZOT",
+    "закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
+    "закона за ограничаване на плащанията в брой": "ZOPB",
+    "закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
+    "закона за отговорността за предотвратяване и отстраняване на екологични щети": "ZOPOEX",
+    "закона за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)": "ZONPI",
+    "закона за пазарите на криптоактиви": "ZPK",
+    "закона за пазарите на финансови инструменти": "ZPFI",
+    "закона за подпомагане и финансова компенсация на пострадали от престъпления": "ZPFKPP",
+    "закона за покритите облигации": "ZPO",
+    "закона за потребителския кредит": "ZPK2",
+    "закона за почвите": "ZP",
+    "закона за правната помощ": "ZPP2",
+    "закона за предоставяне на финансови услуги от разстояние": "ZPFUR",
+    "закона за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки": "ZPCSCU",
+    "закона за предприятията на социалната и солидарна икономика": "ZPSSI",
+    "закона за предучилищното и училищното образование": "ZPUO",
+    "закона за преминаването през и пребиваването на територията на република българия на съюзнически и на чужди въоръжени сили": "ZPPPTR",
+    "закона за признаване, изпълнение и изпращане на актове за конфискация или отнемане и решения за налагане на финансови санкции (загл. изм. - дв, бр. 56 от 2022 г.)": "ZPIIAK",
+    "закона за признаване, изпълнение и изпращане на актове за налагане на мерки за процесуална принуда, различни от мерките, изискващи задържане": "ZPIIAN",
+    "закона за признаване, изпълнение и изпращане на решения за конфискация или отнемане и решения за налагане на финансови санкции": "ZPIIAK",
+    "закона за признаване, изпълнение и изпращане на съдебни актове за налагане на наказание лишаване от свобода или на мерки, включващи лишаване от свобода": "ZPIISA",
+    "закона за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции": "ZPIISR",
+    "закона за признаване, изпълнение и постановяване на актове за обезпечаване на имущество или доказателства": "ZPIPIA",
+    "закона за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)": "ZPIPIA",
+    "закона за прилагане на разпоредби на закона за държавния бюджет на република българия за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.": "ZPRZDB",
+    "закона за прилагане на разпоредби на закона за държавния бюджет на република българия за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.": "ZPRZDB2",
+    "закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
+    "закона за противодействие на корупцията сред лица, заемащи публични длъжности": "ZPKSLZ",
+    "закона за противодействие на тероризма": "ZPT",
+    "закона за публичните предприятия": "ZPP3",
+    "закона за развитието на академичния състав в република българия": "ZRASRB",
+    "закона за регионалното развитие": "ZRR",
+    "закона за регистър булстат": "ZRB",
+    "закона за резерва на въоръжените сили на република българия": "ZRVSRB",
+    "закона за сметната палата": "ZSP",
+    "закона за социалните услуги": "ZSU",
+    "закона за счетоводството": "ZS3",
+    "закона за събирането на приходи и извършването на разходи през 2025 г. до приемането на закона за държавния бюджет на република българия за 2025 г., закона за бюджета на държавното обществено осигуряване за 2025 г. и закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZSPIRP",
+    "закона за събирането на приходи и извършването на разходи през 2026 г. до приемането на закона за държавния бюджет на република българия за 2026 г., закона за бюджета на държавното обществено осигуряване за 2026 г. и закона за бюджета на националната здравноосигурителна каса за 2026 г.": "ZSPIRP2",
+    "закона за съдебната власт": "ZSV",
+    "закона за съсловната организация на ветеринарните лекари в българия": "ZSOVLB",
+    "закона за съсловната организация на магистър-фармацевтите": "ZSOM",
+    "закона за съхранение на въглероден диоксид в земните недра": "ZSVDZN",
+    "закона за транслитерацията": "ZT",
+    "закона за трудовата миграция и трудовата мобилност": "ZTMTM",
+    "закона за туризма": "ZT2",
+    "закона за търговския регистър": "ZTRRUL",
+    "закона за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)": "ZTRRUL",
+    "закона за управление и функциониране на системата за защита на националната сигурност": "ZUFSZN",
+    "закона за управление на агрохранителната верига": "ZUAV",
+    "закона за управление на етажната собственост": "ZUES",
+    "закона за управление на отпадъците": "ZUO",
+    "закона за уреждане на някои трудови и осигурителни права на български граждани": "ZUNTOP",
+    "закона за установяване на трудов и осигурителен стаж по съдебен ред": "ZUTOSS",
+    "закона за устройството и застрояването на столичната община": "ZUZSO",
+    "закона за физическото възпитание и спорта": "ZFVS",
+    "закона за финансовото управление и контрол в публичния сектор": "ZFUKPS",
+    "закона за фискален съвет и автоматични корективни механизми": "ZFSAKM",
+    "закона за хазарта": "ZH",
+    "закона за хората с увреждания": "ZHU",
+    "закона за храните": "ZH2",
+    "закона за частната охранителна дейност": "ZQOD",
+    "здвп": "ZDP",
+    "зддс": "ZDDS",
+    "зддфл": "ZDDFL",
+    "зеви": "ZEVI",
+    "зки": "ZKI",
+    "зоп": "ZOP",
+    "зот": "ZOT",
+    "зпк": "ZPK2",
+    "зпкслз": "ZPKSLZ",
+    "изборен кодекс": "IK",
+    "изборния кодекс": "IK",
+    "кодекс за застраховането": "KZ",
+    "кодекса за застраховането": "KZ",
+    "наказателно-процесуален кодекс": "NK2",
+    "civil procedure code": "GPK",
+    "gpk": "GPK",
+    "ik": "IK",
+    "izboren kodeks": "IK",
+    "kodeks za zastrahovaneto": "KZ",
+    "kz": "KZ",
+    "law on road traffic": "ZDP",
+    "nakazatelno-protsesualen kodeks": "NK2",
+    "nk2": "NK2",
+    "personal income tax act": "ZDDFL",
+    "public procurement act": "ZOP",
+    "road traffic act": "ZDP",
+    "value added tax act": "ZDDS",
+    "vat act": "ZDDS",
+    "zakon za administrativnoto regulirane na ikonomicheskite deynosti, svarzani s neft i produkti ot neften proizhod": "ZARIDS",
+    "zakon za balgarskata agentsiya po bezopasnost na hranite": "ZBABH",
+    "zakon za balgarskata banka za razvitie": "ZBBR",
+    "zakon za balgarskata telegrafna agentsiya": "ZBTA",
+    "zakon za balgarskiya zhestov ezik": "ZBJE",
+    "zakon za bezmitnata targoviya": "ZBT",
+    "zakon za byudzheta na darzhavnoto obshtestveno osiguryavane za 2025 g.": "ZBDOO",
+    "zakon za byudzheta na darzhavnoto obshtestveno osiguryavane za 2026 g.": "ZBDOO2",
+    "zakon za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2025 g.": "ZBNZK",
+    "zakon za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2026 g.": "ZBNZK2",
+    "zakon za chastnata ohranitelna deynost": "ZQOD",
+    "zakon za darzhavnata finansova inspektsiya": "ZDFI",
+    "zakon za darzhavnite pomoshti": "ZDP2",
+    "zakon za darzhavniya byudzhet na republika balgariya za 2026 g.": "ZDBRB2",
+    "zakon za darzhavniya fond za garantirane ustoychivost na darzhavnata pensionna sistema": "ZDFGUD",
+    "zakon za deynostite po predostavyane na uslugi": "ZDPU",
+    "zakon za deynostta na kolektivnite investitsionni shemi i na drugi predpriyatiya za kolektivno investirane": "ZDKISD",
+    "zakon za diplomaticheskata sluzhba": "ZDS",
+    "zakon za dopalnitelniya nadzor varhu finansovite konglomerati": "ZDNFK",
+    "zakon za dostap do prostranstveni danni": "ZDPD",
+    "zakon za dostap i razkrivane na dokumentite i za obyavyavane na prinadlezhnost na balgarski grazhdani kam darzhavna sigurnost i razuznavatelnite sluzhbi na balgarskata narodna armiya": "ZDRDOP",
+    "zakon za druzhestvata sas spetsialna investitsionna tsel i za druzhestvata za sekyuritizatsiya": "ZDSSIC",
+    "zakon za ekstraditsiyata i evropeyskata zapoved za arest": "ZEEZA",
+    "zakon za elektronnata identifikatsiya": "ZEI",
+    "zakon za elektronnite saobshtitelni mrezhi i fizicheska infrastruktura": "ZESMFI",
+    "zakon za energiyata ot vazobnovyaemi iztochnitsi": "ZEVI",
+    "zakon za energiynata efektivnost": "ZEE",
+    "zakon za evropeyskata zapoved za razsledvane": "ZEZR",
+    "zakon za evropeyskata zapoved za zashtita": "ZEZZ",
+    "zakon za finansovoto upravlenie i kontrol v publichniya sektor": "ZFUKPS",
+    "zakon za fiskalen savet i avtomatichni korektivni mehanizmi": "ZFSAKM",
+    "zakon za fizicheskoto vazpitanie i sporta": "ZFVS",
+    "zakon za genetichno modifitsirani organizmi": "ZGMO",
+    "zakon za gorite": "ZG",
+    "zakon za hazarta": "ZH",
+    "zakon za horata s uvrezhdaniya": "ZHU",
+    "zakon za hranite": "ZH2",
+    "zakon za ikonomicheskite i finansovite otnosheniya s druzhestvata, registrirani v yurisdiktsii s preferentsialen danachen rezhim, kontroliranite ot tyah litsa i tehnite deystvitelni sobstvenitsi (zagl. izm. - dv, br. 48 ot 2016 g., v sila ot 01.07.2016 g.)": "ZIFODR",
+    "zakon za industrialnite parkove": "ZIP",
+    "zakon za informirane i konsultirane s rabotnitsite i sluzhitelite v mnogonatsionalni predpriyatiya, grupi predpriyatiya i evropeyski druzhestva": "ZIKRSM",
+    "zakon za inspektirane na truda": "ZIT",
+    "zakon za iziskvaniyata za dostapnost na produkti i uslugi": "ZIDPU",
+    "zakon za izpalnenie na konventsiyata po kasetachnite boepripasi i konventsiyata za zabranata na izpolzvaneto, skladiraneto, proizvodstvoto i transfera na protivopehotni mini i za tyahnoto unishtozhavane": "ZIKKBK",
+    "zakon za izpalnenie na nakazaniyata i zadarzhaneto pod strazha": "ZINZPS",
+    "zakon za izpalnenie na reglament (es) 2019/125 na evropeyskiya parlament i na saveta ot 16 yanuari 2019 g. otnosno targoviyata s nyakoi stoki, koito biha mogli da badat izpolzvani s tsel izpalnenie na smartno nakazanie, iztezaniya ili drugi formi na zhestoko, nechoveshko ili unizitelno otnoshenie ili nakazanie": "ZIRE",
+    "zakon za kamarata na stroitelite": "ZKS",
+    "zakon za kibersigurnost": "ZK",
+    "zakon za kompensirane na razhodite na potrebitelite za transport": "ZKRPT",
+    "zakon za kontrol po prilagane na ogranichitelnite merki s ogled na deystviyata na rusiya, destabilizirashti polozhenieto v ukrayna": "ZKPOMO",
+    "zakon za kontsesiite": "ZK2",
+    "zakon za kreditirane na studenti i doktoranti": "ZKSD",
+    "zakon za kreditite za nedvizhimi imoti na potrebiteli": "ZKNIP",
+    "zakon za kreditnite institutsii": "ZKI",
+    "zakon za lekarstvenite produkti v humannata meditsina": "ZLPHM",
+    "zakon za markite i geografskite oznacheniya": "ZMGO",
+    "zakon za maslodaynata roza": "ZMR",
+    "zakon za meditsinskite izdeliya": "ZMI",
+    "zakon za metsenatstvoto": "ZM2",
+    "zakon za ministerstvoto na vatreshnite raboti": "ZMVR",
+    "zakon za mladezhta": "ZM4",
+    "zakon za nasarchavane na nauchnite izsledvaniya i inovatsiite": "ZNNII",
+    "zakon za natsionalnata sistema za speshni povikvaniya s edinen evropeyski nomer 112": "ZNSSPE",
+    "zakon za natsionalnata sluzhba za ohrana": "ZNSO",
+    "zakon za natsionalnata standartizatsiya": "ZNS",
+    "zakon za natsionalniya arhiven fond": "ZNAF",
+    "zakon za nezavisimite otseniteli": "ZNO",
+    "zakon za obshtestvenite biblioteki": "ZOB",
+    "zakon za obshtestveniya transport": "ZOT",
+    "zakon za ogranichavane na administrativnoto regulirane i administrativniya kontrol varhu stopanskata deynost": "ZOARAK",
+    "zakon za ogranichavane na plashtaniyata v broy": "ZOPB",
+    "zakon za orazhiyata, boepripasite, vzrivnite veshtestva i pirotehnicheskite izdeliya": "ZOBVVP",
+    "zakon za otgovornostta za predotvratyavane i otstranyavane na ekologichni shteti": "ZOPOEX",
+    "zakon za otnemane na nezakonno pridobitoto imushtestvo (zagl. izm. - dv, br. 84 ot 2023 g., v sila ot 06.10.2023 g.)": "ZONPI",
+    "zakon za pazarite na finansovi instrumenti": "ZPFI",
+    "zakon za pazarite na kriptoaktivi": "ZPK",
+    "zakon za pochvite": "ZP",
+    "zakon za podpomagane i finansova kompensatsiya na postradali ot prestapleniya": "ZPFKPP",
+    "zakon za pokritite obligatsii": "ZPO",
+    "zakon za potrebitelskiya kredit": "ZPK2",
+    "zakon za pravnata pomosht": "ZPP2",
+    "zakon za predostavyane na finansovi uslugi ot razstoyanie": "ZPFUR",
+    "zakon za predostavyane na tsifrovo sadarzhanie i tsifrovi uslugi i za prodazhba na stoki": "ZPCSCU",
+    "zakon za predpriyatiyata na sotsialnata i solidarna ikonomika": "ZPSSI",
+    "zakon za preduchilishtnoto i uchilishtnoto obrazovanie": "ZPUO",
+    "zakon za preminavaneto prez i prebivavaneto na teritoriyata na republika balgariya na sayuznicheski i na chuzhdi vaorazheni sili": "ZPPPTR",
+    "zakon za prilagane na razporedbi na zakona za darzhavniya byudzhet na republika balgariya za 2021 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2021 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2021 g.": "ZPRZDB",
+    "zakon za prilagane na razporedbi na zakona za darzhavniya byudzhet na republika balgariya za 2022 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2022 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2022 g.": "ZPRZDB2",
+    "zakon za priznavane, izpalnenie i izprashtane na aktove za konfiskatsiya ili otnemane i resheniya za nalagane na finansovi sanktsii (zagl. izm. - dv, br. 56 ot 2022 g.)": "ZPIIAK",
+    "zakon za priznavane, izpalnenie i izprashtane na aktove za nalagane na merki za protsesualna prinuda, razlichni ot merkite, iziskvashti zadarzhane": "ZPIIAN",
+    "zakon za priznavane, izpalnenie i izprashtane na sadebni aktove za nalagane na nakazanie lishavane ot svoboda ili na merki, vklyuchvashti lishavane ot svoboda": "ZPIISA",
+    "zakon za priznavane, izpalnenie i izprashtane na sadebni resheniya i resheniya za probatsiya s ogled uprazhnyavane na nadzor varhu probatsionnite merki i alternativnite sanktsii": "ZPIISR",
+    "zakon za priznavane, izpalnenie, postanovyavane i izprashtane na aktove za obezpechavane na imushtestvo (zagl. izm. - dv, br. 16 ot 2018 g., izm. - dv, br. 56 ot 2022 g.)": "ZPIPIA",
+    "zakon za protivodeystvie na koruptsiyata sred litsa, zaemashti publichni dlazhnosti": "ZPKSLZ",
+    "zakon za protivodeystvie na terorizma": "ZPT",
+    "zakon za publichnite predpriyatiya": "ZPP3",
+    "zakon za razvitieto na akademichniya sastav v republika balgariya": "ZRASRB",
+    "zakon za regionalnoto razvitie": "ZRR",
+    "zakon za registar bulstat": "ZRB",
+    "zakon za rezerva na vaorazhenite sili na republika balgariya": "ZRVSRB",
+    "zakon za sabiraneto na prihodi i izvarshvaneto na razhodi prez 2025 g. do priemaneto na zakona za darzhavniya byudzhet na republika balgariya za 2025 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2025 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2025 g.": "ZSPIRP",
+    "zakon za sabiraneto na prihodi i izvarshvaneto na razhodi prez 2026 g. do priemaneto na zakona za darzhavniya byudzhet na republika balgariya za 2026 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2026 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2026 g.": "ZSPIRP2",
+    "zakon za sadebnata vlast": "ZSV",
+    "zakon za sahranenie na vagleroden dioksid v zemnite nedra": "ZSVDZN",
+    "zakon za saslovnata organizatsiya na magistar-farmatsevtite": "ZSOM",
+    "zakon za saslovnata organizatsiya na veterinarnite lekari v balgariya": "ZSOVLB",
+    "zakon za schetovodstvoto": "ZS3",
+    "zakon za smetnata palata": "ZSP",
+    "zakon za sotsialnite uslugi": "ZSU",
+    "zakon za targovskiya registar i registara na yuridicheskite litsa s nestopanska tsel (zagl. izm. - dv, br. 74 ot 2016 g., v sila ot 01.01.2018 g.)": "ZTRRUL",
+    "zakon za transliteratsiyata": "ZT",
+    "zakon za trudovata migratsiya i trudovata mobilnost": "ZTMTM",
+    "zakon za turizma": "ZT2",
+    "zakon za upravlenie i funktsionirane na sistemata za zashtita na natsionalnata sigurnost": "ZUFSZN",
+    "zakon za upravlenie na agrohranitelnata veriga": "ZUAV",
+    "zakon za upravlenie na etazhnata sobstvenost": "ZUES",
+    "zakon za upravlenie na otpadatsite": "ZUO",
+    "zakon za urezhdane na nyakoi trudovi i osiguritelni prava na balgarski grazhdani": "ZUNTOP",
+    "zakon za ustanovyavane na trudov i osiguritelen stazh po sadeben red": "ZUTOSS",
+    "zakon za ustroystvoto i zastroyavaneto na stolichnata obshtina": "ZUZSO",
+    "zakon za vavezhdane na evroto v republika balgariya": "ZVERB",
+    "zakon za vazstanovyavane na nadvnesen aktsiz za upotrebyavani avtomobili": "ZVNAUA",
+    "zakon za voennata politsiya": "ZVP",
+    "zakon za voennite pametnitsi": "ZVP2",
+    "zakon za voennoinvalidite i voennopostradalite": "ZVV",
+    "zakon za voennoto razuznavane": "ZVR",
+    "zakon za zakrivane na agentsiyata za chuzhdestranna pomosht": "ZZAQP",
+    "zakon za zapasite ot neft i neftoprodukti": "ZZNN",
+    "zakon za zashtita na litsata, podavashti signali ili publichno opovestyavashti informatsiya za narusheniya": "ZZLPSI",
+    "zakon za zashtita na potrebitelite": "ZZP",
+    "zakon za zashtita na rasteniyata": "ZZR",
+    "zakon za zashtita na targovskata tayna": "ZZTT",
+    "zakon za zashtita na zhivotnite": "ZZJ",
+    "zakon za zashtita pri bedstviya": "ZZB",
+    "zakon za zdravnoto osiguryavane": "ZZO",
+    "zarids": "ZARIDS",
+    "zbabh": "ZBABH",
+    "zbbr": "ZBBR",
+    "zbdoo": "ZBDOO",
+    "zbdoo2": "ZBDOO2",
+    "zbje": "ZBJE",
+    "zbnzk": "ZBNZK",
+    "zbnzk2": "ZBNZK2",
+    "zbt": "ZBT",
+    "zbta": "ZBTA",
+    "zdbrb2": "ZDBRB2",
+    "zddfl": "ZDDFL",
+    "zdds": "ZDDS",
+    "zdfgud": "ZDFGUD",
+    "zdfi": "ZDFI",
+    "zdkisd": "ZDKISD",
+    "zdnfk": "ZDNFK",
+    "zdp": "ZDP",
+    "zdp2": "ZDP2",
+    "zdpd": "ZDPD",
+    "zdpu": "ZDPU",
+    "zdrdop": "ZDRDOP",
+    "zds": "ZDS",
+    "zdssic": "ZDSSIC",
+    "zee": "ZEE",
+    "zeeza": "ZEEZA",
+    "zei": "ZEI",
+    "zesmfi": "ZESMFI",
+    "zevi": "ZEVI",
+    "zezr": "ZEZR",
+    "zezz": "ZEZZ",
+    "zfsakm": "ZFSAKM",
+    "zfukps": "ZFUKPS",
+    "zfvs": "ZFVS",
+    "zg": "ZG",
+    "zgmo": "ZGMO",
+    "zh": "ZH",
+    "zh2": "ZH2",
+    "zhu": "ZHU",
+    "zidpu": "ZIDPU",
+    "zifodr": "ZIFODR",
+    "zikkbk": "ZIKKBK",
+    "zikrsm": "ZIKRSM",
+    "zinzps": "ZINZPS",
+    "zip": "ZIP",
+    "zire": "ZIRE",
+    "zit": "ZIT",
+    "zk": "ZK",
+    "zk2": "ZK2",
+    "zki": "ZKI",
+    "zknip": "ZKNIP",
+    "zkpomo": "ZKPOMO",
+    "zkrpt": "ZKRPT",
+    "zks": "ZKS",
+    "zksd": "ZKSD",
+    "zlphm": "ZLPHM",
+    "zm2": "ZM2",
+    "zm4": "ZM4",
+    "zmgo": "ZMGO",
+    "zmi": "ZMI",
+    "zmr": "ZMR",
+    "zmvr": "ZMVR",
+    "znaf": "ZNAF",
+    "znnii": "ZNNII",
+    "zno": "ZNO",
+    "zns": "ZNS",
+    "znso": "ZNSO",
+    "znsspe": "ZNSSPE",
+    "zoarak": "ZOARAK",
+    "zob": "ZOB",
+    "zobvvp": "ZOBVVP",
+    "zonpi": "ZONPI",
+    "zop": "ZOP",
+    "zopb": "ZOPB",
+    "zopoex": "ZOPOEX",
+    "zot": "ZOT",
+    "zp": "ZP",
+    "zpcscu": "ZPCSCU",
+    "zpfi": "ZPFI",
+    "zpfkpp": "ZPFKPP",
+    "zpfur": "ZPFUR",
+    "zpiiak": "ZPIIAK",
+    "zpiian": "ZPIIAN",
+    "zpiisa": "ZPIISA",
+    "zpiisr": "ZPIISR",
+    "zpipia": "ZPIPIA",
+    "zpk": "ZPK",
+    "zpk2": "ZPK2",
+    "zpkslz": "ZPKSLZ",
+    "zpo": "ZPO",
+    "zpp2": "ZPP2",
+    "zpp3": "ZPP3",
+    "zppptr": "ZPPPTR",
+    "zprzdb": "ZPRZDB",
+    "zprzdb2": "ZPRZDB2",
+    "zpssi": "ZPSSI",
+    "zpt": "ZPT",
+    "zpuo": "ZPUO",
+    "zqod": "ZQOD",
+    "zrasrb": "ZRASRB",
+    "zrb": "ZRB",
+    "zrr": "ZRR",
+    "zrvsrb": "ZRVSRB",
+    "zs3": "ZS3",
+    "zsom": "ZSOM",
+    "zsovlb": "ZSOVLB",
+    "zsp": "ZSP",
+    "zspirp": "ZSPIRP",
+    "zspirp2": "ZSPIRP2",
+    "zsu": "ZSU",
+    "zsv": "ZSV",
+    "zsvdzn": "ZSVDZN",
+    "zt": "ZT",
+    "zt2": "ZT2",
+    "ztmtm": "ZTMTM",
+    "ztrrul": "ZTRRUL",
+    "zuav": "ZUAV",
+    "zues": "ZUES",
+    "zufszn": "ZUFSZN",
+    "zuntop": "ZUNTOP",
+    "zuo": "ZUO",
+    "zutoss": "ZUTOSS",
+    "zuzso": "ZUZSO",
+    "zverb": "ZVERB",
+    "zvnaua": "ZVNAUA",
+    "zvp": "ZVP",
+    "zvp2": "ZVP2",
+    "zvr": "ZVR",
+    "zvv": "ZVV",
+    "zzaqp": "ZZAQP",
+    "zzb": "ZZB",
+    "zzj": "ZZJ",
+    "zzlpsi": "ZZLPSI",
+    "zznn": "ZZNN",
+    "zzo": "ZZO",
+    "zzp": "ZZP",
+    "zzr": "ZZR",
+    "zztt": "ZZTT"
+  },
+  "backward": {
+    "ZESMFI": {},
+    "ZZB": {
+      "9": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "19": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "41": [
+        {
+          "lawCode": "ZDP",
+          "article": "91"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZMVR",
+          "article": "124"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        }
+      ],
+      "8а": [
+        {
+          "lawCode": "ZESMFI",
+          "article": "21"
+        }
+      ]
+    },
+    "ZIP": {},
+    "ZEE": {
+      "12": [
+        {
+          "lawCode": "ZEVI",
+          "article": "11"
+        }
+      ],
+      "75": [
+        {
+          "lawCode": "ZEVI",
+          "article": "34"
+        }
+      ]
+    },
+    "ZEVI": {},
+    "ZKS": {
+      "3": [
+        {
+          "lawCode": "ZDPU",
+          "article": "42"
+        }
+      ]
+    },
+    "ZDPU": {
+      "2": [
+        {
+          "lawCode": "ZIDPU",
+          "article": "92"
+        }
+      ]
+    },
+    "ZUO": {
+      "6": [
+        {
+          "lawCode": "ZEVI",
+          "article": "3а"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZIP",
+          "article": "35"
+        }
+      ],
+      "64": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ]
+    },
+    "ZOARAK": {
+      "7": [
+        {
+          "lawCode": "KZ",
+          "article": "184"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "18"
+        }
+      ],
+      "7а": [
+        {
+          "lawCode": "ZESMFI",
+          "article": "6"
+        }
+      ]
+    },
+    "KZ": {
+      "12": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZS3",
+          "article": "78"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        }
+      ],
+      "34": [
+        {
+          "lawCode": "ZZO",
+          "article": "111"
+        }
+      ],
+      "123": [
+        {
+          "lawCode": "ZZO",
+          "article": "111"
+        }
+      ],
+      "233": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "301"
+        },
+        {
+          "lawCode": "ZS3",
+          "article": "50"
+        },
+        {
+          "lawCode": "ZS3",
+          "article": "52а"
+        }
+      ],
+      "268": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "15"
+        },
+        {
+          "lawCode": "ZDNFK",
+          "article": "16"
+        }
+      ],
+      "461": [
+        {
+          "lawCode": "ZDP",
+          "article": "80а"
+        }
+      ],
+      "487": [
+        {
+          "lawCode": "ZDP",
+          "article": "179"
+        }
+      ],
+      "518": [
+        {
+          "lawCode": "ZDP",
+          "article": "125а"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "164в"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "167а"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "1661"
+        }
+      ],
+      "560": [
+        {
+          "lawCode": "ZDP",
+          "article": "164в"
+        }
+      ],
+      "574": [
+        {
+          "lawCode": "ZDP",
+          "article": "143"
+        }
+      ],
+      "638": [
+        {
+          "lawCode": "ZDP",
+          "article": "183а"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "189е"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "189ж"
+        },
+        {
+          "lawCode": "ZDP",
+          "article": "1661"
+        }
+      ],
+      "197а": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "105б"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "75б"
+        }
+      ],
+      "288б": [
+        {
+          "lawCode": "ZKI",
+          "article": "156"
+        }
+      ]
+    },
+    "ZOP": {
+      "5": [
+        {
+          "lawCode": "ZRB",
+          "article": "8а"
+        },
+        {
+          "lawCode": "ZTRRUL",
+          "article": "23"
+        }
+      ],
+      "13": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZDP",
+          "article": "99"
+        }
+      ],
+      "18": [
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "10"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "4а"
+        }
+      ],
+      "20": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "26": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "266а"
+        }
+      ],
+      "48": [
+        {
+          "lawCode": "ZIDPU",
+          "article": "59"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZPFI",
+          "article": "301"
+        }
+      ],
+      "79": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "266а"
+        }
+      ],
+      "130": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "149": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "187": [
+        {
+          "lawCode": "ZPFI",
+          "article": "301"
+        }
+      ],
+      "191": [
+        {
+          "lawCode": "ZPFI",
+          "article": "301"
+        }
+      ]
+    },
+    "ZMVR": {
+      "37": [
+        {
+          "lawCode": "ZDRDOP",
+          "article": "3"
+        }
+      ],
+      "65": [
+        {
+          "lawCode": "GPK",
+          "article": "528"
+        }
+      ],
+      "72": [
+        {
+          "lawCode": "ZZO",
+          "article": "37"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "28"
+        }
+      ],
+      "74": [
+        {
+          "lawCode": "ZEEZA",
+          "article": "42"
+        }
+      ],
+      "92": [
+        {
+          "lawCode": "IK",
+          "article": "498"
+        }
+      ],
+      "100": [
+        {
+          "lawCode": "ZSV",
+          "article": "393"
+        }
+      ],
+      "125": [
+        {
+          "lawCode": "ZVP",
+          "article": "9"
+        }
+      ],
+      "129": [
+        {
+          "lawCode": "ZDP",
+          "article": "139"
+        }
+      ],
+      "142": [
+        {
+          "lawCode": "NK2",
+          "article": "194"
+        },
+        {
+          "lawCode": "ZSP",
+          "article": "140"
+        },
+        {
+          "lawCode": "ZFVS",
+          "article": "61"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "180": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "181": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "182": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "186": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "236": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ]
+    },
+    "ZZP": {
+      "12": [
+        {
+          "lawCode": "ZEE",
+          "article": "30а"
+        }
+      ],
+      "44": [
+        {
+          "lawCode": "ZT2",
+          "article": "84"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "49": [
+        {
+          "lawCode": "ZUO",
+          "article": "160"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "ZPK2",
+          "article": "31"
+        }
+      ],
+      "166": [
+        {
+          "lawCode": "ZDP",
+          "article": "166а"
+        }
+      ],
+      "170": [
+        {
+          "lawCode": "ZH2",
+          "article": "117"
+        }
+      ],
+      "186": [
+        {
+          "lawCode": "GPK",
+          "article": "388а"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "388б"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "388е"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "388ж"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "388и"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "388п"
+        },
+        {
+          "lawCode": "ZKNIP",
+          "article": "62"
+        },
+        {
+          "lawCode": "ZPK2",
+          "article": "38"
+        },
+        {
+          "lawCode": "ZPFUR",
+          "article": "20"
+        },
+        {
+          "lawCode": "ZPCSCU",
+          "article": "56"
+        }
+      ],
+      "59г": [
+        {
+          "lawCode": "KZ",
+          "article": "332"
+        }
+      ],
+      "59в": [
+        {
+          "lawCode": "ZKNIP",
+          "article": "84"
+        }
+      ],
+      "181п": [
+        {
+          "lawCode": "ZPCSCU",
+          "article": "54"
+        }
+      ]
+    },
+    "ZPP2": {
+      "23": [
+        {
+          "lawCode": "GPK",
+          "article": "78"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "83"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "GPK",
+          "article": "78"
+        }
+      ]
+    },
+    "ZSV": {
+      "9": [
+        {
+          "lawCode": "GPK",
+          "article": "411"
+        }
+      ],
+      "55": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "67": [
+        {
+          "lawCode": "ZPP2",
+          "article": "49"
+        }
+      ],
+      "71": [
+        {
+          "lawCode": "ZPP2",
+          "article": "49"
+        }
+      ],
+      "112": [
+        {
+          "lawCode": "NK2",
+          "article": "411а"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "411г"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "490"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "144": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "145": [
+        {
+          "lawCode": "ZDFI",
+          "article": "5"
+        }
+      ],
+      "294": [
+        {
+          "lawCode": "ZMVR",
+          "article": "189"
+        }
+      ],
+      "342": [
+        {
+          "lawCode": "GPK",
+          "article": "640"
+        }
+      ],
+      "354": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "391": [
+        {
+          "lawCode": "ZINZPS",
+          "article": "286"
+        }
+      ],
+      "403": [
+        {
+          "lawCode": "NK2",
+          "article": "490"
+        }
+      ],
+      "360ж": [
+        {
+          "lawCode": "GPK",
+          "article": "102з"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "247"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "247а"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "375"
+        }
+      ],
+      "360б": [
+        {
+          "lawCode": "NK2",
+          "article": "411а"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "411г"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "490"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "173а": [
+        {
+          "lawCode": "NK2",
+          "article": "411г"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "490"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "139а": [
+        {
+          "lawCode": "ZMVR",
+          "article": "15"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "27"
+        }
+      ],
+      "175ж": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "10"
+        }
+      ]
+    },
+    "ZUES": {
+      "17": [
+        {
+          "lawCode": "ZESMFI",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZESMFI",
+          "article": "69"
+        }
+      ],
+      "40": [
+        {
+          "lawCode": "GPK",
+          "article": "280"
+        }
+      ]
+    },
+    "ZMGO": {
+      "23": [
+        {
+          "lawCode": "GPK",
+          "article": "518а"
+        }
+      ],
+      "85": [
+        {
+          "lawCode": "ZT",
+          "article": "3"
+        }
+      ]
+    },
+    "ZTRRUL": {
+      "3": [
+        {
+          "lawCode": "ZIFODR",
+          "article": "6"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZS3",
+          "article": "38"
+        }
+      ],
+      "19": [
+        {
+          "lawCode": "GPK",
+          "article": "536"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "ZS3",
+          "article": "38"
+        }
+      ],
+      "23": [
+        {
+          "lawCode": "ZSVDZN",
+          "article": "39"
+        }
+      ]
+    },
+    "ZPKSLZ": {
+      "5": [
+        {
+          "lawCode": "NK2",
+          "article": "194"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "213б"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "243а"
+        },
+        {
+          "lawCode": "NK2",
+          "article": "244а"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "ZOBVVP",
+          "article": "2"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "78"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "96"
+        }
+      ],
+      "25": [
+        {
+          "lawCode": "NK2",
+          "article": "194"
+        }
+      ],
+      "61": [
+        {
+          "lawCode": "ZDS",
+          "article": "31"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "343а"
+        }
+      ],
+      "73": [
+        {
+          "lawCode": "ZONPI",
+          "article": "108"
+        }
+      ],
+      "74": [
+        {
+          "lawCode": "ZSV",
+          "article": "19а"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "29в"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "45"
+        }
+      ],
+      "76": [
+        {
+          "lawCode": "ZOP",
+          "article": "64"
+        },
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        }
+      ]
+    },
+    "ZPUO": {
+      "10": [
+        {
+          "lawCode": "ZBJE",
+          "article": "28"
+        }
+      ],
+      "25": [
+        {
+          "lawCode": "ZTMTM",
+          "article": "79"
+        }
+      ],
+      "44": [
+        {
+          "lawCode": "ZBJE",
+          "article": "9"
+        }
+      ],
+      "49": [
+        {
+          "lawCode": "ZBJE",
+          "article": "7"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "ZBJE",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZBJE",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBJE",
+          "article": "28"
+        }
+      ],
+      "141": [
+        {
+          "lawCode": "ZMVR",
+          "article": "129"
+        }
+      ],
+      "143": [
+        {
+          "lawCode": "ZFVS",
+          "article": "85"
+        }
+      ],
+      "187": [
+        {
+          "lawCode": "ZHU",
+          "article": "31"
+        }
+      ],
+      "213": [
+        {
+          "lawCode": "ZBJE",
+          "article": "10"
+        }
+      ],
+      "282": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "4в"
+        }
+      ],
+      "283": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "50"
+        },
+        {
+          "lawCode": "ZDBRB2",
+          "article": "85"
+        },
+        {
+          "lawCode": "ZOT",
+          "article": "47"
+        }
+      ],
+      "287": [
+        {
+          "lawCode": "ZBJE",
+          "article": "28"
+        }
+      ]
+    },
+    "ZOPB": {
+      "4": [
+        {
+          "lawCode": "ZDDS",
+          "article": "90"
+        }
+      ]
+    },
+    "ZZO": {
+      "2": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "4"
+        }
+      ],
+      "23": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZMI",
+          "article": "30б"
+        }
+      ],
+      "29": [
+        {
+          "lawCode": "ZSPIRP",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "1"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        }
+      ],
+      "40": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZDDFL",
+          "article": "32"
+        },
+        {
+          "lawCode": "ZDDFL",
+          "article": "34"
+        },
+        {
+          "lawCode": "ZDDFL",
+          "article": "36"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        },
+        {
+          "lawCode": "ZG",
+          "article": "120"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZLPHM",
+          "article": "227а"
+        },
+        {
+          "lawCode": "ZLPHM",
+          "article": "262"
+        },
+        {
+          "lawCode": "ZPRZDB",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZHU",
+          "article": "73"
+        },
+        {
+          "lawCode": "ZHU",
+          "article": "99"
+        }
+      ],
+      "53": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "4"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "4"
+        }
+      ],
+      "55": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        }
+      ],
+      "58": [
+        {
+          "lawCode": "ZOP",
+          "article": "14"
+        }
+      ],
+      "59": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        }
+      ],
+      "63": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "272в"
+        },
+        {
+          "lawCode": "ZLPHM",
+          "article": "2623"
+        }
+      ],
+      "78": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "1"
+        }
+      ],
+      "55а": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "4"
+        }
+      ],
+      "80е": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "221"
+        }
+      ]
+    },
+    "ZEI": {},
+    "ZS3": {
+      "2": [
+        {
+          "lawCode": "ZKI",
+          "article": "45"
+        },
+        {
+          "lawCode": "ZM2",
+          "article": "21"
+        }
+      ],
+      "6": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZDDFL",
+          "article": "22е"
+        }
+      ],
+      "18": [
+        {
+          "lawCode": "ZDSSIC",
+          "article": "12"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "KZ",
+          "article": "650"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "19"
+        }
+      ],
+      "38": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "3б"
+        },
+        {
+          "lawCode": "ZTRRUL",
+          "article": "19"
+        },
+        {
+          "lawCode": "ZTRRUL",
+          "article": "41"
+        }
+      ],
+      "44": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "17"
+        }
+      ],
+      "52в": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "6"
+        }
+      ]
+    },
+    "ZHU": {
+      "21": [
+        {
+          "lawCode": "ZSU",
+          "article": "172"
+        }
+      ],
+      "48": [
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        }
+      ],
+      "83": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "22"
+        },
+        {
+          "lawCode": "ZOP",
+          "article": "12"
+        }
+      ]
+    },
+    "ZNSO": {
+      "23": [
+        {
+          "lawCode": "ZMVR",
+          "article": "39"
+        }
+      ],
+      "64": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "67": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "69": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ],
+      "124": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "24"
+        }
+      ]
+    },
+    "ZG": {
+      "163": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "41а"
+        },
+        {
+          "lawCode": "ZDDFL",
+          "article": "65"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "40"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "81"
+        }
+      ]
+    },
+    "ZFVS": {
+      "9": [
+        {
+          "lawCode": "ZT2",
+          "article": "129"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "ZOBVVP",
+          "article": "77"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "80"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "133"
+        }
+      ],
+      "77": [
+        {
+          "lawCode": "ZDDFL",
+          "article": "86"
+        }
+      ]
+    },
+    "ZDDFL": {
+      "9": [
+        {
+          "lawCode": "ZDDS",
+          "article": "113"
+        }
+      ],
+      "13": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        },
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "42": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        }
+      ],
+      "43": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        }
+      ],
+      "48": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        },
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "40"
+        }
+      ],
+      "55": [
+        {
+          "lawCode": "ZDDS",
+          "article": "123"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "67": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "73": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "22г": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSU",
+          "article": "172"
+        }
+      ],
+      "22в": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ]
+    },
+    "ZDDS": {
+      "72": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "100": [
+        {
+          "lawCode": "ZVNAUA",
+          "article": "10"
+        }
+      ],
+      "112": [
+        {
+          "lawCode": "ZVERB",
+          "article": "15"
+        }
+      ],
+      "114": [
+        {
+          "lawCode": "ZOP",
+          "article": "115а"
+        },
+        {
+          "lawCode": "ZK2",
+          "article": "128"
+        }
+      ],
+      "116": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "118": [
+        {
+          "lawCode": "ZARIDS",
+          "article": "2"
+        },
+        {
+          "lawCode": "ZARIDS",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZVERB",
+          "article": "60"
+        },
+        {
+          "lawCode": "ZS3",
+          "article": "7"
+        }
+      ],
+      "124": [
+        {
+          "lawCode": "ZVNAUA",
+          "article": "10"
+        }
+      ],
+      "176": [
+        {
+          "lawCode": "ZARIDS",
+          "article": "7"
+        }
+      ]
+    },
+    "ZDP2": {
+      "9": [
+        {
+          "lawCode": "ZPFI",
+          "article": "191ж"
+        }
+      ]
+    },
+    "ZH": {
+      "1": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZFVS",
+          "article": "125"
+        },
+        {
+          "lawCode": "ZFVS",
+          "article": "153"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "10б": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "10а": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "30а": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ]
+    },
+    "ZPFI": {
+      "1": [
+        {
+          "lawCode": "ZOARAK",
+          "article": "33"
+        }
+      ],
+      "4": [
+        {
+          "lawCode": "ZVERB",
+          "article": "60"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "277"
+        },
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "175б"
+        },
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "63"
+        }
+      ],
+      "5": [
+        {
+          "lawCode": "ZKI",
+          "article": "156"
+        }
+      ],
+      "6": [
+        {
+          "lawCode": "KZ",
+          "article": "68"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "35"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "16а"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "156"
+        },
+        {
+          "lawCode": "ZPK",
+          "article": "47"
+        }
+      ],
+      "10": [
+        {
+          "lawCode": "ZDSSIC",
+          "article": "13"
+        },
+        {
+          "lawCode": "ZPO",
+          "article": "48"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "35"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZKI",
+          "article": "36"
+        }
+      ],
+      "32": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "101"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "205"
+        }
+      ],
+      "33": [
+        {
+          "lawCode": "ZDDS",
+          "article": "46"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "238а"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZONPI",
+          "article": "115"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "224"
+        }
+      ],
+      "59": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "224"
+        }
+      ],
+      "71": [
+        {
+          "lawCode": "ZVERB",
+          "article": "21"
+        }
+      ],
+      "77": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "172"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "177"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "178"
+        }
+      ],
+      "85": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "105б"
+        }
+      ],
+      "90": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "100"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "204"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "212"
+        }
+      ],
+      "122": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "134": [
+        {
+          "lawCode": "ZS3",
+          "article": "62б"
+        }
+      ],
+      "152": [
+        {
+          "lawCode": "ZIFODR",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZS3",
+          "article": "78"
+        }
+      ],
+      "276": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "264"
+        }
+      ],
+      "19а": [
+        {
+          "lawCode": "ZKI",
+          "article": "36"
+        }
+      ]
+    },
+    "ZKI": {
+      "1": [
+        {
+          "lawCode": "ZDSSIC",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZDSSIC",
+          "article": "70"
+        },
+        {
+          "lawCode": "ZPK",
+          "article": "3"
+        }
+      ],
+      "2": [
+        {
+          "lawCode": "ZVERB",
+          "article": "60"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "35"
+        },
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "19а"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "61"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "69"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "82"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "96"
+        }
+      ],
+      "3": [
+        {
+          "lawCode": "KZ",
+          "article": "650"
+        },
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        },
+        {
+          "lawCode": "ZDFGUD",
+          "article": "3"
+        }
+      ],
+      "10": [
+        {
+          "lawCode": "ZPO",
+          "article": "16"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZPFI",
+          "article": "19а"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZVERB",
+          "article": "47"
+        }
+      ],
+      "60": [
+        {
+          "lawCode": "ZDDS",
+          "article": "131"
+        }
+      ],
+      "62": [
+        {
+          "lawCode": "ZDRDOP",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZDRDOP",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZDFI",
+          "article": "10"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "175д"
+        }
+      ],
+      "70": [
+        {
+          "lawCode": "ZS3",
+          "article": "62б"
+        }
+      ],
+      "76": [
+        {
+          "lawCode": "ZPO",
+          "article": "32"
+        }
+      ],
+      "94": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "15"
+        }
+      ],
+      "103": [
+        {
+          "lawCode": "ZARIDS",
+          "article": "27б"
+        },
+        {
+          "lawCode": "ZDKISD",
+          "article": "264"
+        },
+        {
+          "lawCode": "ZPK",
+          "article": "28"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "258"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "277"
+        }
+      ],
+      "122": [
+        {
+          "lawCode": "ZPO",
+          "article": "51"
+        }
+      ],
+      "133": [
+        {
+          "lawCode": "ZPO",
+          "article": "77"
+        }
+      ],
+      "151": [
+        {
+          "lawCode": "ZPO",
+          "article": "71"
+        }
+      ],
+      "28в": [
+        {
+          "lawCode": "ZBBR",
+          "article": "6"
+        }
+      ],
+      "3а": [
+        {
+          "lawCode": "ZKNIP",
+          "article": "57"
+        },
+        {
+          "lawCode": "ZKNIP",
+          "article": "84"
+        }
+      ],
+      "79в": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "13"
+        }
+      ],
+      "92д": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "15"
+        }
+      ],
+      "56а": [
+        {
+          "lawCode": "ZEZR",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "13а": [
+        {
+          "lawCode": "ZPFI",
+          "article": "8"
+        }
+      ]
+    },
+    "ZH2": {
+      "14": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "2623"
+        }
+      ],
+      "24": [
+        {
+          "lawCode": "ZLPHM",
+          "article": "229а"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZBABH",
+          "article": "14"
+        }
+      ],
+      "96": [
+        {
+          "lawCode": "ZDDS",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "103": [
+        {
+          "lawCode": "ZDDS",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "39"
+        }
+      ],
+      "106": [
+        {
+          "lawCode": "ZDDS",
+          "article": "170"
+        }
+      ],
+      "109": [
+        {
+          "lawCode": "ZUAV",
+          "article": "10"
+        }
+      ],
+      "110": [
+        {
+          "lawCode": "ZUAV",
+          "article": "11"
+        }
+      ]
+    },
+    "ZVERB": {
+      "5": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "23": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "3а"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "7"
+        }
+      ]
+    },
+    "ZDP": {
+      "2": [
+        {
+          "lawCode": "KZ",
+          "article": "481"
+        }
+      ],
+      "149": [
+        {
+          "lawCode": "ZOP",
+          "article": "47"
+        },
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        }
+      ],
+      "152": [
+        {
+          "lawCode": "KZ",
+          "article": "500"
+        }
+      ],
+      "189": [
+        {
+          "lawCode": "KZ",
+          "article": "647"
+        }
+      ],
+      "125а": [
+        {
+          "lawCode": "KZ",
+          "article": "487"
+        },
+        {
+          "lawCode": "KZ",
+          "article": "574"
+        }
+      ],
+      "167а": [
+        {
+          "lawCode": "KZ",
+          "article": "647"
+        }
+      ],
+      "150а": [
+        {
+          "lawCode": "ZT2",
+          "article": "232"
+        }
+      ]
+    },
+    "ZTMTM": {
+      "13": [
+        {
+          "lawCode": "ZOP",
+          "article": "54"
+        }
+      ]
+    },
+    "ZFUKPS": {
+      "2": [
+        {
+          "lawCode": "ZOP",
+          "article": "237б"
+        }
+      ],
+      "13": [
+        {
+          "lawCode": "ZOP",
+          "article": "237б"
+        },
+        {
+          "lawCode": "ZOPB",
+          "article": "4а"
+        }
+      ]
+    },
+    "ZONPI": {
+      "16": [
+        {
+          "lawCode": "ZOBVVP",
+          "article": "217"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        }
+      ]
+    },
+    "ZARIDS": {
+      "2": [
+        {
+          "lawCode": "ZZNN",
+          "article": "38"
+        }
+      ],
+      "5": [
+        {
+          "lawCode": "ZK2",
+          "article": "148"
+        }
+      ],
+      "23": [
+        {
+          "lawCode": "ZZNN",
+          "article": "39"
+        }
+      ],
+      "27в": [
+        {
+          "lawCode": "ZK2",
+          "article": "146"
+        }
+      ]
+    },
+    "ZRB": {
+      "6": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "41"
+        }
+      ]
+    },
+    "ZPPPTR": {
+      "43": [
+        {
+          "lawCode": "KZ",
+          "article": "489"
+        }
+      ]
+    },
+    "ZSOM": {},
+    "ZSP": {
+      "1": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "6": [
+        {
+          "lawCode": "ZZO",
+          "article": "70"
+        }
+      ],
+      "57": [
+        {
+          "lawCode": "ZZO",
+          "article": "72"
+        }
+      ],
+      "58": [
+        {
+          "lawCode": "NK2",
+          "article": "127"
+        }
+      ],
+      "74": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "75": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "76": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "87": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "96": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "98": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ],
+      "107": [
+        {
+          "lawCode": "ZPKSLZ",
+          "article": "118"
+        }
+      ]
+    },
+    "ZDKISD": {
+      "59": [
+        {
+          "lawCode": "ZKI",
+          "article": "57"
+        }
+      ],
+      "64": [
+        {
+          "lawCode": "ZVERB",
+          "article": "21"
+        }
+      ],
+      "86": [
+        {
+          "lawCode": "ZDNFK",
+          "article": "23"
+        }
+      ]
+    },
+    "ZPO": {
+      "2": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "277"
+        }
+      ],
+      "26": [
+        {
+          "lawCode": "ZKI",
+          "article": "124"
+        }
+      ]
+    },
+    "ZDFI": {
+      "19": [
+        {
+          "lawCode": "NK2",
+          "article": "127"
+        }
+      ]
+    },
+    "ZINZPS": {
+      "155": [
+        {
+          "lawCode": "NK2",
+          "article": "439а"
+        }
+      ]
+    },
+    "ZPFKPP": {
+      "7б": [
+        {
+          "lawCode": "NK2",
+          "article": "490"
+        }
+      ]
+    },
+    "ZT2": {
+      "7": [
+        {
+          "lawCode": "ZFVS",
+          "article": "36"
+        }
+      ]
+    },
+    "ZK2": {
+      "42": [
+        {
+          "lawCode": "ZPP3",
+          "article": "33"
+        }
+      ]
+    },
+    "ZBT": {},
+    "ZZNN": {
+      "38": [
+        {
+          "lawCode": "ZEVI",
+          "article": "50"
+        }
+      ]
+    },
+    "ZKPOMO": {},
+    "ZZR": {
+      "3": [
+        {
+          "lawCode": "ZUAV",
+          "article": "10"
+        }
+      ],
+      "30": [
+        {
+          "lawCode": "ZBABH",
+          "article": "13"
+        }
+      ],
+      "71": [
+        {
+          "lawCode": "ZBABH",
+          "article": "13"
+        }
+      ]
+    },
+    "ZLPHM": {
+      "31": [
+        {
+          "lawCode": "ZBNZK2",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        }
+      ],
+      "103": [
+        {
+          "lawCode": "ZMI",
+          "article": "36"
+        },
+        {
+          "lawCode": "ZMI",
+          "article": "44"
+        },
+        {
+          "lawCode": "ZMI",
+          "article": "45"
+        }
+      ],
+      "168": [
+        {
+          "lawCode": "ZZO",
+          "article": "66"
+        }
+      ],
+      "259": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "52"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "56"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "111"
+        }
+      ],
+      "262": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "20"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "24"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45а"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "56"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "72"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "75"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "111"
+        }
+      ],
+      "229а": [
+        {
+          "lawCode": "ZBABH",
+          "article": "14"
+        }
+      ],
+      "262в": [
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        }
+      ],
+      "261а": [
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        }
+      ],
+      "272в": [
+        {
+          "lawCode": "ZZO",
+          "article": "66"
+        }
+      ]
+    },
+    "ZEEZA": {
+      "26": [
+        {
+          "lawCode": "ZEZR",
+          "article": "26"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZMVR",
+          "article": "116"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZPIISA",
+          "article": "28"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "ZEZR",
+          "article": "26"
+        }
+      ]
+    },
+    "ZMI": {
+      "30а": [
+        {
+          "lawCode": "ZBNZK",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBNZK2",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "45"
+        },
+        {
+          "lawCode": "ZZO",
+          "article": "111"
+        },
+        {
+          "lawCode": "ZHU",
+          "article": "73"
+        }
+      ]
+    },
+    "ZSOVLB": {},
+    "ZBABH": {
+      "3": [
+        {
+          "lawCode": "ZZR",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZH2",
+          "article": "112"
+        },
+        {
+          "lawCode": "ZH2",
+          "article": "140"
+        }
+      ]
+    },
+    "ZUAV": {
+      "33": [
+        {
+          "lawCode": "ZZR",
+          "article": "32"
+        }
+      ]
+    },
+    "ZNO": {
+      "5": [
+        {
+          "lawCode": "ZPO",
+          "article": "6"
+        }
+      ],
+      "15": [
+        {
+          "lawCode": "ZG",
+          "article": "277"
+        },
+        {
+          "lawCode": "ZKNIP",
+          "article": "50"
+        }
+      ],
+      "21": [
+        {
+          "lawCode": "ZDSSIC",
+          "article": "22"
+        }
+      ]
+    },
+    "ZRASRB": {},
+    "ZPK2": {
+      "11": [
+        {
+          "lawCode": "ZKNIP",
+          "article": "84"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZVERB",
+          "article": "44"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZZP",
+          "article": "56"
+        }
+      ]
+    },
+    "ZNAF": {},
+    "ZDPD": {},
+    "ZUFSZN": {
+      "9": [
+        {
+          "lawCode": "ZK",
+          "article": "10"
+        }
+      ]
+    },
+    "ZDS": {
+      "77": [
+        {
+          "lawCode": "ZMVR",
+          "article": "189"
+        }
+      ]
+    },
+    "ZSPIRP": {},
+    "ZSU": {
+      "15": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZPRZDB",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        }
+      ]
+    },
+    "ZSPIRP2": {
+      "5": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ],
+      "3а": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "67"
+        }
+      ]
+    },
+    "ZPP3": {
+      "2": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "115"
+        }
+      ]
+    },
+    "ZPIISR": {
+      "3": [
+        {
+          "lawCode": "ZEZZ",
+          "article": "19"
+        }
+      ]
+    },
+    "ZPIIAN": {
+      "2": [
+        {
+          "lawCode": "ZEZZ",
+          "article": "19"
+        }
+      ]
+    },
+    "ZPIISA": {
+      "29": [
+        {
+          "lawCode": "ZEEZA",
+          "article": "40"
+        }
+      ]
+    },
+    "ZNSSPE": {},
+    "ZK": {
+      "3": [
+        {
+          "lawCode": "ZZO",
+          "article": "68"
+        },
+        {
+          "lawCode": "ZSV",
+          "article": "409"
+        }
+      ],
+      "4": [
+        {
+          "lawCode": "ZSV",
+          "article": "30"
+        }
+      ]
+    },
+    "ZRR": {
+      "4": [
+        {
+          "lawCode": "ZEE",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZEE",
+          "article": "12"
+        }
+      ]
+    },
+    "ZDRDOP": {},
+    "ZZTT": {
+      "7": [
+        {
+          "lawCode": "ZZLPSI",
+          "article": "36"
+        }
+      ]
+    },
+    "ZPCSCU": {
+      "39": [
+        {
+          "lawCode": "ZZP",
+          "article": "233"
+        }
+      ]
+    },
+    "ZOBVVP": {
+      "14": [
+        {
+          "lawCode": "ZIKKBK",
+          "article": "10"
+        }
+      ],
+      "58": [
+        {
+          "lawCode": "ZIKKBK",
+          "article": "12"
+        }
+      ],
+      "100": [
+        {
+          "lawCode": "ZIKKBK",
+          "article": "18"
+        }
+      ],
+      "95а": [
+        {
+          "lawCode": "ZPT",
+          "article": "48"
+        }
+      ]
+    },
+    "ZQOD": {
+      "5": [
+        {
+          "lawCode": "ZIKKBK",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZIKKBK",
+          "article": "19"
+        },
+        {
+          "lawCode": "ZIKKBK",
+          "article": "42"
+        },
+        {
+          "lawCode": "ZOBVVP",
+          "article": "217"
+        }
+      ],
+      "46": [
+        {
+          "lawCode": "ZPP2",
+          "article": "49"
+        }
+      ]
+    },
+    "ZIDPU": {},
+    "ZDSSIC": {},
+    "ZIFODR": {
+      "4": [
+        {
+          "lawCode": "ZK2",
+          "article": "60"
+        }
+      ]
+    },
+    "ZDNFK": {
+      "3": [
+        {
+          "lawCode": "ZKI",
+          "article": "97б"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "251б"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZKI",
+          "article": "35г"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "99"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "229е"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "230"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "251"
+        }
+      ]
+    },
+    "ZKNIP": {
+      "24": [
+        {
+          "lawCode": "ZKI",
+          "article": "60"
+        }
+      ]
+    },
+    "ZEZR": {
+      "31": [
+        {
+          "lawCode": "ZKI",
+          "article": "62"
+        }
+      ]
+    },
+    "IK": {},
+    "ZVP": {
+      "13": [
+        {
+          "lawCode": "ZPP2",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "25"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "28"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "30"
+        }
+      ]
+    },
+    "ZFSAKM": {},
+    "ZGMO": {
+      "66": [
+        {
+          "lawCode": "ZH2",
+          "article": "83"
+        }
+      ],
+      "108": [
+        {
+          "lawCode": "ZUAV",
+          "article": "12"
+        }
+      ],
+      "109": [
+        {
+          "lawCode": "ZUAV",
+          "article": "10"
+        },
+        {
+          "lawCode": "ZUAV",
+          "article": "13"
+        },
+        {
+          "lawCode": "ZUAV",
+          "article": "14"
+        },
+        {
+          "lawCode": "ZUAV",
+          "article": "15"
+        }
+      ],
+      "111": [
+        {
+          "lawCode": "ZUAV",
+          "article": "16"
+        }
+      ]
+    },
+    "ZZJ": {
+      "59": [
+        {
+          "lawCode": "ZUAV",
+          "article": "10"
+        }
+      ]
+    },
+    "ZM4": {
+      "8": [
+        {
+          "lawCode": "ZH",
+          "article": "10а"
+        }
+      ]
+    },
+    "ZPT": {
+      "39": [
+        {
+          "lawCode": "ZQOD",
+          "article": "66"
+        }
+      ]
+    },
+    "ZNNII": {}
+  }
+}

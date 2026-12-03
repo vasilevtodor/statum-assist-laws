@@ -1,0 +1,125 @@
+{
+  "number": 43,
+  "year": 2011,
+  "publishedAt": "2011-06-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "51155",
+      "title": "Закон за изменение и допълнение на Закона за частната охранителна дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51155",
+      "textSha256": "6cc44f9d85e7234c2a458c5504312ef5f5dab2cb3374f741752721ff27bb7861",
+      "path": "materials/51155.md",
+      "targetLawCodes": [
+        "ZQOD",
+        "ZOBVVP",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "51156",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51156",
+      "textSha256": "3e77d0c1c539c02bd5e8429766df1dc92d4238e684ca314b81d62c034fc1b0be",
+      "path": "materials/51156.md",
+      "targetLawCodes": [
+        "ZNZ",
+        "ZQRB",
+        "ZPPK",
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "51675",
+      "title": "Решение за промени в ръководството и състава на Комисията по икономическата политика, енергетика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51676",
+      "title": "Решение за създаване на Временна комисия за обсъждане на Законопроект за изменение и допълнение на Конституцията на Република България, вх. № 154-01-50, внесен на 26 май 2011 г. от група народни представители",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51677",
+      "title": "Решение за приемане на Процедурни правила за провеждане на избор за попълване на квотата на Народното събрание във Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51677",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51716",
+      "title": "Решение за приемане на Енергийна стратегия на Република България до 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51196",
+      "title": "Постановление № 147 от 26 май 2011 г. за приемане на Списък на оръжията и Списък на изделията и технологиите с двойна употреба, които подлежат на контрол при внос",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51196",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51475",
+      "title": "Постановление № 151 от 30 май 2011 г. за приемане на Наредба за реда за оформяне, подаване и разглеждане на опозиции по Закона за марките и географските означения",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51476",
+      "title": "Постановление № 152 от 30 май 2011 г. за приемане на Наредба за реда и начина за съхранение на опасни химични вещества и смеси",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51477",
+      "title": "Постановление № 153 от 30 май 2011 г. за изменение и допълнение на Наредбата за Националния геофонд, приета с Постановление № 264 на Министерския съвет от 1999 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51651",
+      "title": "Постановление № 154 от 2 юни 2011 г. за изменение и допълнение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51651",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51277",
+      "title": "Наредба № 4 от 27 май 2011 г. за условията и реда за допускане и явяване на изпит по чл. 186, ал. 3, т. 3 от Закона за здравето на граждани на трети държави, придобили професионална квалификация по медицинска професия и/или специалност в областта на здравеопазването в трета държава",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51231",
+      "title": "Наредба № РД-07-2 от 25 май 2011 г. за определяне на изискванията към квалификацията на лицата по чл. 14, ал. 1, т. 4 – 7, чл. 36, ал. 1 и чл. 134, ал. 3 на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Министерство на труда и социалната политика, Министерство на вътрешните работи, Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51231",
+      "targetLawCodes": []
+    }
+  ]
+}

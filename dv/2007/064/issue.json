@@ -1,0 +1,125 @@
+{
+  "number": 64,
+  "year": 2007,
+  "publishedAt": "2007-08-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4030",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4030",
+      "textSha256": "67f842740d47798b7fd29d96596a977db32a7dd0c76985b047e5e50876991b67",
+      "path": "materials/4030.md",
+      "targetLawCodes": [
+        "ZZP",
+        "ZZK"
+      ]
+    },
+    {
+      "idMat": "4031",
+      "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4031",
+      "textSha256": "015d9617b747a9989de96662f5b2cebb4a3d594d016697d0838ada75eacc5668",
+      "path": "materials/4031.md",
+      "targetLawCodes": [
+        "ZOZZ"
+      ]
+    },
+    {
+      "idMat": "4032",
+      "title": "Закон за изменение и допълнение на Закона за горите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4032",
+      "textSha256": "efe1efb78e05aa973bf73434192b6e07be99c17579d272d16740ece73931b4d3",
+      "path": "materials/4032.md",
+      "targetLawCodes": [
+        "ZG",
+        "ZLOD",
+        "ZBR"
+      ]
+    },
+    {
+      "idMat": "4033",
+      "title": "Закон за изменение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4033",
+      "textSha256": "5fb8ef0f51ee3c1633af0a8eafaa61163fe60a85b96534262e2b12a971ce80e5",
+      "path": "materials/4033.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "4034",
+      "title": "Закон за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4034",
+      "targetLawCodes": [],
+      "textSha256": "5d12489451e7b7dcdfa159b29c41a7ae06d3a0e57796444821e96a6f240e6c95",
+      "path": "materials/4034.md"
+    },
+    {
+      "idMat": "4035",
+      "title": "Решение във връзка с началото на седмата сесия на 40-то Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4035",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4036",
+      "title": "Постановление № 178 от 27 юли 2007 г. за изменение и допълнение на Наредбата за регулиране на цените на природния газ, приета с Постановление № 131 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4036",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4037",
+      "title": "Постановление № 179 от 27 юли 2007 г. за изменение и допълнение на Правилника за прилагане на Закона за интеграция на хората с увреждания, приет с Постановление № 343 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4037",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4038",
+      "title": "Постановление № 180 от 27 юли 2007 г. за приемане на детайлни правила за допустимост на разходите по Оперативна програма “Развитие на човешките ресурси”, съфинансирана от Европейския социален фонд, за финансовата рамка 2007 - 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4038",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4039",
+      "title": "Решение № 507 от 27 юли 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 6 от Закона за подземните богатства - скалнооблицовъчни материали - варовици, от находище “Румянцево”, община Луковит, област Ловеч",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4039",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4040",
+      "title": "Решение № 508 от 27 юли 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 6 от Закона за подземните богатства - скалнооблицовъчни материали - варовици, от находище “Ябланица”, община Ябланица, област Ловеч",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4041",
+      "title": "Наредба за изменение и допълнение на Наредба № 17 от 2000 г. за условията и реда за предписване и отпускане на лекарства на ветераните от войните",
+      "issuer": "Министерство на здравеопазването, Министерство на финансите, Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4041",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "idMat": "238811",
+  "title": "Закон за изменение и допълнение на Закона за пазарите на финансови инструменти",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238811",
+  "textSha256": "7f5566c967b5aac1a44aa3683eb477d4adee722aa81234c1746abbee307dd051",
+  "path": "materials/238811.md",
+  "targetLawCodes": [
+    "ZPFI",
+    "ZVERB",
+    "ZDKISD",
+    "ZKFN",
+    "ZKI",
+    "ZPPCK"
+  ]
+}

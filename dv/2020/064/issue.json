@@ -1,0 +1,42 @@
+{
+  "number": 64,
+  "year": 2020,
+  "publishedAt": "2020-07-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "149882",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149882",
+      "textSha256": "7c4688a403cc32714d61bd6d4971b4b06d299d0967f9ea713492b3da7a69933d",
+      "path": "materials/149882.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZPFI",
+        "ZKFN",
+        "ZKI",
+        "ZDKISD",
+        "KZ",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "149801",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2018 г. за условията и реда за изплащане, намаляване или отказ за изплащане, или за оттегляне на изплатената финансова помощ за мерките и подмерките по чл. 9б, т. 2 от Закона за подпомагане на земеделските производители",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149831",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2008 г. за създаването и поддържането на специализираните карти и регистри на обектите по чл. 6, ал. 4 и 5 от Закона за устройството на Черноморското крайбрежие",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149831",
+      "targetLawCodes": []
+    }
+  ]
+}

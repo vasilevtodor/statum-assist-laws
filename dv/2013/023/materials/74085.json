@@ -1,0 +1,18 @@
+{
+  "idMat": "74085",
+  "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=74085",
+  "textSha256": "a558bd5690bbc31dae37ad1cbae8a9b5b11101b8c7d51e76f982bea534c1560f",
+  "path": "materials/74085.md",
+  "targetLawCodes": [
+    "ZDDS",
+    "ZDDFL",
+    "ZKPO",
+    "ZZO",
+    "ZAP",
+    "ZE",
+    "ZPSK"
+  ]
+}

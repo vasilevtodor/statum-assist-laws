@@ -1,0 +1,90 @@
+{
+  "number": 38,
+  "year": 2004,
+  "publishedAt": "2004-05-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "21036",
+      "title": "Закон за изменение и допълнение на Закона за публичност на имуществото на лица, заемащи висши държавни длъжности",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21036",
+      "textSha256": "a268e45602cdd194d682c39a3b283fa1dd7732a1377d46ed89c3525e52d79eda",
+      "path": "materials/21036.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21037",
+      "title": "Закон за изменение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21037",
+      "textSha256": "152ee7e85c6181dd117df6a033e63beae56186073c76ae970fc96eca6254f163",
+      "path": "materials/21037.md",
+      "targetLawCodes": [
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "21038",
+      "title": "Закон за изменение и допълнение на Закона за Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21038",
+      "textSha256": "6a04412cf63c9f4f1e9b75b5344072eb10a57155fb411009f64d2f9613812f29",
+      "path": "materials/21038.md",
+      "targetLawCodes": [
+        "ZSP"
+      ]
+    },
+    {
+      "idMat": "21039",
+      "title": "Указ № 139 за насрочване на нов избор за кмет на община Трекляно, област Кюстендил, на 24 юли 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21039",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21040",
+      "title": "Спогодба между правителството на Република България и правителството на Чешката република за сътрудничество в международния комбиниран транспорт",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21041",
+      "title": "Споразумение между правителството на Република България и правителството на Република Албания за сътрудничество в областта на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21041",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21042",
+      "title": "Наредба № 18 от 21 април 2004 г. за условията и реда за предоставяне на безвъзмездна финансова помощ за изпълнение на дейностите по мярка “Техническа помощ” по Специалната предприсъединителна програма на Европейския съюз за развитие на земеделието и селските райони в Република България (САПАРД)",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21043",
+      "title": "Решение № 3915 от 29 април 2004 г. по административно дело № 10980 от 2003 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21044",
+      "title": "Решение № 3916 от 29 април 2004 г. по административно дело № 11188 от 2003 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21044",
+      "targetLawCodes": []
+    }
+  ]
+}

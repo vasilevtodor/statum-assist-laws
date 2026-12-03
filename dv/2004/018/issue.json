@@ -1,0 +1,158 @@
+{
+  "number": 18,
+  "year": 2004,
+  "publishedAt": "2004-03-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "21520",
+      "title": "Закон за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21520",
+      "textSha256": "db68961c7eacb53e6970e35cc1562deb886711a90be2aac0639ddb9dc097ad49",
+      "path": "materials/21520.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21521",
+      "title": "Закон за изменение и допълнение на Закона за животновъдството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21521",
+      "textSha256": "992e5a1411387aefb79a4c2711478c1361f6432bf7faf92d5c78892206527526",
+      "path": "materials/21521.md",
+      "targetLawCodes": [
+        "ZJ"
+      ]
+    },
+    {
+      "idMat": "21522",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Сърбия и Черна гора за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21563",
+      "title": "Решение за създаване на Временна комисия за проучване на данните по твърденията за финансиране на Българската социалистическа партия от режима на Саддам Хюсеин в Ирак",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21550",
+      "title": "Решение за даване на съгласие за водене на преговори и сключване на Изменение № 1 към Финансовия договор между Република България и Европейската инвестиционна банка (Проект “България - Гранични преходи по Трансевропейската пътна мрежа”)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21551",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21552",
+      "title": "Указ № 51 за утвърждаване нови граници на община Кубрат, област Разград, и община Сливо поле, област Русе",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21552",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21553",
+      "title": "Постановление № 39 от 25 февруари 2004 г. за изменение на Устройствения правилник на Министерството на правосъдието, приет с Постановление № 192 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21553",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21554",
+      "title": "Постановление № 42 от 26 февруари 2004 г. за изменение и допълнение на Наредбата за определяне на позитивен лекарствен списък в Република България, приета с Постановление № 304 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21554",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21555",
+      "title": "Постановление № 43 от 26 февруари 2004 г. за приемане на Наредба за образуване на средствата за работна заплата в търговските дружества с над 50 на сто държавно или общинско участие през 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21564",
+      "title": "Постановление № 47 от 1 март 2004 г. за приемане на Единен класификатор на длъжностите в администрацията и на Наредба за прилагане на Единния класификатор на длъжностите в администрацията",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21564",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21565",
+      "title": "Постановление № 48 от 1 март 2004 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21565",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21566",
+      "title": "Решение № 107 от 24 февруари 2004 г. за административно-териториални промени в границите на общините Кубрат, област Разград, и Сливо поле, област Русе",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21556",
+      "title": "Наредба № 5 от 5 февруари 2004 г. за производство и търговия на горски репродуктивни материали",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21567",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2001 г. за сигнализация на пътищата с пътна маркировка",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи, Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21567",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21568",
+      "title": "Наредба за изменение и допълнение на Наредба № 17 от 2001 г. за регулиране на движението по пътищата със светлинни сигнали",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи, Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21557",
+      "title": "Наредба за изменение и допълнение на Наредба № 18 от 2001 г. за сигнализация на пътищата с пътни знаци",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи, Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21558",
+      "title": "Наредба № 55 от 29 януари 2004 г. за проектиране и строителство на железопътни линии, железопътни гари, железопътни прелези и други елементи от железопътната инфраструктура",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21558",
+      "targetLawCodes": []
+    }
+  ]
+}

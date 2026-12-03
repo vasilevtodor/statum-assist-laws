@@ -1,0 +1,46 @@
+{
+  "law_code": "ZBT",
+  "law_title": "Закон за безмитната търговия",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2006-12-22",
+      "path": "versions/2006-12-22.md"
+    },
+    {
+      "date": "2008-06-06",
+      "path": "versions/2008-06-06.md",
+      "diff_from_prev": "diffs/2006-12-22_to_2008-06-06.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2008-06-06_to_2016-06-07.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2018-01-01.diff"
+    },
+    {
+      "date": "2019-01-07",
+      "path": "versions/2019-01-07.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2019-01-07.diff"
+    },
+    {
+      "date": "2019-05-20",
+      "path": "versions/2019-05-20.md",
+      "diff_from_prev": "diffs/2019-01-07_to_2019-05-20.diff"
+    },
+    {
+      "date": "2020-01-01",
+      "path": "versions/2020-01-01.md",
+      "diff_from_prev": "diffs/2019-05-20_to_2020-01-01.diff"
+    },
+    {
+      "date": "2021-01-01",
+      "path": "versions/2021-01-01.md",
+      "diff_from_prev": "diffs/2020-01-01_to_2021-01-01.diff"
+    }
+  ]
+}

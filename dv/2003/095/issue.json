@@ -1,0 +1,118 @@
+{
+  "number": 95,
+  "year": 2003,
+  "publishedAt": "2003-10-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123132",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123132",
+      "textSha256": "60b689d25474480ec32a96437d220b9263068829117bb9fa318ff9cab5d28cad",
+      "path": "materials/123132.md",
+      "targetLawCodes": [
+        "ZDS3",
+        "KT",
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "123133",
+      "title": "Решение за избиране подуправител на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123133",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123135",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123134",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123136",
+      "title": "Постановление № 232 от 21 октомври 2003 г. за изменение и допълнение на Правилника за структурата, организацията и дейността на Националния съвет за закрила на детето, приет с Постановление № 38 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123137",
+      "title": "Постановление № 233 от 21 октомври 2003 г. за изменение и допълнение на Постановление № 141 на Министерския съвет от 2000 г. за изплащане на еднократно парично обезщетение на освободените работници и служители от едноличните търговски дружества с държавно имущество от подотрасъл „Въгледобив\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123138",
+      "title": "Постановление № 234 от 21 октомври 2003 г. за приемане на Наредба за условията и реда за организиране на дейностите по държавните резерви и военновременните запаси",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123139",
+      "title": "Договор между Република България и Република Тунис за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123139",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123140",
+      "title": "Споразумение между Министерството на икономиката на Република България и Корпуса на мира на Съединените американски щати в Република България относно Програмата за стопанско развитие на Корпуса на мира",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123141",
+      "title": "Меморандум между правителството на Република България и правителството на Република Сърбия за сътрудничество в борбата срещу тероризма, организираната престъпност, незаконния трафик на наркотични вещества и прекурсори, нелегалната миграция и други престъпления",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123142",
+      "title": "Наредба № I-221 от 13 октомври 2003 г. за реда за извършване на полицейска регистрация",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123142",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123143",
+      "title": "Наредба № 24 от 20 октомври 2003 г. за санитарно-хигиенните изисквания към дискотеките",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123144",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2002 г. за условията и реда за придобиване на правоспособност по заваряване",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123144",
+      "targetLawCodes": []
+    }
+  ]
+}

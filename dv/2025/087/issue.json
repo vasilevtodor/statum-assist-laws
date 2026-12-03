@@ -1,0 +1,147 @@
+{
+  "number": 87,
+  "year": 2025,
+  "publishedAt": "2025-10-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "237772",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237772",
+      "textSha256": "b10336cc48cf403069b0f4169b527ead4ddcb4b8585c33876d19f243de3ae5db",
+      "path": "materials/237772.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "237771",
+      "title": "Закон за изменение и допълнeние на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237771",
+      "textSha256": "c78c2e3b625c880ce3e7604fb060299f67806824d7e95bbeb9e156bc4b99d633",
+      "path": "materials/237771.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZKAIIP"
+      ]
+    },
+    {
+      "idMat": "237808",
+      "title": "Закон за изменение на Закона за Националната служба за охрана",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237808",
+      "textSha256": "6cb7fec2637231f02c31e751859114e78b6bcd001abb1519e4c3b430e60cce7b",
+      "path": "materials/237808.md",
+      "targetLawCodes": [
+        "ZNSO"
+      ]
+    },
+    {
+      "idMat": "238064",
+      "title": "Закон за изменение и допълнение на Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238064",
+      "textSha256": "aff7d683a7dee08ea52af8cfa500fe1cb7fd72cfeae4bf313ae0ba2dee6c6fad",
+      "path": "materials/238064.md",
+      "targetLawCodes": [
+        "ZZNN",
+        "ZNFL",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "238068",
+      "title": "Закон за ратифициране на Протокола между правителството на Република България и правителството на Румъния за изменение на Споразумението между правителството на Република България и правителството на Румъния за трансгранично полицейско сътрудничество по наказателноправни въпроси, подписано във Видин на 19 май 2009 г., подписан на 16 юни 2025 г. в София и на 18 юни 2025 г. в Букурещ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238141",
+      "title": "Указ № 175 за награждаване на проф. Мария Добрикова с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238142",
+      "title": "Указ № 176 за награждаване на д-р Мария Кошкова с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238142",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238203",
+      "title": "Указ № 177 за връщане за ново обсъждане в Народното събрание на Закона за изменение на Закона за Държавна агенция „Национална сигурност“, приет от 51-вото Народно събрание на 2 октомври 2025 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238143",
+      "title": "Постановление № 209 от 13 октомври 2025 г. за одобряване на Тарифа за таксите, събирани от Агенцията за ядрено регулиране по Закона за безопасно използване на ядрената енергия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238087",
+      "title": "Наредба № 28 от 9 октомври 2025 г. за придобиване на квалификация по професията „Експлоатация и сделки с недвижими имоти“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238087",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238136",
+      "title": "Наредба № 29 от 10 октомври 2025 г. за придобиване на квалификация по професията „Устойчива мода“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238137",
+      "title": "Наредба № 30 от 10 октомври 2025 г. за придобиване на квалификация по професията „Производство на модни аксесоари“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238138",
+      "title": "Наредба № 31 от 10 октомври 2025 г. за придобиване на квалификация по професията „Обувно производство“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238139",
+      "title": "Наредба № 32 от 10 октомври 2025 г. за придобиване на квалификация по професията „Дигитален дизайн на текстил“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238139",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237819",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 16.12.2010 г. за проверките по реда на държавния пристанищен контрол",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237819",
+      "targetLawCodes": []
+    }
+  ]
+}

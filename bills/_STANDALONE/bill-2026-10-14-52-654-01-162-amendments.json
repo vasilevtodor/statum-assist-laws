@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167592",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167592",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-654-01-162.pdf",
+    "filename": "52-654-01-162.pdf",
+    "expectedSignature": "52-654-01-162",
+    "pdfSha256": "6eead75d0f728ff292fe62c72678494f7d35499ed726c104b056bfe4846cf7df",
+    "pageCount": 8,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "f7830d6290f09207254b0f67beeb3bfd330bf2d8404df77fff6e9ae7d0d89f0a",
+    "normalizedTextHash": "7b21d3dd51037c5398e0d0e188e1644db644d7c8bdf03403ce920f833d5396a8",
+    "parliamentTitle": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+    "primaryLawCode": "_STANDALONE",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-10-25T18:28:16.496Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект променя начина, по който се избират ръководителите на три ключови служби за сигурност: Държавна агенция „Национална сигурност“ (ДАНС), Държавна агенция „Разузнаване“ (ДАР) и Държавна агенция „Технически операции“ (ДАТО). Основната цел е преминаване от парламентарен избор към назначаване с указ на президента.\n\nОсновни промени:\n- **Назначаване от президента**: Председателите на трите агенции вече ще се назначават с указ на президента, вместо да бъдат избирани от Народното събрание.\n- **Задължително изслушване**: Преди назначаването, кандидатите ще преминават през задължително изслушване в съответната парламентарна комисия, която осъществява контрол върху дейността на агенцията.\n- **Докладване**: Комисията ще изготвя доклад от изслушването, който ще се предоставя на Министерския съвет и на президента.\n- **Преходни правила**: Настоящите ръководители ще довършат мандатите си, а всички текущи процедури за избор от Народното събрание се прекратяват.",
+    "en": "This bill modifies the appointment process for the heads of three key security agencies: the State Agency for National Security (SANS), the State Intelligence Agency (SIA), and the State Agency for Technical Operations (SATO). The primary change shifts the authority from parliamentary election to appointment via presidential decree.\n\nKey changes:\n- **Presidential Appointment**: The heads of the three agencies will now be appointed by a decree from the President of the Republic, rather than being elected by the National Assembly.\n- **Mandatory Hearing**: Before an appointment is made, candidates must undergo a mandatory hearing before the relevant parliamentary committee responsible for overseeing the agency's activities.\n- **Reporting**: The committee will provide a report on the hearing to the Council of Ministers and the President.\n- **Transitional Provisions**: Current agency heads will continue to serve until the end of their terms, and any ongoing selection procedures initiated by the National Assembly will be terminated."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

@@ -1,0 +1,150 @@
+{
+  "number": 14,
+  "year": 2023,
+  "publishedAt": "2023-02-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "185825",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185825",
+      "textSha256": "261f24c2943f766cfc9417c8e453c79ecab8b28a44fcb9d8f47fe7a03f62484e",
+      "path": "materials/185825.md",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "ZPPPTR"
+      ]
+    },
+    {
+      "idMat": "185824",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185824",
+      "textSha256": "6be9d715d71758ba9c55215a5cb6ac7b712cf0522c00c270b556b1c6425c561c",
+      "path": "materials/185824.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "185826",
+      "title": "Закон за денонсиране на Споразумението за основаването на Международната инвестиционна банка и на Споразумението за организацията и дейността на Международната банка за икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185826",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185903",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185903",
+      "textSha256": "29cfda832c99bf4f0150a09db8ba8c2f4dd3b2c2dc9bfd8455e46c2196c1f35e",
+      "path": "materials/185903.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "185904",
+      "title": "Закон за ратифициране на Гаранционното споразумение между Република България („Гарант“) и ИНГ Банк Н.В. („ИНГ Банк“) във връзка с Договора за дългосрочен кредит в размер 49 071 661 евро, сключен между ИНГ Банк Н.В. и „Булгартрансгаз“ ЕАД на 25 януари 2023 г., подписано от българска страна на 25 януари 2023 г. в София и от страна на ИНГ Банк Н.В. чрез ИНГ Банк Н.В. – клон София, на 25 януари 2023 г. в София",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185940",
+      "title": "Решение за приемане на Национална стратегия за младежта 2021 – 2030 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "186160",
+      "title": "Указ № 32 за освобождаване на Светлана Сашова Стойчева-Етрополски от длъжността извънреден и пълномощен посланик на Република България в Канада",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=186160",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "186161",
+      "title": "Указ № 33 за назначаване на Пламен Георгиев Георгиев за извънреден и пълномощен посланик на Република България в Канада със седалище в гр. Отава",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=186161",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185941",
+      "title": "Постановление № 18 от 2 февруари 2023 г. за приемане на Наредба за изискванията към някои захари, предназначени за консумация от човека",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185942",
+      "title": "Постановление № 19 от 2 февруари 2023 г. за изменение и допълнение на Устройствения правилник на Държавна агенция „Безопасност на движението по пътищата“, приет с Постановление № 21 на Министерския съвет от 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "186080",
+      "title": "Постановление № 20 от 6 февруари 2023 г. за приемане на план-сметка за разходите/трансферите по подготовката и произвеждането на изборите за народни представители на 2 април 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=186080",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185800",
+      "title": "Споразумение за дарение на медицинска апаратура и лични предпазни средства между Министерството на здравеопазването на Република България и Свободна държава Бавария",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185761",
+      "title": "Наредба за изменение на Наредба № 8121з-919 от 13 юли 2017 г. за размера на основните месечни възнаграждения на държавните служители по чл. 142, ал. 1, т. 1 и ал. 3 от Закона за Министерството на вътрешните работи и размера на началните и максималните заплати за длъжност на лицата, работещи по трудово правоотношение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185761",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185702",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 26.03.1999 г. за реда и начина за измерване на емисиите на вредни вещества, изпускани в атмосферния въздух от обекти с неподвижни източници",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185702",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185740",
+      "title": "Определение от 15 юли 2022 г. по административно дело № 5915 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185740",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185741",
+      "title": "Определение № 8643 от 6 октомври 2022 г. по административно дело № 7650 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185741",
+      "targetLawCodes": []
+    }
+  ]
+}

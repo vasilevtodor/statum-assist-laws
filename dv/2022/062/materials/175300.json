@@ -1,0 +1,16 @@
+{
+  "idMat": "175300",
+  "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=175300",
+  "textSha256": "a606786703af7cfb7aa52ebdf216888e63c627a5da866aaccc2dc0991bd492aa",
+  "path": "materials/175300.md",
+  "targetLawCodes": [
+    "ZSV",
+    "ZSRS",
+    "ZZKI",
+    "ZMVR",
+    "ZM3"
+  ]
+}

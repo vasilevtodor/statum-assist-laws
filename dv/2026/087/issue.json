@@ -1,0 +1,106 @@
+{
+  "number": 87,
+  "year": 2026,
+  "publishedAt": "2026-09-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "245888",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245888",
+      "textSha256": "0148fcb82b6d39a3a008042220691c3f21ce66b3efc99fdd28b1396c37d50818",
+      "path": "materials/245888.md",
+      "targetLawCodes": [
+        "ZZP",
+        "KZ",
+        "ZPUPS",
+        "ZPCSCU",
+        "ZKNIP",
+        "ZPK2",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "246026",
+      "title": "Решение по Отчета за дейността на Съвета за електронни медии за 2025 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246026",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246006",
+      "title": "Постановление № 143 от 17 септември 2026 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246006",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246007",
+      "title": "Постановление № 144 от 17 септември 2026 г. за определяне размера на линията на бедност за страната за 2027 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246007",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246009",
+      "title": "Постановление № 145 от 17 септември 2026 г. за одобряване на допълнителни разходи за 2026 г. по бюджетите на Министерството на образованието и науката, на Министерството на културата и на Министерството на младежта и спорта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246010",
+      "title": "Постановление № 146 от 17 септември 2026 г. за одобряване на допълнителни разходи/трансфери по бюджета на Министерството на културата и по бюджетите на общините за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246010",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246011",
+      "title": "Постановление № 147 от 17 септември 2026 г. за одобряване на допълнителен трансфер за Българската национална телевизия за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245929",
+      "title": "Споразумение относно тълкуването и прилагането на Договора за Eнергийната харта, подписано на 18 февруари 2026 г. в Брюксел",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245901",
+      "title": "Инструкция № 3 от 30 юли 2026 г. за условията и реда за координация на изпълнението на дейностите, произтичащи от прилагането на Регламент (ЕС) 2022/2065 на Европейския парламент и на Съвета от 19 октомври 2022 г. относно единния пазар на цифрови услуги и за изменение на Директива 2000/31/ЕО (Акт за цифровите услуги)",
+      "issuer": "Комисия за регулиране на съобщенията, Съвет за електронни медии, Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245901",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246055",
+      "title": "Решение № 262-ПВР от 22 септември 2026 г. относно утвърждаване на образци на изборни книжа за произвеждане на изборите за президент и вицепрезидент на републиката на 25 октомври 2026 г.",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246055",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246056",
+      "title": "Решение № 263-МИ от 22 септември 2026 г. относно изменение и допълнение на Решение № 2939-МИ от 18 януари 2024 г. на ЦИК",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246056",
+      "targetLawCodes": []
+    }
+  ]
+}

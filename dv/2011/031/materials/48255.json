@@ -1,0 +1,14 @@
+{
+  "idMat": "48255",
+  "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48255",
+  "textSha256": "6ab253d9db6052f99cc05b531e817874d8510b9eafb81ec97dd1a34d9c658b54",
+  "path": "materials/48255.md",
+  "targetLawCodes": [
+    "ZDDFL",
+    "ZKPO",
+    "ZMDT"
+  ]
+}

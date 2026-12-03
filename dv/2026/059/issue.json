@@ -1,0 +1,95 @@
+{
+  "number": 59,
+  "year": 2026,
+  "publishedAt": "2026-06-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "244229",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244229",
+      "textSha256": "7ef358f0944d894e6dbd4642724ec0327f55f6f418cd02865bdb8a1b912381ce",
+      "path": "materials/244229.md",
+      "targetLawCodes": [
+        "ZVP",
+        "ZEEZA",
+        "ZMVR",
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "244268",
+      "title": "Закон за ратифициране на Първо изменение и потвърждаване на Споразумението за финансов принос между Европейския съюз и Република България по отношение на Раздел „Държава членка“ по Програма InvestEU",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244268",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244403",
+      "title": "Указ № 220 за насрочване на частичен избор за кмет на кметство Съдийско поле, община Нова Загора, област Сливен, на 18 октомври 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244403",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244269",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 4.02.2019 г. за треньорските кадри",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244269",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244330",
+      "title": "Наредба № H-4 от 15 юни 2026 г. за придобиване на квалификация по професията „Сержант (Старшина за ВМС) – логистик“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244331",
+      "title": "Наредба № H-5 от 15 юни 2026 г. за придобиване на квалификация по професията „Сержант (Старшина за ВМС) – киберсигурност и кибероперации“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244240",
+      "title": "Решение № 5764 от 28 май 2026 г. по административно дело № 524 от 2026 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244270",
+      "title": "Решение № 10493 от 28 октомври 2025 г. по административно дело № 7050 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244271",
+      "title": "Решение № 6471 от 11 юни 2026 г. по административно дело № 12336 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244248",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Помирителната комисия за платежни спорове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244248",
+      "targetLawCodes": []
+    }
+  ]
+}

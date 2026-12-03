@@ -1,0 +1,97 @@
+{
+  "number": 18,
+  "year": 2014,
+  "publishedAt": "2014-03-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "83120",
+      "title": "Закон за изменение и допълнение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83120",
+      "textSha256": "92d63458d6bba41e6cf74fa0832610df7bb7c5261e8f0f099eb5c96200972947",
+      "path": "materials/83120.md",
+      "targetLawCodes": [
+        "ZLPHM",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "83122",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83122",
+      "textSha256": "05b9d6fa1feee33f7df03c2769f8f6755a70d73a51d417b74736bf2152113b8d",
+      "path": "materials/83122.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "83106",
+      "title": "Решение за удължаване срока на действие на Временната анкетна комисия за проверка и установяване на всички обстоятелства около сделката за продажбата на летище „Божурище“ през 2005 г., както и процедурата по обявяване на летището за паметник на културата през 2008 г. и 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83106",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83155",
+      "title": "Указ № 31 за връщане за ново обсъждане в Народното събрание на Изборния кодекс, приет от ХLIІ Народно събрание на 21 февруари 2014 г., и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83155",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83029",
+      "title": "Постановление № 37 от 25 февруари 2014 г. за одобряване на допълнителни разходи за изпълнение на дейности, свързани с инициативите за 2014 г. по Плана за овладяване на кризисната ситуация, възникнала вследствие на засиления миграционен натиск към територията на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83029",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83030",
+      "title": "Решение № 102 от 25 февруари 2014 г. за приемане на Отчета за изпълнението на Националната статистическа програма и за дейността на Националния статистически институт през 2013 г. и за приемане на Националната статистическа програма за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83030",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "82981",
+      "title": "Меморандум за разбирателство между правителството на Република България и правителството на Съединените американски щати относно финансирана от Съединените американски щати техническа помощ",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=82981",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83027",
+      "title": "Наредба за изменение на Наредба № 25 от 1999 г. за оказване на спешна медицинска помощ",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83027",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83077",
+      "title": "Наредба за изменение на Наредба № 19 от 2004 г. за производство и търговия на посадъчен материал от зеленчукови култури",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83077",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83076",
+      "title": "Наредба за изменение на Наредба № 96 от 2006 г. за търговия на посевен материал от зеленчукови култури на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83076",
+      "targetLawCodes": []
+    }
+  ]
+}

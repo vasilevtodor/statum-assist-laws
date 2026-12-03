@@ -1,0 +1,118 @@
+{
+  "number": 16,
+  "year": 2024,
+  "publishedAt": "2024-02-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "206602",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206602",
+      "textSha256": "102d2e8a8e44ce569311c58e7e292bce847b8443e705c91135f758fc0db4b3ea",
+      "path": "materials/206602.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206603",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206603",
+      "textSha256": "a8b9e221fe452b3c50c5cd7b360504997efdb19cc7b510fb9562c5ece634beb9",
+      "path": "materials/206603.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZOZZ",
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "206761",
+      "title": "Закон за изменение и допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206761",
+      "textSha256": "e1b9caaeefa491c867221e204a5244d56b3bd450ae6487157c2d7fb29c15dfce",
+      "path": "materials/206761.md",
+      "targetLawCodes": [
+        "ZZRK",
+        "ZNLOZB"
+      ]
+    },
+    {
+      "idMat": "206606",
+      "title": "Закон за ратифициране на измененията на чл. 1 и чл. 12, параграф 1 от Споразумението за създаване на Европейска банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206606",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206605",
+      "title": "Закон за ратифициране на Изменението на чл. ІІІ, Раздел 3 от Учредителния договор на Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206604",
+      "title": "Закон за ратифициране на Споразумение за многогодишна подкрепа за изпълнение на Плана за оценка на Програма „Образование“ 2021 – 2027 г. между Министерството на образованието и науката на Република България, Изпълнителна агенция „Програма за образование“ и Организацията за икономическо сътрудничество и развитие, подписано на 25 юли 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "206760",
+      "title": "Закон за изменение и допълнение на Закона за устройството на Черноморското крайбрежие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=206760",
+      "textSha256": "4ea1bf4487c99cab0966c37b01e3ec9ccce229e4acb25d819b8c7f7996162165",
+      "path": "materials/206760.md",
+      "targetLawCodes": [
+        "ZUQK"
+      ]
+    },
+    {
+      "idMat": "207142",
+      "title": "Закон за изменение и допълнение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207142",
+      "textSha256": "787c3f6efb65a31730189796cf1202948edfa4726905ec38241da7ad78887220",
+      "path": "materials/207142.md",
+      "targetLawCodes": [
+        "ZLPHM",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "207700",
+      "title": "Указ № 32 за награждаване на г-жа Айлин Секизкьок – извънреден и пълномощен посланик на Република Турция в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207701",
+      "title": "Указ № 33 за насрочване на частичен избор за кмет на кметство Баня, община Несебър, област Бургас, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207701",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207163",
+      "title": "Изменение и допълнение на Приложение А на Стокхолмската конвенция за устойчивите органични замърсители с включване на нови химични вещества",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207163",
+      "targetLawCodes": []
+    }
+  ]
+}

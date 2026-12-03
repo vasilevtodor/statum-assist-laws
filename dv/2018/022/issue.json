@@ -1,0 +1,113 @@
+{
+  "number": 22,
+  "year": 2018,
+  "publishedAt": "2018-03-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123900",
+      "title": "Закон за ратифициране на Изменението от Кигали на Монреалския протокол за веществата, които нарушават озоновия слой",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123921",
+      "title": "Закон за изменение и допълнение на Закона за Селскостопанската академия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123921",
+      "textSha256": "bdd059ba6045107ace186eb0467e4603f2e9cf6d2ef7b4c7f371200add776dfe",
+      "path": "materials/123921.md",
+      "targetLawCodes": [
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "124093",
+      "title": "Закон за изменение и допълнение на Закона за банковата несъстоятелност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124093",
+      "textSha256": "3dd1a9ff07f7928d12157307f48467168baaefbb3c2a1e5eb992070954575ddb",
+      "path": "materials/124093.md",
+      "targetLawCodes": [
+        "ZBN",
+        "ZKI"
+      ]
+    },
+    {
+      "idMat": "124091",
+      "title": "Решение за избиране на председател на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124091",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124076",
+      "title": "Указ № 66 за освобождаване на Валентин Делчев Порязов от длъжността извънреден и пълномощен посланик на Република България в Кралство Швеция",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124076",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124077",
+      "title": "Указ № 67 за освобождаване на Емилия Иванова Кралева от длъжността извънреден и пълномощен посланик на Република България в Република Гърция със седалище в гр. Атина",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124077",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124092",
+      "title": "Постановление № 33 от 8 март 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124062",
+      "title": "Решение № 140 от 7 март 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Св. св. Константин и Елена – малък плаж“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124062",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124063",
+      "title": "Решение № 141 от 7 март 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Слънчев ден“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124063",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124064",
+      "title": "Решение № 142 от 7 март 2018 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж „Св. св. Константин и Елена – север“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124064",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123942",
+      "title": "Наредба № 58 от 28 февруари 2018 г. за изискванията за защита на финансовите инструменти и паричните средства на клиенти, за управление на продукти и за предоставяне или получаване на възнаграждения, комисиони, други парични или непарични облаги",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124098",
+      "title": "Решение № 11779 от 5 октомври 2017 г. по административно дело № 5798 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124098",
+      "targetLawCodes": []
+    }
+  ]
+}

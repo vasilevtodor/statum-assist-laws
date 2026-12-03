@@ -1,0 +1,13 @@
+{
+  "idMat": "201987",
+  "title": "Закон за изменение и допълнение на Семейния кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201987",
+  "textSha256": "530739253969cbfce0763068257e9a4ee720c0d8333ca161df3dc662a934f9f7",
+  "path": "materials/201987.md",
+  "targetLawCodes": [
+    "ZSP2",
+    "ZZD3"
+  ]
+}

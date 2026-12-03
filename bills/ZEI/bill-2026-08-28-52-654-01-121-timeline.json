@@ -1,0 +1,81 @@
+{
+  "billId": "167522",
+  "lastScraped": "2026-11-28",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-08-28",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-08-31",
+      "subEvents": [
+        {
+          "date": "2026-09-11",
+          "committee": "Комисия по вътрешна сигурност и обществен ред"
+        },
+        {
+          "date": "2026-09-23",
+          "committee": "Комисия по иновациите и дигиталната трансформация"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-09-17",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-09-21",
+      "subEvents": [
+        {
+          "date": "2026-09-25",
+          "committee": "Комисия по вътрешна сигурност и обществен ред",
+          "amendmentCount": 1
+        }
+      ]
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-10-01",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 95/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по вътрешна сигурност и обществен ред",
+      "leading": true,
+      "id": "3800"
+    },
+    {
+      "name": "Комисия по иновациите и дигиталната трансформация",
+      "leading": false,
+      "id": "3809"
+    }
+  ]
+}

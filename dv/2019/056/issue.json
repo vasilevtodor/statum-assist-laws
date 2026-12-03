@@ -1,0 +1,353 @@
+{
+  "number": 56,
+  "year": 2019,
+  "publishedAt": "2019-07-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "139379",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139379",
+      "textSha256": "04853423726cb0320bc151599f59c140b33969da5c2280099bc00f68205a0227",
+      "path": "materials/139379.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "139407",
+      "title": "Закон за ратифициране на Протокола за изменение на Договора между Република България и Руската федерация за социална сигурност от 27 февруари 2009 г., подписан на 4 март 2019 г. в София",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139407",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139551",
+      "title": "Закон за изменение и допълнение на Закона за устройството на Черноморското крайбрежие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139551",
+      "textSha256": "65176a9694ac915b2d8893fe1d77a0c91a2fae4cf9d32e8a5a29e50213793328",
+      "path": "materials/139551.md",
+      "targetLawCodes": [
+        "ZUQK",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "139582",
+      "title": "Решение за избиране на заместник-председател на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139582",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139583",
+      "title": "Решение за промяна в ръководството на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139583",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139584",
+      "title": "Решение за промяна в състава на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139584",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139585",
+      "title": "Решение за промяна в ръководството на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139586",
+      "title": "Решение за попълване състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139587",
+      "title": "Решение за промени в състава и ръководството на постоянната делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139587",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139588",
+      "title": "Решение за промяна в състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139588",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139589",
+      "title": "Решение за попълване състава на пос­тоянната делегация на Народното събрание в Парламентарната асамблея на Организацията за сигурност и сътрудничество в Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139589",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139590",
+      "title": "Решение за промяна в състава и ръководството на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139590",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139591",
+      "title": "Решение за промяна в състава на Комисията по икономическа политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139591",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139592",
+      "title": "Решение за промени в състава и ръководството на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139592",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139593",
+      "title": "Решение за промяна в състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139593",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139594",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139594",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139595",
+      "title": "Решение за промени в състава и ръководството на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139595",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139596",
+      "title": "Решение за попълване състава и ръководството на Комисията за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139596",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139597",
+      "title": "Решение за попълване състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139598",
+      "title": "Решение за промени в състава на Комисията за наблюдение на приходните агенции и борба със сивата икономика и контрабандата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139598",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139599",
+      "title": "Решение за промени в състава на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139600",
+      "title": "Решение за промени в състава и ръководството на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139601",
+      "title": "Решение за промяна в състава на Комисията по регио­нална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139602",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Парламентарната асамблея на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139603",
+      "title": "Решение за попълване състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139640",
+      "title": "Решение за промяна в състава и ръководството на Комисията по взаимодействието с неправителствените организации и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139640",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139639",
+      "title": "Решение за удължаване срока на действие на Временната анкетна комисия за проучване на всички данни, факти и обстоятелства по повод изнесените в европейски и български медии твърдения за скандалната подкупна схема при придобиване на българско гражданство от чужди граждани",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139639",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139670",
+      "title": "Указ № 160 за награждаване на г-жа Ирит Лилиан – извънреден и пълномощен посланик на Държавата Израел в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139569",
+      "title": "Указ № 163 за насрочване на избори за общински съветници и за кметове на 27 октомври 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139569",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139570",
+      "title": "Постановление № 172 от 11 юли 2019 г. за изменение и допълнение на Наредбата за административното обслужване, приета с Постановление № 246 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139570",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139571",
+      "title": "Постановление № 173 от 11 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139571",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139572",
+      "title": "Постановление № 174 от 11 юли 2019 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139572",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139573",
+      "title": "Постановление № 175 от 11 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Комисията за публичен надзор над регистрираните одитори за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139573",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139641",
+      "title": "Постановление № 176 от 12 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2019 г. във връзка с Механизма за бежанците в Турция",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139641",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139642",
+      "title": "Постановление № 177 от 12 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на земеделието, храните и горите за 2019 г. за предприемане на допълнителни мерки и действия по отношение на предотвратяване разпространението на заболяването Африканска чума по свинете на територията на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139642",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139643",
+      "title": "Постановление № 178 от 12 юли 2019 г. за допълнение на Постановление № 91 на Министерския съвет от 2001 г. за утвърждаване на Списък на държавите и организациите, спрямо които Република България прилага забрана или ограничения върху продажбата и доставките на въоръжение и свързаното с него оборудване, в съответствие с резолюции на Съвета за сигурност на ООН и решения на Европейския съюз и на Организацията за сигурност и сътрудничество в Европа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139518",
+      "title": "Споразумение за предоставяне на консултантски услуги между Министерството на регионалното развитие и благоустройството на Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139518",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139507",
+      "title": "Наредба № 6 от 9 юли 2019 г. за реда и условията за провеждане на диагностика, профилактика и контрол на отделни заразни болести на дихателната система",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139506",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2013 г. за условията и реда за сортоизпитване, признаване, вписване и отписване на сортовете растения във и от Официалната сортова листа на Република България",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139515",
+      "title": "Решение № 9920 от 19 юли 2018 г. по административно дело № 1672 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139515",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139516",
+      "title": "Решение № 2225 от 15 февруари 2019 г. по административно дело № 1672 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139516",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139606",
+      "title": "Решение № 539-НС от 11 юли 2019 г. относно обявяване на Красимир Георгиев Ципов за народен представител от Двадесет и пети изборен район – София",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139606",
+      "targetLawCodes": []
+    }
+  ]
+}

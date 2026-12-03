@@ -1,0 +1,149 @@
+{
+  "number": 27,
+  "year": 2014,
+  "publishedAt": "2014-03-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "83504",
+      "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83504",
+      "textSha256": "5509a24df8407194fb4702403d6007cb57b61d448657bd62f2aaae8fd192e91d",
+      "path": "materials/83504.md",
+      "targetLawCodes": [
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "83505",
+      "title": "Закон за изменение и допълнение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83505",
+      "textSha256": "0b933e020aa593b1434912d5ed6c4676c8d90474fbf342eeb5f86a86e1b71aa0",
+      "path": "materials/83505.md",
+      "targetLawCodes": [
+        "ZZBUT",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "83506",
+      "title": "Закон за изменение и допълнение на Закона за интеграция на хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83506",
+      "textSha256": "967b517438afbd862d1afbe425d3f670f38405a4d9cae68ab84e85e9ccc48d15",
+      "path": "materials/83506.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83548",
+      "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83548",
+      "textSha256": "da0eb8c8187450db0be6d4800f98eaabe94d5147e20a678fc82d535372f3d8b4",
+      "path": "materials/83548.md",
+      "targetLawCodes": [
+        "ZKI",
+        "ZDKISD",
+        "ZDNFK"
+      ]
+    },
+    {
+      "idMat": "83549",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83549",
+      "textSha256": "ebae299a9ef3cff0452b4cdeeeb4b2f73ee84eae3c75be1bcfa690fb56aafd48",
+      "path": "materials/83549.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "83645",
+      "title": "Решение за прекратяване на пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83645",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83607",
+      "title": "Решение № 4 от 11 март 2014 г. по конституционно дело № 12 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83607",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83544",
+      "title": "Постановление № 58 от 14 март 2014 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83544",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83579",
+      "title": "Постановление № 61 от 17 март 2014 г. за изменение и допълнение на Тарифата за таксите, които се събират от Комисията за регулиране на съобщенията по Закона за електронните съобщения, приета с Постанов­ление № 374 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83579",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83580",
+      "title": "Постановление № 62 от 17 март 2014 г. за изменение и допълнение на Наредбата за безопасната експлоатация и техническия надзор на асансьори, приета с Постановление № 75 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83580",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83503",
+      "title": "Женевска конвенция от 12 август 1949 г. относно закрила на цивилните лица във време на война",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83492",
+      "title": "Наредба № РД-16-301 от 10 март 2014 г. за обстоятелствата, подлежа­щи на вписване в регистрите на лицата, извършващи сертифициране на сгради и обследване за енергийна ефективност на промишлени системи, реда за получаване на информация от регистрите, условията и реда за придобиване на квалификация и необходимите технически средства за извършване на дейностите по обследване и сертифициране",
+      "issuer": "Министерство на икономиката и енергетиката, Министерство на регионалното развитие",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83492",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83596",
+      "title": "Наредба № 27 от 13 март 2014 г. за статистиката на платежния баланс, международната инвестиционна позиция и статистиката на ценните книжа",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83596",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83597",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 2009 г. за лицензиране на платежните институции, дружествата за електронни пари и операторите на платежни системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83725",
+      "title": "Решение № 2936-НС от 20 март 2014 г. за обявяване за избран за народен представител в 25. многомандатен изборен район – София, Иван Йорданов Божилов от листата на ПП „ГЕРБ“ на мястото на Доброслав Дилянов Димитров",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83725",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": 103,
+  "year": 2018,
+  "publishedAt": "2018-12-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "132563",
+      "title": "Закон за държавния бюджет на Република България за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132563",
+      "textSha256": "b3170c914103b40b2dc2bdc3a8bd10c983b85cfaea4a3dc721a86f1d7d7b3551",
+      "path": "materials/132563.md",
+      "targetLawCodes": []
+    }
+  ]
+}

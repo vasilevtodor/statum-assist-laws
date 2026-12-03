@@ -1,0 +1,130 @@
+{
+  "number": 45,
+  "year": 2022,
+  "publishedAt": "2022-06-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "173995",
+      "title": "Закон за ратифициране на Споразумението за европейска кооперираща държава между правителството на Република България и Европейската космическа агенция",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174009",
+      "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174009",
+      "textSha256": "55ea8299f60f7e86213fe6ae9ee99d29e84a52df5fb41fc83ae55f56f4f4d95e",
+      "path": "materials/174009.md",
+      "targetLawCodes": [
+        "ZPUPS"
+      ]
+    },
+    {
+      "idMat": "174010",
+      "title": "Закон за изменение и допълнение на Закона за генетично модифицирани организми",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174010",
+      "textSha256": "d725ad8ec923169e3c1d7d867fea8f8858297289e712654e3b67b4389feaf697",
+      "path": "materials/174010.md",
+      "targetLawCodes": [
+        "ZGMO",
+        "ZLOD",
+        "ZZT"
+      ]
+    },
+    {
+      "idMat": "173816",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173816",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173817",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173817",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173818",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173819",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173819",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173820",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173821",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173822",
+      "title": "Изменения на Международния кодекс за безопасност на високоскоростни плавателни съдове, 1994 г. (Кодекс HSC 1994)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174029",
+      "title": "Споразумение между правителството на Република България и правителството на Република Финландия за прекратяването на Договора между правителството на Република България и правителството на Република Финландия за насърчаване и защита на инвестициите, подписан на 3 октомври 1997 г. в Пловдив, сключено чрез размяна на ноти на 4 ноември 2021 г.",
+      "issuer": "Министерство на икономиката и индустрията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174029",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174005",
+      "title": "Програма за сътрудничество между правителството на Република България и правителството на Република Полша в областта на културата, образованието и спорта за периода 2022 – 2025 г.",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174005",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174079",
+      "title": "Наредба за допълнение на Наредба № Н-00-0001 от 2011 г. за извършване на теренни археологически проучвания",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174079",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174077",
+      "title": "Инструкция № И-1 от 8 юни 2022 г. за условията и реда за организиране, поддържане и достъп до електронния регистър на военнослужещите и цивилните служители – „Автоматизирана система за управление на човешките ресурси“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174077",
+      "targetLawCodes": []
+    }
+  ]
+}

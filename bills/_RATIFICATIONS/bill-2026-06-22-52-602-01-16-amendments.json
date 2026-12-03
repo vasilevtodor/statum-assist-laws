@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167133",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167133",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-01-16.rtf",
+    "filename": "52-602-01-16.rtf",
+    "expectedSignature": "52-602-01-16",
+    "pdfSha256": "88cc82c4eaa8259f9bd092bebb90ff715f2ae3eaf2154bbff1aff2a46ab7d34e",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "a64dd8e9293f7760b3067efc993f793daf7ce128f5b361fe1963de6fc332d9f2",
+    "normalizedTextHash": "f33285e3ff6f7f294e51bb64ef0c99813c2b6c5f3801ea3be1f2af4e09aaf553",
+    "parliamentTitle": "Законопроект за денонсиране на Договора към Европейската енергийна харта и на Протокола за енергоефективност и свързаните с нея природозащитни аспекти, подписани на 17 декември 1994 г. в Лисабон",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:56:26.581Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Правителството предлага България да се оттегли от Договора за Енергийната харта и свързания с него Протокол за енергийна ефективност. Тези международни споразумения, подписани през 1994 г., вече не отговарят на съвременните цели на Европейския съюз в областта на енергетиката и климата.\n\n* **Прекратяване на членството**: България официално ще прекрати участието си в Договора за Енергийната харта.\n* **Съгласуване с ЕС**: Решението следва общата политика на Европейския съюз, който вече предприе стъпки за оттегляне от същия договор.\n* **Причина за промяната**: Договорът се счита за остарял и несъвместим с новите екологични изисквания и енергийни приоритети на ЕС.",
+    "en": "The government is proposing that Bulgaria withdraw from the Energy Charter Treaty and the associated Protocol on Energy Efficiency. These international agreements, signed in 1994, are no longer aligned with the modern energy and climate goals of the European Union.\n\n* **Termination of membership**: Bulgaria will formally end its participation in the Energy Charter Treaty.\n* **Alignment with the EU**: This decision follows the collective policy of the European Union, which has already initiated the process of withdrawing from the treaty.\n* **Reason for the change**: The treaty is considered outdated and incompatible with the EU's current environmental standards and energy priorities."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

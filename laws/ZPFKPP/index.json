@@ -1,0 +1,36 @@
+{
+  "law_code": "ZPFKPP",
+  "law_title": "Закон за подпомагане и финансова компенсация на пострадали от престъпления",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md"
+    },
+    {
+      "date": "2010-04-27",
+      "path": "versions/2010-04-27.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2010-04-27.diff"
+    },
+    {
+      "date": "2016-07-05",
+      "path": "versions/2016-07-05.md",
+      "diff_from_prev": "diffs/2010-04-27_to_2016-07-05.diff"
+    },
+    {
+      "date": "2017-11-04",
+      "path": "versions/2017-11-04.md",
+      "diff_from_prev": "diffs/2016-07-05_to_2017-11-04.diff"
+    },
+    {
+      "date": "2023-09-01",
+      "path": "versions/2023-09-01.md",
+      "diff_from_prev": "diffs/2017-11-04_to_2023-09-01.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-09-01_to_2023-10-06.diff"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "number": 24,
+  "year": 2009,
+  "publishedAt": "2009-03-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "17811",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17811",
+      "textSha256": "968c1411e1db655d8f9443c157fe651c5da279e8814da4adbc10fc24bf3e46f6",
+      "path": "materials/17811.md",
+      "targetLawCodes": [
+        "ZPSK",
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "17812",
+      "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17812",
+      "textSha256": "22e668bc60d17fc94a7b1e8540c56b18df84ccf2973c6876f797476be89d1625",
+      "path": "materials/17812.md",
+      "targetLawCodes": [
+        "ZKI",
+        "ZOZ",
+        "KZ",
+        "ZPFI",
+        "ZPPCK",
+        "ZKFN",
+        "ZBNB",
+        "ZPUPS"
+      ]
+    },
+    {
+      "idMat": "17810",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17810",
+      "textSha256": "a51124b77f30868790aacb46cc9ecb1715c0aed5dc3dde445ab78064e583b85a",
+      "path": "materials/17810.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "17971",
+      "title": "Закон за допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17971",
+      "textSha256": "58329996ef3786b9dcd09b994fe09a421b23b5c25d49c16a7c1d9d50bbad3b98",
+      "path": "materials/17971.md",
+      "targetLawCodes": [
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "17736",
+      "title": "Постановление № 62 от 20 март 2009 г. за закриване на Държавно-обществената консултативна комисия по обредните дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17703",
+      "title": "Сингапурски договор за правото в областта на търговските марки",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17703",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17704",
+      "title": "Правилник за прилагане на Сингапурския договор за правото в областта на търговските марки",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17704",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17737",
+      "title": "Споразумение между правителството на Република България и правителството на Република Хърватия за взаимна защита и обмен на класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17737",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17827",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на регионалните центрове по здравеопазване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17827",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17841",
+      "title": "Наредба № 10 от 24 март 2009 г. за условията и реда за заплащане на лекарствени продукти по чл. 262, ал. 4, т. 1 от Закона за лекарствените продукти в хуманната медицина, на медицински изделия и на диетични храни за специални медицински цели",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17841",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17828",
+      "title": "Наредба за изменение и допълнение на Наредба № 19 от 1999 г. за водене на регистър на лечебните заведения за извънболнична помощ и хосписите",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17828",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17814",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2005 г. за изискванията към дейността на лицата, които упражняват неконвенционални методи за благоприятно въздействие върху индивидуалното здраве",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17872",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2005 г. за реда за заплащане от републиканския бюджет на лечението на българските граждани за заболявания извън обхвата на задължителното здравно осигуряване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17872",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17705",
+      "title": "Наредба за изменение и допълнение на Наредба № 20 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка “Възстановяване на горския потенциал и въвеждане на превантивни дейности” от Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17705",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17706",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка “Първоначално залесяване на неземеделски земи” от Програмата за развитие на селските райони за периода 2007 ­ 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17706",
+      "targetLawCodes": []
+    }
+  ]
+}

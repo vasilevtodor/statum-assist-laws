@@ -1,0 +1,19 @@
+{
+  "idMat": "123922",
+  "title": "Закон за изменение и допълнение на Закона за митниците",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123922",
+  "textSha256": "7d8a0810876af763a88ecea1e00bd88639ad5083368245dde2ec190f7847e5d3",
+  "path": "materials/123922.md",
+  "targetLawCodes": [
+    "ZM3",
+    "ZADS",
+    "ZDDS",
+    "KZ",
+    "ZDKISD",
+    "ZPFI",
+    "ZPPCK",
+    "ZKFN"
+  ]
+}

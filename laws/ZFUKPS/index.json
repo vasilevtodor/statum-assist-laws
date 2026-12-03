@@ -1,0 +1,46 @@
+{
+  "law_code": "ZFUKPS",
+  "law_title": "Закон за финансовото управление и контрол в публичния сектор",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2006-03-10",
+      "path": "versions/2006-03-10.md"
+    },
+    {
+      "date": "2009-06-05",
+      "path": "versions/2009-06-05.md",
+      "diff_from_prev": "diffs/2006-03-10_to_2009-06-05.diff"
+    },
+    {
+      "date": "2010-07-16",
+      "path": "versions/2010-07-16.md",
+      "diff_from_prev": "diffs/2009-06-05_to_2010-07-16.diff"
+    },
+    {
+      "date": "2012-01-01",
+      "path": "versions/2012-01-01.md",
+      "diff_from_prev": "diffs/2010-07-16_to_2012-01-01.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2014-01-01.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2016-06-07.diff"
+    },
+    {
+      "date": "2016-11-29",
+      "path": "versions/2016-11-29.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2016-11-29.diff"
+    },
+    {
+      "date": "2019-02-12",
+      "path": "versions/2019-02-12.md",
+      "diff_from_prev": "diffs/2016-11-29_to_2019-02-12.diff"
+    }
+  ]
+}

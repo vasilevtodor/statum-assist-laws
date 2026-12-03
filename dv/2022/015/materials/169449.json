@@ -1,0 +1,27 @@
+{
+  "idMat": "169449",
+  "title": "Закон за изменение и допълнение на Закона за електронното управление",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169449",
+  "textSha256": "9cde882a4b05cfa8b025f9bbed071d63d9cdd2d2ba132fccdfe405430e1d190d",
+  "path": "materials/169449.md",
+  "targetLawCodes": [
+    "ZEU",
+    "ZK",
+    "ZDOI",
+    "ZDPD",
+    "ZES",
+    "ZET",
+    "ZEI",
+    "ZPUGDV",
+    "ZNAF",
+    "ZPT",
+    "ZSV",
+    "ZOVSRB",
+    "ZDPU",
+    "ZESMFI",
+    "ZGK",
+    "ZUFSZN"
+  ]
+}

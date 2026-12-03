@@ -1,0 +1,91 @@
+{
+  "law_code": "ZUES",
+  "law_title": "Закон за управление на етажната собственост",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2009-05-01",
+      "path": "versions/2009-05-01.md"
+    },
+    {
+      "date": "2010-02-23",
+      "path": "versions/2010-02-23.md",
+      "diff_from_prev": "diffs/2009-05-01_to_2010-02-23.diff"
+    },
+    {
+      "date": "2011-01-25",
+      "path": "versions/2011-01-25.md",
+      "diff_from_prev": "diffs/2010-02-23_to_2011-01-25.diff"
+    },
+    {
+      "date": "2011-07-26",
+      "path": "versions/2011-07-26.md",
+      "diff_from_prev": "diffs/2011-01-25_to_2011-07-26.diff"
+    },
+    {
+      "date": "2012-11-25",
+      "path": "versions/2012-11-25.md",
+      "diff_from_prev": "diffs/2011-07-26_to_2012-11-25.diff"
+    },
+    {
+      "date": "2013-07-26",
+      "path": "versions/2013-07-26.md",
+      "diff_from_prev": "diffs/2012-11-25_to_2013-07-26.diff"
+    },
+    {
+      "date": "2014-11-28",
+      "path": "versions/2014-11-28.md",
+      "diff_from_prev": "diffs/2013-07-26_to_2014-11-28.diff"
+    },
+    {
+      "date": "2016-04-01",
+      "path": "versions/2016-04-01.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2016-04-01.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2016-04-01_to_2016-06-07.diff"
+    },
+    {
+      "date": "2018-03-09",
+      "path": "versions/2018-03-09.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2018-03-09.diff"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2018-03-09_to_2019-02-26.diff"
+    },
+    {
+      "date": "2023-09-29",
+      "path": "versions/2023-09-29.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2023-09-29.diff"
+    },
+    {
+      "date": "2023-12-29",
+      "path": "versions/2023-12-29.md",
+      "diff_from_prev": "diffs/2023-09-29_to_2023-12-29.diff"
+    },
+    {
+      "date": "2024-07-01",
+      "path": "versions/2024-07-01.md",
+      "diff_from_prev": "diffs/2023-12-29_to_2024-07-01.diff"
+    },
+    {
+      "date": "2024-12-31",
+      "path": "versions/2024-12-31.md",
+      "diff_from_prev": "diffs/2024-07-01_to_2024-12-31.diff"
+    },
+    {
+      "date": "2025-06-17",
+      "path": "versions/2025-06-17.md",
+      "diff_from_prev": "diffs/2024-12-31_to_2025-06-17.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2025-06-17_to_2026-01-01.diff"
+    }
+  ]
+}

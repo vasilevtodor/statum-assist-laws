@@ -1,0 +1,41 @@
+{
+  "number": 77,
+  "year": 2010,
+  "publishedAt": "2010-10-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "37196",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37196",
+      "textSha256": "c304870a46ca74a68002d94e55433c87a313d4daa8914308dd35e327648e8a5b",
+      "path": "materials/37196.md",
+      "targetLawCodes": [
+        "ZDS3",
+        "KT",
+        "ZDOI",
+        "ZOARAK",
+        "ZT",
+        "ZOSOI"
+      ]
+    },
+    {
+      "idMat": "37105",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Кралство Бахрейн за избягване на двойното данъчно облагане на доходите и имуществото",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37105",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37268",
+      "title": "Наредба за изменение на Наредба № РД-16-267 от 2008 г. за определяне на количеството електрическа енергия, произведена от комбинирано производство на топлинна и електрическа енергия",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37268",
+      "targetLawCodes": []
+    }
+  ]
+}

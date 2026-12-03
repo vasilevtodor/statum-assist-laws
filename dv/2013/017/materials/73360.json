@@ -1,0 +1,17 @@
+{
+  "idMat": "73360",
+  "title": "Закон за изменение и допълнение на Изборния кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73360",
+  "textSha256": "1b0d48ed39c0bb9c3cfe4c67c17c953debc483e538c7475c72f7dc04c7117f8e",
+  "path": "materials/73360.md",
+  "targetLawCodes": [
+    "IK",
+    "ZA2",
+    "ZRT",
+    "ZSRS",
+    "ZANN",
+    "ZSV"
+  ]
+}

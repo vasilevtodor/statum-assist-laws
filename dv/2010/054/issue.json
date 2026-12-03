@@ -1,0 +1,168 @@
+{
+  "number": 54,
+  "year": 2010,
+  "publishedAt": "2010-07-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "34632",
+      "title": "Закон за изменение и допълнение на Закона за вътрешния одит в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34632",
+      "textSha256": "d80740b0f6f73c6b0afb506231793e63c861ea3a9967665349c3fe3623871934",
+      "path": "materials/34632.md",
+      "targetLawCodes": [
+        "ZVOPS",
+        "ZM3",
+        "ZNAP"
+      ]
+    },
+    {
+      "idMat": "34631",
+      "title": "Закон за допълнение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34631",
+      "textSha256": "e47425f7c22720ca45bb75f1b93c17e96fc126df7eb1989540ff4e07b3869f9e",
+      "path": "materials/34631.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "34644",
+      "title": "Закон за изменение и допълнение на Закона за независимия финансов одит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34644",
+      "textSha256": "f97956de9bb9b46839e3a72f21b18c76d838ce9c3db80c5a8c6d406226cf48ad",
+      "path": "materials/34644.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34643",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34643",
+      "textSha256": "474360d7d9ce77bb67217930daaaed83c4f3eb938757ab7d3010168c086aebff",
+      "path": "materials/34643.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "34633",
+      "title": "Закон за изменение и допълнение на Закона за финансовото управление и контрол в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34633",
+      "textSha256": "2251281d1583c37262f29f822de26a7bb823ea1a651ff633de422c72f8bbe82c",
+      "path": "materials/34633.md",
+      "targetLawCodes": [
+        "ZFUKPS"
+      ]
+    },
+    {
+      "idMat": "34645",
+      "title": "Закон за изменение на Закона за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34645",
+      "textSha256": "4bffdac3ee9febc3a753e3666030a9bb945ba00fd123b257f8e86e72ecda3d83",
+      "path": "materials/34645.md",
+      "targetLawCodes": [
+        "ZZK",
+        "ZOP",
+        "ZK2",
+        "ZDRDOP"
+      ]
+    },
+    {
+      "idMat": "34630",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34630",
+      "textSha256": "75b74eae87e5b7ce9e27bc6fb31ddef8ebc8370a1755d9ecbddec768e457748c",
+      "path": "materials/34630.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "34786",
+      "title": "Постановление № 135 от 9 юли 2010 г. за изменение и допълнение на Постановление № 251 на Министерския съвет от 2009 г. за определяне на условията и реда за предоставяне на ваучери за обучение на безработни и заети лица по приоритетни оси 1 и 2 по Оперативна програма „Развитие на човешките ресурси 2007 – 2013“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34787",
+      "title": "Постановление № 136 от 9 юли 2010 г. за разпределение на средствата по т. 27 от приложение № 4 към чл. 9, ал. 1 от Закона за държавния бюджет на Република България за 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34787",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34664",
+      "title": "Меморандум за насърчаване на дву­с­транното икономическо и търговско сътрудничество между Министерст­вото на икономиката, енергетиката и туризма на Република България и Департамента по търговия на провинция Джъдзян, Китайска народна република",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34500",
+      "title": "Наредба № 21 от 24 юни 2010 г. за утвърждаване на медицински стандарт „Инфекциозни болести“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34500",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34501",
+      "title": "Наредба № 22 от 25 юни 2010 г. за утвърждаване на медицински стандарт „Нефрология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34501",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34266",
+      "title": "Наредба № 17 от 11 юни 2010 г. за придобиване на квалификация по професията „Техник по подемно-транспортна техника“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34266",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34245",
+      "title": "Наредба № 18 от 11 юни 2010 г. за придобиване на квалификация по професията „Техник по транспортна техника“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34245",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34784",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2009 г. за условията и реда за издаване и отнемане на разрешение за посредничество при международно осиновяване и за осъществяване и прекратяване дейността на акредитираните организации",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34784",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34634",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2004 г. за корабните документи",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34634",
+      "targetLawCodes": []
+    }
+  ]
+}

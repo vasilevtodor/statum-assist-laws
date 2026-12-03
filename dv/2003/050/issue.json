@@ -1,0 +1,95 @@
+{
+  "number": 50,
+  "year": 2003,
+  "publishedAt": "2003-05-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "106212",
+      "title": "Закон за изменение и допълнение на Закона за замяна на воинските задължения с алтернативна служба",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106212",
+      "textSha256": "dbcaef0efc67f3fb422400319f6fdfc953b03a56c2450b2de57fdcfecd480523",
+      "path": "materials/106212.md",
+      "targetLawCodes": [
+        "ZZO",
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "106213",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106213",
+      "textSha256": "a9f2b4c67134c2185767408f87fad62dec8b032c4af75a5aaf5c88e7853b4a39",
+      "path": "materials/106213.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106214",
+      "title": "Решение за избиране на директор на Агенцията за чуждестранна помощ",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106214",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106215",
+      "title": "Решение за вземане на акт от Препоръка № 193 от 2002 г. относно насърчаването на кооперациите, Препоръка № 194 от 2002 г. относно списъка на професионалните болести, регистрирането и оповестяването на трудовите злополуки и професионалните болести и Протокол от 2002 г. към Конвенцията за безопасност и здраве при работа, 1981, приети на 90-ата сесия на Международната конференция на труда (3-20 юни 2002 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106215",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106216",
+      "title": "Решение за приемане на Годишния доклад на Министерския съвет за състоянието на околната среда за 2000 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106216",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106217",
+      "title": "Решение по искането на главния прокурор на Република България за даване на разрешение за възбуждане на наказателно преследване срещу народния представител Никола Джипов Николов",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106217",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106218",
+      "title": "Решение № 7 от 20 май 2003 г. по конституционно дело № 4 от 2003 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106219",
+      "title": "Договор между правителството на Република България и правителството на Република Йемен за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106220",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Националната ветеринарномедицинска служба",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106221",
+      "title": "Наредба за изменение и допълнение на Наредба № 41 от 2001 г. за достъп и използване на железопътната инфраструктура",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106221",
+      "targetLawCodes": []
+    }
+  ]
+}

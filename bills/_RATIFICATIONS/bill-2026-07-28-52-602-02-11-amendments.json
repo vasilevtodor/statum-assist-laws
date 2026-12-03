@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167491",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167491",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-11.rtf",
+    "filename": "52-602-02-11.rtf",
+    "expectedSignature": "52-602-02-11",
+    "pdfSha256": "4ccc8607efa940e8349e409580a925d3ad2b3ffd975e244fcc746c2fac962ad5",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "77fa69cdf28dec1e559c2268ee2e6b81dc540b22d19ad22c49567347545b8fef",
+    "normalizedTextHash": "92e79d1ec6b4baf0e67a99e74abe1893fc506fcaeb035eb840535d3263c9493c",
+    "parliamentTitle": "Законопроект за ратифициране на Договор за продажба между Министерството на отбраната на Република България и държавата Нидерландия за покупката на минен ловец „HNLMS Зирикзии“ клас „Трипарти“ с бордови номер M862, минен ловец „HNLMS Вилемстад“ клас „Трипарти“ с бордови номер M864 и минен ловец „HNLMS Схийдам“ клас „Трипарти“ с бордови номер M860“ и на Меморандум за разбирателство между Министерството на отбраната на Република България, министъра на отбраната на Кралство Белгия и министъра на отбраната на Кралство Нидерландия относно прехвърлянето на минни ловци клас „Трипарти“, съответно клас „Флауър“ и клас „Алкмаар“, като оперативни във Военноморските сили на Кралство Белгия и Кралство Нидерландия, включително съоръжение за обучение на екипажи, резервни части и допълнително оборудване",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:28:10.368Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект предвижда ратифицирането на споразумение за придобиване на три миночистачни кораба от Нидерландия за нуждите на българските Военноморски сили. Това решение е част от усилията за модернизация на отбранителните способности на страната в морската акватория.\n\n* **Придобиване на три кораба:** България ще закупи три минни ловци клас „Трипарти“ (HNLMS Зирикзии, HNLMS Вилемстад и HNLMS Схийдам).\n* **Техническа подкрепа:** Сделката включва придобиване на съоръжения за обучение на екипажите, необходими резервни части и допълнително оборудване.\n* **Международно сътрудничество:** Ратифицира се и меморандум за разбирателство с Белгия и Нидерландия за прехвърлянето на тези плавателни съдове.\n* **Значение:** Целта е повишаване на **националната сигурност** и оперативната съвместимост на българския флот с партньорите от НАТО.",
+    "en": "The proposed bill seeks to ratify an agreement for the acquisition of three minehunter vessels from the Netherlands to bolster the capabilities of the Bulgarian Navy. This initiative is part of a broader effort to modernize the country's maritime defense infrastructure.\n\n* **Acquisition of three vessels:** Bulgaria will purchase three Tripartite-class minehunters (HNLMS Zierikzee, HNLMS Willemstad, and HNLMS Schiedam).\n* **Technical support:** The agreement includes the transfer of crew training facilities, essential spare parts, and additional equipment.\n* **International cooperation:** The bill also ratifies a memorandum of understanding with Belgium and the Netherlands regarding the transfer of these naval assets.\n* **Impact:** The purchase is intended to strengthen **national security** and improve the interoperability of the Bulgarian fleet with NATO allies."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

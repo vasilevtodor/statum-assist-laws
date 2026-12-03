@@ -1,0 +1,219 @@
+{
+  "number": 39,
+  "year": 2005,
+  "publishedAt": "2005-05-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "187",
+      "title": "Решение за промени в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=187",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "188",
+      "title": "Решение за промени в състава на Комисията по транспорт и телекомуникации",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "180",
+      "title": "Закон за ратифициране на Допълнителния протокол към Европейската рамкова конвенция за трансгранично сътрудничество между териториалните общности или власти на Съвета на Европа от 9 ноември 1995 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=180",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "181",
+      "title": "Закон за регистър БУЛСТАТ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=181",
+      "textSha256": "400338b96baf69a872cc370a6c01173e73eec7c1c3b2477936bdd6b2e7a43dd6",
+      "path": "materials/181.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182",
+      "textSha256": "c2c8e6e7c8a672b34830fad2c8f034dc1465149849789b2bc39194a7107f9736",
+      "path": "materials/182.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZKFN",
+        "ZBNB",
+        "ZKPO",
+        "ZPSK",
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "183",
+      "title": "Решение за приемане на Стратегически насоки за осъществяване на проекти за енергоефективно саниране на училищни сгради",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=183",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "184",
+      "title": "Решение във връзка с Великденската ваканция на Народното събрание за 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185",
+      "title": "Решение за създаване на Временна комисия за обсъждане и приемане на законопроекта за ратифициране на Договора за присъединяване на Република България и Румъния към Европейския съюз, Протокола относно условията и договореностите за приемане на Република България и Румъния към Европейския съюз, Акта относно условията за присъединяване на Република България и Румъния и промени в Учредителните договори на Европейския съюз и Заключителния акт по присъединяването на Република България към Европейския съюз, подписани на 25 април 2005 г. в Люксембург",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "186",
+      "title": "Решение за приемане на Правила за процедурата относно обсъждане и приемане на законопроекта за ратифициране на Договора за присъединяване на Република България и Румъния към Европейския съюз, Протокола относно условията и договореностите за приемане на Република България и Румъния към Европейския съюз, Акта относно условията за присъединяване на Република България и Румъния и промени в Учредителните договори на Европейския съюз и Заключителния акт по присъединяването на Република България към Европейския съюз, подписани на 25 април 2005 г. в Люксембург",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=186",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "189",
+      "title": "Решение за промени в състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "190",
+      "title": "Решение за промени в състава на Комисията по местно самоуправление, регионална политика и благоустройство",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "191",
+      "title": "Решение за промени в състава на Комисията по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=191",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "192",
+      "title": "Решение за промени в състава на Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "193",
+      "title": "Решение за промени в състава на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "194",
+      "title": "Решение за промени в състава на Комисията по жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=194",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "195",
+      "title": "Решение за промени в състава на Комисията по културата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196",
+      "title": "Решение за промени в състава на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197",
+      "title": "Решение за увеличаване на числения състав на Комисията по правата на човека и вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198",
+      "title": "Програма за сътрудничество между правителството на Република България и правителството на Румъния в областта на науката, образованието и културата за периода 2003 - 2005 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199",
+      "title": "Програма между правителството на Република България и правителството на Република Турция за сътрудничество в областта на науката, образованието и културата за периода 2004 - 2006 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200",
+      "title": "Наредба № 5 от 26 април 2005 г. за необходимата земя, условията за отглеждане на културите и техниката за сортоизпитване, за реда за издаване на разрешения за сортоизпитване за биологични и стопански качества и за издаване на удостоверения за сортоизпитатели",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201",
+      "title": "Наредба за изменение и допълнение на Наредба № 33 от 2003 г. за условията и реда за предоставяне на безвъзмездна финансова помощ за подобряване на професионалното обучение по Специалната предприсъединителна програма на Европейския съюз за развитие на земеделието и селските райони в Република България (САПАРД)",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "202",
+      "title": "Наредба № 2 от 21 април 2005 г. за воденето и съхраняването на имотния регистър",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "203",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2004 г. за условията и реда за провеждане на изпита за адвокати и младши адвокати",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "204",
+      "title": "Решение № 3677 от 25 април 2005 г. по административно дело № 180 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=204",
+      "targetLawCodes": []
+    }
+  ]
+}

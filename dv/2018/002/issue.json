@@ -1,0 +1,116 @@
+{
+  "number": 2,
+  "year": 2018,
+  "publishedAt": "2018-01-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "121199",
+      "title": "Закон за изменение на Закона за обществените библиотеки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121199",
+      "textSha256": "0f29f8142b9f945d074a57878a78a3796071cf3e7f16277dbba92b7c7700f8f1",
+      "path": "materials/121199.md",
+      "targetLawCodes": [
+        "ZOB"
+      ]
+    },
+    {
+      "idMat": "121198",
+      "title": "Закон за изменение и допълнение на Закона за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121198",
+      "textSha256": "ae32ec80a8b6871b512ed1d2bbc664dea1e9179ea42f6f648fa27d37ec7d49a2",
+      "path": "materials/121198.md",
+      "targetLawCodes": [
+        "ZZK"
+      ]
+    },
+    {
+      "idMat": "121201",
+      "title": "Закон за изменение и допълнение на Закона за изпълнение на Конвенцията по касетъчните боеприпаси и Конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121201",
+      "textSha256": "76f0c348f74077195ee80d68fbc00d565408845a650194645dbc21692be61a6e",
+      "path": "materials/121201.md",
+      "targetLawCodes": [
+        "ZIKKBK"
+      ]
+    },
+    {
+      "idMat": "121210",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121210",
+      "textSha256": "e53877d351f339d133e11e83b445c453734809815c52f8a3cd1fae064814befa",
+      "path": "materials/121210.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "121200",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121200",
+      "textSha256": "73cb4eeb70d6d36a56524b4548a26824146e159ece574b5ea5c21788444b9c47",
+      "path": "materials/121200.md",
+      "targetLawCodes": [
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "121316",
+      "title": "Указ № 274 за връщане за ново обсъждане в Народното събрание Закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество, приет от 44-то Народно събрание на 20 декември 2017 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121316",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121236",
+      "title": "Постановление № 333 от 28 декември 2017 г. за изменение и допълнение на Правилника за структурата, дейността и организацията на работа на Агенция „Пътна инфраструктура“, приет с Постановление № 295 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121236",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121282",
+      "title": "Постановление № 334 от 29 декември 2017 г. за изменение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121289",
+      "title": "Постановление № 335 от 29 декември 2017 г. за изменение на Наредбата за трудовата книжка и трудовия стаж, приета с Постановление № 227 на Министерския съвет от 1993 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121237",
+      "title": "Решение № 816 от 28 декември 2017 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – пепелни туфи и туфити, от находище „Айтос“, разположено в землището на гр. Айтос, община Айтос, област Бургас, на „Бургаспътстрой“ – АД, Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121237",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121291",
+      "title": "Решение № 821 от 29 декември 2017 г. за изменение и допълнение на Решение № 646 на Министерския съвет от 2004 г. за приемане на плана за управление на Националния парк „Пирин“",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121291",
+      "targetLawCodes": []
+    }
+  ]
+}

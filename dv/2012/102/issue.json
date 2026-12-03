@@ -1,0 +1,170 @@
+{
+  "number": 102,
+  "year": 2012,
+  "publishedAt": "2012-12-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "71192",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71192",
+      "textSha256": "86a9b31ef50a871533c63aea45270fa8e3af62f47a5054d9ea7f136e0f59143e",
+      "path": "materials/71192.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "71189",
+      "title": "Закон за държавния бюджет на Република България за 2013 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71189",
+      "textSha256": "8bf819f1e61f57427e5776ca30ff60a2c5c5ed2797f6680bce56a3fccc9cb5a5",
+      "path": "materials/71189.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71193",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71193",
+      "textSha256": "67c53b6b1bd0098712a16f637beb9169f05a9c79c70fdae59df32b9bd6844111",
+      "path": "materials/71193.md",
+      "targetLawCodes": [
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "71276",
+      "title": "Закон за изменение на Закона за Българската агенция по безопасност на храните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71276",
+      "textSha256": "c3eef623975f57d6f5787fabe181537414b2b9cf5ecb191df6a7060d9d531e8f",
+      "path": "materials/71276.md",
+      "targetLawCodes": [
+        "ZBABH"
+      ]
+    },
+    {
+      "idMat": "71277",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71277",
+      "textSha256": "07769d12ea6ea83edc6521993b9880c8364906c6328d2efdf672f6000f4fece6",
+      "path": "materials/71277.md",
+      "targetLawCodes": [
+        "ZMSIP"
+      ]
+    },
+    {
+      "idMat": "71275",
+      "title": "Закон за изменение на Закона за лова и опазване на дивеча",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71275",
+      "textSha256": "f1e2ed19981bfc973b66883d0fa6958811a1ed43e53ba58fadc36af76f30e6f7",
+      "path": "materials/71275.md",
+      "targetLawCodes": [
+        "ZLOD",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "71289",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71289",
+      "textSha256": "375c5adc04bd90d89539adcc2d0077811edc306e271172eaed2389f6078e5def",
+      "path": "materials/71289.md",
+      "targetLawCodes": [
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "71290",
+      "title": "Закон за изменение и допълнение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71290",
+      "textSha256": "c75f8607f3dfd92b0bd359be6eab9b58f318cfccfba465355dd5a62ab2812cba",
+      "path": "materials/71290.md",
+      "targetLawCodes": [
+        "ZLPHM",
+        "ZZO",
+        "ZZ2",
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "71506",
+      "title": "Решение във връзка с Коледната ваканция на Народното събрание за 2012 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71507",
+      "title": "Решение за избор на генерален директор на Българската телеграфна агенция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71474",
+      "title": "Поправка в Закона за бюджета на Държавното обществено осигуряване за 2013 г. (ДВ, бр. 99 от 2012 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71406",
+      "title": "Указ № 424 за насрочване на частичен избор за кмет на кметство Зарник, община Кайнарджа, област Силистра, на 7 април 2013 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71508",
+      "title": "Постановление № 326 от 19 декември 2012 г. за одобряване на допълнителни бюджетни средства за 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71378",
+      "title": "Наредба за изменение на Наредба № 6 от 1999 г. за реда и начина за измерване на емисиите на вредни вещества, изпускани в атмосферния въздух от обекти с неподвижни източници",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71371",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2003 г. за условията и реда за издаване и отнемане на разрешение за извършване на дейност като оператор на ваучери за храна и осъществяване дейност като оператор",
+      "issuer": "Министерство на труда и социалната политика, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71438",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане на продажби в търговските обекти чрез фискални устройства",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71438",
+      "targetLawCodes": []
+    }
+  ]
+}

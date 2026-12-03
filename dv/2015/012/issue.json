@@ -1,0 +1,106 @@
+{
+  "number": 12,
+  "year": 2015,
+  "publishedAt": "2015-02-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "91797",
+      "title": "Закон за Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91797",
+      "textSha256": "3fbaeabf3aac09b078d36425b3e2356845c495d5dd02135c082fd9194bd88171",
+      "path": "materials/91797.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91987",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91987",
+      "textSha256": "6dd55ec07c1d414fe8a6f6f35c349dbc9323b0439eef2793a82281f87daa13fa",
+      "path": "materials/91987.md",
+      "targetLawCodes": [
+        "ZPZP",
+        "ZDDFL",
+        "ZKPO",
+        "ZF",
+        "ZSBT",
+        "ZS",
+        "ZZR",
+        "ZZO",
+        "ZRA",
+        "ZV3",
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "91962",
+      "title": "Указ № 12 за награждаване на проф. д-р Герд-Винанд Имайер – почетен генерален консул на Република България в германските федерални провинции Хамбург, Шлезвиг-Холщайн, Долна Саксония и Бремен, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91962",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91942",
+      "title": "Решение № 1 от 29 януари 2015 г. по конституционно дело № 5 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91942",
+      "textSha256": "2404f31703648f11e01e61c60aa6340b48bc5c5cb8097475b5784fc07a05b1e3",
+      "path": "materials/91942.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91963",
+      "title": "Постановление № 19 от 5 февруари 2015 г. за изменение и допълнение на Наредбата за условията и реда за вписване в регистъра и за изискванията към дейността на лицата, които осъществяват дейност по добиване, преработване и сделки с благородни метали и скъпоценни камъни и изделия със и от тях по занятие, приета с Постановление № 181 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91963",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91964",
+      "title": "Постановление № 20 от 5 февруари 2015 г. за изменение и допълнение на Наредбата за съществените изисквания и оценяване съответствието на съоръженията под налягане, приета с Постановление № 204 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91964",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91965",
+      "title": "Постановление № 21 от 5 февруари 2015 г. за създаване на Национален съвет по миграция и интеграция",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91965",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91891",
+      "title": "Наредба № 4 от 3 февруари 2015 г. за изискванията към използване на добавки в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91786",
+      "title": "Решение № 25 от 22 януари 2015 г.за изменение и допълнение на Правила за осъществяване на електронни съобщения за собствени нужди чрез радиосъоръжения, които ползват радио­честотен спектър, който не е необходимо да бъде индивидуално определен",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "91787",
+      "title": "Решение № 27 от 22 януари 2015 г. за изменение и допълнение на Списък на радиосъоръженията, използващи хармонизирани в рамките на Европейския съюз радиочестотни ленти, и крайните електронни съобщителни устройства",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=91787",
+      "targetLawCodes": []
+    }
+  ]
+}

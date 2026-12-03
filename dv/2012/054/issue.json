@@ -1,0 +1,225 @@
+{
+  "number": 54,
+  "year": 2012,
+  "publishedAt": "2012-07-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "66284",
+      "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66284",
+      "textSha256": "6b1b653b580e436fbdffd68d41c0b6ce64da284e64e960b6b77350a2223744ad",
+      "path": "materials/66284.md",
+      "targetLawCodes": [
+        "ZSPD"
+      ]
+    },
+    {
+      "idMat": "66286",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66286",
+      "textSha256": "b9afa689267ad84ff652bf59fc6ce1574eb18f177438b59a8832fbbfa29de268",
+      "path": "materials/66286.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZDP",
+        "ZKKK",
+        "ZPSK",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "66285",
+      "title": "Закон за изменение и допълнение на Закона за медицинските изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66285",
+      "textSha256": "1d4e8aa20aaf2b080559379f7eb92e3fc0d4e710974d57c410bdd05ed6e7862a",
+      "path": "materials/66285.md",
+      "targetLawCodes": [
+        "ZMI",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "66356",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Сърбия за социална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66356",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66339",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66339",
+      "textSha256": "8fd3c4bb1f74009d37d973a89e26035fbada087bf8a3736da9203a698c3d22db",
+      "path": "materials/66339.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZM3",
+        "ZDDS",
+        "ZMDT",
+        "ZH",
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "66287",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66287",
+      "textSha256": "a8d6de6a84e5c591bad799f91091abcacedb6eb2ab5f5a08e069742b59fc8862",
+      "path": "materials/66287.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZRVKU",
+        "ZANN",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "66335",
+      "title": "Решение по Годишния доклад за дейността на Българската академия на науките за 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66476",
+      "title": "Решение по Отчета за дейността на Съвета за електронни медии за периода 1 юли 2011 г. – 31 декември 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66477",
+      "title": "Решение за промени в Комисията по образованието, науката и въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66478",
+      "title": "Решение за попълване състава на Комисията по правата на човека, вероизповеданията, жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66478",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66475",
+      "title": "Решение за приемане на Процедурни правила за издигане на кандидатури, публично оповестяване на документи, изслушване на кандидати за членове на Висшия съдебен съвет и подготовка за избор на членове на Висшия съдебен съвет от квотата на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66558",
+      "title": "Решение за приемане на Процедурни правила за избор на членове на Висшия съдебен съвет през 2012 г. от квотата на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66313",
+      "title": "Постановление № 144 от 6 юли 2012 г. за назначаване на персонал за нуждите на Европейските училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66313",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66314",
+      "title": "Постановление № 145 от 6 юли 2012 г. за приемане на Правилник за прилагане на Закона за резерва на въоръжените сили на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66357",
+      "title": "Решение № 584 от 9 юли 2012 г. за даване на разрешение за прехвърляне изцяло на правата и задълженията по предоставена на „Екоседиментс“ – ЕООД, София, концесия за добив на подземни богатства от находище „Богданово-запад“, община Средец, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66357",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66358",
+      "title": "Решение № 585 от 9 юли 2012 г. за даване на разрешение за прехвърляне изцяло на правата и задълженията по предоставена концесия за добив на скалнооблицовъчни материали – варовици – подземни богатства по чл. 2, ал. 1, т. 6 от Закона за подземните богатства, от находище „Равнище“, разположено на територията на с. Върбешница, община Мездра, област Враца",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66336",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията и дейността на Съвета по продуктите за растителна защита",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66416",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Модернизиране на земеделските стопанства“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66416",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66337",
+      "title": "Наредба за изменение и допълнение на Наредба № 24 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Обновяване и развитие на населените места“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66344",
+      "title": "Наредба за изменение и допълнение на Наредба № 25 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Основни услуги за населението и икономиката в селските райони“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66344",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66300",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-16-1117 от 2011 г. за условията и реда за издаване, прехвърляне, отмяна и признаване на гаранциите за произход на енергията от възобновяеми източници",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66338",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-19 от 2008 г. за условията и реда за освобождаване на лица с 50 и над 50 на сто намалена работоспособност или вид и степен на увреждане и лица или семейства, отглеждащи деца с трайни увреждания до 18-годишна възраст и до завършване на средно образование, но не по-късно от 20-годишна възраст, от винетни такси при ползване на републиканските пътища",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията, Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66338",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66417",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане на продажби в търговските обекти чрез фискални устройства",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66417",
+      "targetLawCodes": []
+    }
+  ]
+}

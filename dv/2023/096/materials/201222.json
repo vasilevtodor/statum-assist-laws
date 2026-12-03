@@ -1,0 +1,15 @@
+{
+  "idMat": "201222",
+  "title": "Закон за изменение и допълнение на Закона за енергетиката",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201222",
+  "textSha256": "6d8ce0800bb0e4d42823c5caff447489baa8fc53f5438c2dd4d8dd9d07910b67",
+  "path": "materials/201222.md",
+  "targetLawCodes": [
+    "ZE",
+    "ZKRPT",
+    "ZADS",
+    "ZOIK"
+  ]
+}

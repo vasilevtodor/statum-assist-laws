@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167146",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167146",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-654-01-74.pdf",
+    "filename": "52-654-01-74.pdf",
+    "expectedSignature": "52-654-01-74",
+    "pdfSha256": "975ccd24b16afee137d663d0a19fbd27a4c0a74db25bb55892f96f2ee3e838c9",
+    "pageCount": 12,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "1710c5a0869aebd1789ec3c804ab880325f76b5a0506690751398af7336971ed",
+    "normalizedTextHash": "1710c5a0869aebd1789ec3c804ab880325f76b5a0506690751398af7336971ed",
+    "parliamentTitle": "Законопроект за регистрация на чуждестранните агенти",
+    "primaryLawCode": "_STANDALONE",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-24T18:52:57.587Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект въвежда строги правила за прозрачност за лица и организации, които получават финансиране от чужбина и се занимават с формиране на обществено мнение или информационни кампании. Целта е държавата да контролира и оповестява публично източниците на средства, идващи от чуждестранни правителства, организации или граждани.\n\n* **Регистрация на „чуждестранни агенти“:** Лица и организации, получаващи над 1000 евро годишно от чужбина за дейности като медийно отразяване, агитация или социални проекти, ще трябва да се вписват в специален публичен регистър.\n* **Обхват на закона:** Изискванията засягат както физически лица, така и неправителствени организации, сдружения и партии, които разпространяват информация или влияят на общественото мнение.\n* **Изключения:** Правилата не важат за средства от Европейския съюз, както и за дейности в сферата на здравеопазването, спорта, религията и лицензирани финансови институции.\n* **Контрол и прозрачност:** Държавата ще следи за произхода на средствата, като задължава получателите да разкриват информация за начина, по който използват чуждестранното финансиране.",
+    "en": "New legislation is being proposed to mandate transparency for individuals and organizations that receive funding from abroad and engage in activities aimed at shaping public opinion or running information campaigns. The goal is for the state to monitor and publicly disclose the sources of funding coming from foreign governments, entities, or individuals.\n\n* **Registration of \"Foreign Agents\":** Individuals and organizations receiving more than 1,000 euros annually from abroad for activities such as media coverage, advocacy, or social projects must enroll in a special public registry.\n* **Scope of the Law:** The requirements apply to both individuals and non-profit organizations, associations, and political parties that disseminate information or influence public opinion.\n* **Exemptions:** The rules do not apply to funding from the European Union, nor to activities in healthcare, sports, religion, or licensed financial institutions.\n* **Oversight and Transparency:** The state will track the origin of funds, requiring recipients to disclose details regarding how they utilize foreign financial support."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

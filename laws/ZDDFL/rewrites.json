@@ -1,0 +1,462 @@
+[
+  {
+    "date": "2025-12-23",
+    "reason": "The version is the law as the State Gazette acts make it, rebuilt act by act (it replaces an earlier consolidated text). It keeps the wording the acts print where an unofficial consolidation corrects it, carries the notes of every amending act, and prints the provisions of the amending acts after the law as the gazette has them. Words typed with letters of both alphabets are written in one. Slips of the acts are recorded in errata.json. Bills are replayed against it."
+  },
+  {
+    "date": "2026-09-15",
+    "reason": "The version is the law as the State Gazette acts make it, rebuilt act by act (it replaces an earlier consolidated text). It keeps the wording the acts print where an unofficial consolidation corrects it, carries the notes of every amending act, and prints the provisions of the amending acts after the law as the gazette has them. Words typed with letters of both alphabets are written in one. Slips of the acts are recorded in errata.json. Bills are replayed against it."
+  },
+  {
+    "date": "2008-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2008-03-14",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2008-04-29",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2009-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2009-05-12",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2009-06-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2009-06-02",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2009-10-16",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2010-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2010-03-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2010-07-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-03-08",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-04-15",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-05-03",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-07-05",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2011-12-16",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2012-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2012-05-29",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2012-09-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2013-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2013-03-08",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2013-07-26",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2014-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2014-06-27",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2014-11-28",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2015-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2015-02-13",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2015-11-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2016-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2016-08-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2016-12-09",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2017-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2017-07-18",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2018-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2018-02-16",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-10-08",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-07-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-08-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-02-18",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-04-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-12-08",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2024-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2024-08-20",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2025-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2025-07-04",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2025-11-14",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2025-12-23",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-09-15",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2007-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2007-08-07",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2007-11-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2008-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2008-03-14",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2008-04-29",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2009-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2009-05-12",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2009-06-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2009-06-02",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2009-10-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2010-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2010-03-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2010-07-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-03-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-04-15",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-05-03",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-07-05",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2011-12-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2012-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2012-05-29",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2012-09-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2013-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2013-03-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2013-07-26",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2014-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2014-06-27",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2014-11-28",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2015-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2015-02-13",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2015-11-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-08-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-12-09",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2017-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2017-07-18",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2018-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2018-02-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-10-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-07-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-08-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2021-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-02-18",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-04-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2023-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2023-12-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2024-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2024-08-20",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-07-04",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-11-14",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, the letters of a definition stand in order (а, б, в, г), and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2025-12-23",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, as in every other version of the law. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-09-15",
+    "reason": "Rebuilt from the State Gazette again with the current reader: „Приложение към глава седма“ was printed „Приложениекъм глава седма“, as in every other version of the law. The words of the law are otherwise unchanged."
+  }
+]

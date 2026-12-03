@@ -1,0 +1,104 @@
+{
+  "number": 79,
+  "year": 2015,
+  "publishedAt": "2015-10-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "97812",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97812",
+      "textSha256": "c3294a82428e5b292f9aa1eb532e5000680e7e38f8da6a71f5b000873735e423",
+      "path": "materials/97812.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "97877",
+      "title": "Закон за предучилищното и училищното образование",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97877",
+      "textSha256": "dc5302683ab0cdd6e7d02e1a54fbbd5f8dfbd45d54e2240b488284d2742646f3",
+      "path": "materials/97877.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97879",
+      "title": "Закон за Държавна агенция „Разузнаване“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97879",
+      "targetLawCodes": [],
+      "textSha256": "69fff2dc2ec2f9a1a75e364a1420134dd5c78d5b39237744092d0d3bf2c036e1",
+      "path": "materials/97879.md"
+    },
+    {
+      "idMat": "97945",
+      "title": "Решение за прекратяване на пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97973",
+      "title": "Решение за избиране на съдия в Конституционния съд на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97903",
+      "title": "Указ № 176 за награждаване на кардинал Лорис Франческо Каповила – секретар на папа Йоан ХХІІІ, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97960",
+      "title": "Постановление № 272 от 8 октомври 2015 г. за определяне на второстепенните разпоредители с бюджет към Националния статистически институт и за одобряване на промени на утвърдените разходи за персонал по бюджета на Националния статистически институт за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97960",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97810",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 2008 г. за търговия на посевен материал от картофи на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97810",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97820",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2012 г. за контрола и опазването на горските територии",
+      "issuer": "Министерство на земеделието и храните, Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97935",
+      "title": "Наредба за изменение на Наредба № 5 от 2006 г. за техническите паспорти на строежите",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "97957",
+      "title": "Решение № 2522-НС от 8 октомври 2015 г. относно обявяване за избран за народен представител в Десети изборен район – Кюстендилски, Иван Тодоров Ибришимов от листата на коалиция „БСП лява България“ на мястото на Мая Божидарова Манолова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97957",
+      "targetLawCodes": []
+    }
+  ]
+}

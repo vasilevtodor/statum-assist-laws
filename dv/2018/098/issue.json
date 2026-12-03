@@ -1,0 +1,195 @@
+{
+  "number": 98,
+  "year": 2018,
+  "publishedAt": "2018-11-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "132108",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132108",
+      "textSha256": "09ddb212835bcd8ea930bd32c8973ad2a67f233ef29be1d0dd05ea82e501d040",
+      "path": "materials/132108.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZBR",
+        "ZQAV",
+        "ZUO",
+        "ZV3",
+        "ZP",
+        "ZRA",
+        "ZPB",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "132106",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132106",
+      "textSha256": "ad9d7252866e474cb87a6e6b5bc02d188271e8b7c8352b5797b54a6629a3cb22",
+      "path": "materials/132106.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "132105",
+      "title": "Закон за изменение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132105",
+      "textSha256": "d3b51b08bfa7573a5603f03370be6108349771e7633dc11fe01499a9251e1dec",
+      "path": "materials/132105.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "132107",
+      "title": "Закон за изменение и допълнение на Закона за филмовата индустрия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132107",
+      "textSha256": "35332e4e008c51b46a281153eb0504488fca64a08d0525bdfee9097eec2181a7",
+      "path": "materials/132107.md",
+      "targetLawCodes": [
+        "ZFI",
+        "ZDP2",
+        "ZKN"
+      ]
+    },
+    {
+      "idMat": "132294",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132294",
+      "textSha256": "19bf3e8fdd51586ed5e6d29f1f5d79b0ea059eba940570a984bb114212ecbbb5",
+      "path": "materials/132294.md",
+      "targetLawCodes": [
+        "ZKPO",
+        "ZDDFL",
+        "ZMDT",
+        "ZADS",
+        "ZM3",
+        "ZVSN",
+        "ZBT",
+        "ZS3",
+        "ZDDS",
+        "ZULNC",
+        "ZVD",
+        "ZVNAUA",
+        "ZKI",
+        "ZPFI"
+      ]
+    },
+    {
+      "idMat": "132311",
+      "title": "Постановление № 253 от 22 ноември 2018 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132311",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132312",
+      "title": "Постановление № 254 от 22 ноември 2018 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на финансите за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132312",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132313",
+      "title": "Постановление № 255 от 22 ноември 2018 г. за одобряване на промени по бюджета на Министерството на отбраната за 2018 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132313",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132314",
+      "title": "Постановление № 256 от 22 ноември 2018 г. за изменение и допълнение на Наредбата за допингов контрол при тренировъчна и състезателна дейност, приета с Постановление № 453 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132231",
+      "title": "Решение № 824 от 20 ноември 2018 г. за прекратяване на процедура за предоставяне на концесия за услуга за морски плаж „Каварна“, община Каварна, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132232",
+      "title": "Решение № 825 от 20 ноември 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Бургас – централен“, община Бургас, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132232",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132233",
+      "title": "Решение № 826 от 20 ноември 2018 г. за определяне на спечелилия конкурса участник за концесионер на морски плаж „Созопол – Харманите“, община Созопол, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132310",
+      "title": "Решение № 829 от 22 ноември 2018 г. за приемане на Списък със защитените детски градини и защитените училища в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132310",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132309",
+      "title": "Решение № 845 от 22 ноември 2018 г. за приемане на Списък на средищните детски градини и училища в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132309",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132181",
+      "title": "Правилник за изменение на Правилника за организацията и дейността на Националния осигурителен институт",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132181",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132170",
+      "title": "Наредба № 12 от 16 ноември 2018 г. за здравните изисквания към обществените перални",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132170",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132186",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-02-20-2 от 2017 г. за планиране и проектиране на комуникационно-транспортната система на урбанизираните територии",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132186",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "132276",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2013 г. за регулиране на цените на природния газ",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=132276",
+      "targetLawCodes": []
+    }
+  ]
+}

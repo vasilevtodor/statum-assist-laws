@@ -1,0 +1,115 @@
+{
+  "number": 57,
+  "year": 2016,
+  "publishedAt": "2016-07-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "105543",
+      "title": "Закон за изменение и допълнение на Закона за администрацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105543",
+      "textSha256": "3731786c07d1cb381d3f7ac9edcbe82a4bd8fe00a31342e51187b3ea866142a2",
+      "path": "materials/105543.md",
+      "targetLawCodes": [
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "105544",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105544",
+      "textSha256": "d23ed2f6cfd6d149433bc4498f0732779dfe421b4d60eea63ee43d5a6f68b296",
+      "path": "materials/105544.md",
+      "targetLawCodes": [
+        "ZDS3",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "105545",
+      "title": "Закон за изменение и допълнение на Закона за кадастъра и имотния регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105545",
+      "textSha256": "5af3fe1291b572ada26110666aa651fc9e28e12cc4c27f0643b0643aabf7b9d2",
+      "path": "materials/105545.md",
+      "targetLawCodes": [
+        "ZKIR",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "105826",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105826",
+      "textSha256": "1a6b0c51530da1cbfaafeb63178b714b20c64605cc0a20e0d5fe6c724c8185ed",
+      "path": "materials/105826.md",
+      "targetLawCodes": [
+        "IK",
+        "ZAURB"
+      ]
+    },
+    {
+      "idMat": "105867",
+      "title": "Указ № 240 за освобождаване на полковник Юлиан Василев Харалампиев от длъжността заместник-началник на Националната служба за охрана",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105867",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105868",
+      "title": "Указ № 241 за назначаване на подполковник Емил Симеонов Тонев на длъжността заместник-началник на Националната служба за охрана",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105868",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105799",
+      "title": "Постановление № 173 от 13 юли 2016 г. за приемане на Наредба за администриране на нередности по Европейските структурни и инвестиционни фондове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105829",
+      "title": "Постановление № 174 от 14 юли 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни и общински училища през 2016 г., приета с Постановление № 68 на Министерския съвет от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105829",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105830",
+      "title": "Постановление № 175 от 14 юли 2016 г. за одобряване на допълнителни трансфери за 2016 г. по бюджетите на общини за покриване на част от транспортните разходи за доставка на хляб и основни хранителни продукти за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105830",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105756",
+      "title": "Решение № 572 от 12 юли 2016 г. за изменение и допълнение на Решение № 619 на Министерския съвет от 20 юли 2009 г. за приемане на Списък на регулираните професии в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105773",
+      "title": "Наредба № Н-3 от 8 юли 2016 г. за определяне на правилата за плащания, за верификация и сертификация на разходите, за възстановяване и отписване на неправомерни разходи и за осчетоводяване, както и сроковете и правилата за приключване на счетоводната година по оперативните програми и програмите за европейско териториално сътрудничество",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105773",
+      "targetLawCodes": []
+    }
+  ]
+}

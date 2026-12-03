@@ -1,0 +1,183 @@
+{
+  "number": 100,
+  "year": 2010,
+  "publishedAt": "2010-12-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "41671",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41671",
+      "textSha256": "20a0e4a53e7544c097fd67771778ce170fc006d2796fc23708da286336248859",
+      "path": "materials/41671.md",
+      "targetLawCodes": [
+        "ZS",
+        "ZBLDI"
+      ]
+    },
+    {
+      "idMat": "41673",
+      "title": "Закон за изменение и допълнение на Закона за електронния документ и електронния подпис",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41673",
+      "textSha256": "b8acce0993e741fd511a7076ab6f34aca3c2919b30f62deda404d9f38c77ddeb",
+      "path": "materials/41673.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "KZ",
+        "ZBLDI",
+        "ZDP",
+        "ZNII",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "41674",
+      "title": "Закон за изменение и допълнение на Закона за пряко участие на гражданите в държавната власт и местното самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41674",
+      "textSha256": "798014883415568c09b009133db82cd5dd4da26eda94763609ff617ce9ca148b",
+      "path": "materials/41674.md",
+      "targetLawCodes": [
+        "ZPUGDV"
+      ]
+    },
+    {
+      "idMat": "41709",
+      "title": "Закон за изменение и допълнение на Семейния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41709",
+      "textSha256": "c1f7076321b8db7b2aed1f89153ff6b4d1cad2b93d7ee28e9bc467525c11e913",
+      "path": "materials/41709.md",
+      "targetLawCodes": [
+        "KMQP"
+      ]
+    },
+    {
+      "idMat": "41672",
+      "title": "Закон за изменение и допълнение на Закона за подземните богатства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41672",
+      "textSha256": "000601ce65034f4b1296b89665ab918370b026e5c9a8c62f01c4054e520c9571",
+      "path": "materials/41672.md",
+      "targetLawCodes": [
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "41853",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41853",
+      "textSha256": "2c986cba4d1cb389196c5a89f92243314cc81e8b657beca7ebd5028a7eaa20da",
+      "path": "materials/41853.md",
+      "targetLawCodes": [
+        "KSOI",
+        "ZZ2",
+        "KT",
+        "ZDS",
+        "ZDDFL",
+        "ZZO",
+        "ZNZ",
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "41894",
+      "title": "Закон за изменение и допълнение на Закона за преброяване на населението и жилищния фонд в Република България през 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41894",
+      "textSha256": "2a2c33a1aa650d97e8135c35d995b8be9e2b46d82ff3fee9668df87b8a2de02d",
+      "path": "materials/41894.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41982",
+      "title": "Закон за ратифициране на Договора между Министерството на отбраната на Република България и Министерството на отбраната на Кралство Белгия за превоз на допълнително оборудване за две фрегати клас Е-71 „Вилинген“ и за един тристранен минен ловец клас „Флауер“ (партиди 4-5), допълващ Договора за продажба на две фрегати клас Е-71 „Вилинген“ и един тристранен минен ловец клас „Флауер“ между Република България и Кралство Белгия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41982",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41893",
+      "title": "Постановление № 301 от 14 декември 2010 г. за предоставяне на средства на Детския фонд на Организацията на обединените нации (УНИЦЕФ) – България, за благотворителната кампания „Семейство за всяко дете“ в подкрепа на Националната стратегия „Визия за деинституционализация на децата в Република България“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41893",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41913",
+      "title": "Постановление № 302 от 14 декември 2010 г. за одобряване на допълнителни бюджетни кредити по бюджета на Министерството на вътрешните работи за 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41993",
+      "title": "Постановление № 303 от 16 декември 2010 г. за изменение на Постановление № 67 на Министерския съвет от 2010 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41994",
+      "title": "Решение № 878 от 16 декември 2010 г. за разместване на почивни дни през 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41994",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41995",
+      "title": "Решение № 879 от 16 декември 2010 г. за допълнение на Решение № 56 на Министерския съвет от 1991 г. за определяне 16 април за Ден на Конституцията",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41753",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Държавно предприятие „Национална компания „Железопътна инфраструктура“",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41753",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41860",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 2004 г. за определяне на списъка на заболяванията, за чието домашно лечение Националната здравноосигурителна каса заплаща лекарства, медицински изделия и диетични храни за специални медицински цели напълно или частично",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41860",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41813",
+      "title": "Наредба № 30 от 11 декември 2010 г. за условията и реда за предоставяне на безвъзмездна финансова помощ за изпълнение на дейностите по Приоритетна ос № 5 „Техническа помощ“ от Оперативна програма за развитие на сектор „Рибарство“ на Република България, финансирана от Европейския фонд за рибарство за програмен период 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41813",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41754",
+      "title": "Наредба № Н-32 от 3 декември 2010 г. за условията и редa за събиране, съхраняване, обработване и предоставяне на лични данни и за достъп до Регистъра на военнослужещите",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41754",
+      "targetLawCodes": []
+    }
+  ]
+}

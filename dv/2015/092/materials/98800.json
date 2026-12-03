@@ -1,0 +1,13 @@
+{
+  "idMat": "98800",
+  "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=98800",
+  "textSha256": "bad6e30703fb64eb2827888aaed6709dff8c44b41913bd5aaf9ba688153a9d91",
+  "path": "materials/98800.md",
+  "targetLawCodes": [
+    "ZADS",
+    "ZDP"
+  ]
+}

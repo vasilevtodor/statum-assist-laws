@@ -1,0 +1,222 @@
+{
+  "number": 26,
+  "year": 2015,
+  "publishedAt": "2015-04-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "93361",
+      "title": "Закон за изменение и допълнение на Закона за защита от дискриминация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93361",
+      "textSha256": "0305b1a98352a780e48f55a60845455ac62b9dbe278184a41180f1c5d9137a1b",
+      "path": "materials/93361.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93423",
+      "title": "Закон за ратифициране на Рамковото споразумение за партньорство и сътрудничество между Европейския съюз и неговите държави членки, от една страна, и Монголия, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93423",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93422",
+      "title": "Закон за ратифициране на Изменение № 3 към Споразумението за предоставяне на консултантски услуги между Агенция „Пътна инфраструктура“ и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93422",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93421",
+      "title": "Закон за изменение и допълнение на Закона за достъп до пространствени данни",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93421",
+      "textSha256": "67e9fb43ba9c065032665579c1c1c01c772d3e11956ebf9ede93fbbf1cdd9984",
+      "path": "materials/93421.md",
+      "targetLawCodes": [
+        "ZDPD"
+      ]
+    },
+    {
+      "idMat": "93466",
+      "title": "Решение за приемане на Отчета за дейността на Комисията за защита на личните данни за 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93506",
+      "title": "Решение във връзка с Годишния доклад за дейността на Комисията за предотвратяване и установяване на конфликт на интереси за 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93467",
+      "title": "Решение по Отчета за осъществяване на процеса на приватизация и следприватизационен контрол през периода 1 януари – 30 юни 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93566",
+      "title": "Решение във връзка с Великденската ваканция на Народното събрание за 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93565",
+      "title": "Решение за избор на главен инспектор в Инспектората към Висшия съдебен съвет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93565",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93596",
+      "title": "Решение за избиране на председател на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93596",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93597",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93598",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93598",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93599",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93600",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93601",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93602",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93603",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93604",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93458",
+      "title": "Постановление № 75 от 30 март 2015 г. за изменение и допълнение на Наредбата за условията и реда за прилагане на схема за предоставяне на плодове и зеленчуци в учебните заведения – схема „Училищен плод“, приета с Постановление № 91 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93563",
+      "title": "Постановление № 76 от 2 април 2015 г. за определяне на второстепенните разпоредители с бюджет в Националния статистически институт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93564",
+      "title": "Постановление № 77 от 2 април 2015 г. за одобряване на допълнителни разходи/трансфери за 2015 г. за отбелязване на 100 години от Първата световна война и участието на България в нея",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93564",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93464",
+      "title": "Правилник за изменение на Правилника за работа на Националния съвет за защита на потребителите",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93464",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93465",
+      "title": "Правилник за изменение на Правилника за работата на помирителните комисии",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93465",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93463",
+      "title": "Наредба за изменение на Наредба № РД-16-1117 от 2010 г. за условията и реда за предоставяне на финансови средства на представителните сдружения на потребителите от държавата",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93463",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93462",
+      "title": "Наредба за допълнение на Наредба № 20 от 2006 г. за удостоверяване експлоатационната годност на граждански летища, летателни площадки, системи и съоръжения за наземно обслужване, за лицензиране на летищни оператори и оператори по наземно обслужване и за достъпа до пазара по наземно обслужване в летищата",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93462",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "93486",
+      "title": "Инструкция № 03-04-357 от 26 март 2015 г. за мерките и средствата за защита на личните данни, получавани, обработвани, предоставяни и съх­ранявани в Министерството на регионалното развитие и благоустройст­вото чрез Главна дирекция „Граж­данска регистрация и административно обслужване“ и нейните териториални звена",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=93486",
+      "targetLawCodes": []
+    }
+  ]
+}

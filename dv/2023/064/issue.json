@@ -1,0 +1,41 @@
+{
+  "number": 64,
+  "year": 2023,
+  "publishedAt": "2023-07-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "197543",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197543",
+      "textSha256": "c68b9e955c678204a35b885050b451d337ca7de52cc33d5ee4339d2acb610f28",
+      "path": "materials/197543.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "197580",
+      "title": "Закон за изменение и допълнение на Закона за особените залози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197580",
+      "textSha256": "593b9ead2d3c9a8aa4440be8d0324233e09661d9b69d3a80859ad411c81112b3",
+      "path": "materials/197580.md",
+      "targetLawCodes": [
+        "ZOZ",
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "197727",
+      "title": "Наредба за изменение и допълнение на Наредба № H-4 от 2022 г. за здравните изисквания към устройството и работата на селскостопанските аптеки",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197727",
+      "targetLawCodes": []
+    }
+  ]
+}

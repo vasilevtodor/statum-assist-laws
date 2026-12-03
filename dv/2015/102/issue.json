@@ -1,0 +1,50 @@
+{
+  "number": 102,
+  "year": 2015,
+  "publishedAt": "2015-12-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99637",
+      "title": "Кодекс за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99637",
+      "textSha256": "9fb07ad3ddac5adcf5ee420e227eb5b3bc398488b2d628cf3fb8522fa987c36f",
+      "path": "materials/99637.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99638",
+      "title": "Закон за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и смеси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99638",
+      "textSha256": "b983c03cfe5e7d2ac578b6f292f64b9d48455ec20736c4adfa31314f5b18f6a4",
+      "path": "materials/99638.md",
+      "targetLawCodes": [
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "99639",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99639",
+      "textSha256": "e3b57e868697566811f240a8df03c06bfbffbc4327bded748b706804c3769a70",
+      "path": "materials/99639.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "99627",
+      "title": "Декларация във връзка с отправената покана към Черна гора за членство в НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99627",
+      "targetLawCodes": []
+    }
+  ]
+}

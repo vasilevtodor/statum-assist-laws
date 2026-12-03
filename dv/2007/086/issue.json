@@ -1,0 +1,153 @@
+{
+  "number": 86,
+  "year": 2007,
+  "publishedAt": "2007-10-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4328",
+      "title": "Закон за изменение и допълнение на Закона за държавната финансова инспекция",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4328",
+      "textSha256": "807465772f68739a29b9970b723b2fdbada2349b90c0a160a2ddec339f8c19ef",
+      "path": "materials/4328.md",
+      "targetLawCodes": [
+        "ZDFI"
+      ]
+    },
+    {
+      "idMat": "4329",
+      "title": "Закон за изменение и допълнение на Закона за техническите изисквания към продуктите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4329",
+      "textSha256": "45bd887c5ee04c26743c709a8eabe593da6ce7f66ee3036f7c7ad82497b7486e",
+      "path": "materials/4329.md",
+      "targetLawCodes": [
+        "ZTIP",
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "4330",
+      "title": "Решение за попълване състава на Kомисията по европейските въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4331",
+      "title": "Решение за промени в състава на Kомисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4332",
+      "title": "Решение за приемане на Годишния доклад за младежта за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4332",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4333",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на държавното обществено осигуряване за 2002 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4333",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4334",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на държавното обществено осигуряване за 2003 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4335",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на държавното обществено осигуряване за 2004 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4336",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на държавното обществено осигуряване за 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4337",
+      "title": "Решение за приемане отчета за изпълнението на бюджета на държавното обществено осигуряване за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4338",
+      "title": "Постановление № 249 от 17 октомври 2007 г. за приемане на детайлни правила за допустимост на разходите по Оперативна програма “Околна среда” 2007 - 2013 г., съфинансирана от Кохезионния фонд и Европейския фонд за регионално развитие на Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4338",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4339",
+      "title": "Постановление № 250 от 17 октомври 2007 г. за изменение и допълнение на Наредбата за означаването и търговското представяне на вината, спиртните напитки и продуктите от грозде и вино, приета с Постановление № 55 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4339",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4340",
+      "title": "Постановление № 251 от 17 октомври 2007 г. за изменение и допълнение на Националните стандарти за финансови отчети за малки и средни предприятия, приети с Постановление № 46 на Министерския съвет от 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4340",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4341",
+      "title": "Постановление № 252 от 17 октомври 2007 г. за изменение и допълнение на Устройствения правилник на Агенцията по заетостта, приет с Постановление № 125 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4341",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4342",
+      "title": "Постановление № 253 от 22 октомври 2007 г. за изменение и допълнение на Устройствения правилник на Министерството на правосъдието, приет с Постановление № 192 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4342",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4343",
+      "title": "Спогодба между правителството на Република България и правителството на Република Словения за взаимна помощ в митническата област",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4343",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4344",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за реда и начина за определяне на индивидуалните месечни работни заплати на персонала в средното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4344",
+      "targetLawCodes": []
+    }
+  ]
+}

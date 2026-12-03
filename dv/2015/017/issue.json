@@ -1,0 +1,123 @@
+{
+  "number": 17,
+  "year": 2015,
+  "publishedAt": "2015-03-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "92618",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92618",
+      "textSha256": "677b0e52b59086dfd15f4de1833d9ce18fd6b5e192293fb695f4a3af2c0fd540",
+      "path": "materials/92618.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZAPSMP",
+        "ZRVKU",
+        "ZV3",
+        "ZJT",
+        "ZEVI",
+        "ZOP",
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "92602",
+      "title": "Решение за промени в ръководството на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92603",
+      "title": "Решение за промени в ръководството и попълване състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92604",
+      "title": "Решение за промяна в състава и ръководството на постоянната делегация на Народното събрание в Парламентарната асамблея по франкофония",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92605",
+      "title": "Решение за попълване състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92606",
+      "title": "Решение за попълване състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92606",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92616",
+      "title": "Решение за промени в състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92383",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Инспектората на Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92336",
+      "title": "Наредба № 8121з-196 от 19 февруари 2015 г. за реда за осъществяване на превантивен контрол от органите за пожарна безопасност и защита на населението на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92352",
+      "title": "Наредба за изменение и допълнение на Наредба № 24 от 2010 г. за изискванията и условията за производство, преработване, съхранение, търговия, внос и износ на наркотични вещества за ветеринарномедицински цели от приложения № 2 и 3 към чл. 3, ал. 2 от Закона за контрол върху наркотичните вещества и прекурсорите",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92369",
+      "title": "Наредба № Н-1 от 20 февруари 2015 г. за извършване на финансов контрол върху дейността на частните съдебни изпълнители",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92369",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92370",
+      "title": "Наредба за изменение на Наредба № 14 от 2009 г. за реда и начина за предоставяне достъп на органите на съдебната власт до Регистъра на населението – Национална база данни „Население“",
+      "issuer": "Министерство на правосъдието, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "92313",
+      "title": "Наредба за изменение и допълнение на Наредба № 60 от 2009 г. за одобряване типа на нови моторни превозни средства и техните ремаркета",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=92313",
+      "targetLawCodes": []
+    }
+  ]
+}

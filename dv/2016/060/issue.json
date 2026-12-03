@@ -1,0 +1,92 @@
+{
+  "number": 60,
+  "year": 2016,
+  "publishedAt": "2016-08-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "106064",
+      "title": "Закон за изменение и допълнение на Закона за Националната система за спешни повиквания с единен европейски номер 112",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106064",
+      "textSha256": "864f033a8c4615307f2dab2131ec42905d4cb61801ebe23d12d3e68f109b27bc",
+      "path": "materials/106064.md",
+      "targetLawCodes": [
+        "ZNSSPE"
+      ]
+    },
+    {
+      "idMat": "106063",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106063",
+      "textSha256": "8905e5530adb998732d764884883e21289b13cd994b4f71a7e7b2779848093fa",
+      "path": "materials/106063.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "106062",
+      "title": "Закон за допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106062",
+      "textSha256": "2a05746c15f1d1846fea97d370ca242654e0844827e9d0e821462ca9c82cd899",
+      "path": "materials/106062.md",
+      "targetLawCodes": [
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "106295",
+      "title": "Решение за насрочване на избори за президент и вицепрезидент на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106295",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106296",
+      "title": "Решение за избиране на управител на Националния осигурителен институт",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106296",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106297",
+      "title": "Решение за избиране на подуправител на Националния осигурителен институт",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106297",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106260",
+      "title": "Решение № 9 от 28 юли 2016 г. по конституционно дело № 8 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106298",
+      "title": "Наредба № 8121з-776 от 29 юли 2016 г. за реда за организацията и разпределянето на работното време, за неговото отчитане, за компенсирането на работата извън редовното работно време, режима на дежурство, времето за отдих и почивките на държавните служители в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106154",
+      "title": "Наредба № 12 от 25 юли 2016 г. за прилагане на подмярка 7.2. „Инвестиции в създаването, подобряването или разширяването на всички видове малка по мащаби инфраструктура“ от мярка 7 „Основни услуги и обновяване на селата в селските райони“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106154",
+      "targetLawCodes": []
+    }
+  ]
+}

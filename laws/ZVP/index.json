@@ -1,0 +1,56 @@
+{
+  "law_code": "ZVP",
+  "law_title": "Закон за военната полиция",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2011-06-24",
+      "path": "versions/2011-06-24.md"
+    },
+    {
+      "date": "2012-04-27",
+      "path": "versions/2012-04-27.md",
+      "diff_from_prev": "diffs/2011-06-24_to_2012-04-27.diff"
+    },
+    {
+      "date": "2012-10-09",
+      "path": "versions/2012-10-09.md",
+      "diff_from_prev": "diffs/2012-04-27_to_2012-10-09.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2012-10-09_to_2014-01-01.diff"
+    },
+    {
+      "date": "2014-06-27",
+      "path": "versions/2014-06-27.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2014-06-27.diff"
+    },
+    {
+      "date": "2016-11-01",
+      "path": "versions/2016-11-01.md",
+      "diff_from_prev": "diffs/2014-06-27_to_2016-11-01.diff"
+    },
+    {
+      "date": "2019-01-22",
+      "path": "versions/2019-01-22.md",
+      "diff_from_prev": "diffs/2016-11-01_to_2019-01-22.diff"
+    },
+    {
+      "date": "2021-09-01",
+      "path": "versions/2021-09-01.md",
+      "diff_from_prev": "diffs/2019-01-22_to_2021-09-01.diff"
+    },
+    {
+      "date": "2024-03-01",
+      "path": "versions/2024-03-01.md",
+      "diff_from_prev": "diffs/2021-09-01_to_2024-03-01.diff"
+    },
+    {
+      "date": "2026-06-30",
+      "path": "versions/2026-06-30.md",
+      "diff_from_prev": "diffs/2024-03-01_to_2026-06-30.diff"
+    }
+  ]
+}

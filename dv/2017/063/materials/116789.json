@@ -1,0 +1,17 @@
+{
+  "idMat": "116789",
+  "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116789",
+  "textSha256": "fc207a78410cc15460383bd418188fce6b4ca3f0ecbb58c1e77360a8586fb24b",
+  "path": "materials/116789.md",
+  "targetLawCodes": [
+    "ZANN",
+    "ZSRS",
+    "ZINZPS",
+    "ZSV",
+    "ZPFKPP",
+    "ZPP2"
+  ]
+}

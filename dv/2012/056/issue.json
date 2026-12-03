@@ -1,0 +1,170 @@
+{
+  "number": 56,
+  "year": 2012,
+  "publishedAt": "2012-07-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "66480",
+      "title": "Закон за допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66480",
+      "textSha256": "fa6d5e6ca8fd65e96044b8a5d5be0eefd876ceae17fef0ce1a4d080a33e7acf9",
+      "path": "materials/66480.md",
+      "targetLawCodes": [
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "66479",
+      "title": "Закон за изменение и допълнение на Закона за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66479",
+      "textSha256": "2e1d22684d2e55ef3f96e593b51346e821294f23c82d841ace8d871a16896d60",
+      "path": "materials/66479.md",
+      "targetLawCodes": [
+        "ZEKPSO"
+      ]
+    },
+    {
+      "idMat": "66481",
+      "title": "Закон за оттегляне на декларацията по чл. 7, § 2 от Европейската харта за местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66481",
+      "targetLawCodes": [],
+      "textSha256": "bb314135e49460c32ae41d14cf111c4233d341b9a1f1b22ffc85dc868c0383b3",
+      "path": "materials/66481.md"
+    },
+    {
+      "idMat": "66474",
+      "title": "Закон за ратифициране на Протокола относно привилегиите и имунитетите на Центъра за правоприлагане в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66545",
+      "title": "Закон за ратифициране на Споразумението за икономическо партньорство между държавите от КАРИФОРУМ, от една страна, и Европейската общност и нейните държави членки, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66545",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66702",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66702",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66751",
+      "title": "Декларация на Народното събрание на Република България по повод на терористичния акт на летище Бургас на 18 юли 2012 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66559",
+      "title": "Указ № 263 за назначаване на Боряна Иванова Симеонова за извънреден и пълномощен посланик на Република България в Кралство Мароко",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66560",
+      "title": "Указ № 265 за награждаване на проф. Иван Христов Лалов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66561",
+      "title": "Указ № 266 за награждаване на Димитър Георгиев Коруджиев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66659",
+      "title": "Указ № 268 за награждаване на г-жа Тове Скарстейн – извънреден и пълномощен посланик на Кралство Норвегия в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66660",
+      "title": "Указ № 276 за насрочване на частичен избор за кмет на кметство Байково, община Хитрино, област Шумен, на 7 октомври 2012 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66654",
+      "title": "Постановление № 152 от 17 юли 2012 г. за приемане на Устройствен правилник на Министерството на правосъдието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66654",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66534",
+      "title": "Изменение на Учредителния договор на Международната финансова корпорация",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66534",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66637",
+      "title": "Споразумение между правителството на Република България и правителството на Държавата Израел за сътрудничество в борбата срещу незаконния трафик и злоупотребата с упойващи и психотропни вещества и други тежки престъпления",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66637",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66547",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията на работа и дейността на Център „Фонд за асистирана репродукция“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66547",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66616",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Главна дирекция „Гражданска въздухоплавателна администрация“",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66548",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Предоставяне на съвети и консултиране в земеделието в България и Румъния“ по Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "66528",
+      "title": "Наредба № РД-02-20-10 от 5 юли 2012 г. за условията за изграждане или монтиране върху платното за движение на изкуствени неравности и на други средства за ограничаване на скоростта на движение и изискванията към тях",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66528",
+      "targetLawCodes": []
+    }
+  ]
+}

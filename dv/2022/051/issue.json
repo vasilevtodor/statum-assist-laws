@@ -1,0 +1,85 @@
+{
+  "number": 51,
+  "year": 2022,
+  "publishedAt": "2022-07-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "174425",
+      "title": "Закон за изменение и допълнение на Закона за управление на средствата от Европейските структурни и инвестиционни фондове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174425",
+      "textSha256": "75a1af26f36b20999044a8776fa23332f43b47a911ae1c5578dbcd9f2c5418ba",
+      "path": "materials/174425.md",
+      "targetLawCodes": [
+        "ZRR"
+      ]
+    },
+    {
+      "idMat": "174424",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174424",
+      "textSha256": "5098b45e0272fd1811cde2d6c7de82169ce79b4423fbc0bbf2d77e094c2061ee",
+      "path": "materials/174424.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZKFN",
+        "ZDSSIC",
+        "ZPFI",
+        "ZKI",
+        "ZDD",
+        "KT",
+        "ZOARAK",
+        "ZKPO",
+        "ZANN",
+        "ZDKISD",
+        "ZPMSPZ"
+      ]
+    },
+    {
+      "idMat": "174556",
+      "title": "Закон за изменение на Закона за бюджета на държавното обществено осигуряване за 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174556",
+      "textSha256": "763c5152ddbf7deb71a99188e2abf640b2afe94af4295e6fa4ed2bda30d2151b",
+      "path": "materials/174556.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174558",
+      "title": "Постановление № 145 от 29 юни 2022 г. за приемане на Наредба за изискванията към преработените храни на зърнена основа и към детските храни, предназначени за кърмачета и малки деца",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174596",
+      "title": "Постановление № 146 от 29 юни 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2022 г. за авансово финансиране на разходи по Програмата за ползване на хуманитарна помощ за лица, търсещи временна закрила в Република България вследствие на военните действия в Украйна",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174596",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174595",
+      "title": "Поправка в Постановление № 142 на Министерския съвет от 24 юни 2022 г. за изменение на Тарифата за таксите, които се събират за преминаване и ползване на републиканската пътна мрежа, приета с Постановление № 370 на Министерския съвет от 2019 г. (ДВ, бр. 49 от 30.06.2022 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174595",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "174545",
+      "title": "Решение № 6356 от 27 юни 2022 г. по административно дело № 1108 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=174545",
+      "targetLawCodes": []
+    }
+  ]
+}

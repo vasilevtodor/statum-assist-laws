@@ -1,0 +1,81 @@
+{
+  "law_code": "ZDS",
+  "law_title": "Закон за дипломатическата служба",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2007-09-28",
+      "path": "versions/2007-09-28.md"
+    },
+    {
+      "date": "2009-06-05",
+      "path": "versions/2009-06-05.md",
+      "diff_from_prev": "diffs/2007-09-28_to_2009-06-05.diff"
+    },
+    {
+      "date": "2010-12-10",
+      "path": "versions/2010-12-10.md",
+      "diff_from_prev": "diffs/2009-06-05_to_2010-12-10.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2010-12-10_to_2011-01-01.diff"
+    },
+    {
+      "date": "2011-09-08",
+      "path": "versions/2011-09-08.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2011-09-08.diff"
+    },
+    {
+      "date": "2011-12-05",
+      "path": "versions/2011-12-05.md",
+      "diff_from_prev": "diffs/2011-09-08_to_2011-12-05.diff"
+    },
+    {
+      "date": "2012-01-01",
+      "path": "versions/2012-01-01.md",
+      "diff_from_prev": "diffs/2011-12-05_to_2012-01-01.diff"
+    },
+    {
+      "date": "2012-02-21",
+      "path": "versions/2012-02-21.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2012-02-21.diff"
+    },
+    {
+      "date": "2012-07-01",
+      "path": "versions/2012-07-01.md",
+      "diff_from_prev": "diffs/2012-02-21_to_2012-07-01.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2012-07-01_to_2014-01-01.diff"
+    },
+    {
+      "date": "2018-01-19",
+      "path": "versions/2018-01-19.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2018-01-19.diff"
+    },
+    {
+      "date": "2018-07-01",
+      "path": "versions/2018-07-01.md",
+      "diff_from_prev": "diffs/2018-01-19_to_2018-07-01.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2018-07-01_to_2023-10-06.diff"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2026-02-10.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+    }
+  ]
+}

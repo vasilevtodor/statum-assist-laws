@@ -1,0 +1,22 @@
+{
+  "idMat": "240866",
+  "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240866",
+  "textSha256": "42fd12d0e8951be461c9e21f0452da0fe63521196cebb4bec358fec40972256d",
+  "path": "materials/240866.md",
+  "targetLawCodes": [
+    "ZZP",
+    "ZTIP",
+    "ZZ2",
+    "ZMI",
+    "ZZR",
+    "ZDP",
+    "ZPCSCU",
+    "ZPK2",
+    "ZKNIP",
+    "ZPFUR",
+    "ZET"
+  ]
+}

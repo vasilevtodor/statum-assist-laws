@@ -1,0 +1,130 @@
+{
+  "number": 81,
+  "year": 2009,
+  "publishedAt": "2009-10-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "25518",
+      "title": "Закон за изменение и допълнение на Закона за железопътния транспорт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25518",
+      "textSha256": "46c03f1e92f7fc15175829166e65cde5c6833c4f32440697577db49e6d7c6ff1",
+      "path": "materials/25518.md",
+      "targetLawCodes": [
+        "ZJT"
+      ]
+    },
+    {
+      "idMat": "25517",
+      "title": "Закон за изменение и допълнение на Закона за преобразуване на Строителните войски, Войските на Министерството на транспорта и Войските на Комитета по пощи и далекосъобщения в държавни предприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25517",
+      "textSha256": "3b465dda77c83dc8fa2a100594525b9ff8458fc8e92a2946b834f6043e893140",
+      "path": "materials/25517.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25516",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25516",
+      "textSha256": "c49d95d9cbe1229831dcc8df08db01ab5c7550d4319787b055f83481857aa297",
+      "path": "materials/25516.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "25586",
+      "title": "Указ № 325 за награждаване на проф. Ник Тиц с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25587",
+      "title": "Указ № 326 за награждаване на проф. Андреас Шварц с орден „Мадарски конник“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25587",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25578",
+      "title": "Указ № 327 за награждаване на г-н Силвио Берлускони – министър-председател на Италианската република, с орден „Стара планина“ с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25578",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25763",
+      "title": "Решение № 8 от 7 октомври 2009 г. по конституционно дело № 9 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25763",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25681",
+      "title": "Постановление № 240 от 6 октомври 2009 г. за изменение и допълнение на Устройствения правилник на Министерството на правосъдието, приет с Постановление № 60 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25681",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25727",
+      "title": "Постановление № 241 от 7 октомври 2009 г. за изменение и допълнение на Устройствения правилник на Агенция „Митници“, приет с Постановление № 1 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25727",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25648",
+      "title": "Решение № 777 от 5 октомври 2009 г. за откриване на производство за издаване на разрешение за търсене и проучване на нефт и газ – подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в Блок 1-18 Тракия, разположен в област Хасково, и за уведомление за предоставяне на разрешение чрез конкурс",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25648",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25669",
+      "title": "Решение № 778 от 5 октомври 2009 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – трахити и псамитови туфи, от находище „Караново“, разположено в землището на с. Караново, община Айтос, област Бургас, на „Латит“ – ООД, Банкя",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25682",
+      "title": "Поправки на нормативни актове на МС в решения № 926/2005 г., № 855/2008 г. и № 856/2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25467",
+      "title": "Наредба № 4 от 1 септември 2009 г. за придобиване на квалификация по професията „Биотехнолог“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25449",
+      "title": "Наредба № РД-07-01 от 29 септември 2009 г. за условията и реда за водене и съхраняване на регистрите за пълно осиновяванe",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25449",
+      "targetLawCodes": []
+    }
+  ]
+}

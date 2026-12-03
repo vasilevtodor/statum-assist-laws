@@ -1,0 +1,180 @@
+{
+  "number": 80,
+  "year": 2006,
+  "publishedAt": "2006-10-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2626",
+      "title": "Закон за изменение на Закона за търговския регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2626",
+      "textSha256": "3fa4c681e8015cbb0163ee569b41204a9b1c9b8900a47c81e6d7e20bc0684f34",
+      "path": "materials/2626.md",
+      "targetLawCodes": [
+        "ZTRRUL"
+      ]
+    },
+    {
+      "idMat": "2627",
+      "title": "Закон за ратифициране на Споразумението между Република България и Европейската общност по някои аспекти на въздушните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2627",
+      "textSha256": "e64a201e02cb3588defb2abe0cf756ae44414d42faa0a043cf10b737aaa1e62c",
+      "path": "materials/2627.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2628",
+      "title": "Закон за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2628",
+      "textSha256": "91c1d8ea4091de0f19555edb48cd17bea957c601342aac15220014fc09e91c2c",
+      "path": "materials/2628.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2629",
+      "title": "Решение за приемане на Годишния доклад на Държавната комисия по сигурността на информацията относно цялостната дейност по състоянието на защитата на класифицираната информация в Република България за 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2629",
+      "textSha256": "dbcd98cfb912143d25fdac6979ae8022a73af048219da73d2c5261a0ac02c753",
+      "path": "materials/2629.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2630",
+      "title": "Решение по искането на Борис Велчев, главен прокурор на Република България, за даване на разрешение за възбуждане на наказателно преследване срещу Павел Михайлов Чернев, народен представител в 40-то Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2630",
+      "textSha256": "88660532fa49df5b58b6e8ba221b02cb45e1de8763495ca3e290d9606f565e45",
+      "path": "materials/2630.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2631",
+      "title": "Декларация на Народното събрание на Република България относно пълноправното членство на Република България в Европейския съюз от 1 януари 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2631",
+      "textSha256": "eb668f106ad915d940ea0f3f377e3b18717e09e13f9a525ec2d45e92caf34909",
+      "path": "materials/2631.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2632",
+      "title": "Постановление № 253 от 15 септември 2006 г. за приемане на Наредба за съществените изисквания и оценяване съответствието на средства за измерване",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2632",
+      "textSha256": "f04d62823c79b43fdc0ea75ec1817a02bec28066513765cd169fdd8117c21b9f",
+      "path": "materials/2632.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2633",
+      "title": "Решение № 697 от 29 септември 2006 г. за обявяване на 5 октомври за Ден на учителя",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2633",
+      "textSha256": "e48885d692ca6cfaa94866a4f0582d64aadba47f9259e44647ad5803e7fa5b57",
+      "path": "materials/2633.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2641",
+      "title": "Инструкция № И-3 от 13 септември 2006 г. за реда за действие на военнополицейските органи при задържане на лица в регионалните служби на служба “Сигурност - Военна полиция и Военно контраразузнаване”, за оборудването на помещенията за настаняване на задържани лица и реда в тях",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2641",
+      "textSha256": "18a8703192cdd1db15b8bf8cd52f5d1f5e70bc1ed9fbb3dfd8753690f75928da",
+      "path": "materials/2641.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2634",
+      "title": "Наредба за изменение и допълнение на Наредба № I-141 от 2002 г. за условията и реда, при които се ползва специален режим на движение от моторните превозни средства",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2634",
+      "textSha256": "b6c41c34df11d5252c1faaeca730522b5fde725674dbd2201ca3e0d242529e77",
+      "path": "materials/2634.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2635",
+      "title": "Наредба № 101 от 21 август 2006 г. за фуражните добавки",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2635",
+      "textSha256": "6906a25317f482ff39c7072efde4a1193c0960dba4b6619ee9bf7fba2652e2bf",
+      "path": "materials/2635.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2636",
+      "title": "Наредба за изменение и допълнение на Наредба № 46 от 2006 г. за общите ветеринарномедицински изисквания при внасяне на суровини и храни от животински произход",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2636",
+      "textSha256": "6f198d2cd432f70481140da05e88b827b5b4572c758e31c0fc896f63b091b467",
+      "path": "materials/2636.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2637",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-16-130 от 2006 г. за реда за предоставяне на информация на потребителите и за означаване на цените при ремонт на битови уреди",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2637",
+      "textSha256": "cddf9f771b227bfab43a005661e687e743b458ac35bfcf4176e0914b36ffde88",
+      "path": "materials/2637.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2638",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 1999 г. за регистрация на гражданските въздухоплавателни средства в Република България",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2638",
+      "textSha256": "110a09f03612764eb8ec1e905fa965e4f61e76472efb8733809c70a788a467ea",
+      "path": "materials/2638.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2639",
+      "title": "Наредба за изменение и допълнение на Наредба № 85 от 2004 г. за одобряване типа на фарове за заден ход на моторни превозни средства и техните ремаркета",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2639",
+      "textSha256": "5d9b73572b97165e1def1dda336ca6408dbd60a012ca4bff022865cbf2ecc523",
+      "path": "materials/2639.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2640",
+      "title": "Наредба за изменение и допълнение на Наредба № 14 от 2004 г. за условията и реда за извършване на далекосъобщения чрез радиосъоръжения и мрежи от радиосъоръжения за собствени нужди чрез използване на радиочестотен спектър за общо ползване",
+      "issuer": "Държавна агенция за информационни технологии и съобщения",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2640",
+      "textSha256": "2988d8c8207767c007cba9dd36a216ba6c0bd035d0bebd46fc86fecb02e75780",
+      "path": "materials/2640.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2642",
+      "title": "Решение № 3 от 21 септември 2006 г. за избор на конституционен съдия",
+      "issuer": "Върховен касационен съд, Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2642",
+      "textSha256": "51e76bd7395a578c20d13dc19c6966d0ea4fade1c7b129d9d7c5f728f9f42bd4",
+      "path": "materials/2642.md",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "number": 101,
+  "year": 2010,
+  "publishedAt": "2010-12-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "42157",
+      "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42157",
+      "textSha256": "0c415840782a55c1aea322af7e9d749f860b0bd3ccc067f1fa6da994900799bc",
+      "path": "materials/42157.md",
+      "targetLawCodes": [
+        "ZPUPS",
+        "ZBNB",
+        "ZKI",
+        "ZPPCK",
+        "ZDD",
+        "ZPU",
+        "ZMSIP",
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "42158",
+      "title": "Закон за изменение и допълнение на Закона за развитието на академичния състав в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42158",
+      "textSha256": "bbd445f451d30788bfad0bd0493b7abecfad287070f8d34a0ccffd31f6c07041",
+      "path": "materials/42158.md",
+      "targetLawCodes": [
+        "ZRASRB",
+        "ZVO",
+        "KT",
+        "ZBAN",
+        "ZOVSRB",
+        "ZKN",
+        "ZA",
+        "ZSOM",
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "42074",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между министъра на регионалното развитие и благоустройството от името на правителството на Република България и министъра на местното самоуправление от името на правителството на Република Македония относно изпълнение на ИПП Програмата за трансгранично сътрудничество със ССI номер 2007 СВ16IРО007",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42074",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42073",
+      "title": "Закон за ратифициране на Конвенцията за създаване на Съвет за митническо сътрудничество и на изменението на конвенцията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42073",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42196",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42196",
+      "textSha256": "52efdf4b9e3819a19e3ef1dc0089cb67d53b9244fbc600e9b595b40d1d73202d",
+      "path": "materials/42196.md",
+      "targetLawCodes": [
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "42219",
+      "title": "Решение във връзка с Коледната ваканция на Народното събрание за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42233",
+      "title": "Решение № 14 от 21 декември 2010 г. по конституционно дело № 17 от 2010 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42233",
+      "textSha256": "bac1f889005dd37cc4cb9c9428802214c686dbf6d747413ce3b4f9eca1da5af9",
+      "path": "materials/42233.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42053",
+      "title": "Постановление № 304 от 17 декем­ври 2010 г. за приемане на обемите, цените и методиките за остойностяване и за заплащане на медицинската помощ по чл. 55, ал. 2, т. 2 от Закона за здравното осигуряване",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42182",
+      "title": "Постановление № 305 от 20 декем­ври 2010 г. за преминаване на Института за защита на растенията от Националната служба за растителна защита към Селскостопанската академия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42182",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42183",
+      "title": "Постановление № 306 от 20 декември 2010 г. за предоставяне на допълнителни средства за 2010 г. за окончателни плащания по проекти, изпълнявани от Министерството на образованието, младежта и науката по Оперативна програма „Развитие на човешките ресурси“ 2007 – 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42183",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42184",
+      "title": "Постановление № 307 от 20 декември 2010 г. за изменение и допълнение на Тарифата за таксите, които се събират от органите на държавния здравен контрол по Закона за здравето, приета с Постановление № 242 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42184",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42331",
+      "title": "Постановление № 316 от 23 декември 2010 г. за предоставяне на допълнителни средства по бюджета на Министерството на здравеопазването за нуждите на Център „Фонд за лечение на деца“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42197",
+      "title": "Наредба за изменение и допълнение на Наредба № 39 от 2004 г. за профилактичните прегледи и диспансеризацията",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42203",
+      "title": "Наредба за изменение и допълнение на Наредба № 40 от 2004 г. за определяне на основния пакет от здравни дейности, гарантиран от бюджета на НЗОК",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42042",
+      "title": "Наредба № 12 от 16 декември 2010 г. за проверките по реда на държавния пристанищен контрол",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41999",
+      "title": "Наредба за изменение и допълнение на Наредба № 59 от 2010 г. за управление на безопасността в железопътния транспорт",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42075",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-2 от 2009 г. за реда и начина за осъществяване, координация и хармонизация на специфичните одитни дейности по фондове и програми на Европейския съюз",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42075",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41996",
+      "title": "Решение № 13641 от 15 ноември 2010 г. по административно дело № 9105 от 2010 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41996",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "number": 101,
+  "year": 2016,
+  "publishedAt": "2016-12-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "110150",
+      "title": "Закон за изменение и допълнение на Закона за тютюна, тютюневите и свързаните с тях изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110150",
+      "textSha256": "6d0f3ad3159137b9f8b0c535af715179c975686c828a05deeef92b92a8591d47",
+      "path": "materials/110150.md",
+      "targetLawCodes": [
+        "ZTTSTI"
+      ]
+    },
+    {
+      "idMat": "110202",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110202",
+      "textSha256": "b3024f1baf43641512a4a5a94c7099887da16a0c1c06a04929ed4362828dfae1",
+      "path": "materials/110202.md",
+      "targetLawCodes": [
+        "ZDP",
+        "ZANN"
+      ]
+    },
+    {
+      "idMat": "110201",
+      "title": "Закон за изменение и допълнение на Закона за българските лични документи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110201",
+      "textSha256": "5ff31b8b1ba8d5937a3321aefc3f3c96a48cac50ec71a3ee12debd1582a62565",
+      "path": "materials/110201.md",
+      "targetLawCodes": [
+        "ZBLDI",
+        "ZEI",
+        "ZQRB",
+        "ZUB"
+      ]
+    },
+    {
+      "idMat": "110151",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на консултантски услуги между Министерството на околната среда и водите на Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110352",
+      "title": "Указ № 390 за назначаване на Димитър Иванов Абаджиев за извънреден и пълномощен посланик на Република България в Република Словения със седалище в гр. Любляна",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110353",
+      "title": "Указ № 391 за насрочване на частичен избор за кмет на кметство Мирянци, община Пазарджик, област Пазарджик, на 19 февруари 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110354",
+      "title": "Указ № 392 за насрочване на частичен избор за кмет на община Кубрат, област Разград, на 19 февруари 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110354",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110380",
+      "title": "Постановление № 354 от 14 декември 2016 г. за изменение на Наредбата за условията и реда за извършване на посредническа дейност по наемане на работа, приета с Постановление № 107 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110331",
+      "title": "Договор между правителството на Република България и правителството на Ислямска република Пакистан за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110279",
+      "title": "Спогодба между правителството на Република България и правителството на Държавата Израел за морско търговско корабоплаване",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110401",
+      "title": "Правилник за администрацията на Върховния касационен съд",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110401",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110212",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 1999 г. за прилагане на глава пета от Закона за българското гражданство",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110212",
+      "targetLawCodes": []
+    }
+  ]
+}

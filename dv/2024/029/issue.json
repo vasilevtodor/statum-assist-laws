@@ -1,0 +1,87 @@
+{
+  "number": 29,
+  "year": 2024,
+  "publishedAt": "2024-04-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "210603",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Съединените американски щати за сътрудничество по Проекта за изграждане на ядрена мощност на площадката на АЕЦ „Козлодуй“ и Ядрената програма за граждански цели на Република България, подписано в София на 12 февруари 2024 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210604",
+      "title": "Закон за ратифициране на Споразумението на участващите съдружници към Фонда на НАТО за иновации",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211720",
+      "title": "Закон за изменение и допълнение на Закона за Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211720",
+      "textSha256": "e04534f09753ab571a02b0b2978f5202690e4c2c36528486cfac38fd13169e3b",
+      "path": "materials/211720.md",
+      "targetLawCodes": [
+        "ZBNB",
+        "ZSP",
+        "ZAPSMP",
+        "ZO"
+      ]
+    },
+    {
+      "idMat": "211487",
+      "title": "Решение № 4 от 28 март 2024 г. по конституционно дело № 16 от 2023 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211487",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211621",
+      "title": "Постановление № 71 от 29 март 2024 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211621",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211622",
+      "title": "Постановление № 72 от 29 март 2024 г. за изменение и допълнение на Наредбата за реда за създаване и организиране на дейността на доброволните формирования за предотвратяване или овладяване на бедствия, пожари и извънредни ситуации и отстраняване на последиците от тях, приета с Постановление № 123 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211622",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211580",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2007 г. за условията и реда за пасищно отглеждане на свине от източнобалканската порода и нейните кръстоски",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211580",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211501",
+      "title": "Решение № 10465 от 1 ноември 2023 г.по административно дело № 2442 от 2023 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211501",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211601",
+      "title": "Решение № 1863 от 19 февруари 2024 г. по административно дело № 11628 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211601",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "number": 99,
+  "year": 2005,
+  "publishedAt": "2005-12-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1115",
+      "title": "Закон за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1115",
+      "textSha256": "1f16fe7d23ffbaefc81dbd55daa1092b31624deea0e1d21c6d7b6dd817882189",
+      "path": "materials/1115.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1116",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1116",
+      "textSha256": "339922b66b0eef7b0a536995049bad9d9e2b75c8625f4dc790d2f5698838c497",
+      "path": "materials/1116.md",
+      "targetLawCodes": [
+        "ZAPSMP",
+        "ZZRK"
+      ]
+    },
+    {
+      "idMat": "1117",
+      "title": "Закон за изменение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1117",
+      "textSha256": "22b12270783a6ec6dbb9f2e03834997605994a3f2541b0f405a36061a40eeacb",
+      "path": "materials/1117.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "1118",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Република България и Европейската общност за участието на Република България в Програмата на Общността относно трансевропейските телекомуникационни мрежи (eTEN)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1118",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1119",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и Швейцарския федерален съвет за редовни въздушни съобщения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1120",
+      "title": "Решение по доклада на Временната комисия за проучване и ликвидиране на щетите от наводненията и за изготвяне на предложения за оптимизиране на модела на действия на държавните органи по управление при кризи",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1121",
+      "title": "Указ № 369 за насрочване на частичен избор за кмет на кметство Галатин, община Криводол, област Враца, на 11 февруари 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1121",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1122",
+      "title": "Указ № 370 за насрочване на частичен избор за кмет на кметство Бръшлен, община Сливо поле, област Русе, на 11 февруари 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1122",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1123",
+      "title": "Указ № 371 за утвърждаване на нови граници на община Ковачевци, област Перник, и община Земен, област Перник",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1125",
+      "title": "Постановление № 256 от 2 декември 2005 г. за предоставяне на допълнителни средства по бюджета на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1125",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1126",
+      "title": "Постановление № 260 от 2 декември 2005 г. за въвеждане на автономна мярка за суспендиране на митата за внос на замразени обезкостени свински меса и сланина",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1127",
+      "title": "Постановление № 261 от 5 декември 2005 г. за изменение на Постановление № 295 на Министерския съвет от 2001 г. за определяне на групите пътници, ползващи право на безплатни и с намалени цени пътувания при превоз с железопътен транспорт, и за определяне на размера на намалението",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1124",
+      "title": "Постановление № 232 от 2 ноември 2005 г. за приемане на Наредба за контрола и координацията на контрола върху вината, спирта, дестилатите и спиртните напитки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1128",
+      "title": "Наредба № 35 от 29 ноември 2005 г. за упражняване на медицинска професия в Република България от чужденци, поканени за научен обмен между лечебни заведения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1128",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": 15,
+  "year": 2013,
+  "publishedAt": "2013-02-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "72905",
+      "title": "Закон за запасите от нефт и нефтопродукти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=72905",
+      "targetLawCodes": [],
+      "textSha256": "f14f84c6d4eca404cfb82764b78d41427701c960ad9fa96034b80136cb8e4740",
+      "path": "materials/72905.md"
+    },
+    {
+      "idMat": "72906",
+      "title": "Закон за публичните финанси",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=72906",
+      "textSha256": "175e288a7e2695273d15f89f0b42e1462d2938279d89c38c20a3d01b5643abc8",
+      "path": "materials/72906.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73126",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73126",
+      "textSha256": "e8a911d69802971bdb24243e4c89cd744087ee26a462641e0b6d1c4f3f23d703",
+      "path": "materials/73126.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "73053",
+      "title": "Постановление № 26 от 6 февруари 2013 г. за изменение и допълнение на Наредбата за категоризиране на труда при пенсиониране, приета с Постановление № 235 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73068",
+      "title": "Постановление № 27 от 7 февруари 2013 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на регионалното развитие и благоустройството за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "72990",
+      "title": "Изменения и допълнения на приложения „А“ и „В“ на Eвропейската спогодба за международен превоз на опасни товари по шосе (ADR)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=72990",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73011",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2011 г. за условията и реда за заплащане на лечение на български граждани в чужбина по чл. 82, ал. 1, т. 8 от Закона за здравето",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73234",
+      "title": "Поправка в Наредбата за изменение и допълнение на Наредба № 8 от 2008 г. за функциите и организацията на дейността на бюрата за съдимост на Министерството на правосъдието (ДВ, бр. 14 от 2013 г.)",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73234",
+      "targetLawCodes": []
+    }
+  ]
+}

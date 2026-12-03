@@ -1,0 +1,130 @@
+{
+  "number": 104,
+  "year": 2022,
+  "publishedAt": "2022-12-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "182520",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182520",
+      "textSha256": "4eaa021d6fce2c1b655c2036ce031fd3b982ec63c1899a5450f47ba1351e4f77",
+      "path": "materials/182520.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "182521",
+      "title": "Закон за изменение и допълнение на Закона за Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182521",
+      "textSha256": "c00c993ee5f498279d43f0c5e5999fed87ca6e30bffff9bee4a74c7e41feee93",
+      "path": "materials/182521.md",
+      "targetLawCodes": [
+        "ZBNB"
+      ]
+    },
+    {
+      "idMat": "182628",
+      "title": "Закон за прилагане на разпоредби на Закона за държавния бюджет на Република България за 2022 г., Закона за бюджета на държавното обществено осигуряване за 2022 г. и Закона за бюджета на Националната здравноосигурителна каса за 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182628",
+      "targetLawCodes": [],
+      "textSha256": "0ed191f29134813143f047ad6fbd1984f4353a5e16e71696ce77f03a9835bbcc",
+      "path": "materials/182628.md"
+    },
+    {
+      "idMat": "182560",
+      "title": "Постановление № 487 от 23 декември 2022 г. за изменение и допълнение на Тарифата за таксите, които се събират по Закона за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба, приета с Постановление № 138 от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182621",
+      "title": "Постановление № 488 от 23 декември 2022 г. за одобряване на промени по бюджета на Министерството на здравеопазването за 2022 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182621",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182622",
+      "title": "Постановление № 489 от 23 декември 2022 г. за одобряване на допълнителен трансфер чрез бюджета на Министерството на образованието и науката за Националната художествена академия – София, за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182622",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182623",
+      "title": "Постановление № 490 от 23 декември 2022 г. за одобряване на допълнителни разходи по бюджета на Агенцията за ядрено регулиране за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182623",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182624",
+      "title": "Постановление № 491 от 23 декември 2022 г. за одобряване на допълнителен трансфер чрез бюджета на Министерството на образованието и науката за Българската академия на науките за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182625",
+      "title": "Постановление № 492 от 23 декември 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на енергетиката за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182626",
+      "title": "Постановление № 493 от 23 декември 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на регионалното развитие и благоустройството за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182626",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182627",
+      "title": "Постановление № 494 от 23 декември 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2022 г., свързани с процеса на присъединяване към Организацията за икономическо сътрудничество и развитие (ОИСР), дължими към Секретариата на ОИСР",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182660",
+      "title": "Постановление № 495 от 29 декември 2022 г. за изменение на Тарифата за таксите, които се събират за преминаване и ползване на републиканската пътна мрежа, приета с Постановление № 370 на Министерския съвет от 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182440",
+      "title": "Решение № 4603 от 13 май 2022 г. по административно дело № 572 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "182441",
+      "title": "Решение № 11573 от 14 декември 2022 г. по административно дело № 6334 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=182441",
+      "targetLawCodes": []
+    }
+  ]
+}

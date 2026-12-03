@@ -1,0 +1,87 @@
+{
+  "number": 42,
+  "year": 2024,
+  "publishedAt": "2024-05-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "214700",
+      "title": "Закон за изменение и допълнение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214700",
+      "textSha256": "54754aa798184b8b9f013a0b0297224c2e9b4a6cf3d7018678e7a6fbc48d5f37",
+      "path": "materials/214700.md",
+      "targetLawCodes": [
+        "ZH",
+        "ZRT",
+        "ZKPO",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "214701",
+      "title": "Закон за ратифициране на международен договор за Изменение и допълнение № 2 на международен договор (LOA) BU-D-SAB „Самолети F-16 Block 70 и свързана с тях поддръжка“ (F-16 Block 70 aircraft and associated support) по програмата на САЩ за чуждестранни военни продажби (Foreign Military Sales-FMS)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214701",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215240",
+      "title": "Указ № 141 за утвърждаване на длъжности във военните съдилища, изискващи висши офицерски звания, съгласно приложението",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215241",
+      "title": "Указ № 142 за удостояване на полковник Румен Любенов Петков, административен ръководител – председател на военно-апелативния съд, с висше военно звание „бригаден генерал“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215241",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215002",
+      "title": "Постановление № 162 от 8 май 2024 г. за приемане на Програма на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215127",
+      "title": "Постановление № 163 от 9 май 2024 г. за одобряване на допълнителни трансфери за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215128",
+      "title": "Постановление № 164 от 9 май 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215128",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215129",
+      "title": "Постановление № 165 от 9 май 2024 г. за извършване на промени на утвърдените със Закона за държавния бюджет на Република България за 2024 г. максимални размери на ангажиментите за разходи, които могат да бъдат поети през 2024 г., по бюджета на Министерството на електронното управление",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "215100",
+      "title": "Решение № 3274-НС от 9 май 2024 г. относно обявяване на Ивайло Ангелов Иванов за народен представител в Тринадесети изборен район – Пазарджишки, в 49-ото Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=215100",
+      "targetLawCodes": []
+    }
+  ]
+}

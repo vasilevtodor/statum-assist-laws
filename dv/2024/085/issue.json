@@ -1,0 +1,120 @@
+{
+  "number": 85,
+  "year": 2024,
+  "publishedAt": "2024-10-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "228950",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228950",
+      "textSha256": "a98148a47db66b911e6c02d7786dd9b798409fac175982621d9984ff7ef5164a",
+      "path": "materials/228950.md",
+      "targetLawCodes": [
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "228949",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228949",
+      "textSha256": "349eec2b97ec79934fe057f0ace154de4bb9f2dac4073a1e75c8d271357a4202",
+      "path": "materials/228949.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZKKK",
+        "ZLZ",
+        "ZH2",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "228948",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228948",
+      "textSha256": "245b0228b0e076e13c87df55cdd4117b8645b59fc9051e52d9435e9ab6dc19f3",
+      "path": "materials/228948.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "229220",
+      "title": "Указ № 248 за назначаване на Енчо Димитров Димитров – извънреден и пълномощен посланик на Република България в Австралийския съюз, и за извънреден и пълномощен посланик на Република България в Нова Зеландия със седалище в гр. Канбера, Австралийския съюз",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229171",
+      "title": "Определение № 9 от 1 октомври 2024 г. по конституционно дело № 21 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229171",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229172",
+      "title": "Определение № 10 от 1 октомври 2024 г. по конституционно дело № 22 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229172",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229192",
+      "title": "Постановление № 336 от 3 октомври 2024 г. за одобряване на допълнителни разходи/трансфери за 2024 г. за изплащане на стипендии и еднократно финансово подпомагане по Програмата на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2024 г., приета с Постановление № 162 на Министерския съвет от 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229193",
+      "title": "Постановление № 337 от 3 октомври 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229197",
+      "title": "Постановление № 338 от 4 октомври 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за защита на личните данни за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229198",
+      "title": "Постановление № 339 от 4 октомври 2024 г. за изменение на Постановление № 90 на Министерския съвет от 2000 г. за условията и реда за предоставяне на стипендии на студентите, докторантите и специализантите от държавните висши училища и научни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229200",
+      "title": "Постановление № 340 от 4 октомври 2024 г. за одобряване на допълнителни разходи по бюджета на Държавен фонд „Земеделие“ за 2024 г. за осигуряване на подкрепа на земеделските стопани",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "229126",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2013 г. за здравословно хранене на децата на възраст от 0 до 3 години в детските заведения и детските кухни",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=229126",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "number": 105,
+  "year": 2005,
+  "publishedAt": "2005-12-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1221",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Австрия за социална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1221",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1222",
+      "title": "Закон за ратифициране на Спогодбата за въздушни съобщения между правителството на Република България и Министерския съвет на Босна и Херцеговина",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1222",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1223",
+      "title": "Закон за ратифициране на Меморандума за постигнато споразумение между Европейската общност и Република България за участието на Република България в програма за електронно обучение “еLearning”",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1223",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1224",
+      "title": "Закон за държавния бюджет на Република България за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1224",
+      "textSha256": "92254f5e72584d8326b97a87935b646e4e18bc771409a50955826082162d7231",
+      "path": "materials/1224.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1225",
+      "title": "Данъчно-осигурителен процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1225",
+      "textSha256": "fc66f3b0543c75b6e1de176402e8121bddb2e1e2e7778377605b8a2e65da4e29",
+      "path": "materials/1225.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1226",
+      "title": "Постановление № 276 от 19 декември 2005 г. за изменение и допълнение на Наредбата за специалните изисквания за състав, опаковане, етикетиране, методи за вземане на проби и анализ на торове, приета с Постановление № 5 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1227",
+      "title": "Постановление № 277 от 20 декември 2005 г. за изменение и допълнение на Наредбата за съществените изисквания и оценяване съответствието на строителните продукти, приета с Постановление № 230 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1227",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1228",
+      "title": "Постановление № 278 от 20 декември 2005 г. за изменение и допълнение на Наредбата за условията и реда за издаване на комплексни разрешителни за изграждането и експлоатацията на нови и експлоатацията на действащи промишлени инсталации и съоръжения, приета с Постановление № 62 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1229",
+      "title": "Постановление № 279 от 21 декември 2005 г. за изменение и допълнение на Наредбата за условията и реда за издаване на експортни лицензии, приета с Постановление № 143 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1229",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1230",
+      "title": "Постановление № 280 от 23 декември 2005 г. за предоставяне на допълнителни средства от републиканския бюджет за 2005 г. на “Български държавни железници” -­ ЕАД",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1230",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1231",
+      "title": "Постановление № 288 от 27 декември 2005 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1232",
+      "title": "Наредба за допълнение на Наредба № 11 от 1998 г. за реда за писмено деклариране на стоки пред митническите учреждения",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1232",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "idMat": "59799",
+  "title": "Закон за изменение и допълнение на Закона за електронните съобщения",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=59799",
+  "textSha256": "bbfcd03b3c6c89ee3d67b3c8087d5449770c9d15d4cdc1ac24107ce576fa0497",
+  "path": "materials/59799.md",
+  "targetLawCodes": [
+    "ZES",
+    "ZET",
+    "ZPU",
+    "ZPUPS",
+    "ZZLD",
+    "ZRT"
+  ]
+}

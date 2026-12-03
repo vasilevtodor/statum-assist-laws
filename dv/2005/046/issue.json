@@ -1,0 +1,96 @@
+{
+  "number": 46,
+  "year": 2005,
+  "publishedAt": "2005-06-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "384",
+      "title": "Закон за съсловната организация на медицинските сестри, акушерките и асоциираните медицински специалисти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=384",
+      "textSha256": "b896ce75f7a2aa7c57dd13817499bce0115191ba4bcfe52df961e2178e7d4693",
+      "path": "materials/384.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "385",
+      "title": "Закон за екстрадицията и Европейската заповед за арест",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=385",
+      "targetLawCodes": [],
+      "textSha256": "c2ddab233694b6f5024b37097a76e5ab933f512f0c4b2ff5380117cb73873453",
+      "path": "materials/385.md"
+    },
+    {
+      "idMat": "386",
+      "title": "Закон за изменение на Закона за административно-териториалното устройство на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=386",
+      "textSha256": "4c085bfb1ae46dd31b772f84842f4e3996a98f1f111f1274fe2a695ad803b398",
+      "path": "materials/386.md",
+      "targetLawCodes": [
+        "ZAURB"
+      ]
+    },
+    {
+      "idMat": "387",
+      "title": "Указ № 203 за назначаване на генерал-майор Иван Димитров Чобанов, директор на Национална служба “Сигурност” - МВР, за временно изпълняващ длъжността главен секретар на Министерството на вътрешните работи",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=387",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "389",
+      "title": "Постановление № 93 от 20 май 2005 г. за изменение и допълнение на Устройствения правилник на Агенцията за ядрено регулиране, приет с Постановление № 199 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=389",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "388",
+      "title": "Постановление № 92 от 20 май 2005 г. за утвърждаване план-сметка на разходите по подготовката и произвеждането на изборите за народни представители на 25 юни 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=388",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "393",
+      "title": "Решение № 409 от 19 май 2005 г. за обявяване за избран за народен представител в 25.многомандатен избирателен район - София, Александър Кирилов Атанасов от коалиция “Коалиция за България” на мястото на Ирина Георгиева Бокова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=393",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "390",
+      "title": "Споразумение между правителството на Република България и правителството на Япония за приемане на безвъзмездна помощ за културата",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=390",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "391",
+      "title": "Наредба за изменение на Наредба № 7 от 2004 г. за реда и начина за определяне на индивидуалните месечни работни заплати на персонала в средното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=391",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "392",
+      "title": "Наредба № 4 от 20 май 2005 г. за реда за възстановяване на 30 на сто от внесените осигурителни вноски от работодатели и специализираните предприятия, трудово-лечебни бази и кооперациите на хората с увреждания, членуващи в национално представителните организации на хора с увреждания и в национално представителните организации за хората с увреждания",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=392",
+      "targetLawCodes": []
+    }
+  ]
+}

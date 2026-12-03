@@ -1,0 +1,89 @@
+{
+  "number": 85,
+  "year": 2006,
+  "publishedAt": "2006-10-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2716",
+      "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2716",
+      "textSha256": "01750509602cac23c731c45a467787904864f3cca7e181142de90eca6a47a6c9",
+      "path": "materials/2716.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "2717",
+      "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2717",
+      "textSha256": "91693e6f3fd45c390ef6e7a087f6ae4788873106a28f2fc735f518736f602cc9",
+      "path": "materials/2717.md",
+      "targetLawCodes": [
+        "ZSBT"
+      ]
+    },
+    {
+      "idMat": "2718",
+      "title": "Постановление № 274 от 9 октомври 2006 г. за приемане на Наредба за условията и реда за провеждане на граничен здравен контрол на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2719",
+      "title": "Постановление № 275 от 11 октомври 2006 г. за изменение и допълнение на Устройствения правилник на Министерството на околната среда и водите, приет с Постановление № 214 на Министерския съвет от 1999 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2720",
+      "title": "Постановление № 276 от 11 октомври 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2721",
+      "title": "Решение № 721 от 16 октомври 2006 г. за обявяване на населеното място село Добринище, община Банско, област Благоевград, за град",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2721",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2722",
+      "title": "Споразумение между Република България и Словашката република за взаимна защита и обмен на класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2723",
+      "title": "Протокол от 1996 г. към Конвенцията за предотвратяване на замърсяването на морската среда от преднамерено изхвърляне на отпадъци и други материали, 1972 г.",
+      "issuer": "Министерство на транспорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2724",
+      "title": "Наредба за допълнение на Наредба № 47 от 2006 г. за изискванията към граничните инспекционни ветеринарни пунктове и условията и реда за провеждане на граничен инспекционен ветеринарен контрол",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2724",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "number": 60,
+  "year": 2007,
+  "publishedAt": "2007-07-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3975",
+      "title": "Закон за допълнение на Закона за политическа и гражданска реабилитация на репресирани лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3975",
+      "textSha256": "866d361a93244c190032dabcba6d88d0036be68638f7a210e7a955f40f5f3474",
+      "path": "materials/3975.md",
+      "targetLawCodes": [
+        "ZPGRRL"
+      ]
+    },
+    {
+      "idMat": "3976",
+      "title": "Решение за приемане на отчета за изпълнението на държавния бюджет на Република България за 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3977",
+      "title": "Решение за промяна в структурата на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3978",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3978",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3979",
+      "title": "Указ № 214 за награждаване на Никола Стоянов Николов с орден “За гражданска заслуга” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3979",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3980",
+      "title": "Указ № 215 за награждаване на Димитър Тодоров Рангелов с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3980",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43793",
+      "title": "Поправка в Решение № 262 на Министерския съвет от 23 април 2007 г. (ДВ, бр. 37 от 2007 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3981",
+      "title": "Спогодба между правителството на Република България и правителството на Словашката република за обратно приемане на лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3981",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3982",
+      "title": "Протокол за изпълнение на Спогодбата между правителството на Република България и правителството на Словашката република за обратно приемане на лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3982",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3983",
+      "title": "Правилник за прилагането на система за финансов мениджмънт в Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3983",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3984",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-7 от 2004 г. за регистрация на военните въздухоплавателни средства в Република България",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3984",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3985",
+      "title": "Наредба № Н-6 от 29 юни 2007 г. за организацията на творческата дейност в държавните културни институти, в държавните културни институти с национално значение и в българските културни институти в чужбина",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3985",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3986",
+      "title": "Наредба за изменение и допълнение на Наредба № 130 от 2005 г. за одобряване типа на определени компоненти за нови моторни превозни средства от категория L и одобряване типа на нови моторни превозни средства от категория L по отношение на определени характеристики",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3986",
+      "targetLawCodes": []
+    }
+  ]
+}

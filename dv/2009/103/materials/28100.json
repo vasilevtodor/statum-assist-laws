@@ -1,0 +1,12 @@
+{
+  "idMat": "28100",
+  "title": "Закон за изменение на Закона за енергетиката",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28100",
+  "textSha256": "39e1c34b7dff6ac49b51f4d1d9883356149d2e25437037cd8b5f6a7882fc23e7",
+  "path": "materials/28100.md",
+  "targetLawCodes": [
+    "ZE"
+  ]
+}

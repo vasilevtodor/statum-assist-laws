@@ -1,0 +1,331 @@
+{
+  "number": 41,
+  "year": 2009,
+  "publishedAt": "2009-06-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "21186",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21186",
+      "textSha256": "ebdca06342486500426b16e5560784921f51ae90140aa86566946f0de1492f0f",
+      "path": "materials/21186.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "21190",
+      "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21190",
+      "textSha256": "c7d25ad10f4082ac11b0a498c9d9aeee20fe696ec0698438907fd1d323eca685",
+      "path": "materials/21190.md",
+      "targetLawCodes": [
+        "ZOS",
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "21185",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21185",
+      "textSha256": "612b790f1b9b75a44abca8f4795cfa51eaf121dc531707842fadb484f6cf529c",
+      "path": "materials/21185.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21187",
+      "title": "Закон за ратифициране на Заемното споразумение (Трети заем за развитие на политиките - институционална реформа в социалните сектори) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21187",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21369",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21369",
+      "textSha256": "793f82515a60634d1725c5d7f464882f3e24a33b21fc14832b4b471c5852a8ed",
+      "path": "materials/21369.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZDDFL",
+        "ZZWOS",
+        "ZZO",
+        "ZKNVP",
+        "ZKKK",
+        "ZMI",
+        "ZMDT",
+        "ZNZ",
+        "ZPPK",
+        "ZP3",
+        "ZSP2",
+        "ZSOM",
+        "ZTOTK",
+        "ZH2",
+        "KZ",
+        "KT",
+        "ZLPHM",
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "21370",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21370",
+      "textSha256": "ce70ff73992681278081f8f753adf58f9604f7e7b71d8f4a390626e1f4ceae61",
+      "path": "materials/21370.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21619",
+      "title": "Решение по доклада на Временната анкетна комисия за установяване на актове и действия, с които е уредена собствеността и начинът на ползване на имоти в Студентски град в София",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21619",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21620",
+      "title": "Решение за преобразуване на Медицинския колеж - Враца, във Филиал - Враца, в структурата на Медицинския университет - София",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21620",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21678",
+      "title": "Решение за избиране на управител на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21678",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21681",
+      "title": "Решение за избиране на член на Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21681",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21685",
+      "title": "Решение за преобразуване на Историко-юридическия факултет в структурата на Великотърновския университет “Св. св. Кирил и Методий” в Юридически факултет и Исторически факултет",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21685",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21747",
+      "title": "Решение за избиране на подуправител на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21747",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21748",
+      "title": "Решение за допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21748",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21749",
+      "title": "Решение относно 12-ата сесия на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21749",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21750",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21750",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21736",
+      "title": "Указ № 139 за назначаване на генерал Златан Кирилов Стойков на длъжността “началник на отбраната”, считано от 12 май 2009 г. до 29 май 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21839",
+      "title": "Указ № 149 за назначаване на генерал Златан Кирилов Стойков на длъжността “началник на отбраната”, считано от 30 май 2009 г. до 29 юни 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21839",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21628",
+      "title": "Постановление № 130 от 28 май 2009 г. за изменение и допълнение на Наредбата за условията, правилата и критериите за включване, промени и/или изключване на лекарствени продукти от Позитивния лекарствен списък и условията и реда за работа на Комисията по Позитивния лекарствен списък, приета с Постановление № 311 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21628",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62370",
+      "title": "Поправка в Наредбата за забрана на пускането и предлагането на пазара на стоки, които съдържат диметилфумарат, приета с Постановление № 110 на Министерския съвет от 2009 г. (ДВ, бр. 37 от 2009 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20837",
+      "title": "Споразумение за сътрудничество между Министерството на отбраната на Република България и Министерството на отбраната и на ветераните от войните на Република Мали в областта на подготовката на военни кадри",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20837",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20884",
+      "title": "Наредба за отмяна на Наредба № 108 от 1974 г. за работа с радиоактивни вещества в заведенията на Министерството на народното здраве",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20884",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20885",
+      "title": "Наредба за отмяна на Наредба № 1 от 1975 г. за работа с апарати за рентгено-структурен анализ",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20885",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20886",
+      "title": "Наредба за отмяна на Наредба № 10 от 1987 г. за организацията и дейността на психиатричните служби",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20886",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20877",
+      "title": "Наредба за отмяна на Наредба № 12 от 1987 г. за изкуственото оплождане на жените",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20877",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20887",
+      "title": "Наредба за отмяна на Наредба № 13 от 1994 г. за условията и реда за работа на медицинските лаборатории",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20888",
+      "title": "Наредба за отмяна на Наредба № 17 от 1994 г. за ограничаване на въшливостта",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20888",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20878",
+      "title": "Наредба за отмяна на Наредба № 23 от 1996 г. за извършване на оперативно лечение чрез лапароскопски хирургичен метод",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20878",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20879",
+      "title": "Наредба за отмяна на Наредба № 31 от 1996 г. за медицинското осигуряване на спортни, физкултурни и туристически състезания и прояви",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20879",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20880",
+      "title": "Наредба за отмяна на Наредба № 15 от 2000 г. за условията и реда за разрешаване за употреба на лекарствените продукти по чл. 3, ал. 3 и 5 от Закона за лекарствата и аптеките в хуманната медицина",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20880",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20881",
+      "title": "Наредба за отмяна на Наредба № 20 от 2000 г. за заплащане на експертизите по чл. 9 от Закона за лекарствата и аптеките в хуманната медицина",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20881",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20882",
+      "title": "Наредба за отмяна на Наредба № 29 от 2000 г. за условията и реда за издаване на разрешения за продажба на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20882",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20889",
+      "title": "Наредба за отмяна на Наредба № 44 от 2004 г. за условията и реда за пускане на пазара на биоцидни препарати",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20889",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20890",
+      "title": "Наредба за отмяна на Наредба № 22 от 2005 г. за условията и реда за разрешаване за употреба на лекарствени продукти, предназначени за лечение на редки заболявания",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20891",
+      "title": "Наредба за отмяна на Наредба № 26 от 2005 г. за изискванията към данните относно наблюдаваните нежелани лекарствени реакции, условията и реда, както и честотата на подаване на информация за проследяване и оценка на безопасността на лекарствeните продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20903",
+      "title": "Наредба за отмяна на Наредба № 26 от 2006 г. за временно упражняване на медицински дейности в Република България за граждани на държава - членка на Европейския съюз, и другите държави от Европейското икономическо пространство",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21045",
+      "title": "Наредба № 2 от 18 май 2009 г. за усвояване на книжовния български език",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21045",
+      "targetLawCodes": []
+    }
+  ]
+}

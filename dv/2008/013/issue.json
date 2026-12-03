@@ -1,0 +1,150 @@
+{
+  "number": 13,
+  "year": 2008,
+  "publishedAt": "2008-02-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4750",
+      "title": "Закон за защита на животните",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4750",
+      "textSha256": "a7493bd9dc9c55bcd4718a66b7b7bb2129bdf0691b31498eafff4d7ba94077f5",
+      "path": "materials/4750.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4751",
+      "title": "Закон за ратифициране на Споразумението за участие на Република България и Румъния в Европейското икономическо пространство, Заключителния акт и Споразумението за норвежка програма за сътрудничество за икономически растеж и устойчиво развитие в България между Република България и Кралство Норвегия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4752",
+      "title": "Закон за признаване на професионални квалификации",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4752",
+      "textSha256": "4696eff7a92a06deeb804ac9556f4d6c34d324a2c1c3fe7e97a2786327e0efd9",
+      "path": "materials/4752.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4753",
+      "title": "Закон за военните паметници",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4753",
+      "textSha256": "7fdca03954903a33d72c0d05ecbb6f39e1c691ae433a390d6d396f4115e56717",
+      "path": "materials/4753.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4754",
+      "title": "Решение за приемане на доклада за дейността на Върховния касационен съд за 2006 г. и обобщен доклад за дейността на съдилищата в страната за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4755",
+      "title": "Решение за приемане на доклада за дейността на Комисията за разкриване на документите за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия за периода от 20 юли 2007 г. до 19 декември 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4756",
+      "title": "Решение за отпускане на пенсия за особени заслуги към държавата и нацията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4757",
+      "title": "Решение за избиране на заместник-председател и член на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4757",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4758",
+      "title": "Решение за избиране на заместник-председател на Комисията по отбраната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4758",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4759",
+      "title": "Решение за освобождаване и избиране на заместник-председател на Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4759",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4760",
+      "title": "Решение за избиране на заместник-председател на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4761",
+      "title": "Решение за избиране на заместник-председател на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4761",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4762",
+      "title": "Решение за избиране на заместник-председател на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4762",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4763",
+      "title": "Решение за попълване състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4763",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4764",
+      "title": "Решение за промени в състава на Комисията по гражданското общество и медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4764",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4765",
+      "title": "Указ № 11 за назначаване на Бойко Христов Мирчев - извънреден и пълномощен посланик на Република България в Република Индонезия, Република Сингапур и Федерация Малайзия, и за извънреден и пълномощен посланик на Република България в Бруней Даруссалам със седалище в Джакарта, Република Индонезия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4765",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4766",
+      "title": "Наредба № 2 от 23 януари 2008 г. за материалите и предметите от пластмаси, предназначени за контакт с храни",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4766",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "idMat": "119592",
+  "title": "Закон за изменение и допълнение на Закона за публичните финанси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119592",
+  "textSha256": "6872a8a8ee3f8a3a88b80868f1e5cc2a24903b66ffd7eebb764388d222f0d33c",
+  "path": "materials/119592.md",
+  "targetLawCodes": [
+    "ZPF2",
+    "ZISS",
+    "ZFVS",
+    "ZK3",
+    "ZBN",
+    "ZDFGUD",
+    "ZPPCK",
+    "ZDD",
+    "ZVPKII"
+  ]
+}

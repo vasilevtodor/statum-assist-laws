@@ -1,0 +1,14 @@
+{
+  "idMat": "108604",
+  "title": "Закон за изменение и допълнение на Закона за военната полиция",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108604",
+  "textSha256": "de53f08539b420cb97ff11548a1325c253565ee4bb7c21367f5941794211eabe",
+  "path": "materials/108604.md",
+  "targetLawCodes": [
+    "ZVP",
+    "ZMVR",
+    "ZDP"
+  ]
+}

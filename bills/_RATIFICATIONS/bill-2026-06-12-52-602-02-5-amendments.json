@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167104",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167104",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-5.rtf",
+    "filename": "52-602-02-5.rtf",
+    "expectedSignature": "52-602-02-5",
+    "pdfSha256": "10e7fb4e2a542a85d8b60677ba14db6731c74db99007e50bc411250216bbbbbd",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "116e97005b08e62be17a405bdbf8e68b30e88b9f12ca557e0a5ccae414ecd96b",
+    "normalizedTextHash": "5015f5238f7114bea408049f85eabd0f4de89065882e25dd3eb4edc264686de2",
+    "parliamentTitle": "Законопроект за ратифициране на Меморандума за разбирателство относно изпълнението на Финансовия механизъм на Европейското икономическо пространство 2021-2028 г. между Република България и Исландия, Княжество Лихтенщайн и Кралство Норвегия",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:58:03.253Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение (ратификация) на споразумение между България и страните от ЕИП (Исландия, Лихтенщайн и Норвегия) за периода 2021-2028 г. Чрез него страната ни получава достъп до значителни безвъзмездни средства за развитие на различни сектори.\n\n* **Финансова помощ:** България ще получи над **119 милиона евро** за изпълнение на проекти по Финансовия механизъм на Европейското икономическо пространство.\n* **Цел на средствата:** Парите са насочени към намаляване на икономическите и социалните различия в страната и укрепване на двустранните отношения с държавите донори.\n* **Правен статус:** Ратификацията е задължителна стъпка, за да може споразумението да влезе в сила и средствата да бъдат усвоени съгласно договорените условия.",
+    "en": "This legislation seeks the formal approval (ratification) of an agreement between Bulgaria and the EEA countries (Iceland, Liechtenstein, and Norway) for the 2021-2028 period. It enables the country to access significant grant funding for national development.\n\n* **Financial Support:** Bulgaria is set to receive over **119 million euros** to implement projects under the European Economic Area Financial Mechanism.\n* **Purpose of Funds:** The funding is intended to reduce economic and social disparities within the country and strengthen bilateral relations with the donor states.\n* **Legal Status:** Ratification is a mandatory step to bring the agreement into force, allowing for the effective utilization of these funds according to the agreed terms."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

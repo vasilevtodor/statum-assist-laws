@@ -1,0 +1,28 @@
+{
+  "number": 20,
+  "year": 1999,
+  "publishedAt": "1999-03-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199902001",
+      "title": "Закон за деноминация на лева",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "0d4899bb98abe55f25a98fec4611604d3fe982ec700f6920dffcaee4063929a6",
+      "path": "materials/99199902001.md"
+    },
+    {
+      "idMat": "99199902002",
+      "title": "Закон за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "fd750e476b29c2c8243f199e156e14e953ac38a95cd7936a16aaaca3fa4a1f5d",
+      "path": "materials/99199902002.md"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "idMat": "145831",
+  "title": "Закон за изменение и допълнение на Валутния закон",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145831",
+  "textSha256": "39bdbb33bc951560e278689840fee1fc480aeb6f45de3d789331ccdccce0ddaa",
+  "path": "materials/145831.md",
+  "targetLawCodes": [
+    "ZM3",
+    "ZADS",
+    "ZDDS",
+    "ZBNB",
+    "ZKI",
+    "ZDDFL",
+    "ZP3"
+  ]
+}

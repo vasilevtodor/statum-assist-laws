@@ -1,0 +1,14 @@
+{
+  "idMat": "172150",
+  "title": "Закон за изменение и допълнение на Закона за здравето",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172150",
+  "textSha256": "6251245230597c64ba6bfb21510e1a14e9458bdb64bfab814c3e2d994e05f27e",
+  "path": "materials/172150.md",
+  "targetLawCodes": [
+    "ZZ2",
+    "ZDS2",
+    "ZLZ"
+  ]
+}

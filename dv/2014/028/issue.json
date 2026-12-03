@@ -1,0 +1,124 @@
+{
+  "number": 28,
+  "year": 2014,
+  "publishedAt": "2014-03-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "83550",
+      "title": "Закон за изменение и допълнение на Закона за горите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83550",
+      "textSha256": "86661e359df188db77055ceaaea975a002392d9dc616334c82d1c7ea8315c994",
+      "path": "materials/83550.md",
+      "targetLawCodes": [
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "83862",
+      "title": "Решение за изменение и допълнение на Решение за избиране на председател, заместник-председател и секретар и за разпределение на членовете на Централната избирателна комисия, прието от Народното събрание на 20 март 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83719",
+      "title": "Постановление № 63 от 20 март 2014 г. за изменение и допълнение на Наредбата за изискванията към състава, характеристиките и наименованията на храните за кърмачета и преходните храни, приета с Постановление № 312 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83754",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83714",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Комисията за отнемане на незаконно придобито имущество и на нейната администрация",
+      "issuer": "Комисия за отнемане на незаконно придобито имущество",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83601",
+      "title": "Наредба № 4 от 13 март 2014 г. за утвърждаване на медицински стандарт „Нефрология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83755",
+      "title": "Наредба № 5 от 21 март 2014 г. за условията и реда за упражняване правата на пациентите при трансгранично здравно обслужване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83608",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за обследване на аварии в строителството",
+      "issuer": "Министерство на инвестиционното проектиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83538",
+      "title": "Наредба № 2 от 25 февруари 2014 г. за реда за издаване на разрешения за износ, временен износ и временно изнасяне на движими културни ценности и на сертификата по чл. 128, ал. 3 от Закона за културното наследство за изнасяне и временно изнасяне",
+      "issuer": "Министерство на културата, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83538",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83531",
+      "title": "Наредба № Н-3 от 8 октомври 2013 г. за водене на Регистър на музеите и за обстоятелствата, подлежащи на вписване в него",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83532",
+      "title": "Наредба № Н-4 от 8 октомври 2013 г. за условията и реда за представяне на културните ценности",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83532",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83530",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-4 от 2008 г. за определяне броя на учениците в паралелка, делението на паралелките на групи и индивидуалното обучение в училищата по изкуствата и училищата по културата",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83530",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83606",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2010 г. за правилата за ползване, разпределение и процедурите по първично и вторично предоставяне за ползване, резервиране и отнемане на номера, адреси и имена",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83606",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83605",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2004 г. за минималните размери на адвокатските възнаграждения",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83605",
+      "targetLawCodes": []
+    }
+  ]
+}

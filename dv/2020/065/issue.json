@@ -1,0 +1,106 @@
+{
+  "number": 65,
+  "year": 2020,
+  "publishedAt": "2020-07-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "149766",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Черна гора за международни автомобилни превози на пътници и товари, подписана на 17 юни 2019 г. в София",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149766",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149765",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Република Гърция за регламентиране на железопътния трансграничен трафик, подписано на 26 февруари 2020 г. в гр. Александруполис, Република Гърция",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149765",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149767",
+      "title": "Закон за изменение и допълнение на Закона за държавните резерви и военновременните запаси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149767",
+      "textSha256": "f09249b1d16e86f7785fc0bcdc0e14d7a31873e4f0803e5fe2894611d89742f4",
+      "path": "materials/149767.md",
+      "targetLawCodes": [
+        "ZDRVZ",
+        "ZZNN",
+        "ZADS",
+        "ZPSK",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "149763",
+      "title": "Закон за изменение и допълнение на Закона за защита на растенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149763",
+      "textSha256": "0e51c517a35b7dfe2b226fa4413f2eba71edf81e3d4f44c62af8b2618a0aa963",
+      "path": "materials/149763.md",
+      "targetLawCodes": [
+        "ZZR",
+        "ZP2",
+        "ZUAV",
+        "ZF",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "149764",
+      "title": "Закон за ратифициране на Втория допълнителен протокол към Всемирната пощенска конвенция от третия извънреден конгрес на Всемирния пощенски съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149764",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149928",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149929",
+      "title": "Решение за попълване състава и ръководството на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149865",
+      "title": "Решение № 9 от 14 юли 2020 г. по конституционно дело № 3 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149865",
+      "targetLawCodes": [],
+      "textSha256": "d56675f6b63a31b90520e0c538d999a4043b0a24618f2234b6192f76e6770da0",
+      "path": "materials/149865.md"
+    },
+    {
+      "idMat": "149890",
+      "title": "Постановление № 153 от 16 юли 2020 г. за одобряване на промени по бюджета на Министерството на здравеопазването за 2020 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149832",
+      "title": "Наредба за изменение и допълнение на Наредба № 56 от 2003 г. за изискванията, условията и реда за обучение на кандидатите за придобиване на правоспособност, изисквана от персонала, отговорен за безопасността на превозите с железопътен транспорт, или признаване на такава правоспособност и реда за провеждане на проверочните изпити на лицата от персонала, отговорен за безопасността на превозите",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149832",
+      "targetLawCodes": []
+    }
+  ]
+}

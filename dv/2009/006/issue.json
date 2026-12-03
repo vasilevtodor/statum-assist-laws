@@ -1,0 +1,171 @@
+{
+  "number": 6,
+  "year": 2009,
+  "publishedAt": "2009-01-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "14585",
+      "title": "Закон за изменение и допълнение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14585",
+      "textSha256": "0918bf42af9a7b6288c87d7f8169acfd86eb2d98e282ae2a41194023432a68d7",
+      "path": "materials/14585.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "14584",
+      "title": "Закон за управление на етажната собственост",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14584",
+      "textSha256": "90560446e3b37100fa8547265251738633e3f1d868a4bcff6b8805d84d0102a1",
+      "path": "materials/14584.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14852",
+      "title": "Закон за изменение и допълнение на Закона за горите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14852",
+      "textSha256": "cf4fb40a4be44db08169a6873583fb63f52834efb1ca79f3f0f9fe4c7b0cffaa",
+      "path": "materials/14852.md",
+      "targetLawCodes": [
+        "ZG",
+        "ZUT",
+        "ZLOD",
+        "ZS",
+        "ZVSGZG"
+      ]
+    },
+    {
+      "idMat": "14853",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14853",
+      "textSha256": "d52d04887438ffdbb3d96dbb2adad04da07b46cb7aa42560aaccccfe1eb5d0dc",
+      "path": "materials/14853.md",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "14381",
+      "title": "Постановление № 348 от 30 декември 2008 г. за изменение и допълнение на Тарифата за таксите, които се събират в системата на Министерството на околната среда и водите, приета с Постановление № 253 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14357",
+      "title": "Решение № 13 от 12 януари 2009 г. за отчуждаване на части от имоти - частна собственост, за държавна нужда за изграждане на обект “Автомагистрала Марица” Оризово - Капитан Андреево, участък “Любимец - Капитан Андреево” от км 89+100 до км 108+260 - дясно платно”, намиращи се на територията на област Хасково",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14357",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14443",
+      "title": "Решение № 14 от 13 януари 2009 г. за определяне на концесионер за морски плаж “Албена”, община Балчик, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14444",
+      "title": "Решение № 15 от 13 януари 2009 г. за определяне на концесионер за морски плаж “Св. св. Константин и Елена - север”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14444",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14445",
+      "title": "Решение № 16 от 13 януари 2009 г. за определяне на концесионер за морски плаж “Св. св. Константин и Елена - голям плаж”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14445",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14446",
+      "title": "Решение № 17 от 13 януари 2009 г. за определяне на концесионер за морски плаж “Св. св. Константин и Елена - юг”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14446",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14447",
+      "title": "Решение № 18 от 13 януари 2009 г. за определяне на концесионер за морски плаж “Св. св. Константин и Елена - малък плаж”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14447",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14073",
+      "title": "Правилник за дейността на Фармакопейния комитет",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14073",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14164",
+      "title": "Наредба № 32 от 30 декември 2008 г. за утвърждаване на медицински стандарт “Акушерство и гинекология”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14164",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14467",
+      "title": "Наредба за изменение на Наредба № 17 от 2006 г. за платените услуги, извършвани от националните центрове по проблемите на общественото здраве, поискани от физически или юридически лица",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14448",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията и дейността на Националния съвет по туризъм",
+      "issuer": "Държавна агенция по туризъм",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14448",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14293",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Гаранционния фонд",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14293",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13401",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за водене, съхраняване и достъп до търговския регистър",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13401",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14468",
+      "title": "Наредба за изменение на Наредба № 1 от 2007 г. за ползване и изплащане на паричните помощи за профилактика и рехабилитация",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14468",
+      "targetLawCodes": []
+    }
+  ]
+}

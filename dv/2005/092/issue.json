@@ -1,0 +1,141 @@
+{
+  "number": 92,
+  "year": 2005,
+  "publishedAt": "2005-11-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1042",
+      "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1042",
+      "textSha256": "d8aba6b16acedd71f12115fa4175653183c9910ad50706c731da40f2d92c8d7a",
+      "path": "materials/1042.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "1043",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1044",
+      "title": "Решение за попълване състава и ръководството на Комисията по въпросите на държавната администрация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1044",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1045",
+      "title": "Решение за промени в състава на Комисията по жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1045",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1046",
+      "title": "Решение за промени в ръководството на Комисията за борба с корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1046",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1047",
+      "title": "Указ № 345 за награждаване на полковник Кольо Йорданов Милев -­ командир на поделение 28880 ­- Белене, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1047",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1048",
+      "title": "Указ № 346 за награждаване на полковник Вартерес Асадур Кочиян ­- командир на поделение 44220 ­- Пловдив, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1048",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1049",
+      "title": "Указ № 347 за награждаване на полковник Валери Христов Цветков -­ командир на поделение 44200 ­- Стара Загора, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1049",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1050",
+      "title": "Указ № 348 за награждаване на полковник Янко Стефанов Янков - командир на поделение 48920 - София, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1050",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1051",
+      "title": "Указ № 349 за награждаване на полковник Ангел Антонов Антонов -­ командир на поделение 48940 ­- Бургас, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1051",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1052",
+      "title": "Указ № 350 за награждаване на подполковник Христо Иванов Донев ­- командир на поделение 36450 -­ София, с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1052",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1053",
+      "title": "Постановление № 239 от 14 ноември 2005 г. за въвеждане на автономна мярка за суспендиране на митото за внос на сурова захар от захарна тръстика",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63004",
+      "title": "Поправка на Министерския съвет в Постановление № 234 от 2005 г. за приемане на Устройствен правилник на Министерството на държавната политика при бедствия и аварии (ДВ, бр. 89 от 2005 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63004",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1054",
+      "title": "Договор за продажба на фрегатата “Ванделаар”, клас E-71 “Виилинген”, между Република България и Кралство Белгия",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1054",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1055",
+      "title": "Меморандум за разбирателство относно осигуряване на поддръжката от страната домакин за командно-щабно учение “Седем звезди ­- 2005” между Министерството на отбраната на Република България и Министерството на отбраната на Румъния",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1055",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1056",
+      "title": "Инструкция № 1 от 21 октомври 2005 г. за условията и реда за предоставяне на кода за идентификация на източника (SID-код), начините за определянето и поставянето му",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1056",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "idMat": "5132",
+  "title": "Закон за изменение и допълнение на Закона за държавния служител",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5132",
+  "textSha256": "400ef46f3fc40dca0b09f6bcdfd87114fe43f8af31eb0daf1fc317e1a1e32d19",
+  "path": "materials/5132.md",
+  "targetLawCodes": [
+    "ZDS3",
+    "ZM3",
+    "KT",
+    "ZA2"
+  ]
+}

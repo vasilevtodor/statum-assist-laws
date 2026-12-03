@@ -1,0 +1,146 @@
+{
+  "number": 64,
+  "year": 2025,
+  "publishedAt": "2025-08-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "236379",
+      "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236379",
+      "textSha256": "23318f738e7329904955733d0614719c45e937b755a4c366965b37a54a5cf0da",
+      "path": "materials/236379.md",
+      "targetLawCodes": [
+        "ZPUPS",
+        "ZDKISD",
+        "ZBNB",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "236376",
+      "title": "Закон за изменение и допълнение на Закона за запасите от нефт и нефтопродукти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236376",
+      "textSha256": "a31bf330acff262c6810dd6beeae1c10dfedd076ea682064fe97758315201b47",
+      "path": "materials/236376.md",
+      "targetLawCodes": [
+        "ZZNN"
+      ]
+    },
+    {
+      "idMat": "236331",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236331",
+      "textSha256": "542971219c95a5abdf590fc79b910a28b3c110deda074832c681d21b25fce625",
+      "path": "materials/236331.md",
+      "targetLawCodes": [
+        "ZDP",
+        "KZ",
+        "ZANN",
+        "ZPUO",
+        "ZM3",
+        "ZMSMA",
+        "ZP3",
+        "ZAP"
+      ]
+    },
+    {
+      "idMat": "236527",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236527",
+      "textSha256": "3fcd99d61a230802a06c1104b28e352e8f6ef3d9e59ca301029f0392c12dfe97",
+      "path": "materials/236527.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "236375",
+      "title": "Решение № 9 от 24 юли 2025 г. по конституционно дело № 38 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236519",
+      "title": "Постановление № 143 от 30 юли 2025 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2025 г. за осигуряване на дейностите за работа с деца и ученици от уязвими групи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236520",
+      "title": "Постановление № 144 от 30 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236521",
+      "title": "Постановление № 145 от 30 юли 2025 г. за изменение и допълнение на Устройствения правилник на Министерството на околната среда и водите, приет с Постановление № 208 на Министерския съвет от 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236522",
+      "title": "Постановление № 146 от 30 юли 2025 г. за допълнение на Постановление № 61 на Министерския съвет от 2019 г. за определяне на пунктовете за управление за военно време",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236563",
+      "title": "Постановление № 147 от 1 август 2025 г. за одобряване на промени по бюджета на Министерството на младежта и спорта за 2025 г. във връзка с увеличаване на капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236590",
+      "title": "Постановление № 148 от 1 август 2025 г. за изменение и допълнение на Устройствения правилник на Министерството на правосъдието, приет с Постановление № 38 на Министерския съвет от 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236590",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236373",
+      "title": "Споразумение за създаване на Европейската конференция по молекулярна биология (ЕМВС)",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236373",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236304",
+      "title": "Решение № 237 от 17 юли 2025 г. за изменение и допълнение на Правилата за използване на радиочестотен спектър за радиосъоръжения от любителска радиослужба",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236304",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236423",
+      "title": "Заповед № РД-09-792 от 25 юли 2025 г. за изменение и допълнение на Методиката за прилагане на предварителните условия в Република България във връзка с изпълнението на Стратегическия план за развитие на земеделието и селските райони в Република България в периода 2023 – 2027 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236423",
+      "targetLawCodes": []
+    }
+  ]
+}

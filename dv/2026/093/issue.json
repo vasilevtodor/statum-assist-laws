@@ -1,0 +1,40 @@
+{
+  "number": 93,
+  "year": 2026,
+  "publishedAt": "2026-10-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "246288",
+      "title": "Указ № 312 за освобождаване на Десислава Венелинова Иванова-Козлева от длъжността извънреден и пълномощен посланик на Република България в Кралство Норвегия и в Исландия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246289",
+      "title": "Указ № 313 за награждаване на барон Бернард Сноа и д’Опюр, почетен президент на Европейската лига за икономическо сътрудничество, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246318",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националната здравноосигурителна каса",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246318",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246321",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Патентното ведомство на Република България",
+      "issuer": "Патентно ведомство на Република България",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246321",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "number": 63,
+  "year": 2025,
+  "publishedAt": "2025-08-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "236332",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236332",
+      "textSha256": "9dba3c05f04136d8f7700e59f7c4a06113a798e8deda0cbf0a9234001fa14c2a",
+      "path": "materials/236332.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "236330",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236330",
+      "textSha256": "022caf2bf27f8a83adc2ee97aa39955e827ea2ca4e68ee318a7d41e31b9d4a21",
+      "path": "materials/236330.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "236329",
+      "title": "Закон за изменение и допълнение на Кодекса за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236329",
+      "textSha256": "58ae5574de5cb03f245a04d1dd728ab91cbb11cd69913387dd11dc149fdb33f3",
+      "path": "materials/236329.md",
+      "targetLawCodes": [
+        "KZ",
+        "ZKFN",
+        "ZVERB"
+      ]
+    },
+    {
+      "idMat": "236368",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и Световната организация по туризъм (СОТ към ООН) за провеждане на 9-ата Глобална конференция за винен туризъм на СОТ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236377",
+      "title": "Закон за изменение и допълнение на Закона за международния търговски арбитраж",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236377",
+      "textSha256": "a9ee2004e86f531ae3b793e0b99b75fe76ffd3bfaa1f107426fef2b1ecfff675",
+      "path": "materials/236377.md",
+      "targetLawCodes": [
+        "ZSV",
+        "KTKI",
+        "ZZ",
+        "ZSBT"
+      ]
+    },
+    {
+      "idMat": "236378",
+      "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236378",
+      "textSha256": "f5441ae0d4c2beec6837e1131ad92e5354c01796cdd00c0afd16d1c26b35f87a",
+      "path": "materials/236378.md",
+      "targetLawCodes": [
+        "ZEU",
+        "ZSV",
+        "ZODOV"
+      ]
+    },
+    {
+      "idMat": "236380",
+      "title": "Закон за изменение и допълнение на Закона за възстановяване и преструктуриране на кредитни институции и инвестиционни посредници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236380",
+      "textSha256": "5af02fde39b26d549c168cb9f529390ca368ad823328d001959749864fc5e8b2",
+      "path": "materials/236380.md",
+      "targetLawCodes": [
+        "ZVPKII",
+        "ZBN",
+        "ZKI"
+      ]
+    },
+    {
+      "idMat": "236467",
+      "title": "Указ № 120 за насрочване на нов избор за общински съветници в община Пазарджик, област Пазарджик, на 12 октомври 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236516",
+      "title": "Постановление № 140 от 30 юли 2025 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на регионалното развитие и благоустройството за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236516",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236517",
+      "title": "Постановление № 141 от 30 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236517",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236518",
+      "title": "Постановление № 142 от 30 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236518",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236294",
+      "title": "Наредба за изменение на Наредба № 2 от 2025 г. за условията и реда за предоставяне на подпомагане по интервенцията по чл. 76, параграф 3, буква „а“ от Регламент (ЕС) 2021/2115, както и реда за налагане на административни санкции",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236374",
+      "title": "Наредба за изменение на Наредба № РД 07-8 от 13 юли 2015 г. за условията и реда за предоставяне, регистриране и отчитане на трудовите договори по чл. 114а, ал. 1 от Кодекса на труда пред инспекцията по труда",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236374",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236334",
+      "title": "Решение № 12572 от 20 ноември 2024 г. по административно дело № 11939 от 2022 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236335",
+      "title": "Решение № 8043 от 21 юли 2025 г. по административно дело № 1178 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236335",
+      "targetLawCodes": []
+    }
+  ]
+}

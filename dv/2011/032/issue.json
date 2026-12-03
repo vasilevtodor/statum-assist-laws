@@ -1,0 +1,161 @@
+{
+  "number": 32,
+  "year": 2011,
+  "publishedAt": "2011-04-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "48257",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48257",
+      "textSha256": "8af8d4a013fbc02b4bf1d50862c4bcf15c28ea39f00838f20edabe0b46f18f68",
+      "path": "materials/48257.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "48258",
+      "title": "Закон за допълнение на Закона за нотариусите и нотариалната дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48258",
+      "textSha256": "932b6c6b240fa5ee7c526897e7a976a5620b62b498bd4abc266a0467e17f8600",
+      "path": "materials/48258.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48259",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48259",
+      "textSha256": "69eb71788f2769fa6672e2e6bbf27c90df800943045298c1fda868dd8945a2c0",
+      "path": "materials/48259.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "48256",
+      "title": "Закон за допълнение на Закона за бюджета на Държавното обществено осигуряване за 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48256",
+      "textSha256": "c959c9b5e438ce91b596c0ee3496616ebd9bb1899ee2fae583b5ad1dcbb572bf",
+      "path": "materials/48256.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48375",
+      "title": "Закон за изменение и допълнение на Закона за ордените и медалите на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48375",
+      "textSha256": "dc25855515714ffcbdddd18d19e9a11d1aee055030bde0bbf1a7edb4c4e5005d",
+      "path": "materials/48375.md",
+      "targetLawCodes": [
+        "ZOMRB",
+        "ZDRDOP"
+      ]
+    },
+    {
+      "idMat": "48607",
+      "title": "Указ № 76 за награждаване на Снежана Арсова Начева с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48607",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48726",
+      "title": "Указ № 78 за назначаване на Централна избирателна комисия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48726",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48416",
+      "title": "Решение № 2 от 31 март 2011 г. по конституционно дело № 2 от 2011 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48416",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48506",
+      "title": "Постановление № 95 от 11 април 2011 г. за изменение на Постановление № 44 на Министерския съвет от 2010 г. за определяне на зоните във въздушното пространство на Република България, в които се ограничава въздухоплаването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48507",
+      "title": "Постановление № 96 от 12 април 2011 г. за приемане на Наредба за условията и реда за осъществяване на дейностите, свързани с оръжията, боеприпасите, взривните вещества и пиротехническите изделия, и контрола над тях в Министерството на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48215",
+      "title": "Меморандум за разбирателство между министъра на регионалното развитие и благоустройството от името на правителството на Република България и министъра на местното самоуправление от името на правителството на Република Македония относно изпълнение на ИПП Прог­рамата за трансгранично сътрудничество със CCI номер 2007 CB16IPO007",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48215",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48515",
+      "title": "Правилник за изменение на Устройствения правилник на областните дирекции „Земеделие“",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48515",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48315",
+      "title": "Правилник за устройството и дейността на Център за контрол и оценка на качеството на училищното образование",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48315",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48260",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2002 г. за изискванията към използването на екстракционни разтворители при производството на храни и хранителни съставки",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48316",
+      "title": "Наредба № Н-2 от 6 април 2011 г. за създаване, поддържане и предоставяне на информацията от автоматизирана информационна система „Археологическа карта на България“",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48316",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48317",
+      "title": "Наредба № Н-3 от 6 април 2011 г. за условията и реда за създаване и поддържане на публичен регистър на лицата, които имат право да извър­шват дейности по консервация и реставрация",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48317",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48376",
+      "title": "Наредба за отменяне на Наредба № 2 от 1994 г. за проектиране на заведения за социални грижи",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на здравеопазването, Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48376",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "number": 73,
+  "year": 2012,
+  "publishedAt": "2012-09-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "68468",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68468",
+      "textSha256": "d135375a38bbca32b3993c7348822e363250fb55c1caa785f4044a562a88e3af",
+      "path": "materials/68468.md",
+      "targetLawCodes": [
+        "ZOBVVP"
+      ]
+    },
+    {
+      "idMat": "68467",
+      "title": "Закон за ратифициране на измененията на чл. 25 и 26 от Конвенцията за опазване и използване на трансграничните водни течения и международните езера",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68581",
+      "title": "Решение за отпускане на пенсия за особени заслуги към държавата и нацията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68542",
+      "title": "Решение № 10 от 13 септември 2012 г. по конституционно дело № 15 от 2011 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68542",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68530",
+      "title": "Постановление № 221 от 14 септември 2012 г. за приемане на Наредба за изискванията за третиране на излезли от употреба гуми",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68530",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68551",
+      "title": "Решение № 747 от 11 септември 2012 г. за определяне на спечелилия търга с тайно наддаване кандидат за концесионер за добив на метални полезни изкопаеми – оловно-цинкови руди – подземни богатства по чл. 2, ал. 1, т. 1 от Закона за подземните богатства, от находище „Печинско“, разположено в землищата на с. Страшимир и с. Фабрика, община Златоград, и с. Бориново, община Мадан, област Смолян",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68531",
+      "title": "Решение № 770 от 14 септември 2012 г. за изменение и допълнение на Националния план за разпределение на радиочестотния спектър, приет с Решение № 545 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68517",
+      "title": "Наредба № Iз-1809 от 3 септември 2012 г. за условията и реда за постъпване на държавна служба в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68517",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "law_code": "ZPCSCU",
+  "law_title": "Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2022-01-01",
+      "path": "versions/2022-01-01.md"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2022-01-01_to_2024-05-10.diff"
+    },
+    {
+      "date": "2026-02-03",
+      "path": "versions/2026-02-03.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-02-03.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2026-02-03_to_2026-06-16.diff"
+    },
+    {
+      "date": "2026-09-24",
+      "path": "versions/2026-09-24.md",
+      "diff_from_prev": "diffs/2026-06-16_to_2026-09-24.diff"
+    }
+  ]
+}

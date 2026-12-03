@@ -1,0 +1,144 @@
+{
+  "number": 83,
+  "year": 2005,
+  "publishedAt": "2005-10-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "939",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=939",
+      "textSha256": "b78901af525a2e31df717730de3315a9cb67d95cfc79b46fc0508587fd6f95c2",
+      "path": "materials/939.md",
+      "targetLawCodes": [
+        "KT"
+      ]
+    },
+    {
+      "idMat": "940",
+      "title": "Закон за ратифициране на Заемното споразумение (Трети програмен заем за преструктуриране) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "941",
+      "title": "Закон за ратифициране на Спогодбата за социално осигуряване между Република България и Кралство Белгия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "942",
+      "title": "Закон за ратифициране на Протокола за взривни военни остатъци (Протокол V) към Конвенцията за забрани или ограничения върху използването на определени конвенционални оръжия, които може да се смятат за прекомерно нараняващи или за имащи неизбирателни въздействия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "943",
+      "title": "Закон за ратифициране на Споразумението за дарение между Министерството на здравеопазването на Република България и Министерството на здравеопазването и социалната солидарност на Република Гърция",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "944",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=944",
+      "textSha256": "2760dc1b3517e3c407b9423116d643316887824406a54878184b13fbefe1f1b4",
+      "path": "materials/944.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "945",
+      "title": "Решение за създаване на Временна комисия по искането на Никола Филчев, главен прокурор на Република България, за даване на разрешение за възбуждане на наказателно преследване срещу Стефан Антонов Софиянски, народен представител в XL Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "946",
+      "title": "Указ № 313 за награждаване на Негово Кралско Височество Анри - Велик херцог на Люксембург, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "947",
+      "title": "Указ № 314 за награждаване на Нейно Кралско Височество Мария Тереза - Велика херцогиня на Люксембург, с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=947",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "948",
+      "title": "Указ № 321 за награждаване на г-н Айво Орав - извънреден и пълномощен посланик на Република Естония в Република България, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=948",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "949",
+      "title": "Постановление № 215 от 12 октомври 2005 г. за приемане на Устройствен правилник на Министерството на държавната администрация и административната реформа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=949",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62773",
+      "title": "Поправка в Решение № 650 на Министерския съвет от 12 юли 2005 г. за отчуждаване на имоти - частна собственост, за държавна нужда за изграждане на национален инфраструктурен обект автомагистрала “Тракия” Оризово - Бургас ЛОТ 4, участък Ямбол - Карнобат от км 276+200 до км 325 + 280 на територията на област Ямбол и област Бургас (ДВ, бр. 59 от 2005 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62773",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "950",
+      "title": "Правилник за устройството, организацията и дейността на Център за отдих и обучение - София",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=950",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "951",
+      "title": "Правилник за изменение на Правилника за съдебната администрация на районните, окръжните, военните и апелативните съдилища",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=951",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "952",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2002 г. за международен автомобилен превоз на пътници и товари",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=952",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "953",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 1999 г. за регистриране и отчитане на продажби в търговските обекти",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=953",
+      "targetLawCodes": []
+    }
+  ]
+}

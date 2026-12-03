@@ -1,0 +1,170 @@
+{
+  "number": 35,
+  "year": 2011,
+  "publishedAt": "2011-05-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "48897",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48897",
+      "textSha256": "2543f0652b6b239ef1947e3c83237f03840a5280c5e38e21521f10d5f096c239",
+      "path": "materials/48897.md",
+      "targetLawCodes": [
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "48898",
+      "title": "Закон за изменение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48898",
+      "textSha256": "a9038bf6dd5f6f97ba82910e3fefa65174e10971f42211aa1eaf01928f509159",
+      "path": "materials/48898.md",
+      "targetLawCodes": [
+        "ZH"
+      ]
+    },
+    {
+      "idMat": "48899",
+      "title": "Закон за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48899",
+      "textSha256": "818b8a4ebcce6276745ef17cd83cef644250fceea9e29fd94fa5f5855262370d",
+      "path": "materials/48899.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49255",
+      "title": "Указ № 88 за освобождаване на генерал-майор Георги Танев Георгиев от длъжността началник на Военната академия „Г. С. Раковски“ и от военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49255",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49256",
+      "title": "Указ № 89 за назначаване на капитан І ранг Димитър Ангелов Ангелов на длъжността началник на Военната академия „Г. С. Раковски“ и удостояването му с висше офицерско звание „комодор“",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49257",
+      "title": "Указ № 90 за освобождаване на генерал-майор Бойко Миланов Рабаджийски от длъжността началник на Щаба по осигуряването и поддръжката и от военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49258",
+      "title": "Указ № 91 за удостояване на полковник Златко Тонев Златев с висше офицерско звание „бригаден генерал“",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48874",
+      "title": "Постановление № 105 от 20 април 2011 г. за приемане на Наредба за допингов контрол при тренировъчна и състезателна дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48874",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48998",
+      "title": "Постановление № 107 от 26 април 2011 г. за преобразуване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48999",
+      "title": "Постановление № 108 от 26 април 2011 г. за одобряване на Тарифа за таксите за радио- и телевизионна дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49000",
+      "title": "Постановление № 109 от 26 април 2011 г. за изменение и допълнение на Тарифа № 14 за таксите, които се събират в системата на Министерството на регионалното развитие и благоустройството и от областните управители, одобрена с Постановление № 175 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49000",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49001",
+      "title": "Постановление № 110 от 26 април 2011 г. за отменяне на Правилника за устройството и дейността на университет с наименование Академия на Министерството на вътрешните работи, приет с Постановление № 344 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49002",
+      "title": "Постановление № 111 от 26 април 2011 г. за изменение и допълнение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49003",
+      "title": "Постановление № 112 от 26 април 2011 г. за предоставяне на безвъзмездна хуманитарна помощ на Япония",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49003",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49004",
+      "title": "Постановление № 113 от 26 април 2011 г. за одобряване на допълнителни бюджетни кредити по бюджета на Министерството на външните работи за 2011 г. за отпускане на хуманитарна помощ за Япония",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49004",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48875",
+      "title": "Договор за изменение на Националния рамков договор за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2011 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48875",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48836",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Висшия консултативен съвет по водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48836",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "48850",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2009 г. за условията и реда за подаване на заявления по схеми и мерки за директни плащания",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48850",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "49055",
+      "title": "Наредба № 2 от 27 април 2011 г. за конкурсите и за избор на административни ръководители в органите на съдебната власт",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=49055",
+      "targetLawCodes": []
+    }
+  ]
+}

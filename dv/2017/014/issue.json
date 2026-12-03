@@ -1,0 +1,58 @@
+{
+  "number": 14,
+  "year": 2017,
+  "publishedAt": "2017-02-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "111754",
+      "title": "Решение № 1 от 31 януари 2017 г. по конституционно дело № 6 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111754",
+      "textSha256": "3787bce871659b18e63b76b1d672772c5ffc25e0d550548682ad2a08ba45c3c9",
+      "path": "materials/111754.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111755",
+      "title": "Определение № 1 от 31 януари 2017 г. по конституционно дело № 14 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111724",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за изпълнение на наказанията и задържането под стража",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111768",
+      "title": "Правилник за изменение на Устройствения правилник на Патентното ведомство на Република България",
+      "issuer": "Патентно ведомство на Република България",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111760",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "111810",
+      "title": "Решение № 4211-НС от 3 февруари 2017 г. относно утвърждаване образец на изборна книга – протокол за отчитане резултатите при произвеждане на машинно гласуване извън страната в изборите за народни представители",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111810",
+      "targetLawCodes": []
+    }
+  ]
+}

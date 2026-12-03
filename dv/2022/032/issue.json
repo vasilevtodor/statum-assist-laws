@@ -1,0 +1,133 @@
+{
+  "number": 32,
+  "year": 2022,
+  "publishedAt": "2022-04-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "172149",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172149",
+      "textSha256": "f917008eb86960178adb42466bbcba33366f557ecd57674fa2d397323f1c0eca",
+      "path": "materials/172149.md",
+      "targetLawCodes": [
+        "ZZO",
+        "ZZ2",
+        "ZUB"
+      ]
+    },
+    {
+      "idMat": "172150",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172150",
+      "textSha256": "6251245230597c64ba6bfb21510e1a14e9458bdb64bfab814c3e2d994e05f27e",
+      "path": "materials/172150.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZDS2",
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "172209",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172209",
+      "textSha256": "9696868db21cef880c1226a2e602bc5f3ed0f7b9b9b5286b8053ca240c3b982a",
+      "path": "materials/172209.md",
+      "targetLawCodes": [
+        "ZSV",
+        "ZSRS",
+        "ZMSIP",
+        "ZES",
+        "ZEZR",
+        "ZPT"
+      ]
+    },
+    {
+      "idMat": "172449",
+      "title": "Решение за предприемане на действия от Агенция „Пътна инфраструктура“ за осъществяване на дейностите по поддържане на републиканската пътна мрежа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172449",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172301",
+      "title": "Указ № 116 за награждаване на г-жа Катерина Сакеларопулу – президент на Република Гърция, с орден „Стара планина“ с лента",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172301",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172351",
+      "title": "Указ № 119 за освобождаване на Августина Кирилова Цветкова-Карабашева от длъжността извънреден и пълномощен посланик на Република България в Босна и Херцеговина",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172351",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172352",
+      "title": "Указ № 120 за назначаване на Валери Иванов Йотов за извънреден и пълномощен посланик на Република България в Босна и Херцеговина със седалище в гр. Сараево",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172300",
+      "title": "Постановление № 60 от 18 април 2022 г. за приемане на Наредба за методиките за определянето на националната цел за енергийна ефективност и за определянето на общата кумулативна цел, въвеждането на схема за задължения за енергийни спестявания и разпределянето на индивидуалните цели за енергийни спестявания между задължените лица",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172302",
+      "title": "Постановление № 61 от 19 април 2022 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2022 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172302",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172169",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Държавно предприятие „Национална компания „Железопътна инфраструктура“",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172169",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172239",
+      "title": "Правилник за изменение на Правилника за дейността на Комисията за защита на личните данни и на нейната администрация",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172239",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "172359",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2015 г. за прилагане на мярка 11 „Биологично земеделие“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=172359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171991",
+      "title": "Наредба № 7 от 7 април 2022 г. за придобиване на квалификация по професията „Здравен асистент“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171991",
+      "targetLawCodes": []
+    }
+  ]
+}

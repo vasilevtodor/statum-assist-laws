@@ -1,0 +1,115 @@
+{
+  "number": 98,
+  "year": 2019,
+  "publishedAt": "2019-12-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "143350",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143350",
+      "textSha256": "6d518ed42691712a8167edbbd5ea430eec2af0b1e06b6d5dcbf9c6f9387af5bb",
+      "path": "materials/143350.md",
+      "targetLawCodes": [
+        "ZRA",
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "143352",
+      "title": "Закон за ратифициране на Споразумението за извършване на Преглед на инвестиционната политика на Република България между Република България, от една страна, и Организацията за икономическо сътрудничество и развитие (ОИСР), от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143376",
+      "title": "Закон за изменение и допълнение на Закона за изпълнение на Конвенцията по касетъчните боеприпаси и Конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143376",
+      "textSha256": "765da8cda644f5a0464cf1e2e99ce78b3364d36f1a29c15a967ba862dfccb5d0",
+      "path": "materials/143376.md",
+      "targetLawCodes": [
+        "ZIKKBK"
+      ]
+    },
+    {
+      "idMat": "143373",
+      "title": "Закон за марките и географските означения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143373",
+      "textSha256": "40a2b0c41dd082757f155e19c5f8ccd30a94c2d0b4add6d4de9cd159ae694598",
+      "path": "materials/143373.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143616",
+      "title": "Решение във връзка с разискванията по питане от народния представител Антон Кутев към министъра на културата Боил Бaнoв относно политиките на правителството за гарантиране свободата на словото в България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143680",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143680",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143547",
+      "title": "Решение № 9 от 5 декември 2019 г. по конституционно дело № 8 от 2019 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143547",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143608",
+      "title": "Наредба № 9 от 10 декември 2019 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143561",
+      "title": "Наредба № 9 от 5 декември 2019 г. за защита на горските територии от болести, вредители и други повреди",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143546",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2013 г. за лицензиране на дейностите в енергетиката",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143585",
+      "title": "Инструкция за изменение на Инструкция № И-5 от 2017 г. за условията и реда за организиране, поддържане и достъп до електронния регистър на военнослужещите и цивилните служители – „Автоматизирана система за управление на човешките ресурси“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143611",
+      "title": "Решение № 453 от 28 ноември 2019 г. за изменение и допълнение на Правилата за осъществяване на електронни съобщения чрез радиосъоръжения, които ползват радиочестотен спектър, който не е необходимо да бъде индивидуално определен",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143611",
+      "targetLawCodes": []
+    }
+  ]
+}

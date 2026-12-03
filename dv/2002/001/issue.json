@@ -1,0 +1,52 @@
+{
+  "number": 1,
+  "year": 2002,
+  "publishedAt": "2002-01-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200200101",
+      "title": "Закон за изменение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT"
+      ],
+      "textSha256": "a179d6bf2a2838d8052efe8970abf8b7c6366f58298e095cfd446830fc80cc0b",
+      "path": "materials/99200200101.md"
+    },
+    {
+      "idMat": "99200200102",
+      "title": "Закон за ратифициране на Споразумението между правителствата на балканските страни за икономическо и научно-техническо сътрудничество в областта на земеделието Член единствен. Ратифицира Споразумението между правителствата на балканските страни за икономическо и научно-техническо сътрудничество в областта на земеделието, подписано на 15 септември 2001 г. в Истанбул. Законът е приет от XXXIX Народно събрание на 22 декември 2001 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Огнян Герджиков 73103",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "551c897042dfd56ec4e3a6b4a400bb3c12acb62c6a2ec8208a2c03d987a5b641",
+      "path": "materials/99200200102.md"
+    },
+    {
+      "idMat": "99200200103",
+      "title": "Закон за защита на личните данни",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "ca59b017cf2f91d80881ae2ed38a3182b3e12cd26fa8a59d0efa2b2dfe0c876f",
+      "path": "materials/99200200103.md"
+    },
+    {
+      "idMat": "99200200104",
+      "title": "Закон за изменение и допълнение на Кодекса за задължително обществено осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZO"
+      ],
+      "textSha256": "8c9f040c4fcc6d8cc574258b73bb6d7fc3ba7fdac95685211489a66ce8a1268a",
+      "path": "materials/99200200104.md"
+    }
+  ]
+}

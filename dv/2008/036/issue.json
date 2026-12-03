@@ -1,0 +1,222 @@
+{
+  "number": 36,
+  "year": 2008,
+  "publishedAt": "2008-04-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "5033",
+      "title": "Закон за изменение и допълнение на Закона за експортния контрол на оръжия и изделия и технологии с двойна употреба",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5033",
+      "textSha256": "b069cb39d1afd13b88d994805bdc052bc2aad49b77d80f9d295baedcb14d8df8",
+      "path": "materials/5033.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5034",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5034",
+      "textSha256": "d836d35d3ca41d2fdedb23f421d2bfb7a23d046d565727a2113ffbce2b306faa",
+      "path": "materials/5034.md",
+      "targetLawCodes": [
+        "ZMSIP"
+      ]
+    },
+    {
+      "idMat": "5035",
+      "title": "Закон за изменение и допълнение на Закона за защита на класифицираната информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5035",
+      "textSha256": "e2464a53bcfb706c19f8d7ce27a45c34ffe9bd8338cb0ad38fa36cd0be532802",
+      "path": "materials/5035.md",
+      "targetLawCodes": [
+        "ZZKI"
+      ]
+    },
+    {
+      "idMat": "5036",
+      "title": "Закон за изменение и допълнение на Закона за Икономически и социален съвет",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5036",
+      "textSha256": "b6f96048cdc5f7b0861c55a83a2291b7084d4a1cdec7f4fa2e91255834b51658",
+      "path": "materials/5036.md",
+      "targetLawCodes": [
+        "ZISS"
+      ]
+    },
+    {
+      "idMat": "5037",
+      "title": "Закон за ратифициране на Договора от Лисабон за изменение на Договора за Европейския съюз и на Договора за създаване на Европейската общност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5037",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5038",
+      "title": "Закон за ратифициране на Договора за трансфер на осъдени лица между Република България и Република Индия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5038",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5039",
+      "title": "Закон за ратифициране на Договора за правна помощ по наказателни дела между Република България и Република Индия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5039",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5040",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на безвъзмездна помощ по програма “Подобряване на контрола на туберкулозата в България” между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5041",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5041",
+      "textSha256": "47513ec12146b78e85b3f31e19677867699d55fa519f179a8556d3d20071df24",
+      "path": "materials/5041.md",
+      "targetLawCodes": [
+        "ZRA",
+        "ZPZP",
+        "ZQAV",
+        "ZZR",
+        "ZF",
+        "ZH2",
+        "ZGMO",
+        "ZEZ",
+        "ZPRPM",
+        "ZZNSRP",
+        "ZSN",
+        "ZGK",
+        "ZADS",
+        "ZVD",
+        "ZBIYE",
+        "ZI",
+        "ZKNVP",
+        "ZUO",
+        "ZP2",
+        "ZS",
+        "ZVSGZG",
+        "ZAURB",
+        "ZAZ",
+        "ZVSN",
+        "ZDP",
+        "ZJ",
+        "ZZP",
+        "ZOOS",
+        "ZOSI",
+        "ZMGO",
+        "ZOVSRB",
+        "ZPPM",
+        "ZPSK",
+        "ZRR",
+        "ZT2",
+        "ZUQK",
+        "ZKIR",
+        "KTKI",
+        "ZV3",
+        "ZGV",
+        "ZE",
+        "ZZT",
+        "ZLR",
+        "ZRKZGT",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "5042",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Евросредиземноморската парламентарна асамблея",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5042",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5043",
+      "title": "Указ № 83 за насрочване на нов избор за кмет на кметство Петрово, община Сандански, област Благоевград, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5044",
+      "title": "Указ № 84 за насрочване на нов избор за кмет на кметство Скребатно, община Гърмен, област Благоевград, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5044",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5045",
+      "title": "Указ № 85 за насрочване на нов избор за общински съветници в община Сандански, област Благоевград, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5045",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5046",
+      "title": "Указ № 86 за насрочване на нов избор за общински съветници в община Казанлък, област Стара Загора, на 21 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5046",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5047",
+      "title": "Указ № 87 за награждаване на Димитър Димитров Добрев с медал “За заслуга”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5047",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5049",
+      "title": "Решение № 175 от 27 март 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - доломити, от находище “Студена”, участък “Заводски строежи”, община Перник, област Перник",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5049",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5048",
+      "title": "Решение № 174 от 27 март 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - пясъци и чакъли, от находище “Джерманче”, община Дупница, област Кюстендил, на “Евро Елит” - ООД, Дупница",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5048",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5050",
+      "title": "Заключителни актове на Регионалната конференция по радиокомуникации за планиране на службите за цифрово наземно радиоразпръскване в частите от региони 1 и 3 в радиочестотните ленти 174-230 MHz и 470-862 MHz (RRC-06)",
+      "issuer": "Държавна агенция за информационни технологии и съобщения",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5050",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5051",
+      "title": "Заключителни актове на Регионалната конференция по радиокомуникации за Европа за преразглеждане на Споразумението за Плана от Стокхолм от 1961 г. (RRC-06-EUR)",
+      "issuer": "Държавна агенция за информационни технологии и съобщения",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5051",
+      "targetLawCodes": []
+    }
+  ]
+}

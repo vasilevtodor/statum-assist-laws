@@ -1,0 +1,61 @@
+{
+  "law_code": "ZRASRB",
+  "law_title": "Закон за развитието на академичния състав в република България",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2010-05-21",
+      "path": "versions/2010-05-21.md"
+    },
+    {
+      "date": "2010-10-18",
+      "path": "versions/2010-10-18.md",
+      "diff_from_prev": "diffs/2010-05-21_to_2010-10-18.diff"
+    },
+    {
+      "date": "2010-12-28",
+      "path": "versions/2010-12-28.md",
+      "diff_from_prev": "diffs/2010-10-18_to_2010-12-28.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2010-12-28_to_2013-08-02.diff"
+    },
+    {
+      "date": "2018-04-03",
+      "path": "versions/2018-04-03.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2018-04-03.diff"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2018-04-03_to_2019-02-26.diff"
+    },
+    {
+      "date": "2020-02-25",
+      "path": "versions/2020-02-25.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2020-02-25.diff"
+    },
+    {
+      "date": "2021-03-12",
+      "path": "versions/2021-03-12.md",
+      "diff_from_prev": "diffs/2020-02-25_to_2021-03-12.diff"
+    },
+    {
+      "date": "2022-07-19",
+      "path": "versions/2022-07-19.md",
+      "diff_from_prev": "diffs/2021-03-12_to_2022-07-19.diff"
+    },
+    {
+      "date": "2022-12-23",
+      "path": "versions/2022-12-23.md",
+      "diff_from_prev": "diffs/2022-07-19_to_2022-12-23.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2022-12-23_to_2026-06-16.diff"
+    }
+  ]
+}

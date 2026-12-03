@@ -1,0 +1,204 @@
+{
+  "number": 68,
+  "year": 2013,
+  "publishedAt": "2013-08-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "77659",
+      "title": "Закон за изменение на Закона за младежта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77659",
+      "textSha256": "0d528c4a887af2406d81c5ce1f3ce6b25c092bfa23ca5481bd270fa987b0097e",
+      "path": "materials/77659.md",
+      "targetLawCodes": [
+        "ZM4",
+        "ZPOO",
+        "ZVO",
+        "ZRASRB",
+        "ZPPK",
+        "ZKSD",
+        "ZBIYE",
+        "ZBTH",
+        "ZBG",
+        "ZV2",
+        "ZVD",
+        "ZGMO",
+        "ZGR",
+        "ZDDS",
+        "ZDP",
+        "ZDT",
+        "ZDS3",
+        "ZEVI",
+        "ZJT",
+        "ZZRK",
+        "ZZD3",
+        "ZZ",
+        "ZZB",
+        "ZZ2",
+        "ZINZPS",
+        "ZKNVP",
+        "ZKKK",
+        "ZNQ",
+        "ZNZ",
+        "ZOB",
+        "ZOORPS",
+        "ZOVSRB",
+        "ZPSK",
+        "ZTIP",
+        "ZT",
+        "ZT2",
+        "ZFVS",
+        "ZFI",
+        "ZH",
+        "ZH2",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "77657",
+      "title": "Закон за изменение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77657",
+      "textSha256": "91b5aaac31d10f73f8b5d76de22c572391ac9c39ca707865e22387869139dacc",
+      "path": "materials/77657.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "77658",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77658",
+      "textSha256": "87d5f4da196ee59ffe6193139f5c08d3911313ef0c95d217442081b5bf78ed78",
+      "path": "materials/77658.md",
+      "targetLawCodes": [
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "77786",
+      "title": "Указ № 151 за награждаване на Неделчо Крумов Беронов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77787",
+      "title": "Указ № 152 за награждаване на Васил Михайлов Етрополски с орден „Стара планина“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77787",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77807",
+      "title": "Указ № 155 за награждаване на г-н Гуо Йеджоу – извънреден и пълномощен посланик на Китайската народна република в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77831",
+      "title": "Постановление № 154 от 25 юли 2013 г. за допълнение на Наредбата за водноспасителната дейност и обезопасяването на водните площи, приета с Постановление № 182 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77831",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77832",
+      "title": "Постановление № 155 от 25 юли 2013 г. за изменение и допълнение на Правилника за функциите, задачите и организацията на работа на Съвета по сигурността при Министерския съвет, приет с Постановление № 216 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77832",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77975",
+      "title": "Постановление № 158 от 1 август 2013 г. за изменение на Устройствения правилник на Министерството на икономиката, енергетиката и туризма, приет с Постановление № 268 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77975",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77833",
+      "title": "Решение № 437 от 25 юли 2013 г. за прекратяване на конкурс за избор на титуляр на разрешение за търсене и проучване на нефт и природен газ – подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в площта „Блок 1-22 Терес“, обявен с Решение № 853 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77833",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77764",
+      "title": "Споразумение между правителството на Република България и правителството на Държавата Израел за сътрудничество в областта на информационните технологии и съобщенията",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77764",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77729",
+      "title": "Меморандум за разбирателство между Република Гърция и Република България относно изпълнението на Програмата за европейско териториално сътрудничество Гърция – България 2007 – 2013 г.",
+      "issuer": "Министерство на регионалното развитие",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77729",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77883",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националната здравноосигурителна каса",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77883",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77798",
+      "title": "Наредба за изменение на Наредба № 15 от 2002 г. за изискванията към използване на ароматизанти в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77862",
+      "title": "Наредба № 81 от 22 юли 2013 г. за придобиване на квалификация по професията „Дисководещ“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77930",
+      "title": "Решение № 2758-НС от 30 юли 2013 г. за обявяване за избрана за народен представител в 03. многомандатен изборен район – Варненски, Нели Рускова Петрова от листата на ПП „ГЕРБ“ на мястото на Лидия Велик Маринова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77931",
+      "title": "Решение № 2759-НС от 30 юли 2013 г. за обявяване за избран за народен представител в 12. многомандатен изборен район – Монтана, Петър Илиев Якимов от листата на ПП „ГЕРБ“ на мястото на Искра Фидосова Искренова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77931",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77932",
+      "title": "Решение № 2760-НС от 30 юли 2013 г. за обявяване за избран за народен представител в 03. многомандатен изборен район – Варненски, Алекси Василев Алексиев от листата на КП „Коалиция за България“ на мястото на Георги Христов Борисов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77932",
+      "targetLawCodes": []
+    }
+  ]
+}

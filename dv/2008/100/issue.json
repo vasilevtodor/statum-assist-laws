@@ -1,0 +1,97 @@
+{
+  "number": 100,
+  "year": 2008,
+  "publishedAt": "2008-11-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "11023",
+      "title": "Закон за изменение и допълнение на Закона за регистрация и контрол на земеделската и горската техника",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11023",
+      "textSha256": "3189682270618146a41d7ebcb147867ff11df029d62125c3a0d6d7e033912abd",
+      "path": "materials/11023.md",
+      "targetLawCodes": [
+        "ZRKZGT",
+        "ZF",
+        "ZVD",
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "11022",
+      "title": "Закон за изменение и допълнение на Закона за особените залози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11022",
+      "textSha256": "9f364412085fbed49ce2eea86ddfa7d5ead5fa94da3274b9a1f9f8a8ecd02954",
+      "path": "materials/11022.md",
+      "targetLawCodes": [
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "11021",
+      "title": "Закон за изменение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11021",
+      "textSha256": "6053d3ef6943c1c45a99494a4bb35db15f5fd6ca6b03fd5ee3f1987ac92e82ef",
+      "path": "materials/11021.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "11363",
+      "title": "Закон за изменение и допълнение на Закона за уреждане на жилищните въпроси на граждани с многогодишни жилищно-спестовни влогове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11363",
+      "textSha256": "7e88c9f13b10e1187fc4a1c177db23f9f631aa0c7c5b71340d17c6f97c4a8507",
+      "path": "materials/11363.md",
+      "targetLawCodes": [
+        "ZOS"
+      ]
+    },
+    {
+      "idMat": "11641",
+      "title": "Решение за избиране на членове на Комисията за публичен надзор над регистрираните одитори",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11641",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "11541",
+      "title": "Решение № 6 от 11 ноември 2008 г. по конституционно дело № 5 от 2008 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "11441",
+      "title": "Постановление № 275 от 12 ноември 2008 г. за изменение и допълнение на Правилника за прилагане на Закона за физическото възпитание и спорта, приет с Постановление № 151 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11441",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "11321",
+      "title": "Наредба № 37 от 10 ноември 2008 г. за ползването на язовирите - държавна собственост, в рибностопанско отношение и правилата за извършване на стопански, любителски риболов и аквакултури в обектите - държавна собственост по чл. 3, ал. 1 от Закона за рибарството и аквакултурите",
+      "issuer": "Министерство на околната среда и водите, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "11494",
+      "title": "Правила за изчисляване на нетните разходи за предоставяне на универсална услуга",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=11494",
+      "targetLawCodes": []
+    }
+  ]
+}

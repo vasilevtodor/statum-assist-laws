@@ -1,0 +1,212 @@
+{
+  "number": 56,
+  "year": 2015,
+  "publishedAt": "2015-07-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "95923",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95923",
+      "textSha256": "eef5489681de75440781c3672a239f3c6e539c3e0fa87758fa6ba589528701f9",
+      "path": "materials/95923.md",
+      "targetLawCodes": [
+        "ZOBVVP",
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "95885",
+      "title": "Закон за изменение и допълнение на Закона за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95885",
+      "textSha256": "c08b41476bbaaf397721fe4a89219ede38af8a7fa73e31b1316bee8016d40be0",
+      "path": "materials/95885.md",
+      "targetLawCodes": [
+        "ZZK",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "95886",
+      "title": "Закон за изменение и допълнение на Закона за подземните богатства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95886",
+      "textSha256": "d18dbe3575701cfadf20efa6c51c7ad172c6913cb2d132ed2fc10a072d76b118",
+      "path": "materials/95886.md",
+      "targetLawCodes": [
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "96182",
+      "title": "Закон за изменение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96182",
+      "textSha256": "4cffdc2cb587b8d04f5d674039b6e402f5c1ec82580c44a523ba9e24ccb85900",
+      "path": "materials/96182.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "96183",
+      "title": "Закон за изменение и допълнение на Закона за пряко участие на гражданите в държавната власт и местното самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96183",
+      "textSha256": "f0367456f0b7fdfadb4fcc5723b5d40fcac72f86002b7cf895fb17df7cb568c6",
+      "path": "materials/96183.md",
+      "targetLawCodes": [
+        "ZPUGDV"
+      ]
+    },
+    {
+      "idMat": "96191",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96191",
+      "textSha256": "4fd8bb40d30e0da7bd64beeb040cd3e9bf140dc75f5eb35aa5928f803d501d5f",
+      "path": "materials/96191.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZOIK",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "95975",
+      "title": "Указ № 119 за освобождаване на Красимира Цонева Бешкова от длъжността пос­тоянен представител на Република България при Съвета на Европа със седалище в Страсбург, Френската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95975",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95976",
+      "title": "Указ № 120 за освобождаване на комодор Димитър Ангелов Ангелов от длъжността заместник-командир на Военноморските сили",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95977",
+      "title": "Указ № 121 за награждаване на Никола Димитров Дагоров с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95978",
+      "title": "Указ № 122 за награждаване на Виолета Янакиева Бахчеванова с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95978",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95979",
+      "title": "Указ № 123 за награждаване на Ради Василев Радев с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95979",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96009",
+      "title": "Постановление № 180 от 16 юли 2015 г. за изменение и допълнение на Наредбата за дългосрочните командировки в чужбина, приета с Постановление № 252 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96011",
+      "title": "Постановление № 181 от 16 юли 2015 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96012",
+      "title": "Постановление № 182 от 16 юли 2015 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на туризма за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96013",
+      "title": "Постановление № 183 от 16 юли 2015 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2015 г. за изплащане на минимални диференцирани размери на паричните средства за физическо възпитание и спорт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96049",
+      "title": "Постановление № 184 от 17 юли 2015 г. за заплатите на военнослужещите и на цивилните служители по Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96049",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96050",
+      "title": "Постановление № 185 от 17 юли 2015 г. за одобряване на промени по бюджета на Министерството на финансите за 2015 г. във връзка с учредяване на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96050",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96051",
+      "title": "Постановление № 186 от 17 юли 2015 г. за изменение на Постановление № 104 на Министерския съвет от 2015 г. за утвърждаване на таксите за кандидатстване и за обучение в държавните висши училища за учебната 2015 – 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96051",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96054",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2004 г. за планиране и проектиране на комуникационно-транспортните системи на урбанизираните територии",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96054",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96053",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-07-5 от 2008 г. за условията и реда за отпускане на целева помощ за отопление",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96110",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2007 г. за реда и условията за придобиване, регистриране, изплащане и търговия с държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96110",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "96004",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-749 от 2014 г. за реда и организацията за осъществяване на дейностите по контрол на пътното движение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=96004",
+      "targetLawCodes": []
+    }
+  ]
+}

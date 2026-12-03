@@ -1,0 +1,13 @@
+{
+  "idMat": "110202",
+  "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110202",
+  "textSha256": "b3024f1baf43641512a4a5a94c7099887da16a0c1c06a04929ed4362828dfae1",
+  "path": "materials/110202.md",
+  "targetLawCodes": [
+    "ZDP",
+    "ZANN"
+  ]
+}

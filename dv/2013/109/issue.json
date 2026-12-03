@@ -1,0 +1,141 @@
+{
+  "number": 109,
+  "year": 2013,
+  "publishedAt": "2013-12-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "81176",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81176",
+      "textSha256": "d7c026213c382657f30382ebf9f4ec9e6749455e536b0ed31f69d3ba2f85b0d3",
+      "path": "materials/81176.md",
+      "targetLawCodes": [
+        "ZNAP",
+        "ZDDFL",
+        "ZKPO",
+        "KZ",
+        "ZKIR",
+        "ZKI",
+        "ZPFI",
+        "ZADS",
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "81175",
+      "title": "Закон за държавния бюджет на Република България за 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81175",
+      "targetLawCodes": [],
+      "textSha256": "bbe99616e960cdd94bc5855d20cd5f60446b9329adceef73dd4c96615329032d",
+      "path": "materials/81175.md"
+    },
+    {
+      "idMat": "81165",
+      "title": "Закон за изменение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81165",
+      "textSha256": "75ce8c76efd615096b19c90401e850ea0c974aa280bfd84ec3ced06c8b485b21",
+      "path": "materials/81165.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "81260",
+      "title": "Закон за изменение и допълнение на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81260",
+      "textSha256": "458564f9be92fc8b147b5f4c8cacafef892ab2d18e9b6c89534a618aa78cb475",
+      "path": "materials/81260.md",
+      "targetLawCodes": [
+        "ZDKISD",
+        "ZKFN",
+        "ZPFI",
+        "ZPPCK",
+        "KZ",
+        "ZGVB",
+        "ZOARAK",
+        "ZKPO",
+        "ZDDFL",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "81261",
+      "title": "Закон за изменение и допълнение на Кодекса на търговското корабоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81261",
+      "textSha256": "bd167318a7c3ca10bdf5043cef2b03b314ab99a8f893027c81e0f52231245b79",
+      "path": "materials/81261.md",
+      "targetLawCodes": [
+        "ZMPVVP",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "81262",
+      "title": "Закон за изменение на Закона за общинската собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81262",
+      "textSha256": "5d54261070625ac8a0222f43557d595c2b787be953d20e7040970c6df6b39bd2",
+      "path": "materials/81262.md",
+      "targetLawCodes": [
+        "ZOS",
+        "ZDS2",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "81265",
+      "title": "Закон за изменение и допълнение на Закона за геодезията и картографията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81265",
+      "textSha256": "d312b52b3567222ce7bd00a7f5e6a1cc5fa147989cf45a072348a3af293cb07d",
+      "path": "materials/81265.md",
+      "targetLawCodes": [
+        "ZGK"
+      ]
+    },
+    {
+      "idMat": "81263",
+      "title": "Закон за изменение на Закона за животновъдството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81263",
+      "textSha256": "2bdbedd795cefff8d123d8103e20f1eb73706de8a926d2a0d7cb4ddb51a4a6eb",
+      "path": "materials/81263.md",
+      "targetLawCodes": [
+        "ZJ",
+        "ZPZP",
+        "ZKNVP",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "81419",
+      "title": "Решение по искането за предсрочно освобождаване на заместник-председателя на 42-то Народно събрание Мая Манолова",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81419",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "81272",
+      "title": "Указ № 245 за назначаване на Сергей Пенчев Мичев за извънреден и пълномощен посланик на Република България в Република Индонезия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81272",
+      "targetLawCodes": []
+    }
+  ]
+}

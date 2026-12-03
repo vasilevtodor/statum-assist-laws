@@ -1,0 +1,16 @@
+{
+  "idMat": "241234",
+  "title": "Закон за изменение и допълнение на Закона за киберсигурност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241234",
+  "textSha256": "4a8ae22fc93af031fac5913a8ef56d30aa47bf6f72ae0669dce837bd43f70088",
+  "path": "materials/241234.md",
+  "targetLawCodes": [
+    "ZK",
+    "ZES",
+    "ZEU",
+    "ZMVR",
+    "ZSV"
+  ]
+}

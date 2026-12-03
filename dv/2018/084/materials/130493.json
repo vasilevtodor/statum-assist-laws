@@ -1,0 +1,16 @@
+{
+  "idMat": "130493",
+  "title": "Закон за изменение и допълнение на Закона за лекарствените продукти в хуманната медицина",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=130493",
+  "textSha256": "856f090b3b9cc1db0f8e96db52f460b40ee6a62dab395d8273c8030462d7e646",
+  "path": "materials/130493.md",
+  "targetLawCodes": [
+    "ZLPHM",
+    "ZANN",
+    "ZKNVP",
+    "ZLZ",
+    "ZMI"
+  ]
+}

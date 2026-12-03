@@ -1,0 +1,164 @@
+{
+  "number": 77,
+  "year": 2012,
+  "publishedAt": "2012-10-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "68830",
+      "title": "Закон за изменение на Закона за административните нарушения и наказания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68830",
+      "textSha256": "33a151c92674a10d2860937f53beb69f0daf296c60866279f666d28a7a149591",
+      "path": "materials/68830.md",
+      "targetLawCodes": [
+        "ZANN",
+        "KZ",
+        "KT",
+        "ZVD",
+        "ZV3",
+        "ZVP",
+        "ZGK",
+        "ZI",
+        "ZLOD",
+        "ZOSI",
+        "ZRA",
+        "ZTIP",
+        "ZT",
+        "ZUT",
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "68883",
+      "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68883",
+      "textSha256": "fdfa894b9a1961db1af48f459d6f936b2a6ff12034b74de40a80c27cd4c07f55",
+      "path": "materials/68883.md",
+      "targetLawCodes": [
+        "ZSBT",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "68884",
+      "title": "Закон за изменение и допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68884",
+      "textSha256": "d0c7454d9e2132262bb3b8a2cbe23293605f97466f08d82549ead431e1d3e7d0",
+      "path": "materials/68884.md",
+      "targetLawCodes": [
+        "ZZRK",
+        "ZKN"
+      ]
+    },
+    {
+      "idMat": "69151",
+      "title": "Постановление № 240 от 4 октомври 2012 г. за изменение и допълнение на Постановление № 373 на Министерския съвет от 2011 г. за одобряване финансирането на проекти, свързани с изпълнението на неотложни мерки за 2012 г. за присъединяването на Република България към Шенгенското пространство",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69152",
+      "title": "Постановление № 241 от 4 октомври 2012 г. за приемане на Наредба за правилата, начините, техническите способи и изискванията за измерване на отстояние по чл. 44 от Закона за хазарта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69152",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69153",
+      "title": "Постановление № 242 от 4 октомври 2012 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на регионалното развитие и благоустройството за 2012 г. за финансиране на обект „Път ІІІ – 868 Смолян – Девин – Кричим“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69153",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69154",
+      "title": "Решение № 802 от 4 октомври 2012 г. за административно-териториална про­мянa в oбщина Лъки, област Пловдив – закриване на населени места",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69154",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68862",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството, функциите и дейността на Държавно предприятие „Пристанищна инфраструктура“",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68862",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68877",
+      "title": "Наредба № Н-22 от 18 септември 2012 г. за установяване на употребата на алкохол или други упойващи вещества на членовете на корабните екипажи",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68877",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68885",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2008 г. за изискванията и параметрите на качеството за универсалната услуга, специалните мерки за хора с увреждания и реда за избор на предприятията, предоставящи обществени електронни съобщителни мрежи и/или услуги, и за възлагане на задължението за предоставяне на универсалната услуга",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68885",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68970",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2005 г. за имунизациите в Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68939",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-4 от 2008 г. за определяне броя на учениците в паралелка, делението на паралелките на групи и индивидуалното обучение в училищата по изкуствата и училищата по културата",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68919",
+      "title": "Наредба № 2 от 27 септември 2012 г. за условията и реда за финансово подпомагане на младежки дейности",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68919",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68891",
+      "title": "Наредба № 72 от 26 септември 2012 г. за придобиване на квалификация по професията „Здравен асистент“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68892",
+      "title": "Наредба № 73 от 26 септември 2012 г. за придобиване на квалификация по професията „Болногледач“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "69011",
+      "title": "Решение № 2047-МИ от 3 октомври 2012 г. относно поправка на техническа грешка в Решение № 2041-НС от 1 октомври 2012 г. на ЦИК",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69011",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "number": 25,
+  "year": 2010,
+  "publishedAt": "2010-03-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "31240",
+      "title": "Закон за изменение на Закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31240",
+      "textSha256": "49e9c61220ea36dce4cd2a6796938f6e00ea19963557a305c113f354110010e9",
+      "path": "materials/31240.md",
+      "targetLawCodes": [
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "31239",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Румъния за работата на железопътните гранични преходи, подписана на 9 февруари 2007 г. в Русе",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31239",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31214",
+      "title": "Закон за ратифициране на Изменение № 1 на Финансовия договор между Република България и Европейската инвестиционна банка „България – проект Дунав мост“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31214",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31359",
+      "title": "Закон за изменение и допълнение на Закона за генетично модифицирани организми",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31359",
+      "textSha256": "7d91a59a4dad4ba1cce086f3bc45eb443a96446597bc8fb0989c908d298d0e4f",
+      "path": "materials/31359.md",
+      "targetLawCodes": [
+        "ZGMO",
+        "ZPPM",
+        "ZVD",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "31283",
+      "title": "Указ № 72 за насрочване на частичен избор за кмет на кметство Гълъбово, община Баните, област Смолян, на 19 юни 2010 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31284",
+      "title": "Указ № 73 за насрочване на частичен избор за кмет на кметство Долна Секирна, община Брезник, област Перник, на 19 юни 2010 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31285",
+      "title": "Указ № 74 за назначаване на Стати Василев Статев за член на Управителния съвет на Българската народна банка, считано от 16 юни 2010 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31262",
+      "title": "Постановление № 41 от 19 март 2010 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31277",
+      "title": "Постановление № 42 от 19 март 2010 г. за изменение и допълнение на Наредбата за предотвратяване на големи аварии с опасни вещества и за ограничаване на последствията от тях, приета с Постановление № 99 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31278",
+      "title": "Постановление № 43 от 19 март 2010 г. за изменение и допълнение на Наредбата за съществените изисквания и оценяване на съответствието на играчките, приета с Постановление № 177 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31288",
+      "title": "Постановление № 44 от 19 март 2010 г. за определяне на зоните във въздушното пространство на Република България, в които се ограничава въздухоплаването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31360",
+      "title": "Постановление № 45 от 22 март 2010 г. за приемане на детайлни правила за допустимост на разходите по Европейския фонд за връщане за периода от 2008 до 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31361",
+      "title": "Постановление № 46 от 22 март 2010 г. за приемане на Правилник за прилагане на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31548",
+      "title": "Постановление № 51 от 26 март 2010 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "31286",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Държавно предприятие „Национална компания „Железопътна инфраструктура“",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30999",
+      "title": "Наредба за изменение на Наредба № РД-07-2 от 2009 г. за условията и реда за провеждането на периодично обучение и инструктаж на работниците и служителите по правилата за осигуряване на здравословни и безопасни условия на труд",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30999",
+      "targetLawCodes": []
+    }
+  ]
+}

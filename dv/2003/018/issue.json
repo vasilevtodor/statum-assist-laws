@@ -1,0 +1,103 @@
+{
+  "number": 18,
+  "year": 2003,
+  "publishedAt": "2003-02-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "101648",
+      "title": "Закон за ратифициране на финансовия договор между Република България и Европейската инвестиционна банка и „Национална електрическа компания\" - ЕАД, за финансиране на проект „Рехабилитация в електроенергетиката - Енергия II\"",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101648",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101649",
+      "title": "Закон за изменение и допълнение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101649",
+      "textSha256": "0315ff1a5e6cfee82c35a746e75119865a6e0b68c7d5a4163dd1d5aef3415c92",
+      "path": "materials/101649.md",
+      "targetLawCodes": [
+        "ZZBUT",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "101650",
+      "title": "Закон за изменение и допълнение на Закона за нотариусите и нотариалната дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101650",
+      "textSha256": "5f60872dc1a48aa751a8df87535a65aa6cd57ca40a5d5440dff0090814d16fcc",
+      "path": "materials/101650.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101651",
+      "title": "Указ № 63 за освобождаване на генерал-майор Димо Георгиев Гяуров от длъжността директор на Националната разузнавателна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101651",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101652",
+      "title": "Указ № 64 за назначаване на полковник Кирчо Иванов Киров за временно изпълняващ длъжността директор на Националната разузнавателна служба до назначаването на титуляр",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101652",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101653",
+      "title": "Указ № 65 за назначаване на полковник Людмил Лалев Ангелов за временно изпълняващ длъжността заместник-директор на Националната разузнавателна служба до назначаването на титуляр",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101653",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101654",
+      "title": "Указ № 67 за назначаване на Лазар Георгиев Груев за съдия в Конституционния съд на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101654",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101655",
+      "title": "Меморандум за разбирателство за развитието на Общоевропейски транспортен коридор IV",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101655",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101656",
+      "title": "Спогодба за международни случайни превози на пътници, извършвани с автобуси (ИНТЕРБУС)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101656",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101657",
+      "title": "Наредба № 10 от 10 февруари 2003 г. за извършване на превози на пътници и товари между български пристанища от кораби, плаващи под чуждо знаме",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101657",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101658",
+      "title": "Наредба № 53 от 10 февруари 2003 г. за комбиниран превоз на товари",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101658",
+      "targetLawCodes": []
+    }
+  ]
+}

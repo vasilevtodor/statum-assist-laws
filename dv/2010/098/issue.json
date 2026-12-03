@@ -1,0 +1,184 @@
+{
+  "number": 98,
+  "year": 2010,
+  "publishedAt": "2010-12-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "41425",
+      "title": "Закон за възстановяване на надвнесен акциз за употребявани автомобили",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41425",
+      "textSha256": "b5ab88083c1fec9e0bfe8284065488123772d15caefe4c6391a54442a780a691",
+      "path": "materials/41425.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41424",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41424",
+      "textSha256": "0a4494ce023e9b81ef39eec47e63a6f66fd0caabbbb64c7c55aa0930b50e4c7d",
+      "path": "materials/41424.md",
+      "targetLawCodes": [
+        "ZMDT",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "41293",
+      "title": "Закон за бюджета на Държавното обществено осигуряване за 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41293",
+      "textSha256": "2194464e8315bc37f2f775810e7a012dd7a2482c60ecbd948ffc1ac8ce6e3481",
+      "path": "materials/41293.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41376",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41376",
+      "textSha256": "df40b2bb237885fce0b8244177a6a9b3568b06de55613b9ad4b5efb265f7e5ef",
+      "path": "materials/41376.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZV3",
+        "ZDP",
+        "ZZD3",
+        "ZZVVHV",
+        "ZZWOS",
+        "ZZB",
+        "ZZBUT",
+        "ZZO",
+        "ZKNVP",
+        "ZKKK",
+        "ZLPHM",
+        "ZLZ",
+        "ZMI",
+        "ZNAP",
+        "ZOVSRB",
+        "ZOPOEX",
+        "ZPPK",
+        "ZP",
+        "ZSOLLD",
+        "ZSOM",
+        "ZTOTK",
+        "ZUO",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "41637",
+      "title": "Закон за ратифициране на Рамковото споразумение между Европейския съюз и неговите държави членки, от една страна, и Република Корея, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41637",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41232",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2011 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41232",
+      "textSha256": "1566bfb00993c264bb3845f471dbae5b8e767da1e4174cb817ab6a930e7867d2",
+      "path": "materials/41232.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41666",
+      "title": "Закон за Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41666",
+      "textSha256": "86208b4139e828d0571e559b3cd626dbe9d4672c3b748253e3c807091a777c41",
+      "path": "materials/41666.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41653",
+      "title": "Решение за промени в състава на Комисията по образованието, науката и въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41653",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41636",
+      "title": "Указ № 328 за награждаване на г-н Буяр Скъндо – извънреден и пълномощен посланик на Република Албания в Република България, с орден „Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41636",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41670",
+      "title": "Указ № 329 за назначаване на Юрий Борисов Щерк за извънреден и пълномощен посланик на Република България в Държавата Израел",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41713",
+      "title": "Постановление № 291 от 9 декември 2010 г. за изменение и допълнение на Правилника за прилагане на Закона за насърчаване на заетостта, приет с Постановление № 131 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41713",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41669",
+      "title": "Постановление № 292 от 9 декември 2010 г. за предоставяне на допълнителни средства за спешни и неотложни ремонтни и строителни дейности на православни храмове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41714",
+      "title": "Постановление № 293 от 9 декември 2010 г. за предоставяне на допълнителни средства от централния бюджет за 2010 г. по самостоятелните бюджети на Националната академия за театрално и филмово изкуство „Кръстьо Сарафов“, Националната художествена академия – София, и На­ционалната музикална академия „Проф. Панчо Владигеров“ – София",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41715",
+      "title": "Постановление № 294 от 9 декември 2010 г. за предоставяне на допълнителни средства по бюджета на Министерството на земеделието и храните за 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41715",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41716",
+      "title": "Постановление № 295 от 9 декември 2010 г. за изменение на Постановление № 161 на Министерския съвет от 2010 г. за предоставяне на финансови средства от централния бюджет за 2010 г. по бюджета на Министерството на регионалното развитие и благоустройството за 2010 г. за финансиране на инфраструктурни обекти с национално значение",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41533",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-15 от 2010 г. за условията, размерите и реда за изплащане на допълнителни възнаграждения за специфични условия при изпълнение на военната служба на военнослужещите и за специфични условия на труд на цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41533",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "41814",
+      "title": "Поправка в Наредбата за изменение и допълнение на Наредба № 54 от 2006 г. за водене на регистрите по чл. 16 от Закона за рибарството и аквакултурите (ДВ, бр. 82 от 2010 г.)",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41814",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "number": 20,
+  "year": 2022,
+  "publishedAt": "2022-03-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "170591",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170591",
+      "textSha256": "bc033d71f30d6708871fd43e19952329245fa9a275e3ae33dba3a965fa256337",
+      "path": "materials/170591.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "170590",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170590",
+      "textSha256": "398e3e42a7c9992ec59c8255b62f22e28468050366773c9df00c3d8a69ecec10",
+      "path": "materials/170590.md",
+      "targetLawCodes": [
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "170852",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170852",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170657",
+      "title": "Указ № 70 за освобождаване на Димитър Иванов Абаджиев от длъжността извънреден и пълномощен посланик на Република България в Кралство Саудитска Арабия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170657",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170658",
+      "title": "Указ № 71 за освобождаване на Димитър Иванов Абаджиев от длъжността извънреден и пълномощен посланик на Република България в Кралство Бахрейн",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170658",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170659",
+      "title": "Указ № 72 за освобождаване на генерал-майор Груди Иванов Ангелов от длъжността началник на Военна академия „Г. С. Раковски“ и от военна служба, считано от 15 март 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170660",
+      "title": "Указ № 73 за назначаване на генерал-майор Тодор Цонев Дочев на длъжността началник на Военна академия „Г. С. Раковски“, считано от 15 март 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170809",
+      "title": "Указ № 75 за награждаване на г-жа Снежана Радович – извънреден и пълномощен посланик на Черна гора в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170809",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170696",
+      "title": "Постановление № 24 от 7 март 2022 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170696",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170697",
+      "title": "Постановление № 25 от 7 март 2022 г. за изменение и допълнение на Тарифа № 1 към Закона за държавните такси за таксите, събирани от съдилищата, прокуратурата, следствените служби и Министерството на правосъдието, приета с Постановление № 167 на Министерския съвет от 1992 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170697",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170632",
+      "title": "Изменения на Международния кодекс за конструкцията и оборудването на кораби, превозващи опасни химикали в наливно състояние (IBC Code)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170632",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170609",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Комисията за публичен надзор над регистрираните одитори",
+      "issuer": "Комисия за публичен надзор над регистрираните одитори",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170610",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2018 г. за условията и реда за предоставяне на финансова помощ по Национална програма за подпомагане на лозаро-винарския сектор за периода 2019 – 2023 г.",
+      "issuer": "Министерство на земеделието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170601",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-02-20-2 от 2021 г. за определяне на изискванията за достъпност и универсален дизайн на елементите на достъпната среда в урбанизираната територия и на сградите и съоръженията",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170350",
+      "title": "Решение № 63 от 17 февруари 2022 г. за изменение и допълнение на Правилата за използване на радиочестотния спектър за електронни съобщителни мрежи от подвижна радиослужба след издаване на разрешение",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170350",
+      "targetLawCodes": []
+    }
+  ]
+}

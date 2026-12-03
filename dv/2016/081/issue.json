@@ -1,0 +1,83 @@
+{
+  "number": 81,
+  "year": 2016,
+  "publishedAt": "2016-10-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "108165",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108165",
+      "textSha256": "b25b078b168e1741d35ac35cabc7340723a6a648aea2065aebd9cc16ad69ac5f",
+      "path": "materials/108165.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZZKI",
+        "ZOBVVP",
+        "ZPU",
+        "ZDP",
+        "ZOVSRB",
+        "ZDS3",
+        "ZZLD",
+        "ZZB",
+        "ZLZ",
+        "ZMSIP",
+        "ZOOS",
+        "ZDS2",
+        "ZINZPS",
+        "ZSRS",
+        "ZKI"
+      ]
+    },
+    {
+      "idMat": "108164",
+      "title": "Решение по Отчета за дейността на Българската телеграфна агенция, включващ и финансов отчет, за периода 1 януари 2015 г. – 31 декември 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108164",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108316",
+      "title": "Решение за работата на Народното събрание през октомври и ноември 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108316",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108151",
+      "title": "Постановление № 262 от 7 октомври 2016 г. за приемане на Наредба за условията и реда за осъществяване на техническата и безопасната експлоатация на язовирните стени и на съоръженията към тях, както и на контрол за техническото им състояние",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108084",
+      "title": "Наредба № Е-РД-04-05 от 8 септември 2016 г. за определяне на показателите за разход на енергия, енергийните характеристики на предприятия, промишлени системи и системи за външно изкуствено осветление, както и за определяне на условията и реда за извършване на обследване за енергийна ефективност и изготвяне на оценка на енергийни спестявания",
+      "issuer": "Министерство на енергетиката, Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108084",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108138",
+      "title": "Наредба № 12 от 29 септември 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108139",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108139",
+      "targetLawCodes": []
+    }
+  ]
+}

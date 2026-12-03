@@ -1,0 +1,237 @@
+{
+  "number": 94,
+  "year": 2019,
+  "publishedAt": "2019-11-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "142973",
+      "title": "Закон за изменение и допълнение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=142973",
+      "textSha256": "0a335d03c78925d2569e3c7ffcdabe61b2c3fdf88883a99be0040d1e4b61d75e",
+      "path": "materials/142973.md",
+      "targetLawCodes": [
+        "ZEU",
+        "ZOVSRB",
+        "ZES",
+        "ZEI",
+        "ZPUGDV"
+      ]
+    },
+    {
+      "idMat": "143043",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143043",
+      "textSha256": "1b7577bccbce6a5c14831868452651efa0402e8daac0c72173965afd44373c59",
+      "path": "materials/143043.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZKI",
+        "ZRB",
+        "ZPUPS",
+        "ZNAP",
+        "ZPFI",
+        "ZOPB",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "143213",
+      "title": "Закон за изменение и допълнение на Закона за отговорността на държавата и общините за вреди",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143213",
+      "textSha256": "c5315d52932e51f97832d7163bd198457e0e28d0a30355dc05c7ce2057cd45c5",
+      "path": "materials/143213.md",
+      "targetLawCodes": [
+        "ZANN",
+        "ZDKISD",
+        "ZDS2",
+        "ZOS",
+        "ZPFI",
+        "ZPMSPZ",
+        "ZPPCK"
+      ]
+    },
+    {
+      "idMat": "143226",
+      "title": "Указ № 261 за назначаване на Петър Димитров Андонов – извънреден и пълномощен посланик на Република България в Република Индонезия със седалище в Джакарта, и за постоянен представител на Република България към Асоциацията на страните от Югоизточна Азия (АСЕАН)",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143224",
+      "title": "Указ № 262 за награждаване на проф. Христо Христов Баларев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143224",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143225",
+      "title": "Указ № 263 за награждаване на Атанасия Петрова Стоянова с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143225",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143227",
+      "title": "Указ № 264 за освобождаване на Васил Павлов Петков от длъжността извънреден и пълномощен посланик на Република България в Република Казахстан",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143227",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143228",
+      "title": "Указ № 265 за назначаване на Боян Борисов Хаджиев за извънреден и пълномощен посланик на Република България в Република Казахстан със седалище в гр. Нурсултан",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143272",
+      "title": "Указ № 268 за наименуване на географски обекти в Антарктика",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143277",
+      "title": "Указ № 273 за назначаване на Иван Стоименов Гешев за главен прокурор на Република България",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143250",
+      "title": "Решение № 702 от 26 ноември 2019 г. за откриване на процедура за възлагане на концесия за морски плаж „Сарафово“, община Бургас, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143250",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143251",
+      "title": "Решение № 703 от 26 ноември 2019 г. за откриване на процедура за възлагане на концесия за морски плаж „Дяволска река 1“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143252",
+      "title": "Решение № 704 от 26 ноември 2019 г. за откриване на процедура за възлагане на концесия за морски плаж „Каваци-юг“, община Созопол, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143252",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143141",
+      "title": "Споразумение между Европейската инвестиционна банка и правителството на Република България за вноска във Фонда на Инициативата за икономическа устойчивост",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143056",
+      "title": "Изменения към Анекса към Протокола от 1978 г., отнасящ се до Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143056",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143057",
+      "title": "Изменения към Анекса към Протокола от 1978 г., отнасящ се до Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143057",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143072",
+      "title": "Изменения към Анекса към Протокола от 1978 г., отнасящ се до Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143072",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143114",
+      "title": "Изменения към Анекса към Протокола от 1978 г., отнасящ се до Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143114",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143134",
+      "title": "Изменения към Анекса към Протокола от 1997 г., отнасящ се до измененията на Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г., както е изменена с Протокола от 1978 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143278",
+      "title": "Изменения към Анекса към Международната конвенция за предотвратяване на замърсяването от кораби, 1973 г., както е изменена с Протокола от 1978 г.",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143147",
+      "title": "Наредба № 7 от 21 ноември 2019 г. за водене на регистрите по чл. 16, ал. 1 от Закона за рибарството и аквакултурите",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143147",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143179",
+      "title": "Наредба № 8 от 21 ноември 2019 г. за условията и реда за управление на риболовния флот на Република България",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143179",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143151",
+      "title": "Наредба за изменение и допълнение на Наредба № 23 от 2015 г. за условията и реда за мониторинг на пазара на зърно",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143132",
+      "title": "Наредба № РД-02-20-3 от 18 ноември 2019 г. за условията и реда за създаване и поддържане на Единна информационна система за ВиК услугите и на регистър на асоциациите по ВиК и на ВиК операторите",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "143125",
+      "title": "Наредба № 14 от 14 ноември 2019 г. за приемане на фармако-терапевтично ръководство по ревматология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=143125",
+      "targetLawCodes": []
+    }
+  ]
+}

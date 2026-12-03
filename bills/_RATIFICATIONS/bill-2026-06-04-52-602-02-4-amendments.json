@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167036",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167036",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-4.pdf",
+    "filename": "52-602-02-4.pdf",
+    "expectedSignature": "52-602-02-4",
+    "pdfSha256": "809cb589994c1d6f4e6eaf8a3b73416b769e8d9b0a215de3b8fe21ac2e4a4fe8",
+    "pageCount": 8,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "6681542c9f17332eee883ead823b526c533428a74c3abd2e0e2e9aa0a1214c1e",
+    "normalizedTextHash": "1d4885f1b09b975c9fd4fe67ebc19e65e2dc10abae19cd791d846dc4dde0ad6c",
+    "parliamentTitle": "Законопроект за ратифициране на Първо изменение и потвърждаване на Споразумението за финансов принос между Европейския съюз и Република България по отношение на Раздел \"Държава членка\" по Програма InvestEU",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-10-19T07:14:08.050Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение на промени в споразумението между България и Европейския съюз относно програмата **InvestEU**. Програмата е ключов инструмент за насърчаване на инвестициите в страната чрез европейско финансиране. \n\n* **Ратификация на промените**: Парламентът официално приема първото изменение на споразумението, подписано на 18 май 2026 г.\n* **Финансов принос**: Актуализират се правилата за финансовото участие на България в секция „Държава членка“ на програмата.\n* **Европейска подкрепа**: Целта е да се осигури непрекъснат достъп до **финансови ресурси** за реализиране на проекти, които стимулират икономическия растеж и иновациите в България.",
+    "en": "The proposed legislation seeks to formally ratify updates to the agreement between Bulgaria and the European Union regarding the **InvestEU** program. This program serves as a vital mechanism for stimulating investment within the country through European financial backing. \n\n* **Ratification of amendments**: Parliament is set to officially approve the first modification to the agreement, which was signed on May 18, 2026.\n* **Financial contributions**: The rules governing Bulgaria's financial participation in the 'Member State' section of the program are being updated.\n* **European support**: The primary goal is to ensure continued access to **financial resources** for projects that drive economic growth, development, and innovation across Bulgaria."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

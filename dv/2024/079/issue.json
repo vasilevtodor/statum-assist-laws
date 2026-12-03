@@ -1,0 +1,94 @@
+{
+  "number": 79,
+  "year": 2024,
+  "publishedAt": "2024-09-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "227620",
+      "title": "Закон за изменение и допълнение на Закона за независимия финансов одит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=227620",
+      "textSha256": "4a82d22e971f760da7a531338c13a612b7648ec4d14cabf1402f564a5287b309",
+      "path": "materials/227620.md",
+      "targetLawCodes": [
+        "KZ",
+        "ZANN",
+        "ZADS",
+        "ZV3",
+        "ZVOPS",
+        "ZGV",
+        "ZDDS",
+        "ZDPU",
+        "ZDKISD",
+        "ZDNFK",
+        "ZES",
+        "ZK2",
+        "ZKI",
+        "ZPFI",
+        "ZPUPS",
+        "ZPO",
+        "ZPP",
+        "ZPU",
+        "ZPP3",
+        "ZS3",
+        "ZUO",
+        "ZFI",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "227700",
+      "title": "Закон за изменение и допълнение на Закона за закрила на детето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=227700",
+      "textSha256": "ede2af7d45399fbbc363378d3bec3d5fbc175dfc8ae2965658404f24a0a17be6",
+      "path": "materials/227700.md",
+      "targetLawCodes": [
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "228220",
+      "title": "Указ № 227 за награждаване на генерал-майор проф. д-р Венцислав Методиев Мутафчийски с орден „За военна заслуга“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "228221",
+      "title": "Указ № 228 за награждаване на проф. Любомир Димчев Стойков с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228221",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "228400",
+      "title": "Постановление № 315 от 12 септември 2024 г. за изменение и допълнение на Постановление № 61 на Министерския съвет от 2019 г. за определяне на пунктовете за управление за военно време",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228400",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "228420",
+      "title": "Правилник за устройството и дейността на Националния център за информация и документация",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228420",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "228100",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 16.01.2003 г. за свидетелствата за правоспособност на авиационния персонал",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=228100",
+      "targetLawCodes": []
+    }
+  ]
+}

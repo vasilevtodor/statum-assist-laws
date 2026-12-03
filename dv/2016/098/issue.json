@@ -1,0 +1,122 @@
+{
+  "number": 98,
+  "year": 2016,
+  "publishedAt": "2016-12-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "109662",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109662",
+      "textSha256": "e4713b4c92c984008cc2fb51fe1a84f8b60a98556208981ead6af8b4b630ee8d",
+      "path": "materials/109662.md",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "ZPUO",
+        "ZPPPTR",
+        "ZVR",
+        "ZDDFL",
+        "ZLZ",
+        "ZISS",
+        "ZBTA",
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "109994",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109994",
+      "targetLawCodes": [],
+      "textSha256": "38fc8ab8f4fc2aa0ab4b3db3751d5c09463ed029c53cf619ffd2495909dec05e",
+      "path": "materials/109994.md"
+    },
+    {
+      "idMat": "109995",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109995",
+      "targetLawCodes": [],
+      "textSha256": "0b68e175ae1ed8619d8262dc620fc1ed593912cef77ab9f4569a6ff8de6de4b9",
+      "path": "materials/109995.md"
+    },
+    {
+      "idMat": "109996",
+      "title": "Закон за държавния бюджет на Република България за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109996",
+      "textSha256": "429a7e5f226cab2eb92973c4dcfe159eb7c41e32b622be9548756bbbe1150cff",
+      "path": "materials/109996.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109947",
+      "title": "Указ № 378 за насрочване на частичен избор за кмет на кметство Глоджево, община Ветово, област Русе, на 19 февруари 2017 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109947",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110064",
+      "title": "Указ № 386 за възлагане на Корнелия Петрова Нинова да състави правителство",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110064",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109976",
+      "title": "Постановление № 340 от 2 декември 2016 г. за изменение на Постанов­ление № 125 на Министерския съвет от 2016 г. за одобряване на прогнозно разпределение на разходите за подготовка и провеждане на Българското председателство на Съвета на Европейския съюз през 2018 г. и на допълнителни разходи за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109977",
+      "title": "Постановление № 341 от 2 декември 2016 г. за одобряване на допълнителни трансфери за 2016 г. за осигуряване на целодневна организация на учебния ден и за защитени училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109978",
+      "title": "Постановление № 342 от 2 декември 2016 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109978",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109979",
+      "title": "Постановление № 343 от 2 декември 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109979",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109997",
+      "title": "Постановление № 344 от 5 декември 2016 г. за изменение и допълнение на Устройствения правилник на Министерството на икономиката, приет с Постановление № 447 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109904",
+      "title": "Решение № 584 от 22 ноември 2016 г. за изменение на Технически изисквания за работа на наземни мрежи, позволяващи предоставяне на електронни съобщителни услуги",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109904",
+      "targetLawCodes": []
+    }
+  ]
+}

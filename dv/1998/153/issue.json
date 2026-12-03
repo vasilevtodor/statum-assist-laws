@@ -1,0 +1,71 @@
+{
+  "number": 153,
+  "year": 1998,
+  "publishedAt": "1998-12-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199815301",
+      "title": "Закон за изменение и допълнение на Закона за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZDDS"
+      ],
+      "textSha256": "e9b6dcdf212017277834a2c467c8d57d2f61da85ad8b692571acffe7459b3c84",
+      "path": "materials/99199815301.md"
+    },
+    {
+      "idMat": "99199815302",
+      "title": "Закон за данък върху добавената стойност ЧАСТ ПЪРВА",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a48fb6a3b6e3a5fe8f9ab332b6ef1c223833129a66f74309645ede529a3a461b",
+      "path": "materials/99199815302.md"
+    },
+    {
+      "idMat": "99199815303",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZKPO",
+        "ZMDT",
+        "ZBNB",
+        "ZGVB",
+        "ZPZP",
+        "ZSBT",
+        "ZTF",
+        "ZOVSRB",
+        "ZMVR",
+        "ZZO"
+      ],
+      "textSha256": "5414073ee5ca885aa395581aa22ffd43c1ce885619c333ea14bdbe8465cd2530",
+      "path": "materials/99199815303.md"
+    },
+    {
+      "idMat": "99199815304",
+      "title": "Закон за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "217f3b50cce64394d47afc0f8e5bdb08759f601f602d117e076c03564303786d",
+      "path": "materials/99199815304.md"
+    },
+    {
+      "idMat": "99199815305",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "83cffa99c6af006bc1a770c673b50faec8cbbc47aae7e85943cebae8f94ff2bb",
+      "path": "materials/99199815305.md"
+    }
+  ]
+}

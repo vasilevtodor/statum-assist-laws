@@ -1,0 +1,86 @@
+{
+  "number": 73,
+  "year": 2006,
+  "publishedAt": "2006-09-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2498",
+      "title": "Закон за изменение и допълнение на Закона за публичност на имуществото на лица, заемащи висши държавни длъжности",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2498",
+      "textSha256": "7e115cc64635efcd4c17c35f5df905c8d1d5d8c636b237b3fb3380339aa728ab",
+      "path": "materials/2498.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2499",
+      "title": "Закон за изменение и допълнение на Закона за промишления дизайн",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2499",
+      "textSha256": "e3f76bf0d2f42db7ae263ef421b60756ae1982965ed97934a270e5441adeba47",
+      "path": "materials/2499.md",
+      "targetLawCodes": [
+        "ZPD"
+      ]
+    },
+    {
+      "idMat": "2500",
+      "title": "Закон за изменение и допълнение на Закона за марките и географските означения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2500",
+      "textSha256": "3023912aa61561bb510d04fe3d901ace08f97e94e0e560162fca77a1a3de054d",
+      "path": "materials/2500.md",
+      "targetLawCodes": [
+        "ZMGO"
+      ]
+    },
+    {
+      "idMat": "2501",
+      "title": "Закон за изменение и допълнение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2501",
+      "textSha256": "a4cdf664884e922f361c1f80ea5e8aa9f52eeea009ff5acc65ace0c5e0f68416",
+      "path": "materials/2501.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "2502",
+      "title": "Постановление № 225 от 28 август 2006 г. за предоставяне на допълнителни средства по бюджета на Министерството на държавната администрация и административната реформа за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2503",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2004 г. за условията и реда за начисляване и разходване на средствата за развитие на материалната база, за повишаване на квалификацията и за стимулиране на служителите в Агенцията по кадастъра",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2504",
+      "title": "Наредба за изменение и допълнение на Наредба № 14 от 2005 г. за технически правила и нормативи за проектиране, изграждане и ползване на обектите и съоръженията за производство, преобразуване, пренос и разпределение на електрическа енергия",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2505",
+      "title": "Наредба № 58 от 2 август 2006 г. за правилата за техническата експлоатация, движението на влаковете и сигнализацията в железопътния транспорт",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2505",
+      "targetLawCodes": []
+    }
+  ]
+}

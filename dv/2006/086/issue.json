@@ -1,0 +1,115 @@
+{
+  "number": 86,
+  "year": 2006,
+  "publishedAt": "2006-10-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2725",
+      "title": "Закон за държавните помощи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2725",
+      "targetLawCodes": [],
+      "textSha256": "5fc640cda8cf26d0ec14e20e92ce445006799e1400f4020726332f68bba75703",
+      "path": "materials/2725.md"
+    },
+    {
+      "idMat": "2726",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2726",
+      "textSha256": "9ea3f844e6c4040e876059430064b73cd9893d82f12bfeb2ec369bccfc79c886",
+      "path": "materials/2726.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZGVB"
+      ]
+    },
+    {
+      "idMat": "2727",
+      "title": "Закон за изменение и допълнение на Закона за медиацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2727",
+      "textSha256": "d213d9fb033acf7c9d63d15c885ce210dbf137503c0d09bf88d88f15d8510161",
+      "path": "materials/2727.md",
+      "targetLawCodes": [
+        "ZM"
+      ]
+    },
+    {
+      "idMat": "2728",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Монголия относно безвъзмездно предоставяне на средства за свръзка и резервни части",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2728",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2729",
+      "title": "Постановление № 277 от 16 октомври 2006 г. за предоставяне на допълнителни средства от централния бюджет за 2006 г. по бюджета на Министерството на икономиката и енергетиката за Агенцията за приватизация",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2729",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2730",
+      "title": "Постановление № 278 от 16 октомври 2006 г. за предоставяне на допълнителни средства по бюджета на Министерството на държавната администрация и административната реформа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2730",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2731",
+      "title": "Спогодба между Република България и Република Полша за социално осигуряване",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2731",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2732",
+      "title": "Правилник за изменение и допълнение на Правилника на Фонд “Научни изследвания”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2732",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2733",
+      "title": "Наредба № 111 от 12 октомври 2006 г. за изпитване на продукти за растителна защита и одобряване на бази на физически и юридически лица",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2733",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2734",
+      "title": "Наредба за изменение и допълнение на Наредба № 30 от 2006 г. за здравните изисквания към птици и яйца за люпене при придвижването или транспортирането им между Република България и държавите - членки на Европейския съюз, внасянето им от трети страни и за определяне на здравния статус на обектите, от които произхождат",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2735",
+      "title": "Наредба за изменение и допълнение на Наредба № 52 от 2006 г. за здравните изисквания към овце и кози при придвижването или транспортирането им между Република България и държавите - членки на Европейския съюз, за определяне на здравния статус на обектите, от които произхождат, и допълнителните гаранции за здравния статус на тези обекти",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2735",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2736",
+      "title": "Наредба № 34 от 4 октомври 2006 г. за условията за сключване на сделки за намаляване на инвестиционния риск, свързан с активите на фонд за допълнително пенсионно осигуряване и за изискванията и ограниченията към тези сделки",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2736",
+      "targetLawCodes": []
+    }
+  ]
+}

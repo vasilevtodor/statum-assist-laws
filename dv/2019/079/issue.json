@@ -1,0 +1,123 @@
+{
+  "number": 79,
+  "year": 2019,
+  "publishedAt": "2019-10-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "141610",
+      "title": "Закон за изменение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141610",
+      "textSha256": "9ae6ec4ee8df07cd4b660ef31dae48416a9de5e381f68c00a95d420751dc6ceb",
+      "path": "materials/141610.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "141554",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141554",
+      "textSha256": "fe238d757c3b33e67a560e5d44271faf23c649c0ef88616e8a2d154c6dfb4028",
+      "path": "materials/141554.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "141583",
+      "title": "Закон за публичните предприятия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141583",
+      "textSha256": "bb1513b9825a340c17c6011f3c42bfe77f777d84d5f5d27d484e55e4756da90e",
+      "path": "materials/141583.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141585",
+      "title": "Закон за изменение на Закона за опазване на обществения ред при провеждането на спортни мероприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141585",
+      "textSha256": "25a654104636b303311a2704367a2539e2cefaa275f2999f66729d84ee5f1d66",
+      "path": "materials/141585.md",
+      "targetLawCodes": [
+        "ZOORPS"
+      ]
+    },
+    {
+      "idMat": "141584",
+      "title": "Закон за допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141584",
+      "textSha256": "942ee1d23b5ee4b71142a65c04333aec4427a2b533abf50a60f6f616faf6e975",
+      "path": "materials/141584.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "141751",
+      "title": "Постановление № 244 от 3 октомври 2019 г. за изменение и допълнение на Тарифа № 14 за таксите, които се събират в системата на Министерството на регионалното развитие и благоустройството и от областните управители, приета с Постановление № 175 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141752",
+      "title": "Постановление № 245 от 3 октомври 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на финансите за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141654",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията на дейността на Националния институт на правосъдието и на неговата администрация",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141654",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141655",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2018 г. за организацията и дейността на Съвета за партньорство към Висшия съдебен съвет",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141655",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141668",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2010 г. за норми за серен диоксид, азотен диоксид, фини прахови частици, олово, бензен, въглероден оксид и озон в атмосферния въздух",
+      "issuer": "Министерство на околната среда и водите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141642",
+      "title": "Наредба № 3 от 19 септември 2019 г. за приемане на фармако-терапевтично ръководство по клинична хематология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141642",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141643",
+      "title": "Наредба № 4 от 19 септември 2019 г. за приемане на фармако-терапевтично ръководство по анестезиология и интензивно лечение",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141643",
+      "targetLawCodes": []
+    }
+  ]
+}

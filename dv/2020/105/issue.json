@@ -1,0 +1,203 @@
+{
+  "number": 105,
+  "year": 2020,
+  "publishedAt": "2020-12-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "154233",
+      "title": "Закон за изменение и допълнение на Закона за хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154233",
+      "textSha256": "2a2eef1f749c516d9c8d66afce186d3dd69fa6f5695d78a68abd72627515b017",
+      "path": "materials/154233.md",
+      "targetLawCodes": [
+        "ZHU",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "154270",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154270",
+      "textSha256": "be108eea52dc3537193e5075abc4125106671235039b883fff76ce4fcf82b3d0",
+      "path": "materials/154270.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZLPHM",
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "154269",
+      "title": "Закон за изменение и допълнение на Закона за изпълнение на наказанията и задържането под стража",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154269",
+      "textSha256": "6cd7179c6e52309959222b7d3e880730e2fa4a9bd0cc06491484b6f1f21d5023",
+      "path": "materials/154269.md",
+      "targetLawCodes": [
+        "ZINZPS"
+      ]
+    },
+    {
+      "idMat": "154271",
+      "title": "Закон за изменение и допълнение на Данъчно-осигурителния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154271",
+      "textSha256": "e8bb684e2204712a6b507a709c5144e9f5140e51169bc425413158729ef2e144",
+      "path": "materials/154271.md",
+      "targetLawCodes": [
+        "ZNAP",
+        "ZUO",
+        "ZKNVP",
+        "ZTIP",
+        "ZZKI",
+        "ZBT",
+        "ZZNN",
+        "ZES",
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "154365",
+      "title": "Решение за промяна в състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154365",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154366",
+      "title": "Решение за промяна в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154311",
+      "title": "Указ № 263 за освобождаване на Валентин Петров Модев от длъжността извънреден и пълномощен посланик на Република България в Мексиканските съединени щати",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154311",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154312",
+      "title": "Указ № 264 за назначаване на Милена Георгиева Иванова за извънреден и пълномощен посланик на Република България в Мексиканските съединени щати със седалище в гр. Мексико",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154312",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154313",
+      "title": "Указ № 265 за освобождаване на Валери Иванов Йотов от длъжността извънреден и пълномощен посланик на Република България във Федеративна република Бразилия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154313",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154314",
+      "title": "Указ № 266 за назначаване на Божидара Николова Сърчаджиева за извънреден и пълномощен посланик на Република България във Федеративна република Бразилия със седалище в гр. Бразилия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154327",
+      "title": "Постановление № 343 от 7 декември 2020 г. за приемане на Наредба за стандартите за заплащане на труда на служителите, осъществяващи дейности по предоставяне на социални услуги, които се финансират от държавния бюджет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154327",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154363",
+      "title": "Постановление № 344 от 9 декември 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154328",
+      "title": "Решение № 897 от 7 декември 2020 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – варовици, от находище „Тервел-Бонево“, разположено в землищата на гр. Тервел и с. Бонево, община Тервел, област Добрич, на „Пътно строителство“ – АД, гр. Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154328",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154329",
+      "title": "Решение № 898 от 7 декември 2020 г. за откриване на процедура за възлагане на концесия за част от морски плаж „Добруджа – юг“, община Шабла, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154329",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154330",
+      "title": "Решение № 899 от 7 декември 2020 г. за откриване на процедура за възлагане на концесия за морски плаж „Панорама – юг“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154333",
+      "title": "Договор № РД-НС-01-3-3 от 1 декември 2020 г. за изменение и допълнение на Националния рамков договор за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2020 – 2022 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154333",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154371",
+      "title": "Договор № РД-НС-01-4-6 от 4 декември 2020 г. за изменение и допълнение на Националния рамков договор за медицинските дейности между Националната здравноосигурителна каса и Българския лекарски съюз за 2020 – 2022 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154281",
+      "title": "Наредба № РД-02-20-3 от 2 декември 2020 г. за техническите изисквания за проектиране, монтаж, контрол, приемане и експлоатация на скелета",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154316",
+      "title": "Наредба № 40 от 1 декември 2020 г. за определяне на размера на таксите за покриване на административните разходи на Българската народна банка, произтичащи от функциите по надзор и преструктуриране",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154316",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154315",
+      "title": "Наредба за изменение и допълнение на Наредба № 27 от 2014 г. за статистиката на платежния баланс, международната инвестиционна позиция и статистиката на ценните книжа",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154315",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154334",
+      "title": "Наредба за допълнение на Наредба № 3 от 2020 г. за приемане на фармако-терапевтично ръководство за лечение на инфекциозни заболявания",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154334",
+      "targetLawCodes": []
+    }
+  ]
+}

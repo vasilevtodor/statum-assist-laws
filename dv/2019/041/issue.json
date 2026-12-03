@@ -1,0 +1,156 @@
+{
+  "number": 41,
+  "year": 2019,
+  "publishedAt": "2019-05-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "137512",
+      "title": "Закон за изменение и допълнение на Закона за кадастъра и имотния регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137512",
+      "textSha256": "1702ccb35509248ff0f19909a6abda1db4633da25ee9f0586a3d913b987dbc5e",
+      "path": "materials/137512.md",
+      "targetLawCodes": [
+        "ZKIR",
+        "ZGK",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "137505",
+      "title": "Закон за ратифициране на актовете на Втория извънреден конгрес на Всемирния пощенски съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137543",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137543",
+      "textSha256": "e3c6078a8a2a254696b84d4f47ecc646e059a9ecb963acb53a633404f1db721d",
+      "path": "materials/137543.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZEVI",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "137513",
+      "title": "Закон за ратифициране на Споразумението за извършване на Икономически преглед на Република България между Република България, от една страна, и Организацията за икономическо сътрудничество и развитие (ОИСР), от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137513",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137771",
+      "title": "Решение за определяне на Комисия за одитиране на годишния финансов отчет на Сметната палата за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137771",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137692",
+      "title": "Постановление № 118 от 16 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на икономиката за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137693",
+      "title": "Постановление № 119 от 16 май 2019 г. за изменение и допълнение на Наредбата за реда за класифициране на растенията и веществата като наркотични, приета с Постановление № 293 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137694",
+      "title": "Постановление № 120 от 16 май 2019 г. за отменяне на Правилника за устройството и дейността на Военна академия „Георги Стойков Раковски“, приет с Постановление № 187 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137695",
+      "title": "Постановление № 121 от 16 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137716",
+      "title": "Постановление № 122 от 16 май 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137574",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Държавно предприятие „Национална компания „Железопътна инфраструктура“",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137574",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137591",
+      "title": "Наредба за изменение и допълнение на Наредба № 14 от 2007 г. за реда за издаване на документи, необходими за упражняване на здравноосигурителни права съгласно правилата за координация на системите за социална сигурност",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137591",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137615",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 2007 г. за обстоятелствата и данните, които се вписват в регистрите на Изпълнителната агенция по трансплантация, редът за вписване и ползване на информацията",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137592",
+      "title": "Наредба № 1 от 8 май 2019 г. за реда за обявяване и публикуване на информацията по чл. 7а, ал. 3, 4 и 7 и по чл. 7б, ал. 1 и 2 от Закона за задължителното депозиране на печатни и други произведения и за обявяване на разпространителите и доставчиците на медийни услуги",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137592",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137550",
+      "title": "Наредба за изменение и допълнение на Наредба № 48 от 2013 г. за изискванията към възнагражденията",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137551",
+      "title": "Наредба за изменение и допълнение на Наредба № 61 от 2018 г. за изискванията към рекламните и писмените информационни материали и страниците в интернет на пенсионноосигурителните дружества",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137573",
+      "title": "Решение № 15844 от 18 декември 2018 г. по административно дело № 6218 от 2018 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137573",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "number": 54,
+  "year": 2015,
+  "publishedAt": "2015-07-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "95726",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95726",
+      "textSha256": "da43aaed5c2129d4e46290017a2885dccc77646931e70d2ba30f93be130fb4f4",
+      "path": "materials/95726.md",
+      "targetLawCodes": [
+        "KT",
+        "ZZO",
+        "ZNZ",
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "95793",
+      "title": "Закон за изменение и допълнение на Закона за търговския регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95793",
+      "textSha256": "afcdc07c2af88f872498297392889fbd2e2f434adf67d4540cb3019ad16acbe9",
+      "path": "materials/95793.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95912",
+      "title": "Постановление № 178 от 13 юли 2015 г. за изменение и допълнение на Правилника за прилагане на Закона за физическото възпитание и спорта, приет с Постановление № 151 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95912",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95810",
+      "title": "Споразумение между правителството на Република България и правителството на Република Азербайджан за сътрудничество в областта на електронните съобщения, информационните технологии и електронното управление",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95810",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95855",
+      "title": "Правилник за устройството и дейността на Националния център по обществено здраве и анализи",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95855",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95864",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Лесозащитна станция гр. София",
+      "issuer": "Изпълнителна агенция по горите към Министерството на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95864",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95865",
+      "title": "Правилник за изменение на Устройствения правилник на Дирекция на Природен парк „Врачански Балкан“",
+      "issuer": "Изпълнителна агенция по горите към Министерството на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95865",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95890",
+      "title": "Наредба № РД 07-8 от 13 юли 2015 г. за условията и реда за предоставяне, регистриране и отчитане на трудовите договори по чл. 114а, ал. 1 от Кодекса на труда пред инспекцията по труда",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95944",
+      "title": "Наредба за допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане на продажби в търговските обекти чрез фискални устройства",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95944",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95906",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-1008 от 2014 г. за организацията и реда за съпровождане на малолетни и непълнолетни лица от полицейските органи на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95906",
+      "targetLawCodes": []
+    }
+  ]
+}

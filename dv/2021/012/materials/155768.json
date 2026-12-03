@@ -1,0 +1,18 @@
+{
+  "idMat": "155768",
+  "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155768",
+  "textSha256": "78f154f02b5a2635f4743cb7687b0fd7200ac54502f85a5c463e33ea141416d5",
+  "path": "materials/155768.md",
+  "targetLawCodes": [
+    "ZKI",
+    "ZBN",
+    "ZPFI",
+    "ZGVB",
+    "ZBNB",
+    "ZPPCK",
+    "ZDKISD"
+  ]
+}

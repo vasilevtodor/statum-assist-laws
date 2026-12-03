@@ -1,0 +1,314 @@
+{
+  "source": {
+    "parliamentBillId": "167601",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167601",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-653-15-17.pdf",
+    "filename": "52-653-15-17.pdf",
+    "expectedSignature": "52-653-15-17",
+    "pdfSha256": "2d8d5514ca0221f74afec2b09e1204c44d64a623cc72465919b7f81295c7af90",
+    "pageCount": 13,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "6ede1bc986903e308f5e21ac7cd191baeefd5fbbd07863b0cab586a56db0e146",
+    "normalizedTextHash": "6ede1bc986903e308f5e21ac7cd191baeefd5fbbd07863b0cab586a56db0e146",
+    "parliamentTitle": "Общ законопроект за изменение и допълнение на Закона за защита от вредното въздействие на химическите вещества и смеси",
+    "primaryLawCode": "_STANDALONE",
+    "identity": {
+      "signature": "exact"
+    },
+    "baseLawVersion": ""
+  },
+  "validation": {
+    "status": "partial",
+    "validatedAt": "2026-11-29T21:44:54.357Z",
+    "totalOperations": 2,
+    "appliedOperations": 0,
+    "skippedOperations": [
+      {
+        "description": "Заменя „Регламент (ЕО) № 850/2004“ с „Регламент (ЕС) № 2019/1021“ в заглавието на глава шеста",
+        "sourceSection": "§ 22",
+        "lawCode": "_STANDALONE",
+        "reason": "Заменя „Регламент (ЕО) № 850/2004“ с „Регламент (ЕС) № 2019/1021“ в заглавието на глава шеста: structured target not found"
+      },
+      {
+        "description": "Заменя „Регламент (ЕС) № 98/2013“ с „Регламент (ЕС) № 2019/1148“ в заглавието на глава шеста \"а\"",
+        "sourceSection": "§ 26",
+        "lawCode": "_STANDALONE",
+        "reason": "Заменя „Регламент (ЕС) № 98/2013“ с „Регламент (ЕС) № 2019/1148“ в заглавието на глава шеста \"а\": structured target not found"
+      }
+    ],
+    "coverageGaps": [
+      {
+        "sourceSection": "§ 1",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 2",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 3",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 4",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 5",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 6",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 7",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 8",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 9",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 10",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 11",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 12",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 13",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 14",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 15",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 16",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 17",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 18",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 20",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 21",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 23",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 24",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 25",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 27",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 28",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 29",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 30",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 31",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 32",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 33",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 34",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 35",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 36",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 37",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 38",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 39",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 40",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 41",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 42",
+        "kind": "incomplete-coverage",
+        "detail": "the law the § changes is not named"
+      },
+      {
+        "sourceSection": "§ 50",
+        "kind": "unsupported-operation",
+        "detail": "Изменение на ал. 1 в Закона за защита на растенията относно пускането на пазара на амониево-нитратни торове и уведомяването на МВР."
+      },
+      {
+        "sourceSection": "§ 50",
+        "kind": "incomplete-coverage",
+        "detail": "се изменя"
+      },
+      {
+        "sourceSection": "§ 51",
+        "kind": "unsupported-operation",
+        "detail": "Заменя „Клиниката по токсикология на Университетската многопрофилна болница…“ с „Националният център по обществено здраве и анализи изпълнява функци…“ в § 51, ал. 2"
+      },
+      {
+        "sourceSection": "§ 51",
+        "kind": "unsupported-operation",
+        "detail": "Добавя „Информацията се предоставя от органа по ал. 2 на лечебни заведения…“ в края на § 51, ал. 3"
+      },
+      {
+        "sourceSection": "§ 51",
+        "kind": "incomplete-coverage",
+        "detail": "се заменят, се създава"
+      }
+    ]
+  },
+  "summary": {
+    "bg": "Предложеният законопроект актуализира българското законодателство, за да го приведе в съответствие с актуалните европейски регламенти относно химичните вещества, устойчивите органични замърсители и прекурсорите на взривни вещества. Основните промени включват:\n\n* **Строг контрол върху прекурсорите на взривни вещества**: Въвеждат се по-строги правила за продажбата, притежанието и употребата на вещества, които могат да се използват за направа на взривни устройства, включително задължителни проверки на клиентите и докладване на подозрителни трансакции.\n* **Регулация на денталната амалгама**: Производителите и вносителите вече имат задължение да докладват количествата дентална амалгама, като се въвеждат забрани за производството и пускането ѝ на пазара в съответствие с европейските изисквания.\n* **Подобрена безопасност при биоциди**: Въвеждат се нови процедури за разрешаване на биоциди при извънредни ситуации, както и изисквания за докладване на промени в срока на годност и състава им.\n* **Електронна отчетност**: Информацията за опасни смеси вече ще се предоставя чрез електронната платформа на Европейската агенция по химикали, а при спешни случаи се въвежда задължително посочване на единния европейски номер за спешни повиквания **112** в информационните листове за безопасност.\n* **Засилен надзор**: Разширяват се правомощията на контролните органи за извършване на съвместни проверки и се актуализират санкциите за нарушения на новите изисквания.",
+    "en": "This bill updates Bulgarian legislation to align with current European regulations concerning chemical substances, persistent organic pollutants, and explosives precursors. Key changes include:\n\n* **Stricter control over explosives precursors**: New, more rigorous rules are introduced for the sale, possession, and use of substances that could be used to create explosive devices, including mandatory customer verification and the reporting of suspicious transactions.\n* **Regulation of dental amalgam**: Manufacturers and importers are now required to report quantities of dental amalgam, with new prohibitions on its production and marketing in line with European standards.\n* **Improved biocides safety**: New procedures are established for authorizing biocides in emergency situations, along with requirements to report changes in their shelf life and composition.\n* **Electronic reporting**: Information regarding hazardous mixtures will now be submitted via the European Chemicals Agency's electronic platform, and for emergency situations, it becomes mandatory to include the single European emergency number **112** in safety data sheets.\n* **Enhanced oversight**: The powers of regulatory authorities to conduct joint inspections are expanded, and penalties for violating these new requirements are updated."
+  },
+  "amendments": [],
+  "articleDiffs": [],
+  "fullDiff": {
+    "lawCode": "_STANDALONE",
+    "hunks": [],
+    "originalLines": [
+      ""
+    ],
+    "modifiedLines": [
+      ""
+    ]
+  },
+  "variants": [
+    {
+      "section": "§ 19",
+      "options": [
+        {
+          "label": "Вариант I",
+          "text": "§ 19. В чл. 21в се правят следните изменения и допълнения:\n1. Алинея 1 се изменя така:\n„(1) Вносителите, потребителите надолу по веригата и дистрибуторите, посочени в член 45 (1б) и (1в) на Регламент (ЕО) № 1272/2008 (CLP), които пускат на пазара смеси, в т.ч. биоциди, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти съгласно Регламент (ЕО) № 1272/2008 (CLP), предоставят информация относно химичния състав на тези смеси, включително химичната идентичност на тези вещества в смесите, за които е разрешено използване на алтернативно химично наименование по реда на чл. 24 от Регламент (ЕО) № 1272/2008 (CLP).“\n2. В ал. 2 думите „Клиниката по токсикология на Многопрофилна болница за активно лечение и спешна медицина „Н. И. Пирогов“ е компетентен орган“ се заменят с „Националният център по обществено здраве и анализи е органът, отговорен за получаването на информация, свързана със спешни действия от здравен характер“.\n3. Създава се нова ал. 3:\n„(3) В т. 1.4 „Телефонен номер при спешни случаи“ от раздел 1 „Идентификация на веществото/сместа и на дружеството/предприятието“ към част А на информационния лист за безопасност по Приложение II към Регламент (ЕО) № 1907/2006 (REACH) се посочва единният европейски номер за спешни повиквания 112.“\n4. Досегашната ал. 3 става ал. 4 и се изменя така:\n„(4) Информацията по ал. 1 се предоставя от задължените лица преди първото пускане на пазара на химичните смеси през електронната платформа на Европейската агенция по химикали, до която Националният център по обществено здраве и анализи осъществява достъп по служебен ред.“\n5. Досегашната ал. 4 става ал. 5.\n6. Досегашната ал. 5 става ал. 6 и се изменя така:\n„(6) Информацията по ал. 1 се използва само за медицински цели с оглед на формулиране на превантивни и лечебни мерки, особено за спешни случаи, както и при поискване от държава членка, за изготвяне на статистически анализи и идентифициране къде е необходимо подобрение на мерките за управление на риска. Информацията се предоставя от органа по ал. 2 само в работното му време на лечебни заведения и компетентни органи на държавите членки при спазване на изискванията за сигурност на информацията на Европейската агенция по химикали.“\n7. Досегашната ал. 6 се отменя.",
+          "operations": [],
+          "skipped": [],
+          "gaps": [
+            {
+              "sourceSection": "§ 19",
+              "kind": "incomplete-coverage",
+              "detail": "the law the § changes is not named"
+            }
+          ],
+          "articleDiffs": []
+        },
+        {
+          "label": "Вариант II",
+          "text": "§ 19. В чл. 21в се правят следните изменения и допълнения:\n1. В ал. 1 думите „в Клиниката по токсикология на Многопрофилна болница за активно лечение и спешна медицина „Н. И. Пирогов“ се заменят с „чрез електронната платформа на Европейската агенция по химикали в Националния център по обществено здраве и анализи“.\n2. В ал. 2 думите „Клиниката по токсикология на Многопрофилна болница за активно лечение и спешна медицина „Н. И. Пирогов“ е компетентен орган“ се заменят с\n\n„Националният център по обществено здраве и анализи е органът, отговорен за получаването на информация, свързана със спешни действия от здравен характер“.\n3. Създава се нова ал. 3:\n„(3) В т. 1.4 „Телефонен номер при спешни случаи“ от раздел 1 „Идентификация на веществото/сместа и на дружеството/предприятието“ към част А на информационния лист за безопасност по Приложение II към Регламент (ЕО) № 1907/2006 (REACH) се посочва единният европейски номер за спешни повиквания 112.“\n4. Досегашните ал. 3 и 4 стават съответно ал. 4 и 5.\n5. Досегашната ал. 5 става ал. 6 и се изменя така:\n„(6) Информацията по ал. 1 се използва само за медицински цели с оглед на формулиране на превантивни и лечебни мерки, особено за спешни случаи, както и при поискване от държава членка за изготвяне на статистически анализи и идентифициране къде е необходимо подобрение на мерките за управление на риска. Информацията се предоставя от органа по ал. 2 само в работното време на лечебни заведения и на компетентни органи на държавите членки при спазване на изискванията за сигурност на информацията на Европейската агенция по химикали.“\n6. Досегашната ал. 6 се отменя.",
+          "operations": [],
+          "skipped": [],
+          "gaps": [
+            {
+              "sourceSection": "§ 19",
+              "kind": "incomplete-coverage",
+              "detail": "the law the § changes is not named"
+            }
+          ],
+          "articleDiffs": []
+        }
+      ]
+    }
+  ]
+}

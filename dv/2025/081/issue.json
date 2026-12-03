@@ -1,0 +1,94 @@
+{
+  "number": 81,
+  "year": 2025,
+  "publishedAt": "2025-10-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "237459",
+      "title": "Закон за изменение на Закона за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237459",
+      "textSha256": "c3f2d10c2acf74160992b3f3278a32dfe6c7a47b094307044a5f76edcc3b8879",
+      "path": "materials/237459.md",
+      "targetLawCodes": [
+        "ZPU"
+      ]
+    },
+    {
+      "idMat": "237460",
+      "title": "Закон за изменение и допълнение на Закона за железопътния транспорт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237460",
+      "textSha256": "70e13597763ff35b5ef3056d2a38299e657f81cc64194cd3b163d94d72e12e9b",
+      "path": "materials/237460.md",
+      "targetLawCodes": [
+        "ZJT"
+      ]
+    },
+    {
+      "idMat": "237501",
+      "title": "Закон за изменение и допълнение на Закона за ограничаване изменението на климата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237501",
+      "textSha256": "d86b8d1c51f646477d7a0d8cdfdabfd0ae1b1919942d210d67d1ea0c4f88908c",
+      "path": "materials/237501.md",
+      "targetLawCodes": [
+        "ZOIK",
+        "ZE",
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "237711",
+      "title": "Указ № 165 за награждаване на Кристалина Иванова Георгиева-Кинова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237711",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237712",
+      "title": "Указ № 166 за награждаване на проф. Димитър Михайлов Иванов с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237712",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237566",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2005 г. за реда за заплащане от държавния бюджет на лечението на българските граждани за заболявания, извън обхвата на задължителното здравно осигуряване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237561",
+      "title": "Наредба за допълнение на Наредба № 49 от 2010 г. за основните изисквания, на които трябва да отговарят устройството, дейността и вътрешният ред на лечебните заведения за болнична помощ и домовете за медико-социални грижи",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237705",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 6.10.2023 г. за финансово подпомагане на изграждането и обновяването на спортни обекти – държавна и общинска собственост",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237705",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237560",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-14 от 27.08.2009 г. за начина на провеждане, обхвата и организацията на контролните проверки на пътя и в предприятията и за класифицирането на превозвачите и на лицата, извършващи превози за собствена сметка",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237560",
+      "targetLawCodes": []
+    }
+  ]
+}

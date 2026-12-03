@@ -1,0 +1,93 @@
+{
+  "number": 48,
+  "year": 2015,
+  "publishedAt": "2015-06-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "95401",
+      "title": "Закон за изменение на Закона за Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95401",
+      "textSha256": "7ac3cb1f6b751eb22c6da4aa63d05a3e18a244b43a840251854173101d0d53c4",
+      "path": "materials/95401.md",
+      "targetLawCodes": [
+        "ZBNB"
+      ]
+    },
+    {
+      "idMat": "95400",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95400",
+      "textSha256": "1decfcb12b762ab3a60a889830cfbf62f860bd4f1e7bdd43011f1513f8331dc6",
+      "path": "materials/95400.md",
+      "targetLawCodes": [
+        "ZZO",
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "95557",
+      "title": "Закон за допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95557",
+      "textSha256": "4a46c2b552d945e966c63076e113dfbf35874a5329c0820e1ee556ed0f418607",
+      "path": "materials/95557.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "95555",
+      "title": "Решение за удължаване срока на действие на Временната анкетна комисия за проверка и оценка на състоянието на енергетиката в Република България към 31 януари 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95527",
+      "title": "Постановление № 155 от 25 юни 2015 г. за определяне на второстепенните разпоредители по бюджета на Министерството на правосъдието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95482",
+      "title": "Наредба за допълнение на Наредба № 41 от 2008 г. за изискванията към обекти, в които се отглеждат, развъждат и/или предлагат домашни любимци с цел търговия, към пансиони и приюти за животни",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95482",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95445",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2013 г. за условията и реда за сортоизпитване, признаване, вписване и отписване на сортовете растения във и от Официалната сортова листа на Република България",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95445",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95431",
+      "title": "Наредба за изменение на Наредба № 2 от 2011 г. за издаване на разрешителни за заустване на отпадъчните води във водни обекти и определяне на индивидуалните емисионни ограничения на точковите източници на замърсяване",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95431",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95483",
+      "title": "Наредба за изменение на Наредба № РД-07-5 от 2008 г. за условията и реда за отпускане на целева помощ за отопление",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95483",
+      "targetLawCodes": []
+    }
+  ]
+}

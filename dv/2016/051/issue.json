@@ -1,0 +1,241 @@
+{
+  "number": 51,
+  "year": 2016,
+  "publishedAt": "2016-07-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "105095",
+      "title": "Закон за изменение и допълнение на Закона за вътрешния одит в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105095",
+      "textSha256": "49f4c6c2292e445866cdb6df3331f2fd99e28bf324907c285ef02224a000f127",
+      "path": "materials/105095.md",
+      "targetLawCodes": [
+        "ZVOPS",
+        "ZBNB"
+      ]
+    },
+    {
+      "idMat": "105097",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане и финансова компенсация на пострадали от престъпления",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105097",
+      "textSha256": "91682b7465457b6e7657c3351f8378f47efd1250e80f64c552a2d9679e8d0cc2",
+      "path": "materials/105097.md",
+      "targetLawCodes": [
+        "ZPFKPP"
+      ]
+    },
+    {
+      "idMat": "105096",
+      "title": "Закон за изменение и допълнение на Закона за защита при бедствия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105096",
+      "textSha256": "adcebec73bb1d96ef0a588207884864bfe2089fcb4387cd2abe3ebcd4b51f8b5",
+      "path": "materials/105096.md",
+      "targetLawCodes": [
+        "ZZB",
+        "ZNSSPE",
+        "ZMSMA",
+        "ZV3",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "105093",
+      "title": "Закон за ратифициране на Споразумение за създаване на регионален доверителен фонд на Европейския съюз в отговор на сирийската криза, „Фонд Мадад“, и неговите вътрешни правила между Генералната дирекция за сът­рудничество за развитие на Италианското министерство на външните работи и международното сътрудничество и Европейската комисия от име­то на Европейския съюз и на Сертификат за принос на донорите, част от Приложение II от Споразумението за създаване на регионален доверителен фонд на Европейския съюз в отговор на сирийската криза, „Фонд Мадад“, и неговите вътрешни правила между Генералната дирекция за сът­рудничество за развитие на Италианското министерство на външните работи и международното сътрудничество и Европейската комисия от името на Европейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105093",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105226",
+      "title": "Решение за избиране на председател на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105227",
+      "title": "Решение за избиране на заместник-председател на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105227",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105228",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105229",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105229",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105230",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105230",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105231",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105232",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105232",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105235",
+      "title": "Решение за приемане на процедурни правила за условията и реда за предлагане на кандидати за управител и подуправител на Националния осигурителен институт, представяне и публично оповестяване на документите и изслушването на кандидатите в Комисията по труда, социалната и демографската политика, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105235",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105260",
+      "title": "Решение за освобождаване на член на Надзорния съвет на Агенцията за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105196",
+      "title": "Указ № 209 за наименуване на географски обекти в Антарктика",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105196",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105197",
+      "title": "Указ № 210 за награждаване на проф. Енчо Николов Попов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105198",
+      "title": "Указ № 211 за награждаване на г-н Петро Порошенко – президент на Украйна, с орден „Стара планина“ с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105199",
+      "title": "Указ № 212 за насрочване на частичен избор за кмет на община Главиница, област Силистра, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105200",
+      "title": "Указ № 213 за назначаване на Борис Генадиев Борисов за извънреден и пълномощен посланик на Република България в Държавата Кувейт със седалище в гр. Кувейт",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105203",
+      "title": "Решение № 8 от 28 юни 2016 г. по конституционно дело № 9 от 2015 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105234",
+      "title": "Постановление № 154 от 28 юни 2016 г. за изменение на Постановление № 181 на Министерския съвет от 2009 г. за определяне на стратегичес­ките обекти и дейности, които са от значение за националната сигурност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105234",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105240",
+      "title": "Постановление № 155 от 29 юни 2016 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105256",
+      "title": "Постановление № 156 от 30 юни 2016 г. за одобряване на допълнителни трансфери за закупуване на учебници и учебни помагала за децата и учениците в общинските детски градини и училища за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105257",
+      "title": "Постановление № 157 от 30 юни 2016 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2016 г. за финансово осигуряване на дейностите по Модул „Оптимизиране на вътрешната структура на училищата, детските градини и самостоятелните общежития“ от Национална програма „Оптимизация на училищната мрежа“, одобрена с Решение № 271 на Министерския съвет от 2016 г. за одобряване на национални програми за развитие на средното образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105258",
+      "title": "Постановление № 158 от 30 юни 2016 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2016 г. за стипендии за образователни резултати на общинските училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105259",
+      "title": "Постановление № 159 от 30 юни 2016 г. за одобряване на допълнителни разходи по бюджета на съдебната власт за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105233",
+      "title": "Гаранционно споразумение между Банката за развитие на Съвета на Европа в качеството на бенефициент и Република България в качеството на гарант",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "105098",
+      "title": "Правилник за организация на дейността на Висшия съдебен съвет и неговата администрация",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105098",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "number": 58,
+  "year": 2010,
+  "publishedAt": "2010-07-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "35024",
+      "title": "Закон за изменение и допълнение на Закона за потребителския кредит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35024",
+      "textSha256": "02b41ace9c2ea2949476e2160ea1954c0f9611689209e45dfb8addbadcb0a1f0",
+      "path": "materials/35024.md",
+      "targetLawCodes": [
+        "ZPK2"
+      ]
+    },
+    {
+      "idMat": "35083",
+      "title": "Закон за ратифициране на Споразумението за стабилизиране и асоцииране между Европейските общности и техните държави членки, от една страна, и Република Сърбия, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35083",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35303",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35303",
+      "textSha256": "ea6983c295dad1c2d721015d87d359a029682698dbe134caacb01571a6a6c8b6",
+      "path": "materials/35303.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3",
+        "ZZBUT",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "35203",
+      "title": "Указ № 196 за освобождаване на Ве­нелин Димитров Лазаров от длъжността извънреден и пълномощен посланик на Република България в Ливанската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35204",
+      "title": "Указ № 197 за освобождаване на Огнян Крумов Гърков от длъжността извънреден и пълномощен посланик на Република България в Словашката република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35204",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35283",
+      "title": "Указ № 199 за награждаване на Йорданка Иванова Христова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35284",
+      "title": "Указ № 200 за награждаване на Радосвет Крумов Радев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35285",
+      "title": "Указ № 201 за награждаване на Емил Аспарухов Стойчев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35286",
+      "title": "Указ № 202 за награждаване на Кирил Кирилов Маричков с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35287",
+      "title": "Указ № 203 за награждаване на Петър Иванов Гюзелев с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35288",
+      "title": "Указ № 204 за награждаване на Георги Михайлов Марков с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35289",
+      "title": "Указ № 205 за награждаване на Владимир Тотев Тотев – Валди с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35212",
+      "title": "Постановление № 145 от 22 юли 2010 г. за изменение и допълнение на Наредбата за лицензиране на дейностите в енергетиката, приета с Постанов­ление № 124 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35212",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35331",
+      "title": "Постановление № 146 от 23 юли 2010 г. за осигуряване охраната на обекти от национално значение в рамките на определената обща численост и бюджета на Министерството на вът­решните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35307",
+      "title": "Постановление № 147 от 23 юли 2010 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35307",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35308",
+      "title": "Постановление № 148 от 23 юли 2010 г. за изменение и допълнение на Наредбата за изискванията към състава и характеристиките на солта за хранителни цели, приета с Постанов­ление № 23 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35308",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35332",
+      "title": "Постановление № 149 от 23 юли 2010 г. за изменение на Постановление № 67 на Министерския съвет от 2010 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35332",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35376",
+      "title": "Постановление № 151 от 26 юли 2010 г. за изменение на Наредбата за условията и реда за прилагане на схема за предоставяне на плодове и зеленчуци в учебните заведения – схема „Училищен плод“, приета с Постановление № 91 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35376",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35422",
+      "title": "Постановление № 152 от 28 юли 2010 г. за преобразуване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35422",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35183",
+      "title": "Наредба № 29 от 15 юли 2010 г. за утвърждаване на медицински стандарт „Ревматология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35183",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35100",
+      "title": "Наредба за изменение на Наредба № Н-00-0005 от 2010 г. за условията и реда за възпроизвеждане на културни ценности в копия, реплики и предмети с търговско предназначение",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35100",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34219",
+      "title": "Наредба № 21 от 11 юни 2010 г. за придобиване на квалификация по професията „Работник в озеленяването“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35126",
+      "title": "Наредба № 12 от 15 юли 2010 г. за норми за серен диоксид, азотен дио­ксид, фини прахови частици, олово, бензен, въглероден оксид и озон в атмосферния въздух",
+      "issuer": "Министерство на околната среда и водите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35391",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2003 г. за условията и реда за издаване и отнемане на разрешение за извършване на дейност като оператор на ваучери за храна и осъществяване дейност като оператор",
+      "issuer": "Министерство на труда и социалната политика, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35391",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35360",
+      "title": "Наредба за допълнение на Наредба № Н-8 от 2005 г. за съдържанието, сроковете, начина и реда за подаване и съхранение на данни от работодателите, осигурителите за осигурените при тях лица, както и от самоосигуряващите се лица",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35205",
+      "title": "Наредба за изменение и допълнение на Наредба № 26 от 2009 г. за финансовите институции",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35205",
+      "targetLawCodes": []
+    }
+  ]
+}

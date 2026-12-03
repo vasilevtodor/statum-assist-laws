@@ -1,0 +1,120 @@
+{
+  "number": 19,
+  "year": 2008,
+  "publishedAt": "2008-02-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4815",
+      "title": "Закон за ратифициране на Изменение № 1 на Финансовия договор между Република България и Европейската инвестиционна банка и “Национална електрическа компания” - ЕАД, за финансиране на проект “Рехабилитация в електроенергетиката - Енергия 2”",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4816",
+      "title": "Закон за ратифициране на Споразумението за изменение на Договора за заем (проект “Развитие на летище София”) между Република България и Кувейтския фонд за арабско икономическо развитие и на приложенията към него",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4816",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4817",
+      "title": "Закон за допълнение на Закона за избиране на членове на Европейския парламент от Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4817",
+      "textSha256": "b6fbb2c60ce4fc1d835cad1314bd9c4c611d26af977da1b3cb3ecc17d65a4143",
+      "path": "materials/4817.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4818",
+      "title": "Закон за изменение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4818",
+      "textSha256": "054c02e3184aa33fb4e74ef3d7aa72a5c6ba26a08e3cf60342c22e5b2593be1d",
+      "path": "materials/4818.md",
+      "targetLawCodes": [
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "4819",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4819",
+      "textSha256": "52291b4eb1ce66036b5d61f8019fba1eb111b2565534bc3b475ae92b97013802",
+      "path": "materials/4819.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4820",
+      "title": "Решение за разрешаване изпращането на български военен контингент за продължаване участието в хуманитарна мисия по охрана на Центъра за временно задържане и закрила в лагера “Ашраф” в Ирак",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4821",
+      "title": "Решение за освобождаване на член на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4822",
+      "title": "Решение № 74 от 13 февруари 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - речна баластра (пясък и чакъл), от находище “Ръжена”, община Казанлък, област Стара Загора, на “Екогеоресурс” - ООД, Стара Загора",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4823",
+      "title": "Спогодба между правителството на Република България и Швейцарския федерален съвет за редовни въздушни съобщения",
+      "issuer": "Министерство на транспорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4824",
+      "title": "Наредба № 14 от 4 декември 2007 г. за придобиване на квалификация по професия “Техник-лесовъд”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4825",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-19 от 2006 г. за определяне обхвата на информацията, която всички общини са длъжни да водят, съхраняват и предоставят на Министерството на финансите за поетия от тях дълг в съответствие с изискванията на Европейския съюз и на българското законодателство за отчетността, статистиката и бюджетирането на публичния сектор, както и за реда, начина и сроковете за отчитането и предоставянето й",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4825",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4826",
+      "title": "Решение № 6270 от 19 юни 2007 г. по административно дело № 2089 от 2007 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4826",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4827",
+      "title": "Наредба за изменение на Наредба № 1 от 2007 г. относно реда и организацията по провеждане на конкурси за назначаване, повишаване в длъжност и преместване на съдия, прокурор и следовател",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4827",
+      "targetLawCodes": []
+    }
+  ]
+}

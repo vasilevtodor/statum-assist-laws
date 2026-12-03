@@ -1,0 +1,19 @@
+{
+  "idMat": "1556",
+  "title": "Закон за изменение и допълнение на Закона за администрацията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1556",
+  "textSha256": "6ab0a0370c4db3595c4df63509e0329688b407f38110f85b7caf8a9d784c9bc8",
+  "path": "materials/1556.md",
+  "targetLawCodes": [
+    "ZA2",
+    "ZDOI",
+    "ZDPNZR",
+    "ZMVR",
+    "ZOARAK",
+    "ZRR",
+    "ZSP",
+    "ZOSOI"
+  ]
+}

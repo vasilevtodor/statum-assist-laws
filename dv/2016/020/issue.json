@@ -1,0 +1,133 @@
+{
+  "number": 20,
+  "year": 2016,
+  "publishedAt": "2016-03-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "101624",
+      "title": "Закон за ратифициране на Рамковото споразумение между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Република България и на Потвърждението за безвъзмездна помощ по Програма „Подобряване на устойчивостта на Националната програма по туберкулоза“ между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101611",
+      "title": "Закон за изменение и допълнение на Закона за устройството на Черноморското крайбрежие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101611",
+      "textSha256": "1caee1c6770e5ff809460350d1127e42cb250543c4089fcd18e740ce381400fd",
+      "path": "materials/101611.md",
+      "targetLawCodes": [
+        "ZUQK",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "101789",
+      "title": "Решение за прекратяване правомощията на член на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101789",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101790",
+      "title": "Решение по Годишния доклад за дейността на Българската академия на науките за 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101814",
+      "title": "Решение № 3 от 8 март 2016 г. по конституционно дело № 6 от 2015 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101806",
+      "title": "Постановление № 46 от 10 март 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101486",
+      "title": "Споразумение за сътрудничество във военната област между Министерството на отбраната на Република България и Министерството на националната отбрана на Алжирската демократична и народна република",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101486",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101646",
+      "title": "Споразумение между Министерството на отбраната на Република България и Министерството на отбраната на Украйна относно безвъзмездно предоставяне на право на ползване на софтуерен продукт „Национален кодификационен инструмент „Булкод“",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101646",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101613",
+      "title": "Меморандум за разбирателство между правителството на Република България и правителството на Република Кипър в сферата на селското стопанство и развитието на селските райони",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101613",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101671",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2011 г. за мониторинг на водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101673",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2002 г. за международен автомобилен превоз на пътници и товари",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101673",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101769",
+      "title": "Решение № 11674 от 5 ноември 2015 г. по административно дело № 9747 от 2014 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101769",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101770",
+      "title": "Решение № 2022 от 23 февруари 2016 г. по административно дело № 294 от 2016 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101770",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101697",
+      "title": "Решение № 164 от 7 януари 2016 г. по административно дело № 973 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101697",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101612",
+      "title": "Процедура за акредитация BAS QR 2, версия 7, ревизия 3 от 1 март 2016 г.",
+      "issuer": "Изпълнителна агенция „Българска служба за акредитация“",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101612",
+      "targetLawCodes": []
+    }
+  ]
+}

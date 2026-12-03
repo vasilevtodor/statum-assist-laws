@@ -1,0 +1,94 @@
+{
+  "number": 18,
+  "year": 2022,
+  "publishedAt": "2022-03-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "170129",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170129",
+      "textSha256": "5187f1da3316c799d43e66afcd6112157ef5caf03e3748abc10c564992f02ed7",
+      "path": "materials/170129.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170130",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170130",
+      "targetLawCodes": [],
+      "textSha256": "e4bc66669f214200ee7d06bd86fa4538017c1e10b67307ed998b8d9cc43cec77",
+      "path": "materials/170130.md"
+    },
+    {
+      "idMat": "170229",
+      "title": "Закон за държавния бюджет на Република България за 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170229",
+      "targetLawCodes": [],
+      "textSha256": "9930459f39c243ed07b7e83016ebb5a285da1fee0468c3bad08f9076d21b3b14",
+      "path": "materials/170229.md"
+    },
+    {
+      "idMat": "170337",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170589",
+      "title": "Решение за работата на Народното събрание през март 2022 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170589",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170159",
+      "title": "Решение № 3 от 24 февруари 2022 г. по конституционно дело № 16 от 2021 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170159",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170158",
+      "title": "Определение № 2 от 24 февруари 2022 г. по конституционно дело № 15 от 2021 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170158",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170176",
+      "title": "Постановление № 19 от 25 февруари 2022 г. за изменение и допълнение на Наредбата за условията и реда за предоставяне на средства за компенсиране на намалените приходи от прилагането на цени за обществени пътнически превози по автомобилния транспорт, предвидени в нормативните актове за определени категории пътници, за субсидиране на обществени пътнически превози по нерентабилни автобусни линии във вътрешноградския транспорт и транспорта в планински и други райони и за издаване на превозни документи за извършване на превозите, приета с Постановление № 163 на Министерския съвет от 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170176",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170195",
+      "title": "Постановление № 21 от 25 февруари 2022 г. за изменение и допълнение на Постановление № 74 на Министерския съвет от 2015 г. за създаване на Национален икономически съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "170196",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2016 г. за приемане и преместване на деца и ученици в училищата по култура",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=170196",
+      "targetLawCodes": []
+    }
+  ]
+}

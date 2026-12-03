@@ -1,0 +1,13 @@
+{
+  "idMat": "34630",
+  "title": "Закон за изменение и допълнение на Закона за енергетиката",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34630",
+  "textSha256": "75b74eae87e5b7ce9e27bc6fb31ddef8ebc8370a1755d9ecbddec768e457748c",
+  "path": "materials/34630.md",
+  "targetLawCodes": [
+    "ZE",
+    "ZUT"
+  ]
+}

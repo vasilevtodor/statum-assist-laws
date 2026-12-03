@@ -1,0 +1,111 @@
+{
+  "number": 41,
+  "year": 2015,
+  "publishedAt": "2015-06-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "94759",
+      "title": "Закон за допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94759",
+      "textSha256": "7ae6d5d85a0e1ee5dba368f731d5eee6e3a0576ffe18a40ab56dd3c087a48654",
+      "path": "materials/94759.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "94760",
+      "title": "Закон за допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94760",
+      "textSha256": "e962599fe9479900fbd30ca0da62231cad486b13828808268739505d9b73162b",
+      "path": "materials/94760.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZBN"
+      ]
+    },
+    {
+      "idMat": "94792",
+      "title": "Закон за Европейската заповед за защита",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94792",
+      "targetLawCodes": [],
+      "textSha256": "fe73db0bb9761cfe447323c69c3c9896a4a436ca05493299f078d284f759fed5",
+      "path": "materials/94792.md"
+    },
+    {
+      "idMat": "94793",
+      "title": "Закон за изменение и допълнение на Закона за ограничаване изменението на климата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94793",
+      "textSha256": "f5001266dcb4dbb1a12fb2133370d9540f412602dfd2949bb50946bf5a931d15",
+      "path": "materials/94793.md",
+      "targetLawCodes": [
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "94933",
+      "title": "Постановление № 132 от 29 май 2015 г. за уреждане на отношенията във връзка с преобразуването на структурите по § 94, ал. 1 от преходните и заключителните разпоредби на Закона за изменение и допълнение на Закона за Министерството на вът­решните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94933",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94934",
+      "title": "Постановление № 134 от 29 май 2015 г. за одобряване на допълнителен трансфер по бюджета на Столичната община за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94934",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94935",
+      "title": "Постановление № 135 от 29 май 2015 г. за одобряване на допълнителни трансфери за закупуване на учебници и учебни помагала за децата и учениците в общинските детски градини и училища за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94936",
+      "title": "Постановление № 136 от 29 май 2015 г. за създаване на Национален съвет по антикорупционни политики",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94937",
+      "title": "Постановление № 137 от 29 май 2015 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94973",
+      "title": "Постановление № 138 от 2 юни 2015 г. за изменение и допълнение на Постановление № 215 на Министерския съвет от 2012 г. за създаване на Национален съвет по превенция на престъпността",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94863",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-5 от 2007 г. за условията и реда за провеждане на конкурси за предоставяне на средства от Национален фонд „Култура“",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94863",
+      "targetLawCodes": []
+    }
+  ]
+}

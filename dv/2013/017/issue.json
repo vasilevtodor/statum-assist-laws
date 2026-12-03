@@ -1,0 +1,73 @@
+{
+  "number": 17,
+  "year": 2013,
+  "publishedAt": "2013-02-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "73360",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73360",
+      "textSha256": "1b0d48ed39c0bb9c3cfe4c67c17c953debc483e538c7475c72f7dc04c7117f8e",
+      "path": "materials/73360.md",
+      "targetLawCodes": [
+        "IK",
+        "ZA2",
+        "ZRT",
+        "ZSRS",
+        "ZANN",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "73359",
+      "title": "Указ № 25 за изменение на Указ № 85 от 28 февруари 2012 г. за утвърждаване на длъжностите във въоръжените сили на Република България, Националната разузнавателна служба и Националната служба за охрана",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73299",
+      "title": "Постановление № 32 от 14 февруари 2013 г. за допълнение на Постановление № 66 на Министерския съвет от 1996 г. за кадрово осигуряване на някои дейности в бюджетните организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73299",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73377",
+      "title": "Постановление № 33 от 15 февруари 2013 г. за условията за получаване на стипендии от учениците след завършено основно образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73378",
+      "title": "Постановление № 34 от 15 февруари 2013 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерския съвет за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73379",
+      "title": "Постановление № 35 от 15 февруари 2013 г. за изменение и допълнение на Тарифата за таксите, събирани от Контролно-техническата инспекция към Министерството на земеделието и храните по Закона за регистрация и контрол на земеделската и горската техника, одобрена с Постановление № 21 на Министерския съвет от 1999 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73380",
+      "title": "Постановление № 36 от 15 февруари 2013 г. за приемане на Специализирани методики за оценка на енергийните спестявания",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73380",
+      "targetLawCodes": []
+    }
+  ]
+}

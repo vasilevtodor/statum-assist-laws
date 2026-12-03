@@ -1,0 +1,14 @@
+{
+  "idMat": "110201",
+  "title": "Закон за изменение и допълнение на Закона за българските лични документи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110201",
+  "textSha256": "5ff31b8b1ba8d5937a3321aefc3f3c96a48cac50ec71a3ee12debd1582a62565",
+  "path": "materials/110201.md",
+  "targetLawCodes": [
+    "ZEI",
+    "ZQRB",
+    "ZUB"
+  ]
+}

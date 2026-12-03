@@ -1,0 +1,130 @@
+{
+  "number": 91,
+  "year": 2017,
+  "publishedAt": "2017-11-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "119593",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119593",
+      "textSha256": "2f423ca55fb9e8ed77b4e14d3ea5268cb5e8818092669478cceb0e8576d754f5",
+      "path": "materials/119593.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "119592",
+      "title": "Закон за изменение и допълнение на Закона за публичните финанси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119592",
+      "textSha256": "6872a8a8ee3f8a3a88b80868f1e5cc2a24903b66ffd7eebb764388d222f0d33c",
+      "path": "materials/119592.md",
+      "targetLawCodes": [
+        "ZPF2",
+        "ZISS",
+        "ZFVS",
+        "ZK3",
+        "ZBN",
+        "ZDFGUD",
+        "ZPPCK",
+        "ZDD",
+        "ZVPKII"
+      ]
+    },
+    {
+      "idMat": "119625",
+      "title": "Закон за изменение и допълнение на Закона за интеграция на хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119625",
+      "textSha256": "aaab7445f5a3eb1221850ff11b831c30a36044190bf6cae8b01b9fb4255d79c8",
+      "path": "materials/119625.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119811",
+      "title": "Решение за попълване състава на пос­тоянната делегация на Народното събрание в Парламентарната асамблея на Процеса за сътрудничество в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119811",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119812",
+      "title": "Решение за промяна в състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119812",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119813",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119813",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119814",
+      "title": "Решение по Отчета за осъществяване на процеса на приватизация и следприватизационен контрол за периода 1 януари – 30 юни 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119815",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119794",
+      "title": "Указ № 230 за насрочване на частичен избор за кмет на кметство Любенец, община Нова Загора, област Сливен, на 18 февруари 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119716",
+      "title": "Постановление № 251 от 8 ноември 2017 г. за приемане на Наредба за условията и реда за определяне на външни експерти за проверка на технически спецификации при възлагане на обществени поръчки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119648",
+      "title": "Правилник за организацията и дейността на Експертния съвет по биоциди",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119648",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119684",
+      "title": "Правилник за изменение и допълнение на Правилника за функциите и организацията на дейността на Експертния съвет по лечение на зависимости",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119655",
+      "title": "Наредба за допълнение на Наредба № 16 от 2009 г. за лицензиране на платежните институции, дружествата за електронни пари и операторите на платежни системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119655",
+      "targetLawCodes": []
+    }
+  ]
+}

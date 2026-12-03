@@ -1,0 +1,61 @@
+{
+  "billId": "167526",
+  "lastScraped": "2026-11-10",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-09-01",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-09-02",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-09-10",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-09-10",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-09-10",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 86/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": true,
+      "id": "3793"
+    }
+  ]
+}

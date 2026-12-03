@@ -1,0 +1,12 @@
+{
+  "idMat": "99200207401",
+  "title": "Закон за изменение на Закона за водите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZV3"
+  ],
+  "textSha256": "374c6f204968a1432cb2d7bc95b0ededda1b9387f126a11b1949322ae0444722",
+  "path": "materials/99200207401.md"
+}

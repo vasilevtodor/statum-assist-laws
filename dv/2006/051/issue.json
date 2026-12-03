@@ -1,0 +1,113 @@
+{
+  "number": 51,
+  "year": 2006,
+  "publishedAt": "2006-06-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2096",
+      "title": "Закон за електронната търговия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2096",
+      "textSha256": "9b211757b34a1bd8c8b0a70256324445ba9d1080d2e325e8c8768e7bea4a6383",
+      "path": "materials/2096.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2097",
+      "title": "Закон за статистика на вътрешнообщностната търговия със стоки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2097",
+      "targetLawCodes": [],
+      "textSha256": "25bbff3ac565c4b1471051379897f19162cb7357f78854c1e297db346a158772",
+      "path": "materials/2097.md"
+    },
+    {
+      "idMat": "2098",
+      "title": "Закон за изменение и допълнение на Закона за виното и спиртните напитки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2098",
+      "textSha256": "ef275f28d382d1a51141f2dc743589939dc538685b8baecdd233452f867597f8",
+      "path": "materials/2098.md",
+      "targetLawCodes": [
+        "ZVSN",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "2099",
+      "title": "Указ № 258 за освобождаване на Иво Любенов Петров от длъжността постоянен представител на Република България при Службата на Организацията на обединените нации, преговорите и форумите на Организацията за сигурност и сътрудничество в Европа и международните организации във Виена",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2099",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2100",
+      "title": "Указ № 259 за назначаване на Чавдар Жечев Жечев за постоянен представител на Република България при Службата на Организацията на обединените нации, преговорите и форумите на Организацията за сигурност и сътрудничество в Европа и международните организации във Виена",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2100",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2101",
+      "title": "Постановление № 142 от 13 юни 2006 г. за изменение и допълнение на Наредбата за необходимите документи за издаване на разрешения по Закона за хазарта, приета с Постановление № 107 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2101",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2102",
+      "title": "Правилник за организацията и дейността на Националния съвет по туризъм",
+      "issuer": "Държавна агенция по туризъм",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2102",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2103",
+      "title": "Наредба за изменение и допълнение на Наредба № 31 от 2004 г. за максимално допустимите количества замърсители в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2104",
+      "title": "Наредба № 76 от 31 май 2006 г. за установяване на допълнителни условия относно наблюдението и контрола на производителите и търговците на овощен посадъчен материал и овощни растения",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2104",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2105",
+      "title": "Наредба № 77 от 31 май 2006 г. за реда за признаване за вписване на нови сортове земеделски растителни видове в официалната сортова листа на Република България и общия каталог на държавите - членки на ЕС",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2105",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2106",
+      "title": "Наредба № 78 от 31 май 2006 г. за производство и търговия на базови семена картофи от съответните класи на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2106",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2107",
+      "title": "Наредба № 73 от 15 май 2006 г. за одобряване типа на нови моторни превозни средства по отношение на замърсяването на въздуха от емисии от двигателите",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2107",
+      "targetLawCodes": []
+    }
+  ]
+}

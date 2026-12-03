@@ -1,0 +1,108 @@
+{
+  "number": 21,
+  "year": 2018,
+  "publishedAt": "2018-03-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123582",
+      "title": "Закон за електронните съобщителни мрежи и физическа инфраструктура",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123582",
+      "textSha256": "3c3b4f09ddfe726c66a12b33bee8093089dc89d514c146b5f6ee6a83aeca8ffd",
+      "path": "materials/123582.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123583",
+      "title": "Закон за допълнение на Закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123583",
+      "textSha256": "ac7e30777ca556f9e9892861e8bcf62b161554f9120a2ce1ee9052c910d42e7f",
+      "path": "materials/123583.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123987",
+      "title": "Решение във връзка с разискванията по питането на народните представители Таско Ерменков, Иван Генов и Васил Антонов към министъра на енергетиката Теменужка Петкова относно политика в областта на ядрената енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123987",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123654",
+      "title": "Указ № 51 за награждаване на проф. д-р Радослав Ненков Гайдарски с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123654",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123655",
+      "title": "Указ № 52 за награждаване на проф. д-р Темелко Добролюбов Темелков, д.м.н., с орден ,,Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123655",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123943",
+      "title": "Указ № 57 за награждаване на проф. Николай Николаевич Червенков с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123970",
+      "title": "Указ № 63 за насрочване на частичен избор за кмет на кметство Миланово, община Велики Преслав, област Шумен, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123946",
+      "title": "Постановление № 32 от 2 март 2018 г. за изменение и допълнение на Наредбата за пенсиите и осигурителния стаж, приета с Постановление № 30 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123643",
+      "title": "Правилник за изменение на Правилника за устройството и дейността на Главна дирекция ,,Охрана‘‘",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123669",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-904 от 2015 г. за определяне на условията и реда за предоставяне на безплатна храна на служителите на Министерството на вътрешните работи за извършване на дейности, свързани със специфичния характер на труда на служителите, и на ободряващи напитки на служителите, полагащи труд през нощта от 22,00 до 06,00 ч.",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123631",
+      "title": "Наредба за изменение и допълнение на Наредба № 49 от 2004 г. за поддържане на картата на възстановената собственост",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123631",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123898",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2006 г. за условията за сключване на сделки за намаляване на инвестиционния риск, свързан с активите на фонд за допълнително пенсионно осигуряване и за изискванията и ограниченията към тези сделки",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123898",
+      "targetLawCodes": []
+    }
+  ]
+}

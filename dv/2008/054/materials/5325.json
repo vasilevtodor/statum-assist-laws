@@ -1,0 +1,15 @@
+{
+  "idMat": "5325",
+  "title": "Закон за изменение и допълнение на Закона за фуражите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5325",
+  "textSha256": "30144f02e6340f841cc4324e107ea21e59512fd465a038b04b2e777449111fe4",
+  "path": "materials/5325.md",
+  "targetLawCodes": [
+    "ZF",
+    "ZGMO",
+    "ZG",
+    "ZDRVZ"
+  ]
+}

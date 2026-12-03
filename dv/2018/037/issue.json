@@ -1,0 +1,229 @@
+{
+  "number": 37,
+  "year": 2018,
+  "publishedAt": "2018-05-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "125764",
+      "title": "Закон за изменение и допълнение на Закона за туризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125764",
+      "textSha256": "2dff978d025608143a7b348b93a511246709cab49f85bc7f498d766cadd9f6b8",
+      "path": "materials/125764.md",
+      "targetLawCodes": [
+        "ZT2",
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "125904",
+      "title": "Решение за попълване състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125905",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125905",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125906",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125906",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125907",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125907",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125908",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125908",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125909",
+      "title": "Решение за избиране на заместник-председател на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125909",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125910",
+      "title": "Решение за избиране на член на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125910",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125911",
+      "title": "Решение за избиране на член на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125911",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125912",
+      "title": "Решение за избиране на член на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125912",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125915",
+      "title": "Решение за изменение на Решение за привеждане на акта за създаване на Висшето военноморско училище „Никола Йонков Вапцаров“ в съответствие със Закона за отбраната и въоръжените сили на Република България и Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125916",
+      "title": "Решение за изменение на Решение за привеждане на акта за създаване на Военна академия „Георги Стойков Раковски“ в съответствие със Закона за отбраната и въоръжените сили на Република България и Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125916",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125917",
+      "title": "Решение за изменение на Решение за преобразуване на Висшето военно общовойсково училище „Васил Левски“, Висшето военно училище за артилерия и противовъздушна отбрана „Панайот Волов“ и Висшето военновъздушно училище „Георги Бенковски“ в Национален военен университет „Васил Левски“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125917",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125890",
+      "title": "Указ № 112 за утвърждаване на длъжности във военните прокуратури, изискващи висши офицерски звания",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125891",
+      "title": "Указ № 113 за удостояване на полковник Веселин Стоянов Стоев – административен ръководител – военно-апелативен прокурор на Военно-апелативната прокуратура, с висше офицерско звание „бригаден генерал“",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125945",
+      "title": "Указ № 115 за назначаване на Светлана Сашова Стойчева-Етрополски за извънреден и пълномощен посланик на Република България в Канада със седалище в гр. Отава",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125925",
+      "title": "Решение № 8 от 23 април 2018 г. по конституционно дело № 13 от 2017 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125927",
+      "title": "Постановление № 61 от 26 април 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125928",
+      "title": "Постановление № 62 от 26 април 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125929",
+      "title": "Постановление № 63 от 26 април 2018 г. за одобряване на допълнителни разходи/трансфери от резерва по чл. 1, ал. 2, раздел ІІ, т. 5.1 от Закона за държавния бюджет на Република България за 2018 г. за непредвидени и/или неотложни разходи за предотвратяване, овладяване и преодоляване на последиците от бедствия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125930",
+      "title": "Постановление № 64 от 26 април 2018 г. за одобряване на допълнителни разходи/трансфери за 2018 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни и общински училища през 2018 г., приета с Постановление № 17 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125977",
+      "title": "Постановление № 65 от 30 април 2018 г. за изменение и допълнение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125839",
+      "title": "Правилник за устройството и дейността на Национален център за повишаване квалификацията на педагогическите специалисти",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125839",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125887",
+      "title": "Наредба за изменение на Наредба № 22 от 2007 г. за реда за предоставяне управлението на рибните ресурси в изкуствени водни обекти – държавна собственост, на сдружения за любителски риболов",
+      "issuer": "Министерство на земеделието, храните и горите, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125865",
+      "title": "Наредба № 3 от 18 април 2018 г. за условията и реда за откриване на платежни сметки, за изпълнение на платежни операции и за използване на платежни инструменти",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125865",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125867",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125867",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "125868",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=125868",
+      "targetLawCodes": []
+    }
+  ]
+}

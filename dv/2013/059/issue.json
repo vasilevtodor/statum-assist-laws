@@ -1,0 +1,70 @@
+{
+  "number": 59,
+  "year": 2013,
+  "publishedAt": "2013-07-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "77083",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77083",
+      "textSha256": "91a3247c8252cc8f3f32b2af8fe7f0cd56260b5908f16fa148b09fbac6216c0e",
+      "path": "materials/77083.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZEVI",
+        "ZEE"
+      ]
+    },
+    {
+      "idMat": "77119",
+      "title": "Решение относно Доклад за състоянието на отбраната и въоръжените сили на Република България през 2012 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77120",
+      "title": "Указ № 130 за награждаване на г-н Трасивулос Стаматопулос – извънре­ден и пъл­номощен посланик на Република Гърция в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77121",
+      "title": "Указ № 131 за награждаване на г-жа Даря Баудаж Курет – извънреден и пълномощен посланик на Република Словения в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77121",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77123",
+      "title": "Постановление № 140 от 28 юни 2013 г. за изменение и допълнение на Постановление № 1 на Министерския съвет от 2013 г. за изпълнението на държавния бюджет на Република България за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77124",
+      "title": "Решение № 381 от 28 юни 2013 г. за изменение и допълнение на Националния план за разпределение на радиочестотния спектър, приет с Решение № 545 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77082",
+      "title": "Споразумение между правителството на Република България и правителството на Черна гора за взаимна защита и обмен на класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77082",
+      "targetLawCodes": []
+    }
+  ]
+}

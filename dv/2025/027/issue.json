@@ -1,0 +1,80 @@
+{
+  "number": 27,
+  "year": 2025,
+  "publishedAt": "2025-03-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "233756",
+      "title": "Решение във връзка с организацията на дейността на 51-вото Народно събрание, по повод Решение на Конституционния съд на Република България № 1 от 13 март 2025 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233773",
+      "title": "Решение за избиране на заместник-председател на Петдесет и първото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233773",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233774",
+      "title": "Решение за избиране на заместник-председател на Петдесет и първото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233774",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233758",
+      "title": "Поправка в Закона за бюджета на Националната здравноосигурителна каса за 2025 г. (ДВ, бр. 25 от 2025 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233758",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233734",
+      "title": "Указ № 54 за насрочване на частичен избор за кмет на кметство Мокреш, община Велики Преслав, област Шумен, на 15 юни 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233720",
+      "title": "Споразумение за кинематографична копродукция между правителството на Република България и правителството на Република Косово, подписано на 21 октомври 2024 г.",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233571",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Професионалния сержантски колеж към Националния военен университет „Васил Левски“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233571",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233572",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Професионалния сержантски колеж за нуждите на Военновъздушните сили към Висшето военновъздушно училище „Георги Бенковски“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233572",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "233573",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Професионалния старшински колеж към Висшето военноморско училище „Никола Йонков Вапцаров“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=233573",
+      "targetLawCodes": []
+    }
+  ]
+}

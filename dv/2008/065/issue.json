@@ -1,0 +1,150 @@
+{
+  "number": 65,
+  "year": 2008,
+  "publishedAt": "2008-07-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "6482",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6482",
+      "textSha256": "2f5b9b88bd5cc3364e444d8dfb24357375d05f59a7a5e67b189211859f1726e1",
+      "path": "materials/6482.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "6487",
+      "title": "Решение по Доклада за дейността на Комисията за установяване на имущество, придобито от престъпна дейност за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6487",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6485",
+      "title": "Декларация на Народното събрание на Република България за децата на България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6485",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6486",
+      "title": "Обръщение България - парламентарна Република!",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6486",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6682",
+      "title": "Указ № 213 за насрочване нов избор за общински съветници в община Петрич, област Благоевград, на 11 октомври 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6683",
+      "title": "Указ № 215 за награждаване на Кирил Ерменков Найденов с орден “За гражданска заслуга” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6505",
+      "title": "Решение № 5 от 10 юли 2008 г. по конституционно дело № 2 от 2008 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6505",
+      "textSha256": "ee4bdbfb830aa3aa2e9f45d745d37490de09b2ff4a20ed4d5027cfa63c6e7c2e",
+      "path": "materials/6505.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6361",
+      "title": "Постановление № 165 от 9 юли 2008 г. за допълнение на Постановление № 236 на Министерския съвет от 2007 г. за приемане на детайлни правила за допустимост на разходите по Оперативна програма “Развитие на конкурентоспособността на българската икономика 2007 - 2013 г.”, съфинансирана от Европейския фонд за развитие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6362",
+      "title": "Постановление № 166 от 9 юли 2008 г. за изменение и допълнение на Тарифата за държавните такси, събирани от Агенцията по вписванията, приета с Постановление № 243 на Министерския съвет от 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6488",
+      "title": "Постановление № 167 от 11 юли 2008 г. за приемане на Устройствен правилник на Министерството на отбраната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6488",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6506",
+      "title": "Постановление № 168 от 11 юли 2008 г. за приемане на Наредба за реда за съобщаване, регистриране, потвърждаване, обжалване и отчитане на професионалните болести",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6507",
+      "title": "Постановление № 169 от 11 юли 2008 г. за допълнение на Правилника за организацията и дейността на Междуведомствената комисия за възстановяване и подпомагане към Министерския съвет, приет с Постановление № 106 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6508",
+      "title": "Решение № 454 от 11 юли 2008 г. за признаване на Сдружение “Център за психологически изследвания” за представителна организация на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42437",
+      "title": "Поправка в Постановление № 154 от 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет (ДВ, бр. 61 от 2008 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42437",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6301",
+      "title": "Наредба № 20 от 7 юли 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка “Възстановяване на горския потенциал и въвеждане на превантивни дейности” от Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6301",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6635",
+      "title": "Решение № 402 от 14 юли 2008 г. за обявяване за избран за народен представител в 24. многомандатен избирателен район - София, Георги Николов Ангелов от листата на коалиция “ОДС - СДС, Демократическа партия, Движение “Гергьовден”, БЗНС, НС - БЗНС, ДРОМ” на мястото на Филип Димитров",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6635",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42438",
+      "title": "Поправка в Наредба № 41 от 2008 г. на Комисията за финансов надзор за изискванията към съдържанието на обосновката на цената на акциите на публично дружество, включително към прилагането на оценъчни методи, в случаите на преобразуване, договор за съвместно предприятие и търгово предлагане (ДВ, бр. 59 от 2008 г.):",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42438",
+      "targetLawCodes": []
+    }
+  ]
+}

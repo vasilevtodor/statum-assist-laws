@@ -1,0 +1,247 @@
+{
+  "number": 38,
+  "year": 2025,
+  "publishedAt": "2025-05-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "234478",
+      "title": "Закон за изменение и допълнение на Закона за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234478",
+      "textSha256": "df4b2b79a8e69ee3a512ea7520f410f2955ac4b153862fafdefe1e85d2f10592",
+      "path": "materials/234478.md",
+      "targetLawCodes": [
+        "ZZLPSI",
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "234527",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234528",
+      "title": "Решение за ново определяне на числеността и промени в състава и ръководството на Комисията по конституционни и правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234528",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234529",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по икономическа политика и иновации",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234529",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234530",
+      "title": "Решение за ново определяне на числеността и попълване състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234530",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234531",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по ре­гионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234532",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234532",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234533",
+      "title": "Решение за ново определяне на числеността и попълване състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234533",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234534",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234534",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234535",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234535",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234536",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234536",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234537",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по земеде­лието, храните и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234537",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234538",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234538",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234539",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234539",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234541",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по въпросите на младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234540",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234542",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234542",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234543",
+      "title": "Решение за ново определяне на числеността и промени в състава и ръководството на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234543",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234544",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по електронно управление и информационни технологии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234544",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234545",
+      "title": "Решение за ново определяне на числеността, попълване състава и промени в ръководството на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234545",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234546",
+      "title": "Решение за ново определяне на числеността, промени в състава и попълване ръководството на Комисията за прякото участие на гражданите, жалбите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234547",
+      "title": "Решение за ново определяне на числеността, промени в състава и попълване ръководството на Комисията по правата на човека и вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234547",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234548",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по политиките за българите извън страната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234549",
+      "title": "Решение за ново определяне на числеността и промени в състава и ръководството на Комисията по превенция и противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234549",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234550",
+      "title": "Решение за ново определяне на числеността и промени в състава на Комисията по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234551",
+      "title": "Решение за ново определяне на числеността и попълване състава и ръководството на Комисията по демографската политика, децата и се­мейството",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234642",
+      "title": "Указ № 69 за насрочване на частичен избор за кмет на кметство Славяново, община Харманли, област Хасково, на 12 октомври 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234642",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234506",
+      "title": "Решение № 4 от 30 април 2025 г. по конституционно дело № 29 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234506",
+      "textSha256": "8b245c379c31bbcb72ba5243d8bf73402aeb132a3ac45e07f10ce97b1382f744",
+      "path": "materials/234506.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234649",
+      "title": "Решение № 4198-МИ от 7 май 2025 г. относно изменение на Решение № 2939-МИ от 18 януари 2024 г. на ЦИК",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234649",
+      "targetLawCodes": []
+    }
+  ]
+}

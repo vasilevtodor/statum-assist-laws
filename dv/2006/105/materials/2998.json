@@ -1,0 +1,21 @@
+{
+  "idMat": "2998",
+  "title": "Закон за изменение и допълнение на Закона за счетоводството",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2998",
+  "textSha256": "608a7bdacd7dc280d8fe08b88cecb3ac10cc464510b66f63b4d27988c642fe50",
+  "path": "materials/2998.md",
+  "targetLawCodes": [
+    "ZS3",
+    "ZULNC",
+    "ZK3",
+    "ZLZ",
+    "ZOOS",
+    "ZPF",
+    "ZPPCK",
+    "ZZBUT",
+    "ZSP2",
+    "ZV3"
+  ]
+}

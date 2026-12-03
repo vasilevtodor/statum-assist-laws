@@ -1,0 +1,101 @@
+{
+  "number": 36,
+  "year": 2021,
+  "publishedAt": "2021-05-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "158029",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158029",
+      "textSha256": "e0d42e8fdc30d863b9a6fd16d77291b10f74b2ca38644c1dc7a0450552c29127",
+      "path": "materials/158029.md",
+      "targetLawCodes": [
+        "IK",
+        "ZAURB"
+      ]
+    },
+    {
+      "idMat": "158005",
+      "title": "Решение за изменение и допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158005",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157979",
+      "title": "Указ № 121 за възлагане на кандидата за министър-председател Антоанета Андонова Стефанова да състави правителство",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157979",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157932",
+      "title": "Решение № 391 от 23 април 2021 г. за откриване на процедура за възлагане на концесия за морски плаж „Кабакум – централен“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157932",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157930",
+      "title": "Правилник за дейността на Почивна база „Морско утро“ – гр. Китен",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157964",
+      "title": "Наредба № 10 от 26 април 2021 г. за специфичните изисквания към производството на храни от животински произход в кланични пунктове",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157964",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157929",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 27 август 2013 г. за условията и изискванията за изграждане и експлоатация на депа и на други съоръжения и инсталации за оползотворяване и обезвреждане на отпадъци",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157981",
+      "title": "Наредба № Н-6 от 20 април 2021 г. за условията, размерите и реда за изплащане на допълнително месечно възнаграждение на военнослужещите и цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия за владеене на официалните езици на НАТО",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157981",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157943",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2019 г. за придобиване на юридическа правоспособност",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157937",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-10 от 2006 г. за възстановяване на платен данък върху добавената стойност на чуждестранни лица, които не са установени на територията на Общността",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "157938",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-9 от 2009 г. за възстановяването на данъка върху добавената стойност на данъчно задължени лица, неустановени в държавата членка по възстановяване, но установени в друга държава – членка на Eвропейския съюз",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=157938",
+      "targetLawCodes": []
+    }
+  ]
+}

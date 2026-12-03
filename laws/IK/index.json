@@ -1,0 +1,216 @@
+{
+  "law_code": "IK",
+  "law_title": "Изборен кодекс",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2014-03-05",
+      "path": "versions/2014-03-05.md"
+    },
+    {
+      "date": "2014-04-22",
+      "path": "versions/2014-04-22.md",
+      "diff_from_prev": "diffs/2014-03-05_to_2014-04-22.diff"
+    },
+    {
+      "date": "2014-06-27",
+      "path": "versions/2014-06-27.md",
+      "diff_from_prev": "diffs/2014-04-22_to_2014-06-27.diff"
+    },
+    {
+      "date": "2014-11-28",
+      "path": "versions/2014-11-28.md",
+      "diff_from_prev": "diffs/2014-06-27_to_2014-11-28.diff"
+    },
+    {
+      "date": "2015-11-01",
+      "path": "versions/2015-11-01.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2015-11-01.diff"
+    },
+    {
+      "date": "2016-05-26",
+      "path": "versions/2016-05-26.md",
+      "diff_from_prev": "diffs/2015-11-01_to_2016-05-26.diff"
+    },
+    {
+      "date": "2016-07-22",
+      "path": "versions/2016-07-22.md",
+      "diff_from_prev": "diffs/2016-05-26_to_2016-07-22.diff"
+    },
+    {
+      "date": "2016-10-28",
+      "path": "versions/2016-10-28.md",
+      "diff_from_prev": "diffs/2016-07-22_to_2016-10-28.diff"
+    },
+    {
+      "date": "2016-12-06",
+      "path": "versions/2016-12-06.md",
+      "diff_from_prev": "diffs/2016-10-28_to_2016-12-06.diff"
+    },
+    {
+      "date": "2017-03-10",
+      "path": "versions/2017-03-10.md",
+      "diff_from_prev": "diffs/2016-12-06_to_2017-03-10.diff"
+    },
+    {
+      "date": "2017-10-24",
+      "path": "versions/2017-10-24.md",
+      "diff_from_prev": "diffs/2017-03-10_to_2017-10-24.diff"
+    },
+    {
+      "date": "2018-12-11",
+      "path": "versions/2018-12-11.md",
+      "diff_from_prev": "diffs/2017-10-24_to_2018-12-11.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-12-11_to_2019-01-01.diff"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-02-26.diff"
+    },
+    {
+      "date": "2019-03-12",
+      "path": "versions/2019-03-12.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2019-03-12.diff"
+    },
+    {
+      "date": "2019-04-08",
+      "path": "versions/2019-04-08.md",
+      "diff_from_prev": "diffs/2019-03-12_to_2019-04-08.diff"
+    },
+    {
+      "date": "2019-04-23",
+      "path": "versions/2019-04-23.md",
+      "diff_from_prev": "diffs/2019-04-08_to_2019-04-23.diff"
+    },
+    {
+      "date": "2019-07-30",
+      "path": "versions/2019-07-30.md",
+      "diff_from_prev": "diffs/2019-04-23_to_2019-07-30.diff"
+    },
+    {
+      "date": "2019-08-02",
+      "path": "versions/2019-08-02.md",
+      "diff_from_prev": "diffs/2019-07-30_to_2019-08-02.diff"
+    },
+    {
+      "date": "2020-10-13",
+      "path": "versions/2020-10-13.md",
+      "diff_from_prev": "diffs/2019-08-02_to_2020-10-13.diff"
+    },
+    {
+      "date": "2020-12-18",
+      "path": "versions/2020-12-18.md",
+      "diff_from_prev": "diffs/2020-10-13_to_2020-12-18.diff"
+    },
+    {
+      "date": "2021-05-01",
+      "path": "versions/2021-05-01.md",
+      "diff_from_prev": "diffs/2020-12-18_to_2021-05-01.diff"
+    },
+    {
+      "date": "2021-05-10",
+      "path": "versions/2021-05-10.md",
+      "diff_from_prev": "diffs/2021-05-01_to_2021-05-10.diff"
+    },
+    {
+      "date": "2021-07-16",
+      "path": "versions/2021-07-16.md",
+      "diff_from_prev": "diffs/2021-05-10_to_2021-07-16.diff"
+    },
+    {
+      "date": "2022-02-22",
+      "path": "versions/2022-02-22.md",
+      "diff_from_prev": "diffs/2021-07-16_to_2022-02-22.diff"
+    },
+    {
+      "date": "2022-12-30",
+      "path": "versions/2022-12-30.md",
+      "diff_from_prev": "diffs/2022-02-22_to_2022-12-30.diff"
+    },
+    {
+      "date": "2023-12-18",
+      "path": "versions/2023-12-18.md",
+      "diff_from_prev": "diffs/2022-12-30_to_2023-12-18.diff"
+    },
+    {
+      "date": "2024-10-08",
+      "path": "versions/2024-10-08.md",
+      "diff_from_prev": "diffs/2023-12-18_to_2024-10-08.diff"
+    },
+    {
+      "date": "2026-02-27",
+      "path": "versions/2026-02-27.md",
+      "diff_from_prev": "diffs/2024-10-08_to_2026-02-27.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2026-02-27_to_2026-06-16.diff"
+    },
+    {
+      "date": "2026-08-07",
+      "path": "versions/2026-08-07.md",
+      "amendment_id": "167202",
+      "state_gazette": "ДВ, бр. 71 от 2026 г.",
+      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245132",
+      "bill_url": "https://www.parliament.bg/bg/bills/ID/167202",
+      "source_bills": [
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/166943",
+          "hash": "2026-04-30-52-654-01-6"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167017",
+          "hash": "2026-05-22-52-654-01-45"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167173",
+          "hash": "2026-07-07-52-654-01-79"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167174",
+          "hash": "2026-07-07-52-654-01-80"
+        }
+      ],
+      "diff_from_prev": "diffs/2026-06-16_to_2026-08-07.diff"
+    },
+    {
+      "date": "2027-08-07",
+      "path": "versions/2027-08-07.md",
+      "diff_from_prev": "diffs/2026-08-07_to_2027-08-07.diff"
+    }
+  ],
+  "amendments": [
+    {
+      "id": "167202",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "date": "2026-07-30",
+      "path": "amendments/amendment-167202.md",
+      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245132",
+      "bill_url": "https://www.parliament.bg/bg/bills/ID/167202",
+      "source_bills": [
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/166943",
+          "hash": "2026-04-30-52-654-01-6"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167017",
+          "hash": "2026-05-22-52-654-01-45"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167173",
+          "hash": "2026-07-07-52-654-01-79"
+        },
+        {
+          "url": "https://www.parliament.bg/bg/bills/ID/167174",
+          "hash": "2026-07-07-52-654-01-80"
+        }
+      ]
+    }
+  ]
+}

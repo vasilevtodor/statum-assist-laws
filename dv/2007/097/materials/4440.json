@@ -1,0 +1,16 @@
+{
+  "idMat": "4440",
+  "title": "Закон за изменение и допълнение на Кодекса за застраховането",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4440",
+  "textSha256": "7bdb4b400c426a5396a8eaf3a40a204a2bdb3d329125db54919feb37c8e1f431",
+  "path": "materials/4440.md",
+  "targetLawCodes": [
+    "KZ",
+    "ZKFN",
+    "ZANN",
+    "ZZO",
+    "ZDP"
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "date": "2024-03-01",
+    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2014-06-27",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  }
+]

@@ -1,0 +1,156 @@
+{
+  "number": 25,
+  "year": 2022,
+  "publishedAt": "2022-03-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "171269",
+      "title": "Закон за покритите облигации",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171269",
+      "textSha256": "d9d2fbbbdf2db9ba6809e0ebf0a215189374ad74f742bcd4ca4cc0ce90ffcc32",
+      "path": "materials/171269.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171270",
+      "title": "Закон за изменение и допълнение на Закона за пазарите на финансови инструменти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171270",
+      "textSha256": "684cb2bb2145a95f100daae4fc4d7b98d606a6a4e89abc12b0074859cd4a21ca",
+      "path": "materials/171270.md",
+      "targetLawCodes": [
+        "ZPFI",
+        "KZ",
+        "ZKFN",
+        "ZOARAK",
+        "ZDKISD",
+        "ZKI",
+        "ZBN",
+        "ZVPKII",
+        "KT",
+        "ZANN",
+        "ZPPCK",
+        "ZKPO",
+        "ZK",
+        "ZPUPS",
+        "ZDNFK"
+      ]
+    },
+    {
+      "idMat": "171367",
+      "title": "Решение за попълване състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171367",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171368",
+      "title": "Решение за попълване състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171421",
+      "title": "Решение за приемане на Годишна работна програма на Народното събрание по въпросите на Европейския съюз (2022 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171421",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171424",
+      "title": "Постановление № 34 от 24 март 2022 г. за изменение и допълнение на Постановление № 476 на Министерския съвет от 2021 г. за одобряване на допълнителни разходи по бюджета на Министерството на енергетиката за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171424",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171425",
+      "title": "Постановление № 35 от 24 март 2022 г. за изменение и допълнение на Наредбата за предоставяне на речни информационни услуги по вътрешните водни пътища на Република България, приета с Постановление № 329 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171425",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171426",
+      "title": "Постановление № 36 от 24 март 2022 г. за изменение на Постановление № 185 на Министерския съвет от 2011 г. за изменение на Постановление № 125 на Министерския съвет от 2006 г. за приемане на Устройствен правилник на Министерството на земеделието и храните",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171426",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171427",
+      "title": "Постановление № 37 от 24 март 2022 г. за определяне размера на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171427",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171287",
+      "title": "Правилник за устройството и дейността на Националната служба за съвети в земеделието",
+      "issuer": "Министерство на земеделието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171350",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Военномедицинската академия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171350",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171373",
+      "title": "Наредба № 6 от 18 март 2022 г. за разследване на произшествия по вътрешните водни пътища",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171373",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171335",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-4 от 2021 г. за подлежащите на вписване обстоятелства, условията и реда за водене и поддържане на регистрите по Закона за хазарта, както и предоставяните електронни услуги",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171292",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2013 г. за лицензиране на дейностите в енергетиката",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171328",
+      "title": "Решение № 4822 от 15 април 2021 г. по административно дело № 9587 от 2020 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171328",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171329",
+      "title": "Решение № 2340 от 14 март 2022 г. по административно дело № 6554 от 2021 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171329",
+      "targetLawCodes": []
+    }
+  ]
+}

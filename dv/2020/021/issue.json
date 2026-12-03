@@ -1,0 +1,130 @@
+{
+  "number": 21,
+  "year": 2020,
+  "publishedAt": "2020-03-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "146602",
+      "title": "Закон за изменение и допълнение на Закона за регионалното развитие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146602",
+      "textSha256": "1c78890acf88e6688c9d39ff6f87565831917f19ddc0b3a42cdc2b378adb3f39",
+      "path": "materials/146602.md",
+      "targetLawCodes": [
+        "ZRR",
+        "ZNZ",
+        "ZA2",
+        "ZG",
+        "ZT2",
+        "ZM4",
+        "ZV3",
+        "ZEE",
+        "ZMSP",
+        "ZOOS",
+        "ZKN",
+        "ZPOO",
+        "ZUQK",
+        "ZUT",
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "146869",
+      "title": "Указ № 50 за освобождаване на генерал Андрей Илиев Боцев от длъжността началник на отбраната и от военна служба, считано от 27 февруари 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146869",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146870",
+      "title": "Указ № 51 за награждаване посмъртно на генерал Андрей Илиев Боцев с орден „Стара планина“ първа степен с мечове",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146870",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146778",
+      "title": "Постановление № 41 от 9 март 2020 г. за изменение и допълнение на Наредбата за криптографската сигурност на класифицираната информация, приета с Постановление № 263 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146778",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146798",
+      "title": "Постановление № 42 от 10 март 2020 г. за изменение и допълнение на Правилника за прилагане на Закона за мерките срещу изпирането на пари, приет с Постановление № 357 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146776",
+      "title": "Решение № 161 от 9 март 2020 г. за определяне на концесионер на морски плаж „Дяволска река 1“, община Приморско, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146776",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146777",
+      "title": "Решение № 162 от 9 март 2020 г. за определяне на концесионер на морски плаж „Варна-централен“, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146777",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146796",
+      "title": "Решение № 163 от 9 март 2020 г. за откриване на процедура за възлагане на концесия за морски плаж „Силистар“, община Царево, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146796",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146797",
+      "title": "Решение № 164 от 9 март 2020 г. за откриване на процедура за възлагане на концесия за морски плаж „Бутамята“, община Царево, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146797",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146762",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националния център за информация и документация",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146762",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146779",
+      "title": "Наредба за изменение и допълнение на Наредба № 58 от 2018 г. за изискванията за защита на финансовите инструменти и паричните средства на клиенти, за управление на продукти и за предоставяне или получаване на възнаграждения, комисиони, други парични или непарични облаги",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146779",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146719",
+      "title": "Наредба за изменение и допълнение на Наредба № 17 от 2018 г. за паричната и лихвената статистика и статистиката на финансовите сметки",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "146717",
+      "title": "Определение от 29 януари 2020 г. по административно дело № 118 от 2020 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=146717",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "number": 64,
+  "year": 2000,
+  "publishedAt": "2000-08-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200006401",
+      "title": "Закон за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "6253fc05d21cbe403f4946b5cb62bd580e09927256dd442ff18807250dc5b5ac",
+      "path": "materials/99200006401.md"
+    },
+    {
+      "idMat": "99200006402",
+      "title": "Закон за изменение и допълнение на Кодекса за задължително обществено осигуряване (ДВ, бр. 110 от 1999 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZO"
+      ],
+      "textSha256": "f5e4afbec180dbcd9794345ff75d9f7b3a7832ad05d008ad39f9f131fe51bb03",
+      "path": "materials/99200006402.md"
+    },
+    {
+      "idMat": "99200006403",
+      "title": "Закон На основание чл. 98, т. 4 от Конституцията на Република България за изменение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f47f2c2b1155034e8f406c9812dd2df88b45d1dd9f08128f375fe44cc4cd2abf",
+      "path": "materials/99200006403.md"
+    },
+    {
+      "idMat": "99200006404",
+      "title": "Закон за изменение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZBUT"
+      ],
+      "textSha256": "646661e6af578d8cbd608a254447505253213214908709600d9c1c3b9b4cf8d8",
+      "path": "materials/99200006404.md"
+    }
+  ]
+}

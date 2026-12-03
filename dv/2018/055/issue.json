@@ -1,0 +1,153 @@
+{
+  "number": 55,
+  "year": 2018,
+  "publishedAt": "2018-07-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "127866",
+      "title": "Закон за изменение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127866",
+      "textSha256": "591abeee87c9613dd2e13faa502567988d01f9172b5f0275135558d64e4ac88c",
+      "path": "materials/127866.md",
+      "targetLawCodes": [
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "127868",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127868",
+      "textSha256": "9620579d5344281f44c877205646d804fd4d4747f60ee2275aaa18d3dad671f8",
+      "path": "materials/127868.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZVSGZG",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "127867",
+      "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127867",
+      "textSha256": "2afce97672b377b49bd7cccb832628bb0d591885c9e7496bab339a4b4d3dc15c",
+      "path": "materials/127867.md",
+      "targetLawCodes": [
+        "ZRA",
+        "ZDP",
+        "ZS",
+        "ZAZ"
+      ]
+    },
+    {
+      "idMat": "128209",
+      "title": "Решение по Годишния доклад за дейността на Комисията за защита на конкуренцията за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128209",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128210",
+      "title": "Решение по Доклад за дейността на Комисията за енергийно и водно регулиране за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128210",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128211",
+      "title": "Решение по Отчета за дейността на Българската телеграфна агенция, включващ и финансов отчет за 2017 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128211",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128118",
+      "title": "Указ № 165 за награждаване посмъртно на Панде Сотиров Ефтимов с орден „Стара планина“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128118",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128119",
+      "title": "Указ № 166 за назначаване на Валентин Делчев Порязов за извънреден и пълномощен посланик на Република България в Република Гърция със седалище в гр. Атина",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128120",
+      "title": "Указ № 167 за назначаване на Иван Веселинов Павлов за извънреден и пълномощен посланик на Република България в Кралство Швеция със седалище в гр. Стокхолм",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128212",
+      "title": "Указ № 169 за награждаване на г-н Ставрос Августидис – извънреден и пълномощен посланик на Република Кипър в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128212",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128213",
+      "title": "Указ № 173 за награждаване на г-н Зураб Беридзе – извънреден и пълномощен посланик на Грузия в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128213",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128214",
+      "title": "Указ № 174 за назначаване на Ивелина Ганчева Димитрова за член на Съвета за електронни медии",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128214",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128128",
+      "title": "Постановление № 115 от 28 юни 2018 г. за допълнение на Постановление № 90 на Министерския съвет от 2000 г. за условията и реда за предоставяне на стипендии на студентите, докторантите и специализантите от държавните висши училища и научни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128128",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128129",
+      "title": "Постановление № 116 от 28 юни 2018 г. за изменение и допълнение на Наредбата за условията и реда за осъществяване на закрила на деца с изявени дарби",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128056",
+      "title": "Правилник за устройството и дейността на Комисията за противодействие на корупцията и за отнемане на незаконно придобитото имущество и на нейната администрация",
+      "issuer": "Комисия за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128056",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "128015",
+      "title": "Наредба за изменение и допълнение на Наредба № 30 от 2006 г. за установяването на правила и процедури по отношение на въвеждането на оперативни ограничения, свързани с шума в гражданските летища за обществено ползване в Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128015",
+      "targetLawCodes": []
+    }
+  ]
+}

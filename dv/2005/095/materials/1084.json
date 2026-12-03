@@ -1,0 +1,22 @@
+{
+  "idMat": "1084",
+  "title": "Закон за изменение и допълнение на Закона за измерванията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1084",
+  "textSha256": "53a1385833cf919805952084521657477b01d22848f9ed6622fd84e1f90b4e1a",
+  "path": "materials/1084.md",
+  "targetLawCodes": [
+    "ZI",
+    "ZH",
+    "ZDDS",
+    "ZE",
+    "ZOOS",
+    "ZTIP",
+    "ZUO",
+    "ZUT",
+    "ZQAV",
+    "ZDPNZR",
+    "ZAP"
+  ]
+}

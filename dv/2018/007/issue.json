@@ -1,0 +1,126 @@
+{
+  "number": 7,
+  "year": 2018,
+  "publishedAt": "2018-01-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "121757",
+      "title": "Закон за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121757",
+      "textSha256": "05c34d6501754e329879eb69e339e147d81a89a6e69703ad0d28f083fea70cae",
+      "path": "materials/121757.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121759",
+      "title": "Закон за изменение на Закона за собствеността",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121759",
+      "textSha256": "0f7bd5a0be8e04001e0e62b2b8dbc48c18db963778b32990b4cc148c455cb7ae",
+      "path": "materials/121759.md",
+      "targetLawCodes": [
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "121753",
+      "title": "Решение за попълване състава на Комисията по транспорт, информационни технологии и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121753",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121754",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121755",
+      "title": "Решение за попълване състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121756",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121734",
+      "title": "Указ № 2 за насрочване на частичен избор за кмет на кметство Криво поле, община Хасково, област Хасково, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121735",
+      "title": "Указ № 3 за насрочване на частичен избор за кмет на кметство Лясково, община Добричка, област Добрич, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121735",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121736",
+      "title": "Указ № 4 за насрочване на частичен избор за кмет на кметство Мост, община Кърджали, област Кърджали, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121517",
+      "title": "Наредба № 1 от 5 януари 2018 г. за условията и реда за извършване на дезинфекции, дезинсекции и дератизации",
+      "issuer": "Министерство на здравеопазването, Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121517",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121518",
+      "title": "Наредба за отменяне на Наредба № 3 от 2005 г. за условията и реда за извършване на дезинфекции, дезинсекции и дератизации",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121518",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121406",
+      "title": "Наредба № РД-02-20-2 от 20 декември 2017 г. за планиране и проектиране на комуникационно-транспортната система на урбанизираните територии",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121665",
+      "title": "Наредба за изменение на Наредбата за реда за възстановяване на внесени осигурителни вноски от работодатели и специализираните предприятия, трудово-лечебни бази и кооперациите на хората с увреждания, членуващи в национално представителните организации на и за хора с увреждания",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121665",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121760",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-8 от 2005 г. за съдържанието, сроковете, начина и реда за подаване и съхранение на данни от работодателите, осигурителите за осигурените при тях лица, както и от самоосигуряващите се лица",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121760",
+      "targetLawCodes": []
+    }
+  ]
+}

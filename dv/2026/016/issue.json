@@ -1,0 +1,248 @@
+{
+  "number": 16,
+  "year": 2026,
+  "publishedAt": "2026-02-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "241027",
+      "title": "Закон за допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241027",
+      "textSha256": "89662c2503585d571c9fd7db7feec32b8dfaaec278f0b9d11ad8658b5b404d14",
+      "path": "materials/241027.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "241028",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241028",
+      "textSha256": "0999351cdce604a3effe7971d8f9d8ebbd820f9a83b4659367d8a6c6f146853a",
+      "path": "materials/241028.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "241026",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241026",
+      "textSha256": "5f8aa538bb46101323e356c78ef71d98eda4ff583893d930456a52515c913b77",
+      "path": "materials/241026.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "241045",
+      "title": "Закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241045",
+      "textSha256": "ee71a874b1ce8478b632da7ad85eceeee8e42d36b85e48ecc92dd4a4f8c483ba",
+      "path": "materials/241045.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241044",
+      "title": "Закон за изменение и допълнение на Закона за Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241044",
+      "textSha256": "2f613a1adfefa7ffad9121906a515753fb17a5f8751d5bc976dff6f4112539e6",
+      "path": "materials/241044.md",
+      "targetLawCodes": [
+        "ZSP",
+        "KZ",
+        "KSOI",
+        "KT",
+        "ZA2",
+        "ZBIYE",
+        "ZBNB",
+        "ZBTA",
+        "ZVR",
+        "ZGVB",
+        "ZDP",
+        "ZDS",
+        "ZDOI",
+        "ZDRDOP",
+        "ZDD",
+        "ZDS3",
+        "ZES",
+        "ZE",
+        "ZJT",
+        "ZZDPDP",
+        "ZZRK",
+        "ZZKI",
+        "ZZK",
+        "ZZLPSI",
+        "ZZLD",
+        "ZZP",
+        "ZZDI",
+        "ZZO",
+        "ZINZPS",
+        "ZKFN",
+        "ZK2",
+        "ZKI",
+        "ZKN",
+        "ZLPHM",
+        "ZMSIP",
+        "ZMSFTR",
+        "ZMSMA",
+        "ZMVR",
+        "ZM3",
+        "ZNQ",
+        "ZNNII",
+        "ZNAP",
+        "ZNAOOS",
+        "ZNSO",
+        "ZNS",
+        "ZOP",
+        "ZOIK",
+        "ZO",
+        "ZOOS",
+        "ZOBVVP",
+        "ZOVSRB",
+        "ZODOV",
+        "ZONPI",
+        "ZPFI",
+        "ZPP2",
+        "ZPSK",
+        "ZPOO",
+        "ZPP3",
+        "ZPPCK",
+        "ZRT",
+        "ZRA",
+        "ZSP2",
+        "ZSRS",
+        "ZS2",
+        "ZSBT",
+        "ZSV",
+        "ZSVDZN",
+        "ZUSEFS",
+        "ZFSAKM",
+        "ZNFOIS",
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "241068",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Италианската република за сътрудничество в областта на отбраната относно съвместното изграждане и използване на военни съоръжения на територията на войскови район „Кабиле“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241220",
+      "title": "Указ № 32 за освобождаване на Пламен Любомиров Бончев от длъжността извънреден и пълномощен посланик на Република България във Великото херцогство Люксембург",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241221",
+      "title": "Указ № 33 за назначаване на Наталия Евгениева Узунова – извънреден и пълномощен посланик на Република България в Кралство Белгия, и за извънреден и пълномощен посланик на Република България във Великото херцогство Люксембург със седалище в гр. Брюксел, Кралство Белгия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241221",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241205",
+      "title": "Постановление № 26 от 5 февруари 2026 г. за приемане на Тарифа за таксите, които се събират от Комисията за регулиране на съобщенията по Закона за пощенските услуги",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241205",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241217",
+      "title": "Постановление № 27 от 5 февруари 2026 г. за изменение и допълнение на Методиката за изчисляване на нетните разходи от извършване на универсалната пощенска услуга и за определяне на критерии за наличие на несправедлива финансова тежест, приета с Постановление № 131 на Министерския съвет от 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241217",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241218",
+      "title": "Постановление № 28 от 5 февруари 2026 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241053",
+      "title": "Двугодишен застъпващ се работен план 01.07.2025 г. – 31.12.2027 г. към Плана за действие по Програмата за страната 2023 – 2027 г. между Правителството на Република България и Фонда за децата на ООН (УНИЦЕФ)",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241053",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241219",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-919 от 13 юли 2017 г. за размера на основните месечни възнаграждения на държавните служители по чл. 142, ал. 1, т. 1 и ал. 3 от Закона за Министерството на вътрешните работи и размера на началните и максималните заплати за длъжност на лицата, работещи по трудово правоотношение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241112",
+      "title": "Наредба № Н-3 oт 30 януари 2026 г. за утвърждаване на медицински стандарт „Съдебна медицина и деонтология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241112",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241111",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2018 г. за утвърждаване на медицински стандарт „Медицинска онкология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241111",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241089",
+      "title": "Наредба № 1 от 23 януари 2026 г. за изискванията, условията и реда за приемане на военна служба в Служба „Военно разузнаване“ на лица, които са в трудови или служебни правоотношения с друг работодател или орган по назначаване",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241089",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241090",
+      "title": "Решение № 8060 от 21 юли 2025 г. по административно дело № 4656 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241090",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241092",
+      "title": "Решение № 646 от 21 януари 2026 г. по административно дело № 4656 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241091",
+      "title": "Решение № 12790 от 10 декември 2025 г. по административно дело № 9775 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241091",
+      "targetLawCodes": []
+    }
+  ]
+}

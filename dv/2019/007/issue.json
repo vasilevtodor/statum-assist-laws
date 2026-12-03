@@ -1,0 +1,88 @@
+{
+  "number": 7,
+  "year": 2019,
+  "publishedAt": "2019-01-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "134075",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134075",
+      "textSha256": "23e45a05e0ddd8cad4963af1617fb2f307699df474b13e46bd58eb79b6062ffb",
+      "path": "materials/134075.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZVP",
+        "ZEEZA",
+        "ZINZPS",
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "134074",
+      "title": "Постановление № 8 от 17 януари 2019 г. за изменение и допълнение на Наредбата за административното обслужване, приета с Постановление № 246 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134074",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "134112",
+      "title": "Постановление № 9 от 18 януари 2019 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134112",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133749",
+      "title": "Изменение от Кигали на Монреалския протокол за веществата, които нарушават озоновия слой",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133749",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133871",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2016 г. за институциите в системата на предучилищното и училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133871",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133881",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2004 г. за минималните размери на адвокатските възнаграждения",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133881",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133869",
+      "title": "Решение № 9376 от 9 юли 2018 г. по административно дело № 857 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133869",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133870",
+      "title": "Решение № 35 от 3 януари 2019 г. по административно дело № 11676 от 2018 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133870",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "133849",
+      "title": "Решение № 560 от 21 декември 2018 г.",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=133849",
+      "targetLawCodes": []
+    }
+  ]
+}

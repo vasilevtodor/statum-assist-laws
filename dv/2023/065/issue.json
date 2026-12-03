@@ -1,0 +1,199 @@
+{
+  "number": 65,
+  "year": 2023,
+  "publishedAt": "2023-07-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "197544",
+      "title": "Закон за изменение и допълнение на Закона за пазарите на финансови инструменти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197544",
+      "textSha256": "ce0f50971b95158b9798dfceff08403e7e5868890417008521e448cd60e6f94b",
+      "path": "materials/197544.md",
+      "targetLawCodes": [
+        "ZPFI",
+        "ZKFN",
+        "ZPPCK",
+        "ZKI",
+        "ZZLPSI",
+        "ZDKISD",
+        "ZKNIP"
+      ]
+    },
+    {
+      "idMat": "197558",
+      "title": "Закон за ратифициране на Договора за предоставяне на безвъзмездни средства, Проект 101055476 – InnovativeSMEs, между Република България и Европейската изпълнителна агенция за иновации и МСП (EISMEA)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197559",
+      "title": "Закон за ратифициране на Договор между Република България и Асоциация Еврика АИСБЛ за Консорциум „Европейско партньорство за иновативни малки и средни предприятия“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197581",
+      "title": "Закон за изменение и допълнение на Закона за българските лични документи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197581",
+      "textSha256": "00e17d75ba47f1bd431abed3f66dd0a32e02c26fba7235bc7b3b3d42a8dcb7a8",
+      "path": "materials/197581.md",
+      "targetLawCodes": [
+        "ZBLDI",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "197880",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197880",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197881",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Съюза за Средиземноморието",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197881",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197882",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Интерпарламентарната асамблея по православие",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197882",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197883",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Организацията за сигурност и сътрудничество в Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197883",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197884",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Черноморското икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197884",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197885",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарното измерение на Централноевропейската инициатива",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197885",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197886",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197886",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197887",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея по франкофония",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197888",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Интерпарламентарния съюз",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197888",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197889",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Процеса за сътрудничество в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197889",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197783",
+      "title": "Решение за промяна в състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197784",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197784",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197852",
+      "title": "Решение за избиране на подуправител – ръководител на управление „Банково“ на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197852",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197853",
+      "title": "Решение за избиране на подуправител – ръководител на управление „Емисионно“ на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197853",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197860",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197860",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197861",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197861",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197737",
+      "title": "Определение № 7 от 24 юли 2023 г. по конституционно дело № 9 от 2023 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197737",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197702",
+      "title": "Наредба за изменение и допълнение на Наредба № 13 от 7 ноември 2019 г. за приемане на фармако-терапевтично ръководство по нефрология и диализа",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197702",
+      "targetLawCodes": []
+    }
+  ]
+}

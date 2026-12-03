@@ -1,0 +1,20 @@
+{
+  "idMat": "50214",
+  "title": "Закон за изменение и допълнение на Административнопроцесуалния кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50214",
+  "textSha256": "91929fe6642e8d0893aab7ff3e2d987fbf0365d376741958c58178292d1b8b00",
+  "path": "materials/50214.md",
+  "targetLawCodes": [
+    "ZANN",
+    "ZDOI",
+    "ZZLD",
+    "ZZB",
+    "ZI",
+    "ZKIR",
+    "ZPPM",
+    "ZSBT",
+    "ZUB"
+  ]
+}

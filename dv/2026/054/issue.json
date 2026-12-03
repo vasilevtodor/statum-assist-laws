@@ -1,0 +1,224 @@
+{
+  "number": 54,
+  "year": 2026,
+  "publishedAt": "2026-06-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "243992",
+      "title": "Решение за избиране на Комисия по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243992",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243993",
+      "title": "Решение за избиране на Комисия по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243994",
+      "title": "Решение за избиране на Комисия по икономическа политика, инвестиции и индустрия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243994",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243995",
+      "title": "Решение за избиране на Комисия по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243996",
+      "title": "Решение за избиране на Комисия по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243996",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243997",
+      "title": "Решение за избиране на Комисия по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243998",
+      "title": "Решение за избиране на Комисия по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243999",
+      "title": "Решение за избиране на Комисия по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244000",
+      "title": "Решение за избиране на Комисия по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244000",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244001",
+      "title": "Решение за избиране на Комисия за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244002",
+      "title": "Решение за избиране на Комисия по земеделието, храните и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244003",
+      "title": "Решение за избиране на Комисия по труда, демографската и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244003",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244004",
+      "title": "Решение за избиране на Комисия по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244004",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244005",
+      "title": "Решение за избиране на Комисия по въпросите на младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244005",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244006",
+      "title": "Решение за избиране на Комисия по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244006",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244007",
+      "title": "Решение за избиране на Комисия по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244007",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244008",
+      "title": "Решение за избиране на Комисия по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244008",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244009",
+      "title": "Решение за избиране на Комисия по иновациите и дигиталната трансформация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244010",
+      "title": "Решение за избиране на Комисия по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244010",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244011",
+      "title": "Решение за избиране на Комисия за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244012",
+      "title": "Решение за избиране на Комисия по правата на човека, вероизповеданията и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244013",
+      "title": "Решение за избиране на Комисия по политиките за българите извън страната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244014",
+      "title": "Решение за избиране на Комисия по превенция и противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244015",
+      "title": "Решение за избиране на Комисия по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244073",
+      "title": "Постановление № 67 от 11 юни 2026 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244073",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243830",
+      "title": "Наредба за отменяне на наредби на министъра на земеделието и храните",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243830",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "243798",
+      "title": "Наредба за изменение и допълнение на Наредба № 50 от 30.03.2022 г. за капиталовата адекватност, ликвидността на инвестиционните посредници и осъществяването на надзор за спазването им",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=243798",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "idMat": "78053",
+  "title": "Закон за изменение и допълнение на Закона за специалните разузнавателни средства",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78053",
+  "textSha256": "80388bf5ab90976faa493e35a939adf4abb2e1e86c52cb2e32bfd3ac4c03a9be",
+  "path": "materials/78053.md",
+  "targetLawCodes": [
+    "ZSRS",
+    "ZMVR",
+    "ZANN",
+    "ZZKI",
+    "ZES",
+    "ZOBVVP",
+    "ZSV"
+  ]
+}

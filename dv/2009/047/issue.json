@@ -1,0 +1,132 @@
+{
+  "number": 47,
+  "year": 2009,
+  "publishedAt": "2009-06-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "22465",
+      "title": "Закон за допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22465",
+      "textSha256": "36e1f448ebc6108c0cd64e07d474008d0c7d3e6fc618795e7d98e62a6d188f95",
+      "path": "materials/22465.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "22464",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22464",
+      "textSha256": "c52afcc6389e30088f693f1765abda1525137010f172fed3c41040b10a70f699",
+      "path": "materials/22464.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZK2",
+        "ZOOS",
+        "ZRR",
+        "ZRVKU"
+      ]
+    },
+    {
+      "idMat": "22466",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22466",
+      "textSha256": "841cd282132c6265f0c649beba0f10003d9a809cff2c4a319600aa86c9223729",
+      "path": "materials/22466.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "22496",
+      "title": "Закон за изменение на Закона за избиране на членове на Европейския парламент от Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22496",
+      "textSha256": "e6007ae1b6d7fea35f7902f7eb3bd35d1382d9260a43ceb88fee82286cbab9ac",
+      "path": "materials/22496.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22497",
+      "title": "Закон за ратифициране на изменението на Споразумението между правителството на Република България и правителството на Конфедерация Швейцария относно оказването на финансова помощ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22497",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22498",
+      "title": "Семеен кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22498",
+      "textSha256": "b941ab842910f670abc6b7aad7ab5565ace69f2a6518c8866acbd451a6465668",
+      "path": "materials/22498.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22573",
+      "title": "Указ № 181 за награждаване на г-н Михаел Ернст Антон Гайер - извънреден и пълномощен посланик на Федерална република Германия в Република България, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22573",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22676",
+      "title": "Решение № 4 от 16 юни 2009 г. по конституционно дело № 4 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22559",
+      "title": "Постановление № 151 от 12 юни 2009 г. за преобразуване на Колежа по минно дело - Кърджали, във Филиал - Кърджали, в структурата на Минно-геоложкия университет “Св. Иван Рилски” - София",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22560",
+      "title": "Постановление № 152 от 12 юни 2009 г. за закриване на факултет “Сигурност” в структурата на Академията на Министерството на вътрешните работи - София",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22561",
+      "title": "Постановление № 153 от 12 юни 2009 г. за определяне на състава и задачите на специализираните формирования на Министерството на вътрешните работи, включени във военновременния състав на Въоръжените сили на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22630",
+      "title": "Постановление № 156 от 17 юни 2009 г. за ограничаване на нелихвени разходи за 2009 г. в бюджетните предприятия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22467",
+      "title": "Определение № 1506 от 9 февруари 2006 г. по административно дело № 7444 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22467",
+      "targetLawCodes": []
+    }
+  ]
+}

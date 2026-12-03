@@ -1,0 +1,40 @@
+{
+  "number": 65,
+  "year": 1999,
+  "publishedAt": "1999-07-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199906501",
+      "title": "Закон за ратифициране на Втория факултативен протокол към Международния пакт за граждански и политически права, целящ премахване на смъртното наказание, и на Протокол № 6 към Конвенцията за защита на правата на човека и основните свободи относно премахването на смъртното наказание",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "41d5f0fba2845c82d83b96f43ad6ad02d11704ffa9d8a1e6bb36e6eb22a7a6f9",
+      "path": "materials/99199906501.md"
+    },
+    {
+      "idMat": "99199906502",
+      "title": "Закон за допълнително доброволно пенсионно осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "cb3c88fb65b6deb455b14c12f5687070b460d3dab20a7bbfbbc7e99ba55bbf64",
+      "path": "materials/99199906502.md"
+    },
+    {
+      "idMat": "99199906503",
+      "title": "Закон за допълнение на Закона за деноминация на лева",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZDL"
+      ],
+      "textSha256": "f0faea6b79fad05179a5c9c107e2be9f13b460a980b968d26afe0f944ae28256",
+      "path": "materials/99199906503.md"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "number": 16,
+  "year": 2022,
+  "publishedAt": "2022-02-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "169411",
+      "title": "Закон за изменение и допълнение на Закона за регистър БУЛСТАТ",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169411",
+      "textSha256": "cfb4b01b7328544c2f2c1872fe960171134f9997311e390682557504d0a605fd",
+      "path": "materials/169411.md",
+      "targetLawCodes": [
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "169450",
+      "title": "Закон за изменение и допълнение на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169450",
+      "textSha256": "bb5e1b1f20c856fc67b9cd7f7119e7165179bded9913173a302fdafc66cd62a9",
+      "path": "materials/169450.md",
+      "targetLawCodes": [
+        "ZDKISD",
+        "ZKFN",
+        "ZPFI",
+        "ZPPCK",
+        "ZGVB",
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "169519",
+      "title": "Решение № 2 от 17 февруари 2022 г. по конституционно дело № 20 от 2021 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169549",
+      "title": "Постановление № 16 от 18 февруари 2022 г. за изменение и допълнение на Устройствения правилник на Министерството на отбраната, приет с Постановление № 5 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169549",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169652",
+      "title": "Постановление № 17 от 21 февруари 2022 г. за изменение и допълнение на Наредбата за условията и реда за осъществяване на дейностите, свързани с оръжията, боеприпасите, взривните вещества и пиротехническите изделия, и контрола над тях в Министерството на вътрешните работи, приета с Постановление № 96 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169652",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169509",
+      "title": "Споразумение за сътрудничество в областта на образованието, научните изследвания и технологиите между правителството на Република България и правителството на Държавата Катар",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169492",
+      "title": "Споразумение между Министерството на образованието и науката на Република България и Министерството на висшето образование на Република Куба за сътрудничество в областта на висшето образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169492",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "169518",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 12.08.2016 г. за приемане и преместване на ученици в училищата по изкуствата",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=169518",
+      "targetLawCodes": []
+    }
+  ]
+}

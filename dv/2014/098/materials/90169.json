@@ -1,0 +1,16 @@
+{
+  "idMat": "90169",
+  "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2014 г.",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90169",
+  "textSha256": "968cac5dfa5e49bc45f721ee72a9da727ad625f51d303d184c6f67ed0b3c03ed",
+  "path": "materials/90169.md",
+  "targetLawCodes": [
+    "ZSP",
+    "ZPF2",
+    "ZGVB",
+    "ZOPB",
+    "ZANN"
+  ]
+}

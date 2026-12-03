@@ -1,0 +1,179 @@
+{
+  "number": 58,
+  "year": 2019,
+  "publishedAt": "2019-07-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "139647",
+      "title": "Закон за изменение и допълнение на Закона за българските лични документи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139647",
+      "textSha256": "e7e30d3060203b4d79064b3b5c8ddaf3f6eea187b57b806739d677fa48efd6ad",
+      "path": "materials/139647.md",
+      "targetLawCodes": [
+        "ZEI",
+        "ZNSSPE",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "139648",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139648",
+      "textSha256": "7fa774a6eb086a9f7bd0b0ecc32c769cb1dc5c157d7f5edac80ea6318d4a4222",
+      "path": "materials/139648.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "139755",
+      "title": "Решение за избиране на член на Съвета за електронни медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139792",
+      "title": "Решение за промяна в състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139792",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139793",
+      "title": "Решение за попълване състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139794",
+      "title": "Решение за промяна в състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139790",
+      "title": "Постановление № 180 от 18 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на труда и социалната политика за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139791",
+      "title": "Постановление № 181 от 18 юли 2019 г. за изменение и допълнение на Наредбата за управление на минните отпадъци, приета с Постановление № 1 на Министерския съвет от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139830",
+      "title": "Постановление № 182 от 19 юли 2019 г. за одобряване на допълнителни разходи по бюджета на съдебната власт за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139830",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139831",
+      "title": "Постановление № 183 от 19 юли 2019 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139831",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139832",
+      "title": "Постановление № 184 от 19 юли 2019 г. за определяне размера на еднократната помощ за ученици, записани в първи клас на държавно или общинско училище, за покриване на част от разходите в началото на учебната 2019/2020 година",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139832",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139833",
+      "title": "Постановление № 185 от 19 юли 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139833",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139835",
+      "title": "Постановление № 187 от 19 юли 2019 г. за одобряване на допълнителен трансфер чрез бюджета на Министерството на образованието и науката за Българската академия на науките за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139835",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139736",
+      "title": "Правилник за изменение на Устройствения правилник на Центъра на промишлеността на Република България в Москва, Руска федерация",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139737",
+      "title": "Наредба № РД-04-2 от 16 юли 2019 г. за реда и условията за водене на регистър на лицата, осъществяващи икономически дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139737",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139707",
+      "title": "Наредба за изменение и допълнение на Наредба № Iз-2539 от 2012 г. за определяне максималния размер на контролните точки, условията и реда за отнемането и възстановяването им, списъка на нарушенията, при извършването на които от наличните контролни точки на водача, извършил нарушението, се отнемат точки съобразно допуснатото нарушение, както и условията и реда за издаване на разрешение за провеждане на допълнително обучение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139707",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139711",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2015 г. за придобиване на специалност в системата на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139711",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139694",
+      "title": "Инструкция № И-4 от 4 юли 2019 г. за условията, реда и процедурите за организиране на работата на административните структури в Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139709",
+      "title": "Решение № 16155 от 20 декември 2018 г. по административно дело № 8935 от 2018 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139709",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139710",
+      "title": "Решение № 9346 от 18 юни 2019 г. по административно дело № 2271 от 2019 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139710",
+      "targetLawCodes": []
+    }
+  ]
+}

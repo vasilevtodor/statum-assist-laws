@@ -1,0 +1,221 @@
+{
+  "law_code": "ZTRRUL",
+  "law_title": "Закон за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2006-10-01",
+      "path": "versions/2006-10-01.md"
+    },
+    {
+      "date": "2006-10-03",
+      "path": "versions/2006-10-03.md",
+      "diff_from_prev": "diffs/2006-10-01_to_2006-10-03.diff"
+    },
+    {
+      "date": "2007-06-30",
+      "path": "versions/2007-06-30.md",
+      "diff_from_prev": "diffs/2006-10-03_to_2007-06-30.diff"
+    },
+    {
+      "date": "2007-07-01",
+      "path": "versions/2007-07-01.md",
+      "diff_from_prev": "diffs/2007-06-30_to_2007-07-01.diff"
+    },
+    {
+      "date": "2007-12-11",
+      "path": "versions/2007-12-11.md",
+      "diff_from_prev": "diffs/2007-07-01_to_2007-12-11.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2007-12-11_to_2008-01-01.diff"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2008-03-01.diff"
+    },
+    {
+      "date": "2008-05-30",
+      "path": "versions/2008-05-30.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2008-05-30.diff"
+    },
+    {
+      "date": "2009-01-01",
+      "path": "versions/2009-01-01.md",
+      "diff_from_prev": "diffs/2008-05-30_to_2009-01-01.diff"
+    },
+    {
+      "date": "2009-06-12",
+      "path": "versions/2009-06-12.md",
+      "diff_from_prev": "diffs/2009-01-01_to_2009-06-12.diff"
+    },
+    {
+      "date": "2010-12-28",
+      "path": "versions/2010-12-28.md",
+      "diff_from_prev": "diffs/2009-06-12_to_2010-12-28.diff"
+    },
+    {
+      "date": "2011-05-02",
+      "path": "versions/2011-05-02.md",
+      "diff_from_prev": "diffs/2010-12-28_to_2011-05-02.diff"
+    },
+    {
+      "date": "2012-01-01",
+      "path": "versions/2012-01-01.md",
+      "diff_from_prev": "diffs/2011-05-02_to_2012-01-01.diff"
+    },
+    {
+      "date": "2012-03-27",
+      "path": "versions/2012-03-27.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2012-03-27.diff"
+    },
+    {
+      "date": "2012-06-01",
+      "path": "versions/2012-06-01.md",
+      "diff_from_prev": "diffs/2012-03-27_to_2012-06-01.diff"
+    },
+    {
+      "date": "2012-07-01",
+      "path": "versions/2012-07-01.md",
+      "diff_from_prev": "diffs/2012-06-01_to_2012-07-01.diff"
+    },
+    {
+      "date": "2012-12-14",
+      "path": "versions/2012-12-14.md",
+      "diff_from_prev": "diffs/2012-07-01_to_2012-12-14.diff"
+    },
+    {
+      "date": "2014-07-01",
+      "path": "versions/2014-07-01.md",
+      "diff_from_prev": "diffs/2012-12-14_to_2014-07-01.diff"
+    },
+    {
+      "date": "2015-03-24",
+      "path": "versions/2015-03-24.md",
+      "diff_from_prev": "diffs/2014-07-01_to_2015-03-24.diff"
+    },
+    {
+      "date": "2015-07-17",
+      "path": "versions/2015-07-17.md",
+      "diff_from_prev": "diffs/2015-03-24_to_2015-07-17.diff"
+    },
+    {
+      "date": "2016-01-01",
+      "path": "versions/2016-01-01.md",
+      "diff_from_prev": "diffs/2015-07-17_to_2016-01-01.diff"
+    },
+    {
+      "date": "2016-04-15",
+      "path": "versions/2016-04-15.md",
+      "diff_from_prev": "diffs/2016-01-01_to_2016-04-15.diff"
+    },
+    {
+      "date": "2016-12-30",
+      "path": "versions/2016-12-30.md",
+      "diff_from_prev": "diffs/2016-04-15_to_2016-12-30.diff"
+    },
+    {
+      "date": "2017-01-01",
+      "path": "versions/2017-01-01.md",
+      "diff_from_prev": "diffs/2016-12-30_to_2017-01-01.diff"
+    },
+    {
+      "date": "2017-10-24",
+      "path": "versions/2017-10-24.md",
+      "diff_from_prev": "diffs/2017-01-01_to_2017-10-24.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-10-24_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-03-27",
+      "path": "versions/2018-03-27.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-03-27.diff"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2018-03-27_to_2019-02-26.diff"
+    },
+    {
+      "date": "2019-05-10",
+      "path": "versions/2019-05-10.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2019-05-10.diff"
+    },
+    {
+      "date": "2020-12-11",
+      "path": "versions/2020-12-11.md",
+      "diff_from_prev": "diffs/2019-05-10_to_2020-12-11.diff"
+    },
+    {
+      "date": "2022-01-01",
+      "path": "versions/2022-01-01.md",
+      "diff_from_prev": "diffs/2020-12-11_to_2022-01-01.diff"
+    },
+    {
+      "date": "2023-07-14",
+      "path": "versions/2023-07-14.md",
+      "diff_from_prev": "diffs/2022-01-01_to_2023-07-14.diff"
+    },
+    {
+      "date": "2023-09-19",
+      "path": "versions/2023-09-19.md",
+      "diff_from_prev": "diffs/2023-07-14_to_2023-09-19.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-09-19_to_2023-10-06.diff"
+    },
+    {
+      "date": "2024-04-19",
+      "path": "versions/2024-04-19.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2024-04-19.diff"
+    },
+    {
+      "date": "2024-07-06",
+      "path": "versions/2024-07-06.md",
+      "diff_from_prev": "diffs/2024-04-19_to_2024-07-06.diff"
+    },
+    {
+      "date": "2024-09-27",
+      "path": "versions/2024-09-27.md",
+      "diff_from_prev": "diffs/2024-07-06_to_2024-09-27.diff"
+    },
+    {
+      "date": "2025-01-01",
+      "path": "versions/2025-01-01.md",
+      "diff_from_prev": "diffs/2024-09-27_to_2025-01-01.diff"
+    },
+    {
+      "date": "2025-06-17",
+      "path": "versions/2025-06-17.md",
+      "diff_from_prev": "diffs/2025-01-01_to_2025-06-17.diff"
+    },
+    {
+      "date": "2025-10-17",
+      "path": "versions/2025-10-17.md",
+      "diff_from_prev": "diffs/2025-06-17_to_2025-10-17.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2025-10-17_to_2026-01-01.diff"
+    },
+    {
+      "date": "2026-03-10",
+      "path": "versions/2026-03-10.md",
+      "diff_from_prev": "diffs/2026-01-01_to_2026-03-10.diff"
+    },
+    {
+      "date": "2026-10-06",
+      "path": "versions/2026-10-06.md",
+      "diff_from_prev": "diffs/2026-03-10_to_2026-10-06.diff"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "number": 27,
+  "year": 2024,
+  "publishedAt": "2024-03-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "209844",
+      "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209844",
+      "textSha256": "c394d745028583f77eeb3bd22259454daef517ceaab157caf297fcfe85d1ae8e",
+      "path": "materials/209844.md",
+      "targetLawCodes": [
+        "ZPOO",
+        "ZPUO",
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "209841",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209841",
+      "textSha256": "80889afa85d7c5eeb5eb553d7073e326946fed8345ddcc77c28ffb06ddb820f9",
+      "path": "materials/209841.md",
+      "targetLawCodes": [
+        "KT",
+        "ZZBUT"
+      ]
+    },
+    {
+      "idMat": "209843",
+      "title": "Закон за изменение и допълнение на Закона за безопасно използване на ядрената енергия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209843",
+      "textSha256": "bd4a73b5df2f2ab37c393a24b2029f408d31234ae4c07c275b54cf9b10a67057",
+      "path": "materials/209843.md",
+      "targetLawCodes": [
+        "ZBIYE",
+        "ZE",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "210921",
+      "title": "Решение във връзка с Указ № 74 от 19 март 2024 г. на президента на републиката и заявление № 49-403-01-3 от 25 март 2024 г. от Мария Иванова Габриел",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210981",
+      "title": "Указ № 75 за награждаване на генерал-лейтенант Любчо Спасов Тодоров с орден „За военна заслуга“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210981",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211000",
+      "title": "Указ № 76 за освобождаване на Елеонора Димитрова Димитрова от длъжността извънреден и пълномощен посланик на Република България в Непал",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211000",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211001",
+      "title": "Указ № 77 за назначаване на Николай Христов Янков – извънреден и пълномощен посланик на Република България в Република Индия, и за извънреден и пълномощен посланик на Република България в Непал със седалище в гр. Делхи, Република Индия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211001",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211002",
+      "title": "Указ № 78 за освобождаване на Елеонора Димитрова Димитрова от длъжността извънреден и пълномощен посланик на Република България в Демократична социалистическа република Шри Ланка",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211020",
+      "title": "Указ № 79 за назначаване на Николай Христов Янков – извънреден и пълномощен посланик на Република България в Република Индия, и за извънреден и пълномощен посланик на Република България в Демократична социалистическа република Шри Ланка със седалище в гр. Делхи, Република Индия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211020",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210980",
+      "title": "Указ № 82 за насрочване на частичен избор за кмет на кметство Богданов дол, община Перник, област Перник, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210980",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211161",
+      "title": "Указ № 86 за възлагане на кандидата за министър-председател Николай Денков Денков да състави правителство",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211161",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211228",
+      "title": "Указ № 87 за възлагане на парламентарната група „ИМА ТАКЪВ НАРОД“ да посочи кандидат за министър-председател",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210920",
+      "title": "Постановление № 62 от 25 март 2024 г. за изменение на Постановление № 157 на Министерския съвет от 2022 г. за определяне на органите и структурите, отговорни за изпълнението на Плана за възстановяване и устойчивост на Република България, и на техните основни функции",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210920",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211200",
+      "title": "Постановление № 63 от 27 март 2024 г. за одобряване на промени по бюджета на Министерството на енергетиката за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211201",
+      "title": "Постановление № 64 от 27 март 2024 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211202",
+      "title": "Постановление № 65 от 27 март 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211202",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210320",
+      "title": "Решение № 11122 от 15 ноември 2023 г. по административно дело № 2401 от 2023 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210320",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210321",
+      "title": "Решение № 2839 от 11 март 2024 г. по административно дело № 101 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "211080",
+      "title": "Поправка в Постановление № 44 от 7 март 2024 г. (ДВ, бр. 21 от 2024 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211080",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167513",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167513",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-12.rtf",
+    "filename": "52-602-02-12.rtf",
+    "expectedSignature": "52-602-02-12",
+    "pdfSha256": "e66682fb719a6df4a34f36655f390466b43d7e49aff95621cfd1df7a1b995d59",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "2c422b46b265ab258879f26af4d57fcf0b7c6ba07c7243de44897543718a382c",
+    "normalizedTextHash": "0f915f5e78901790083ce1d2c74be9ebc9e842e38218ac0b47c9c3cf0a24eb19",
+    "parliamentTitle": "Законопроект за ратифициране на Изменение и допълнение № 1 (BU-B-UCP А1) на Международен договор (LOA) BU-B-UCP „Придобиване на бойни машини Страйкър”, Изменение и допълнение № 1 (BU-B-UCQ А1) на Международен договор (Letter of Offer and Acceptance – LOA) BU-B-UCQ „Придобиване на управляеми противотанкови ракети „Javelin” и Изменение и допълнение № 1 на Международен договор (LOA) BU-B-UCR „Придобиване на боеприпаси за машини „Страйкър”\n",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:21:19.398Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение (ратификация) на промени в три международни договора между България и САЩ, свързани с модернизацията на българската армия. Тези споразумения коригират първоначалните условия по сделки за доставка на отбранителна техника.\n\n* **Придобиване на бойна техника:** Одобряват се изменения в договорите за закупуване на **бойни машини „Страйкър“**, противотанкови ракети **„Джавелин“** и необходимите за тях **боеприпаси**.\n* **Международна процедура:** Ратификацията е необходима стъпка, за да влязат в сила договорените промени и да се финализират логистичните и финансови параметри по доставките.\n* **Национална сигурност:** Тези промени са част от процеса по **превъоръжаване на сухопътните войски** и изпълнение на поетите ангажименти за повишаване на отбранителните способности на страната.",
+    "en": "The proposed legislation seeks the formal ratification of amendments to three international agreements between Bulgaria and the United States concerning the modernization of the Bulgarian armed forces. These updates adjust the original terms of existing defense procurement contracts.\n\n* **Defense Procurement:** The bill approves changes to the acquisition agreements for **Stryker combat vehicles**, **Javelin anti-tank missiles**, and the associated **ammunition**.\n* **International Compliance:** Ratification is a mandatory step to finalize the legal, financial, and logistical adjustments agreed upon by both nations.\n* **National Security:** These updates are part of the ongoing effort to **modernize the land forces** and fulfill commitments to enhance the country's overall defense capabilities."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

@@ -1,0 +1,121 @@
+{
+  "number": 24,
+  "year": 2018,
+  "publishedAt": "2018-03-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123922",
+      "title": "Закон за изменение и допълнение на Закона за митниците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123922",
+      "textSha256": "7d8a0810876af763a88ecea1e00bd88639ad5083368245dde2ec190f7847e5d3",
+      "path": "materials/123922.md",
+      "targetLawCodes": [
+        "ZM3",
+        "ZADS",
+        "ZDDS",
+        "KZ",
+        "ZDKISD",
+        "ZPFI",
+        "ZPPCK",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "123923",
+      "title": "Закон за изменение и допълнение на Закона за трудовата миграция и трудовата мобилност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123923",
+      "textSha256": "cfc1f99badf51532f05a0fe02bd85cc26d64a14ec228b95badc60ce52fb33b60",
+      "path": "materials/123923.md",
+      "targetLawCodes": [
+        "ZTMTM",
+        "ZQRB",
+        "ZBTH",
+        "ZPUO",
+        "ZM4",
+        "ZOP",
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "123924",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123924",
+      "textSha256": "86164293c6963c968e76fd90a906f961a3ee66daf1ba5bd1e71d80ca526cb798",
+      "path": "materials/123924.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "124395",
+      "title": "Решение за създаване на Временна комисия за установяване на всички факти и обстоятелства във връзка с приватизацията и планираната продажба на дружествата на ЧЕЗ Груп в България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124395",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124172",
+      "title": "Указ № 69 за насрочване на частичен избор за кмет на кметство Беден, община Девин, област Смолян, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124172",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124207",
+      "title": "Постановление № 34 от 10 март 2018 г. за одобряване на допълнителни трансфери за 2018 г. по бюджета на община Хайредин, област Враца",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124207",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124208",
+      "title": "Постановление № 35 от 13 март 2018 г. за изменение и допълнение на Наредбата за определяне на процедурите за администриране на нередности по фондове, инструменти и програми, съфинансирани от Европейския съюз, приета с Постановление № 285 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124208",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124209",
+      "title": "Постановление № 36 от 13 март 2018 г. за приемане на Правилник за устройството и функциите на Националния инспекторат по образованието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124209",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124370",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Звеното за оперативно управление и финансово осигуряване на организационните структури на Министерството на образованието и науката",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124150",
+      "title": "Наредба за изменение и допълнение на Наредба № 105 от 2006 г. за условията и реда за създаване, поддържане, достъп и ползване на Интегрираната система за администриране и контрол",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124150",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123986",
+      "title": "Наредба за изменение и допълнение на Наредба № 117 от 2005 г. за одобряване типа на нови моторни превозни средства от категория L",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123986",
+      "targetLawCodes": []
+    }
+  ]
+}

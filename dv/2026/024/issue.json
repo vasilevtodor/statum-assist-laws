@@ -1,0 +1,221 @@
+{
+  "number": 24,
+  "year": 2026,
+  "publishedAt": "2026-03-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "241627",
+      "title": "Закон за изменение и допълнение на Закона за марките и географските означения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241627",
+      "textSha256": "0e486ed69b26d5ee5aa251096da7cc0a1a900431e7a3452590531f43e85b3533",
+      "path": "materials/241627.md",
+      "targetLawCodes": [
+        "ZMGO",
+        "ZEU",
+        "ZPD",
+        "ZZNSRP",
+        "ZTIS",
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "241626",
+      "title": "Закон за допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241626",
+      "textSha256": "c1f0a24685e0849efb24ffbf8571a3113f7ac5d7c317d1c27a9c8bbf6f4bd9c1",
+      "path": "materials/241626.md",
+      "targetLawCodes": [
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "241775",
+      "title": "Решение за попълване състава и ръководството на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241775",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241776",
+      "title": "Решение за попълване състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241776",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241777",
+      "title": "Решение за попълване състава и ръководството на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241777",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241778",
+      "title": "Решение за промени в състава и ръководството на Комисията за прякото участие на гражданите, жалбите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241778",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241779",
+      "title": "Решение за промяна в състава на Комисията по политиките за българите извън страната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241779",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241780",
+      "title": "Решение за попълване състава и ръководството на Комисията по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241780",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241781",
+      "title": "Решение за попълване състава и ръководството на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241781",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241782",
+      "title": "Решение за попълване състава и ръководството на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241782",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241783",
+      "title": "Решение за промени в състава и ръководството на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241784",
+      "title": "Решение за попълване състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241784",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241785",
+      "title": "Решение за попълване състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241785",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241786",
+      "title": "Решение за попълване състава на Комисията по демографската политика, децата и семейството",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241787",
+      "title": "Решение за попълване състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241787",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241788",
+      "title": "Решение за попълване състава на Комисията по превенция и противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241788",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241789",
+      "title": "Решение за попълване състава и ръководството на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241789",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241790",
+      "title": "Решение за промени в състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241771",
+      "title": "Указ № 69 за насрочване на частичен избор за кмет на кметство Бъдеще, община Стара Загора, област Стара Загора, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241771",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241772",
+      "title": "Указ № 70 за насрочване на частичен избор за кмет на кметство Орешник, община Тополовград, област Хасково, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241772",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241774",
+      "title": "Указ № 71 за заличаване на Тридесет и втори изборен район – извън страната, за всички територии извън границите на Република България, определен с Указ № 59 от 19 февруари 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241774",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241773",
+      "title": "Указ № 72 за насрочване на частичен избор за кмет на кметство Вратца, община Кюстендил, област Кюстендил, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241773",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241843",
+      "title": "Постановление № 40 от 5 март 2026 г. за приемане на Тарифа, по която партиите, коалициите и инициативните комитети заплащат предизборните предавания по Българската национална телевизия и Българското национално радио и техните регионални центрове при произвеждането на изборите за народни представители на 19 април 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241843",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241811",
+      "title": "Решение № 4521-НС от 2 март 2026 г. относно обявяване на Виктор Тенчев Папазов за народен представител в Двадесет и пети изборен район – София, в 51-вото Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241811",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241812",
+      "title": "Поправка на допусната техническа грешка в § 2 от Наредба за изменение и допълнение на Наредба № Із-2539 от 17 декември 2012 г. за определяне максималния размер на контролните точки, условията и реда за отнемането и възстановяването им, списъка на нарушенията, при извършването на които от наличните контролни точки на водача, извършил нарушението, се отнемат точки съобразно допуснатото нарушение, както и условията и реда за издаване на разрешение за провеждане на допълнително обучение (ДВ, бр. 22 от 2026 г., стр. 3)",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241812",
+      "targetLawCodes": []
+    }
+  ]
+}

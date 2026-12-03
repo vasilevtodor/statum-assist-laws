@@ -1,0 +1,26 @@
+{
+  "law_code": "ZNNII",
+  "law_title": "Закон за насърчаване на научните изследвания и иновациите",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2024-05-01",
+      "path": "versions/2024-05-01.md"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2024-05-01_to_2026-02-10.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2026-06-05_to_2026-06-16.diff"
+    }
+  ]
+}

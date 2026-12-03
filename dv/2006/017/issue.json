@@ -1,0 +1,113 @@
+{
+  "number": 17,
+  "year": 2006,
+  "publishedAt": "2006-02-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1458",
+      "title": "Закон за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1458",
+      "textSha256": "0d26c393967c67211231e5914d8fd8225674b3dcd2605a8611d5d71b87dd5998",
+      "path": "materials/1458.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1459",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1459",
+      "textSha256": "38f1a603ecb74c3f4dd92f054475b0e8bc73103666bf6c9e2686f2be680276ff",
+      "path": "materials/1459.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1460",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1460",
+      "textSha256": "44e483fb7b07d5430230319b8540930667b78821f8ce21e64dadce70982451e2",
+      "path": "materials/1460.md",
+      "targetLawCodes": [
+        "ZDS2",
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "1461",
+      "title": "Постановление № 26 от 13 февруари 2006 г. за определяне на минималните изкупни цени на тютюн ­- реколта 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1461",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1462",
+      "title": "Постановление № 27 от 13 февруари 2006 г. за изменение и допълнение на Наредбата за условията и реда за финансово подпомагане на младежки дейности и проекти на национално и регионално ниво, приета с Постановление № 80 на Министерския съвет от 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1462",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1463",
+      "title": "Постановление № 29 от 15 февруари 2006 г. за изменение и допълнение на Наредбата за условията и реда за етикетиране на продукти за растителна защита, приета с Постановление № 125 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1463",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1464",
+      "title": "Наредба № 13 от 3 февруари 2006 г. за условията и реда за провеждане на граничен ветеринарномедицински контрол при внасяне, изнасяне и транзитно преминаване на животни",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1464",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1465",
+      "title": "Наредба № 14 от 3 февруари 2006 г. за минималните изисквания за защита и хуманно отношение при отглеждане на телета",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1465",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1466",
+      "title": "Наредба № 15 от 3 февруари 2006 г. за минималните изисквания за защита и хуманно отношение към опитните животни и изискванията към обектите за използването, отглеждането и/или доставката им",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1467",
+      "title": "Наредба № H-4 от 7 февруари 2006 г. за условията и реда за ползване на почивната и спортната база и осигуряване отдиха и възстановяването на кадровите военнослужещи и гражданските лица в Министерството на отбраната, Българската армия и структурите на подчинение на министъра на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1468",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2003 г. за капиталовата адекватност и ликвидността на инвестиционните посредници",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1468",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1469",
+      "title": "Решение № 1699 от 15 февруари 2006 г. по административно дело № 9466 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1469",
+      "targetLawCodes": []
+    }
+  ]
+}

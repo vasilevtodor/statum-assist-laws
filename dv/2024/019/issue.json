@@ -1,0 +1,228 @@
+{
+  "number": 19,
+  "year": 2024,
+  "publishedAt": "2024-03-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "208026",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208026",
+      "textSha256": "098582f7f4a1f3f161cbf65a3bff168d597e88d6efe092539bea6a19c56b7559",
+      "path": "materials/208026.md",
+      "targetLawCodes": [
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "208600",
+      "title": "Решение за промяна в състава на постоянната делегация на Народното събрание в Парламентарната асамблея на Черноморското икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208601",
+      "title": "Решение за промени в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208602",
+      "title": "Решение за промени в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208603",
+      "title": "Решение за промени в състава на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208604",
+      "title": "Решение за попълване състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208605",
+      "title": "Решение за попълване състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208606",
+      "title": "Решение за промени в състава на Комисията по електронно управление и информационни технологии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208606",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208607",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208607",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208608",
+      "title": "Решение за промяна в състава на Комисията за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208609",
+      "title": "Решение за промени в състава на Комисията по правата на човека, вероизповеданията и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208610",
+      "title": "Решение за попълване състава на Комисията за контрол върху управлението на средствата от европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208611",
+      "title": "Решение за промени в състава на Комисията по конституционни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208612",
+      "title": "Решение за промени в състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208612",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208613",
+      "title": "Решение за попълване състава на Комисията по въпросите на Европейския съюз, Шенгенското пространство и Еврозоната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208613",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208614",
+      "title": "Решение за промени в състава на Комисията по въпросите на децата, семейството, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208614",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208615",
+      "title": "Решение за промяна в състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208616",
+      "title": "Решение за промяна в състава на Комисията по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208722",
+      "title": "Решение за отпускане на държавни парични награди за особени заслуги към българската държава и нацията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208720",
+      "title": "Указ № 47 за награждаване на проф. Илза Константинова Пъжева с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208628",
+      "title": "Постановление № 33 от 29 февруари 2024 г. за определяне годишния размер на средствата за финансиране на духовните училища от бюджета на Министерството на образованието и науката за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208628",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208629",
+      "title": "Постановление № 34 от 29 февруари 2024 г. за одобряване на допълнителни трансфери за Селскостопанската академия за 2024 г. чрез бюджета на Министерството на земеделието и храните",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208629",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208630",
+      "title": "Постановление № 35 от 29 февруари 2024 г. за изменение на Постановление № 215 на Министерския съвет от 2012 г. за създаване на Национален съвет по превенция на престъпността",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208780",
+      "title": "Постановление № 36 от 29 февруари 2024 г. за допълнение на Тарифа № 12 за таксите, които се събират в системата на Министерството на финансите по Закона за държавните такси, одобрена с Постановление № 55 на Министерския съвет от 1993 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208780",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208681",
+      "title": "Постановление № 37 от 29 февруари 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на земеделието и храните за 2024 година",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208681",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208627",
+      "title": "Решение № 137 от 29 февруари 2024 г. за признаване на Сдружение с нестопанска цел „Национален алианс за социална отговорност“ за национално представителна организация",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208261",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 13.02.2007 г. за ползване и изплащане на паричните помощи за профилактика и рехабилитация",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208261",
+      "targetLawCodes": []
+    }
+  ]
+}

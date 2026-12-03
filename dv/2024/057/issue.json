@@ -1,0 +1,74 @@
+{
+  "number": 57,
+  "year": 2024,
+  "publishedAt": "2024-07-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "220821",
+      "title": "Решение по предложението на Президента на Република България за избиране на министър-председател на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220600",
+      "title": "Указ № 167 за награждаване на проф. Кирил Любомиров Топалов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220461",
+      "title": "Указ № 168 за насрочване на частичен избор за кмет на кметство Ново Железаре, община Хисаря, област Пловдив, на 20 октомври 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220461",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220620",
+      "title": "Решение № 11 от 1 юли 2024 г. по конституционно дело № 11 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220620",
+      "textSha256": "8978f918d5202d6d4f23dc2842934048ae1c71f24e1bd7078f192af97b9c1ca5",
+      "path": "materials/220620.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220280",
+      "title": "Определение № 6 от 27 юни 2024 г. по конституционно дело № 19 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220300",
+      "title": "Определение № 7 от 27 юни 2024 г. по конституционно дело № 20 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220260",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-6 от 2022 г. за функционирането на Националната здравноинформационна система",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "220460",
+      "title": "Наредба за изменение на Наредбата за изменение и допълнение на Наредба № 1 от 2007 г. за водене, съхраняване и достъп до търговския регистър и до регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=220460",
+      "targetLawCodes": []
+    }
+  ]
+}

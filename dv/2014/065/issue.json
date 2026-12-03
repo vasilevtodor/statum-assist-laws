@@ -1,0 +1,66 @@
+{
+  "number": 65,
+  "year": 2014,
+  "publishedAt": "2014-08-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "87095",
+      "title": "Указ № 195 за назначаване на Сергей Пенчев Мичев – извънреден и пълномощен посланик на Република България в Република Индонезия, и за извънреден и пълномощен посланик на Република България в Бруней Даруссалам със седалище в Джакарта",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87095",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "87096",
+      "title": "Указ № 196 за назначаване на Петко Колев Дойков – извънреден и пълномощен посланик на Република България в Република Индия, и за извънреден и пълномощен посланик на Република България в Република Малдиви със седалище в Делхи",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87096",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "87188",
+      "title": "Указ № 200 за назначаване на служебно правителство",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "87189",
+      "title": "Указ № 201 за разпускане на ХLII Народно събрание на 6 август 2014 г. и насрочване на избори за Народно събрание на 5 октомври 2014 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "87190",
+      "title": "Указ № 202 за определяне наименованията, границите и номерацията на изборните райони за произвеждане на избори за народни представители на 5 октомври 2014 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "87090",
+      "title": "Решение № 13 от 31 юли 2014 г. по конституционно дело № 1 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=87090",
+      "targetLawCodes": [],
+      "textSha256": "95dc68d8e1b0f2fb4c23da16e0f4e6462ab9eac21ece63d89da36b4bf7142c3c",
+      "path": "materials/87090.md"
+    },
+    {
+      "idMat": "86921",
+      "title": "Инструкция № I-4 от 8 юли 2014 г. за взаимодействие между Държавната агенция „Национална сигурност“ и Комисията за защита на конкуренцията",
+      "issuer": "Държавна агенция „Национална сигурност“, Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86921",
+      "targetLawCodes": []
+    }
+  ]
+}

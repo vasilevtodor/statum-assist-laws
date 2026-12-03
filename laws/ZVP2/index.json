@@ -1,0 +1,26 @@
+{
+  "law_code": "ZVP2",
+  "law_title": "Закон за военните паметници",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md"
+    },
+    {
+      "date": "2009-04-10",
+      "path": "versions/2009-04-10.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2009-04-10.diff"
+    },
+    {
+      "date": "2009-11-20",
+      "path": "versions/2009-11-20.md",
+      "diff_from_prev": "diffs/2009-04-10_to_2009-11-20.diff"
+    },
+    {
+      "date": "2017-08-01",
+      "path": "versions/2017-08-01.md",
+      "diff_from_prev": "diffs/2009-11-20_to_2017-08-01.diff"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "number": 78,
+  "year": 2026,
+  "publishedAt": "2026-08-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "245592",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245592",
+      "textSha256": "8d2548ce6a4471fb0619c6f2f0950c5bf0e007745746347da353c63dfa1d7af9",
+      "path": "materials/245592.md",
+      "targetLawCodes": [
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "245559",
+      "title": "Указ № 282 за назначаване на капитан І ранг Божидар Руменов Иванов за началник на Щаба на Военноморските сили и удостояването му с висше офицерско звание „флотилен адмирал“, считано от 1 септември 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245560",
+      "title": "Указ № 283 за назначаване на полковник Християн Димитров Христов за директор на служба „Военна полиция“, считано от 19 септември 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245561",
+      "title": "Указ № 284 за назначаване на полковник Людмил Велков Вълков за началник на Щаба на Военновъздушните сили, считано от 1 септември 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245562",
+      "title": "Указ № 285 за награждаване на генерал-майор проф. д-р Венцислав Методиев Мутафчийски, д.м.н., с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245562",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245563",
+      "title": "Указ № 286 за насрочване на частичен избор за кмет на кметство Драгомъж, община Исперих, област Разград, на 18 октомври 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "245438",
+      "title": "Спогодба между правителството на Република България и правителството на Монголия за международни автомобилни превози на пътници и товари, подписана на 21 ноември 2025 г. в София",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245438",
+      "targetLawCodes": []
+    }
+  ]
+}

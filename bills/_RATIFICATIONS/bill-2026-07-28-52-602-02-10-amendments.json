@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167468",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167468",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-10.rtf",
+    "filename": "52-602-02-10.rtf",
+    "expectedSignature": "52-602-02-10",
+    "pdfSha256": "4ff807222f2502222a09d05f942b58892f491d349c00f9623da5b871ff7c9ecf",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "8e5642e025a0585d76bc6c268204e2101f2f168987e5b4b6b212c835836a3dc1",
+    "normalizedTextHash": "34a4be092f19da615e1d17b8c1491faaa9e4e6acaa174c6beeab67fd17cf0db0",
+    "parliamentTitle": "Законопроект за ратифициране на Меморандума за разбирателство относно изпълнението на Норвежкия финансов механизъм 2021 - 2028 г. между Република България и Кралство Норвегия",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:26:09.118Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение от страна на Народното събрание на споразумение между България и Норвегия за предоставяне на финансова помощ. Чрез този меморандум страната ни ще получи достъп до средства за развитие и модернизация в рамките на Норвежкия финансов механизъм за периода 2021-2028 г.\n\n* България ще получи **финансова подкрепа в размер на над 106 милиона евро** (нетна сума) за изпълнение на различни проекти.\n* Средствата са насочени към три основни приоритета: **зелен преход**, **демокрация и върховенство на закона**, както и **социално включване**.\n* Основната цел на финансирането е **намаляване на икономическите и социалните различия** в Европа и укрепване на двустранните отношения с Норвегия.",
+    "en": "This legislative proposal seeks parliamentary ratification of an agreement between Bulgaria and Norway to secure financial assistance. The memorandum provides access to funding for national development and modernization under the Norway Grants program for the 2021-2028 period.\n\n* Bulgaria is set to receive **over 106 million euros in net financial support** to implement various projects.\n* The funding is dedicated to three key areas: the **European Green Deal**, **democracy and the rule of law**, and **social inclusion and resilience**.\n* The primary objective is to **reduce economic and social disparities** within the European Economic Area and strengthen bilateral cooperation with Norway."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

@@ -1,0 +1,20 @@
+{
+  "idMat": "1832",
+  "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1832",
+  "textSha256": "5da03d0e963aac0ac568abe68f7bac42ecc1d8a92647fb81676d22ef1b9f7e08",
+  "path": "materials/1832.md",
+  "targetLawCodes": [
+    "ZOP",
+    "ZZKI",
+    "ZSP",
+    "ZZK",
+    "ZOD",
+    "ZBNB",
+    "ZJT",
+    "ZUT",
+    "ZPB"
+  ]
+}

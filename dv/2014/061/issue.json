@@ -1,0 +1,306 @@
+{
+  "number": 61,
+  "year": 2014,
+  "publishedAt": "2014-07-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "86595",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86595",
+      "textSha256": "1a0d9d1aa53d170fd272c1c2bf1c290e9b4a53cfb7b54d430b42eb819642adf0",
+      "path": "materials/86595.md",
+      "targetLawCodes": [
+        "ZZP",
+        "ZPK2",
+        "ZPU",
+        "ZES",
+        "ZPFUR"
+      ]
+    },
+    {
+      "idMat": "86591",
+      "title": "Закон за защита на растенията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86591",
+      "targetLawCodes": [],
+      "textSha256": "fdc65f416ec2077a8c7a6215647d57cee497c6e8a1cab2a34a68a29aadeb8be3",
+      "path": "materials/86591.md"
+    },
+    {
+      "idMat": "86590",
+      "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86590",
+      "textSha256": "89b151cdec5fd04e768b1313143fcf49d7aeef534cc7ea6768b92aead21cbe4a",
+      "path": "materials/86590.md",
+      "targetLawCodes": [
+        "ZPOO",
+        "KT",
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "86661",
+      "title": "Решение за промяна в състава на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86662",
+      "title": "Решение за промяна в състава на Комисията по инвестиционно проектиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86662",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86663",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86664",
+      "title": "Решение за промяна в състава и ръководството на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86665",
+      "title": "Решение за промяна в състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86665",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86666",
+      "title": "Решение за промяна в състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86667",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86667",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86668",
+      "title": "Решение за попълване състава и ръководството на Комисията за взаимодействие с граждански организации и движения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86669",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86670",
+      "title": "Решение за попълване състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86671",
+      "title": "Решение за попълване състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86672",
+      "title": "Решение за попълване състава на Комисията за борба с корупцията и конфликт на интереси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86673",
+      "title": "Решение за попълване състава на Комисията за контрол над службите за сигурност, използването и прилагането на специалните разузнавателни средства и достъпа до данните по Закона за елктронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86673",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86674",
+      "title": "Решение за попълване състава на Комисията по икономическата политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86675",
+      "title": "Решение за попълване състава на Комисията по регионална политика и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86610",
+      "title": "Решение № 10 от 15 юли 2014 г. по конституционно дело № 4 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86743",
+      "title": "Решение № 11 от 10 юли 2014 г. по конституционно дело № 2 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86743",
+      "targetLawCodes": [],
+      "textSha256": "3cc9ec19e210847ea3cfb2d2ffc994155d64e5807f0e4e24482d35fc105e2e1d",
+      "path": "materials/86743.md"
+    },
+    {
+      "idMat": "86744",
+      "title": "Решение № 12 от 17 юли 2014 г. по конституционно дело № 10 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86744",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86745",
+      "title": "Определение № 3 от 17 юли 2014 г. по конституционно дело № 11 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86745",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86690",
+      "title": "Постановление № 202 от 17 юли 2014 г. за изменение на Постановление № 3 на Министерския съвет от 2014 г. за изпълнението на държавния бюджет на Република България за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86691",
+      "title": "Постановление № 203 от 17 юли 2014 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на транспорта, информационните технологии и съобщенията за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86691",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86692",
+      "title": "Постановление № 204 от 17 юли 2014 г. за изменение на Постановление № 22 на Министерския съвет от 2014 г. за одобряване на допълнителни разходи за финансирането на проекти, свързани с изпълнението на неотложни мерки за 2014 г. за присъединяването на Република България към Шенгенското пространство",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86741",
+      "title": "Постановление № 205 от 18 юли 2014 г. за одобряване на допълнителни трансфери за 2014 г. за финансово осигуряване на дейности по национални програми за развитие на средното образование за 2014 г., одобрени с Решение № 221 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86741",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86742",
+      "title": "Постановление № 206 от 18 юли 2014 г. за изменение и допълнение на Тарифата за таксите, които се събират по Закона за лекарствените продукти в хуманната медицина, приета с Постановление № 296 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86742",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86746",
+      "title": "Постановление № 208 от 18 юли 2014 г. за одобряване на допълнителни разходи/трансфери за компенсиране на част от разходите за транспорт на педагогическия персонал за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86746",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86747",
+      "title": "Постановление № 209 от 21 юли 2014 г. за изменение и допълнение на Правилника за прилагане на Закона за чужденците в Република България, приет с Постановление № 179 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86747",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86748",
+      "title": "Постановление № 210 от 21 юли 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86748",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86791",
+      "title": "Постановление № 211 от 21 юли 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86779",
+      "title": "Постановление № 212 от 22 юли 2014 г. за одобряване на средства от резерва по чл. 1, ал. 2, раздел II, т. 4.1.2 от Закона за държавния бюджет на Република България за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86779",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86554",
+      "title": "Решение № 501 от 11 юли 2014 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – мрамори, от находище „Фатово“, разположено в землищата на с. Полковник Серафимово и гр. Смолян, община Смолян, област Смолян",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86554",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86780",
+      "title": "Наредба за изменение и допълнение на Наредба № 25 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Основни услуги за населението и икономиката в селските райони“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86780",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "86698",
+      "title": "Наредба № Н-12 от 17 юли 2014 г. за условията и реда за предоставяне на финансова или материална помощ и за предоставяне на помещения във военните клубове или в сгради в управление на Министерството на отбраната или структурите на пряко подчинение на министъра на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=86698",
+      "targetLawCodes": []
+    }
+  ]
+}

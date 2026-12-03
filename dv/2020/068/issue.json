@@ -1,0 +1,142 @@
+{
+  "number": 68,
+  "year": 2020,
+  "publishedAt": "2020-07-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "150055",
+      "title": "Закон за допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150055",
+      "textSha256": "c4deba3fbebab383606844808c1d5179185981076e1d6cbd54f1bfe1d64d5c3f",
+      "path": "materials/150055.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "150056",
+      "title": "Закон за допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150056",
+      "textSha256": "9efc9c3ca0cec9893134925349a3acfafb107b3a46ab2ca5af6cda5e2b2cbb1e",
+      "path": "materials/150056.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150240",
+      "title": "Решение за избиране на подуправител на Националния осигурителен институт",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150231",
+      "title": "Указ № 150 за награждаване на Иван Димитров Терзиев с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150232",
+      "title": "Указ № 154 за освобождаване на бригаден генерал Красимир Александров Станчев от длъжността началник на Националната служба за охрана, считано от 31 юли 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150232",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150233",
+      "title": "Указ № 155 за определяне на полковник Емил Симеонов Тонев – заместник-началник на Националната служба за охрана, да изпълнява правомощията на началник на Националната служба за охрана, считано от 31 юли 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150211",
+      "title": "Решение № 11 от 23 юли 2020 г. по конституционно дело № 15 от 2019 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150211",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150210",
+      "title": "Постановление № 163 от 27 юли 2020 г. за изменение и допълнение на Наредбата за дългосрочните командировки в чужбина, приета с Постановление № 252 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150210",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150148",
+      "title": "Решение № 519 от 24 юли 2020 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 2 от Закона за подземните богатства – неметални полезни изкопаеми – индустриални минерали – каолинова суровина и кварцов пясък в каолиновата суровина, от находище „БЛЯН“, участък „VII“, участък „І“, участък „III“ и участък „IV и V“, разположено в землищата на гр. Ветово и с. Кривня, община Ветово, област Русе, на „ВАТИЯ КВАРЦ“ – АД, гр. София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150148",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150149",
+      "title": "Решение № 520 от 24 юли 2020 г. за определяне на концесионер на морски плаж „Иканталъка 2“, община Каварна, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150149",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150172",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2019 г. за изискванията към лечебните заведения, които извършват обучение на студенти и специализанти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150172",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150069",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2005 г. за воденето и съхраняването на имотния регистър",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150069",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150234",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане чрез фискални устройства на продажбите в търговските обекти, изискванията към софтуерите за управлението им и изисквания към лицата, които извършват продажби чрез електронен магазин",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150234",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150189",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2004 г. за минималните размери на адвокатските възнаграждения",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150115",
+      "title": "Инструкция за изменение на Инструкция № Iз-3025 от 2010 г. за условията и реда за определяне на стратегическите зони на стратегическите обекти и зоните, свързани с изпълнението на стратегически дейности от значение за националната сигурност",
+      "issuer": "Министерство на вътрешните работи, Държавна агенция „Национална сигурност“",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150115",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150223",
+      "title": "Решение № 1848-НС от 28 юли 2020 г. относно обявяване за избран за народен представител в Двадесет и четвърти изборен район – София, на мястото на Владислав Иванов Горанов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150223",
+      "targetLawCodes": []
+    }
+  ]
+}

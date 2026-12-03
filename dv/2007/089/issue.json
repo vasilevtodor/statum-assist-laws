@@ -1,0 +1,110 @@
+{
+  "number": 89,
+  "year": 2007,
+  "publishedAt": "2007-11-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4375",
+      "title": "Закон за изменение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4375",
+      "textSha256": "2256bb9b736ecf4c481a85cb3632b05135ad27690396f78c4d5859240f4ade2c",
+      "path": "materials/4375.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "4376",
+      "title": "Закон за почвите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4376",
+      "textSha256": "15689e79d53ea131d6939322c4eedb5aad9bd3d47a9621c4d73cd8c5702061f4",
+      "path": "materials/4376.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4377",
+      "title": "Постановление № 258 от 24 октомври 2007 г. за приемане на детайлни правила за допустимост на разходите по Оперативна програма “Транспорт”, съфинансирана от Кохезионния фонд и Eвропейския фонд за регионално развитие, за финансовата рамка 2007 - 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4378",
+      "title": "Постановление № 260 от 29 октомври 2007 г. за определяне размера на линията на бедност за страната за 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4379",
+      "title": "Постановление № 261 от 29 октомври 2007 г. за разрешаване на бюджетни кредити за сметка на държавни инвестиционни заеми по бюджета за 2007 г. на Министерството на транспорта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4380",
+      "title": "Постановление № 262 от 29 октомври 2007 г. за изменение и допълнение на Наредбата за изискванията към някои частично или напълно дехидратирани млека, предназначени за консумация от човека, приета с Постановление № 10 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4381",
+      "title": "Решение № 695 от 29 октомври 2007 г. за административно-териториална промяна в община Дългопол, област Варна­ - създаване на ново населено място",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43017",
+      "title": "Поправка в Решение № 816 от 26 ноември 2006 г. на Министерския съвет за отчуждаване на имоти и части от имоти - частна собственост, за държавна нужда за изграждане на национален инфраструктурен обект Автомагистрала “Люлин” от км 0+000 до км 19+135,21 (ДВ, бр. 98 от 2006 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43017",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4382",
+      "title": "Споразумение за икономическо сътрудничество между правителството на Република България и правителството на Китайската народна република",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4382",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4383",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2006 г. за придобиване на специалност в системата на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4384",
+      "title": "Инструкция № 1 от 24 октомври 2007 г. за образуване на средствата за работна заплата в търговските дружества­ - лечебни заведения с над 50 на сто държавно или общинско участие в капитала, през 2007 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4384",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4385",
+      "title": "Тълкувателно постановление № 6 от 29 октомври 2007 г. на Общото събрание на съдиите от Върховния административен съд по т.д. № 14 от 2007 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4385",
+      "targetLawCodes": []
+    }
+  ]
+}

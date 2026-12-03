@@ -1,0 +1,260 @@
+{
+  "number": 45,
+  "year": 2005,
+  "publishedAt": "2005-05-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "346",
+      "title": "Закон за изменение и допълнение на Закона за техническите изисквания към продуктите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=346",
+      "textSha256": "afaf3f605b5deba60a7c06e02e4dc91017b335819d77f2455c8d363732b69c70",
+      "path": "materials/346.md",
+      "targetLawCodes": [
+        "ZTIP"
+      ]
+    },
+    {
+      "idMat": "347",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=347",
+      "textSha256": "5128b36a178f961b125ded362611397ee0cfcdcdfa8874e182fd8ceeb78291c9",
+      "path": "materials/347.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "348",
+      "title": "Закон за изменение и допълнение на Закона за митниците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=348",
+      "textSha256": "3da0a8f4fa228804322bbd4c4da8d4a438ef90c9624dc07454db3a073a170701",
+      "path": "materials/348.md",
+      "targetLawCodes": [
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "349",
+      "title": "Решение за одобряване на Правилник за организацията и дейността на омбудсмана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=349",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "350",
+      "title": "Решение за отпускане на пенсия за особени заслуги",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=350",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "351",
+      "title": "Решение по доклада на Временната комисия за проучване на данните по твърденията за финансиране на Българската социалистическа партия от режима на Саддам Хюсеин в Ирак",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=351",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "352",
+      "title": "Решение по доклада на Временната анкетна комисия за проверка на междуправителствените споразумения за кредити, предоставяни на други държави ­ произхода на кредитите, целите на предоставяне и времето, когато това е осъществено; държавите кредитополучатели; действията на правителствата от 1990 г. насам по събиране на вземанията на Република България, произтичащи от тези споразумения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "353",
+      "title": "Решение за избиране на заместник-председател и членове на Комисията за установяване на имущество, придобито от престъпна дейност",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "354",
+      "title": "Указ № 176 за назначаване за член на Комисията за защита от дискриминация Благой Никитов Видин",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=354",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "355",
+      "title": "Указ № 177 за назначаване за член на Комисията за защита от дискриминация Пламен Василев Славов",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=355",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "356",
+      "title": "Указ № 178 за назначаване за член на Комисията за защита от дискриминация Есен Фикри Мустафа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=356",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "357",
+      "title": "Указ № 179 за назначаване за член на Комисията за защита от дискриминация Ирина Николова Мулешкова",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=357",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "358",
+      "title": "Указ № 189 за награждаване на Юлия Андреева Огнянова с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "359",
+      "title": "Указ № 190 за награждаване на Христо Костов Христов с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "360",
+      "title": "Указ № 191 за награждаване на Павел Христов Матев с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "361",
+      "title": "Указ № 192 за награждаване на Крикор Степан Азарян с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "362",
+      "title": "Указ № 193 за награждаване на Александър Йосифов Йосифов с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "363",
+      "title": "Указ № 194 за награждаване на атонския монах Пахомий с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "364",
+      "title": "Указ № 195 за награждаване на Антон Борисов Дяков с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "365",
+      "title": "Указ № 196 за награждаване на Димитър Николов Киров с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=365",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "366",
+      "title": "Указ № 197 за награждаване на акад. Иван Тодоров Тодоров с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "367",
+      "title": "Указ № 198 за награждаване на проф. Крумка Крумова Шарова с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=367",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "368",
+      "title": "Указ № 199 за награждаване на Мюмюн Салим Салим с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "369",
+      "title": "Указ № 200 за награждаване на Мария Стоичкова Младенова с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=369",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "370",
+      "title": "Указ № 201 за награждаване на Емил Младенов Субашиев с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "371",
+      "title": "Указ № 202 за награждаване на Пенко Иванов Рисков с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "372",
+      "title": "Указ № 211 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за акцизите и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "373",
+      "title": "Решение № 5 от 10 май 2005 г. по конституционно дело № 10 от 2004 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=373",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "374",
+      "title": "Постановление № 90 от 19 май 2005 г. за определяне нов размер на социалната пенсия за старост",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=374",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "375",
+      "title": "Постановление № 91 от 19 май 2005 г. за еднократно изплащане на допълнителна сума към пенсиите на ветераните от войните по повод 60-годишнината от края на Втората световна война",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=375",
+      "targetLawCodes": []
+    }
+  ]
+}

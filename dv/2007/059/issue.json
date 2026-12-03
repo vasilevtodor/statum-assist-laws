@@ -1,0 +1,215 @@
+{
+  "number": 59,
+  "year": 2007,
+  "publishedAt": "2007-07-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3950",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3950",
+      "textSha256": "d25ea34633bc6803a79ca586f28843f978aaf40fb0c4b3197916f2838178218d",
+      "path": "materials/3950.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "3951",
+      "title": "Граждански процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3951",
+      "textSha256": "bb6f525dc4fe2ff2a16247ce1c0e0f9c12971ba98835dbc11b4f57685780ddc2",
+      "path": "materials/3951.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3952",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Съединените американски щати за избягване на двойното данъчно облагане и предотвратяване отклонението от облагане с данъци на доходите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3952",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3953",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Парламентарната асамблея на Съвета на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3953",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3954",
+      "title": "Решение за избиране на секретар на Четиридесетото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3954",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3955",
+      "title": "Решение за попълване ръководството на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3955",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3956",
+      "title": "Решение за попълване състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3956",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3957",
+      "title": "Решение за промяна в състава на Комисията по политиката при бедствия и аварии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3958",
+      "title": "Решение за промяна в състава на Комисията за борба с корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3958",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3959",
+      "title": "Решение за попълване състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3959",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3960",
+      "title": "Решение за промяна в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3960",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3961",
+      "title": "Решение за попълване състава на Комисията по европейските въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3961",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3962",
+      "title": "Решение за попълване състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3962",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3963",
+      "title": "Решение за попълване състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3963",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3964",
+      "title": "Решение за приемане на Доклада за състоянието на отбраната и въоръжените сили през 2006 година",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3964",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3965",
+      "title": "Указ № 209 за освобождаване на генерал-майор Орлин Иванов Иванов от длъжността директор на служба “Сигурност - военна полиция и военно контраразузнаване” и от кадрова военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3965",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3966",
+      "title": "Указ № 210 за назначаване на полковник Николай Трайков Николов на длъжността директор на служба “Сигурност - военна полиция и военно контраразузнаване” и за удостояването му с висше военно звание “бригаден генерал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3966",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3967",
+      "title": "Указ № 211 за назначаване на Атанас Игнатов Младенов - извънреден и пълномощен посланик на Република България в Италианската република, и за извънреден и пълномощен посланик на Република България в Република Сан Марино със седалище в Рим",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3967",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3968",
+      "title": "Указ № 212 за назначаване на Сергей Пенчев Мичев - извънреден и пълномощен посланик на Република България в Мексиканските съединени щати, и за извънреден и пълномощен посланик на Република България в Република Хондурас със седалище в Мексико",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3968",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3969",
+      "title": "Решение № 8 от 12 юли 2007 г. по конституционно дело № 5 от 2007 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3969",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3970",
+      "title": "Решение № 469 от 10 юли 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - андезити, от находище “Крушевец”, община Созопол, област Бургас, на “Пътни строежи 2001” - АД, Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3971",
+      "title": "Решение № 470 от 10 юли 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - варовици, от находище “Чернево”, община Суворово, област Варна, на “Люляка” ­- ЕАД, Девня",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3971",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3972",
+      "title": "Решение № 471 от 10 юли 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали ­- трахити, от находище “Шилестия кайряк”, община Карнобат, област Бургас, на ЕТ “Явор - П - Петър Петров” ­ - Ямбол",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3972",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3973",
+      "title": "Наредба за изменение и допълнение на Наредба № Iз-1009 от 2006 г. за условията и реда за постъпване на държавна служба в МВР",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3974",
+      "title": "Инструкция № Iз-1209 от 2 юли 2007 г. за взаимодействие на органите на Национална служба “Пожарна безопасност и защита на населението” - МВР, с граждани и неправителствени организации",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3974",
+      "targetLawCodes": []
+    }
+  ]
+}

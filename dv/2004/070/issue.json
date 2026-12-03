@@ -1,0 +1,110 @@
+{
+  "number": 70,
+  "year": 2004,
+  "publishedAt": "2004-08-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "19410",
+      "title": "Закон за ратифициране на Заемното споразумение (Втори програмен заем за преструктуриране) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19411",
+      "title": "Закон за изменение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19411",
+      "textSha256": "5d498541466f33afabcbc59daeea7b416cee4a5f2af9c85f0aae25721553afba",
+      "path": "materials/19411.md",
+      "targetLawCodes": [
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "19423",
+      "title": "Закон за здравето",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19423",
+      "textSha256": "51946d422fce3a68bd7b25645ba8bb2a505c354fa5db2eedf44cf21b19bdeb95",
+      "path": "materials/19423.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19412",
+      "title": "Закон за ратифициране на договори между Република България и УниКредито Италиано С.П.А., Алианц А.Г., Банк Аустрия Кредитанщалт АГ и ОТП Банк РТ и “Банковата консолидационна компания” - АД, за поемане от държавата на задълженията на “Банковата консолидационна компания” - АД",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19412",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19413",
+      "title": "Закон за ратифициране на Споразумението за гаранция между правителството на Република България и Японската банка за международно сътрудничество по Споразумението за заем между “ТЕЦ “Марица-изток 2” - ЕАД, и Японската банка за международно сътрудничество за финансиране на проект “Рехабилитация на блокове 1 - 4 в “ТЕЦ “Марица-изток 2” - ЕАД”",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19413",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19414",
+      "title": "Европейска конвенция за опазване на археологическото наследство",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19414",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19424",
+      "title": "Споразумение между правителството на Република България и правителството на Република Казахстан за сътрудничество в борбата с тероризма, организираната престъпност, незаконния трафик на наркотични вещества, психотропни вещества, техните аналози и прекурсори и други престъпления",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19424",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19425",
+      "title": "Споразумение между правителството на Република България и правителството на Република Казахстан за сътрудничество в областта на здравеопазването и медицинската наука",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19425",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19415",
+      "title": "Наредба за изменение на Наредба № 14 от 1987 г. за курортните ресурси, курортните местности и курортите",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19415",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19426",
+      "title": "Наредба № 33 от 30 юли 2004 г. за видовете сечи и методите за тяхното провеждане",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19426",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19427",
+      "title": "Наредба № 7 от 30 юли 2004 г. за реда и начина за определяне на индивидуалните месечни работни заплати на персонала в средното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19427",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19416",
+      "title": "Инструкция № 2 от 5 юли 2004 г. за подготовката и обучението на децата, педагогическия, административния и помощен персонал в детските градини за безопасно поведение при бедствия, аварии, катастрофи и пожари",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19416",
+      "targetLawCodes": []
+    }
+  ]
+}

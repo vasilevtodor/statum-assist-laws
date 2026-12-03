@@ -1,0 +1,139 @@
+{
+  "number": 15,
+  "year": 2010,
+  "publishedAt": "2010-02-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "29904",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на безвъзмездна помощ по Програмата „Укрепване на Националната програма по туберкулоза в България“ между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29903",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Хашемитско кралство Йордания за международни автомобилни превози на пътници и товари, подписана на 3 декември 2007 г. в Аман",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29937",
+      "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29937",
+      "textSha256": "8128d91835213826c13345cb3c3a647ebb7fd503d2cb848024987b782acdeb54",
+      "path": "materials/29937.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZSPD"
+      ]
+    },
+    {
+      "idMat": "29936",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29936",
+      "textSha256": "b216f0348541d4d9e41c119d7f6a51a9c54ae718b28a0fd927bb40dd439992d3",
+      "path": "materials/29936.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3",
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "30012",
+      "title": "Закон за признаване, изпълнение и изпращане на решения за конфискация или отнемане и решения за налагане на финансови санкции",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30012",
+      "targetLawCodes": [],
+      "textSha256": "cb0da11342d5c4d0b83ca69a9bd092a234b4fa6960e5239cc64d2da1eaedfa4b",
+      "path": "materials/30012.md"
+    },
+    {
+      "idMat": "30013",
+      "title": "Закон за дейностите по предоставяне на услуги",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30013",
+      "targetLawCodes": [],
+      "textSha256": "9f6ae782e33dec14bfbed3765ec9cc7383ee1d8b056881a3f42e535453021aec",
+      "path": "materials/30013.md"
+    },
+    {
+      "idMat": "30011",
+      "title": "Закон за изменение и допълнение на Закона за управление на етажната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30011",
+      "textSha256": "886173b35f500fb881c508025c94c8f1ed7ffe3ba3942e03dd527d065830bb9b",
+      "path": "materials/30011.md",
+      "targetLawCodes": [
+        "ZUES"
+      ]
+    },
+    {
+      "idMat": "30108",
+      "title": "Указ № 29 за награждаване на г-н Алоис Микелсен с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30108",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30120",
+      "title": "Постановление № 18 от 18 февруари 2010 г. за изменение и допълнение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30121",
+      "title": "Постановление № 19 от 18 февруари 2010 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30121",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29605",
+      "title": "Решение № 49 от 4 февруари 2010 г. за приемане на Отчета за изпълнението на Националната статистичес­ка програма за 2009 г., приета с Реше­ние № 117 на Министерския съвет от 2009 г., и за дейността на Националния статистически институт през 2009 г. и приемане на Национална статистическа програма за 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30195",
+      "title": "Наредба за изменение и допълнение на Наредба № 28 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Подпомагане на полупазарни стопанства в процес на преструктуриране“ от Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30235",
+      "title": "Наредба № 3 от 19 февруари 2010 г. за специфичните изисквания и контрола, осъществяван от митническите органи върху средствата за измерване на акцизни стоки",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30235",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "30237",
+      "title": "Решение № НС-256 от 19 февруари 2010 г. за изпълнение на Решение № 2 от 16 февруари 2010 г. на Конституционния съд на Република България по конституционно дело № 10 от 2009 г.",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30237",
+      "targetLawCodes": []
+    }
+  ]
+}

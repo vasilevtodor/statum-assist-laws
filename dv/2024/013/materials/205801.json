@@ -1,0 +1,13 @@
+{
+  "idMat": "205801",
+  "title": "Закон за изменение и допълнение на Закона за пътищата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=205801",
+  "textSha256": "15678dd070e6225ea5142e00f607e9f03a0b1c974a4f763e40457728e990e6bf",
+  "path": "materials/205801.md",
+  "targetLawCodes": [
+    "ZP3",
+    "ZDP"
+  ]
+}

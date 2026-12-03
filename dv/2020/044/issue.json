@@ -1,0 +1,45 @@
+{
+  "number": 44,
+  "year": 2020,
+  "publishedAt": "2020-05-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "148005",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148005",
+      "textSha256": "0c2a725962b9aa8186740184377e851dae7521b90fc4b7929c20b0b79e8939bd",
+      "path": "materials/148005.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZQRB",
+        "KT",
+        "ZDS3",
+        "ZDS2",
+        "ZZRK",
+        "ZKN",
+        "ZV3",
+        "ZADS",
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "147993",
+      "title": "Решение за изменение на Решение за работата на Народното събрание по време на извънредното положение, обявено с Решение на Народното събрание (ДВ, бр. 22 от 2020 г.), обн., ДВ, бр. 26 от 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148013",
+      "title": "Указ № 88 за награждаване на проф. Николай Жечев Николов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148013",
+      "targetLawCodes": []
+    }
+  ]
+}

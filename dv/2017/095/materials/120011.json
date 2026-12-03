@@ -1,0 +1,18 @@
+{
+  "idMat": "120011",
+  "title": "Закон за изменение и допълнение на Закона за Комисията за финансов надзор",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120011",
+  "textSha256": "a7a5a5a4c785d4a94032f5bac2b738bc973e57b8d2286bcac9f8efed6ca21c57",
+  "path": "materials/120011.md",
+  "targetLawCodes": [
+    "ZKFN",
+    "ZDKISD",
+    "ZPPCK",
+    "ZPMSPZ",
+    "ZPFI",
+    "KZ",
+    "ZDNFK"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "number": 67,
+  "year": 2026,
+  "publishedAt": "2026-07-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "244694",
+      "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244694",
+      "textSha256": "140d550998962f280ff2043471941ddf9876b45e791cfc9c8cbdcabd0cf07fa6",
+      "path": "materials/244694.md",
+      "targetLawCodes": [
+        "ZKI",
+        "ZBN",
+        "ZBBR",
+        "ZBNB",
+        "ZVPKII",
+        "ZGVB",
+        "ZDKISD",
+        "ZDSSIC",
+        "ZKFN",
+        "ZLOKKK",
+        "ZZLD",
+        "ZPFI",
+        "ZPUPS",
+        "ZS3",
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "244845",
+      "title": "Закон за денонсиране на Договора към Европейската енергийна харта и Протокола за енергоефективност и свързаните с нея природозащитни аспекти, подписани на 17 декември 1994 г. в Лисабон",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244845",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244905",
+      "title": "Закон за ратифициране на Споразумението относно тълкуването и прилагането на Договора за Енергийната харта, подписано на 18 февруари 2026 г. в Брюксел",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244905",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244967",
+      "title": "Решение за избиране на председател на Държавна агенция „Национална сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244967",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244975",
+      "title": "Решение за разрешаване пребиваването на територията на Република България на военнослужещи и авиационна техника от въоръжените сили на Съединените американски щати, които ще осигуряват подкрепа на операции на Съединените американски щати в Близкия Изток",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244975",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244976",
+      "title": "Решение за избиране на член на Комисията за противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244974",
+      "title": "Указ № 268 за назначаване на Павел Тодоров Гайдаров за член на Комисията за противодействие на корупцията",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244974",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244977",
+      "title": "Постановление № 89 от 22 юли 2026 г. за изменение на Устройствения правилник на Държавната агенция за закрила на детето – приложение № 1 към чл. 1 от Постановление № 38 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244794",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2002 г. за условията и реда за придобиване и признаване на правоспособност по заваряване",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244846",
+      "title": "Наредба № 10 от 16 юли 2026 г. за изискванията към капиталовата база на пенсионноосигурителното дружество, минималните ликвидни средства на дружеството и на управляваните от него фондове и неговата оздравителна програма",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244846",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244883",
+      "title": "Наредба № 33 от 16 юли 2026 г. за индивидуалните заявления за участие във фонд за допълнително задължително пенсионно осигуряване и за възобновяване на осигуряването в универсален пенсионен фонд",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244883",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244884",
+      "title": "Наредба № 52 от 16 юли 2026 г. за реда и начина за отчисляване на таксите по чл. 123ц, ал. 1, чл. 201, ал. 1, т. 2 и чл. 256, ал. 1, т. 3 от Кодекса за социално осигуряване, събирани от пенсионноосигурителните дружества",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244884",
+      "targetLawCodes": []
+    }
+  ]
+}

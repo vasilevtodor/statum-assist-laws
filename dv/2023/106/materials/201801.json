@@ -1,0 +1,17 @@
+{
+  "idMat": "201801",
+  "title": "Закон за изменение на Данъчно-осигурителния процесуален кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201801",
+  "textSha256": "f2888e377586286ac937f5284f54abaae1661046f38e4403e2cdcf0608ba47d5",
+  "path": "materials/201801.md",
+  "targetLawCodes": [
+    "ZADS",
+    "ZT2",
+    "ZDKISD",
+    "KT",
+    "ZOZZ",
+    "ZEVI"
+  ]
+}

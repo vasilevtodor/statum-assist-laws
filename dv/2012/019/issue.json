@@ -1,0 +1,140 @@
+{
+  "number": 19,
+  "year": 2012,
+  "publishedAt": "2012-03-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "61951",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61951",
+      "textSha256": "01e460f5af845dfed0071064a79f16c921c2282a4bdbb82bca9190884e65647e",
+      "path": "materials/61951.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61950",
+      "title": "Закон за допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61950",
+      "textSha256": "2e77fee4e7fedcdcb8958b86984c66ed1ed4a0ddebc341a1d66f879016076663",
+      "path": "materials/61950.md",
+      "targetLawCodes": [
+        "ZANN"
+      ]
+    },
+    {
+      "idMat": "62192",
+      "title": "Постановление № 46 от 28 февруари 2012 г. за изменение и допълнение на Наредбата за лицензиране на дейностите в енергетиката, приета с Постановление № 124 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62192",
+      "textSha256": "223891c7ca8f6020c403653a68fad898220265eb3300924fb09da7656511b795",
+      "path": "materials/62192.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62304",
+      "title": "Постановление № 47 от 1 март 2012 г. за изменение и допълнение на Наредбата за работното време, почивките и отпуските, приета с Постановление № 72 на Министерския съвет от 1986 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62304",
+      "textSha256": "c03e9915955b2c5999b53436e84aa311bb80e832787c2d9e09a427934954bad5",
+      "path": "materials/62304.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62305",
+      "title": "Решение № 157 от 1 март 2012 г. за признаване на сдружение „Национален център за рехабилитация на слепи“ за представителна организация на национално равнище в Националния съвет за интеграция на хората с увреждания",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62305",
+      "textSha256": "5ab728b0cff2b37910dc1e32c039db320c8910ff46783320b0ddf5fb0f4d3855",
+      "path": "materials/62305.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62005",
+      "title": "Договор между правителството на Република България и правителството на Кралство Бахрейн за насърчаване и защита на инвестициите",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62005",
+      "textSha256": "ff4d7caac8a49daec71f04efb075e70cc47d54b5be78e215d02ded9fb28a413b",
+      "path": "materials/62005.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62070",
+      "title": "Споразумение за участието на Република България и Румъния в Европейското икономическо пространство и Заключителeн акт",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62070",
+      "textSha256": "b24ed19d3fa82aed91e5a6dc9a7609eba6cb728a6c91e2b94d6c8c61a6590339",
+      "path": "materials/62070.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61684",
+      "title": "Наредба № 51 от 25 януари 2012 г. за придобиване на квалификация по професията „Организатор интернет приложения“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61684",
+      "textSha256": "a4724da758dc448c71d1513f9be09c60d4fd656e9080146befcfec4ddaec41d1",
+      "path": "materials/61684.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61718",
+      "title": "Наредба № 52 от 25 януари 2012 г. за придобиване на квалификация по професията „Работник в растениевъдството“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61718",
+      "textSha256": "d72a951f435663fca3410b0e7907d3784720cce84b43c52ac6e3c0d60ace5911",
+      "path": "materials/61718.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61719",
+      "title": "Наредба № 53 от 25 януари 2012 г. за придобиване на квалификация по професията „Организатор на спортни прояви и първенства“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61719",
+      "textSha256": "2c03c81ad9ef8a0652faad16b53aab5c71043d83203085a02bafb68d4387e49d",
+      "path": "materials/61719.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61806",
+      "title": "Наредба № 54 от 25 януари 2012 г. за придобиване на квалификация по професията „Помощник-инструктор по фитнес“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61806",
+      "textSha256": "fbf669e48863dd7b0938e1a08ab2365c1b3787f5efbf3ffc506fbfafa0e3b261",
+      "path": "materials/61806.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61823",
+      "title": "Наредба № 55 от 25 януари 2012 г. за придобиване на квалификация по професията „Помощник-треньор“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61823",
+      "textSha256": "47722a240e02ca0abcbd55d761979dfbe3a7716bcc408dcecb70eff18d5d553d",
+      "path": "materials/61823.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61824",
+      "title": "Наредба № 56 от 25 януари 2012 г. за придобиване на квалификация по професията „Маникюрист-педикюрист“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61824",
+      "textSha256": "74381f58fb86bffc47105bcc6ed2924b5bd3ddf03502d18e46422252351e6906",
+      "path": "materials/61824.md",
+      "targetLawCodes": []
+    }
+  ]
+}

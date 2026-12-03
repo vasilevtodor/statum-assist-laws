@@ -1,0 +1,130 @@
+{
+  "number": 66,
+  "year": 2023,
+  "publishedAt": "2023-08-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "197682",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197682",
+      "textSha256": "6157bb82644c4ef741a340798bfbb7bc062b6c26fd5c576d9237e975a86e6df0",
+      "path": "materials/197682.md",
+      "targetLawCodes": [
+        "ZMSP",
+        "ZOZ",
+        "ZSV",
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "197785",
+      "title": "Закон за изменение и допълнение на Закона за защита от домашното насилие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197785",
+      "textSha256": "abfd3508806d69b6278dc56c9411e95639a294b6f1548cd7415c10a5707b68ca",
+      "path": "materials/197785.md",
+      "targetLawCodes": [
+        "ZPP2",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "197925",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197925",
+      "targetLawCodes": [],
+      "textSha256": "c6a8f632556bad05101f0253c7269d79874376ee604cd61c0aaaba99d400450a",
+      "path": "materials/197925.md"
+    },
+    {
+      "idMat": "197926",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197926",
+      "targetLawCodes": [],
+      "textSha256": "abfdc5b0ab9e5579c42ddabc7229e365eac127a7e8427eb0539972b24d847951",
+      "path": "materials/197926.md"
+    },
+    {
+      "idMat": "198020",
+      "title": "Закон за държавния бюджет на Република България за 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198020",
+      "textSha256": "61e3f719a9ebc6163b77df5fb9768500b29abdc77aa9ac2b32e7997789490385",
+      "path": "materials/198020.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197922",
+      "title": "Решение за попълване състава на Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197923",
+      "title": "Решение за попълване ръководството на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198040",
+      "title": "Решение за избиране на председател на Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "198041",
+      "title": "Решение за избор на управител на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=198041",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197944",
+      "title": "Постановление № 105 от 27 юли 2023 г. за приемане на Наредба за определяне на условията и правилата за предоставяне на подкрепа чрез финансови инструменти, комбинирането на финансови инструменти с безвъзмездна финансова помощ, изпълнението на финансовите инструменти и правилата за управление и контрол",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197944",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197946",
+      "title": "Наредба № 11 от 28 юли 2023 г. за условията и реда за предоставяне на спешна финансова помощ на земеделски стопани, отглеждащи слънчоглед",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197920",
+      "title": "Решение № 1948-НС от 27 юли 2023 г. относно обявяване на Димитрина Любомирова Хаджиева-Недина за народен представител от Първи изборен район – Благоевградски, в Четиридесет и деветото Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197920",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "197921",
+      "title": "Решение № 1949-НС от 27 юли 2023 г. относно обявяване на Валентин Йовков Тончев за народен представител от Двадесет и шести изборен район – Софийски, в Четиридесет и деветото Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=197921",
+      "targetLawCodes": []
+    }
+  ]
+}

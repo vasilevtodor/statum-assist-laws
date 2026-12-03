@@ -1,0 +1,108 @@
+{
+  "number": 33,
+  "year": 2009,
+  "publishedAt": "2009-04-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "19985",
+      "title": "Закон за изменение и допълнение на Закона за задълженията към Международния фонд за обезщетение при щети, причинени от замърсяване с нефт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19985",
+      "textSha256": "3a7b43ea367928c5db63671fcdb9a109adc42c3034b0c9d940727f2eb050a2e7",
+      "path": "materials/19985.md",
+      "targetLawCodes": [
+        "ZZMFOX"
+      ]
+    },
+    {
+      "idMat": "19918",
+      "title": "Закон за ратифициране на Изменение № 2 на Споразумението от 9 април 2002 г. за финансиране на работите и проучванията на мост на река Дунав между Видин и Калафат между правителството на Република България и Френската агенция за развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19918",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19902",
+      "title": "Закон за ратифициране на Меморандума за разбирателство относно бъдещето на Здравната мрежа на страните от Югоизточна Европа в рамките на Процеса за сътрудничество в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19923",
+      "title": "Закон за ратифициране на Споразумението за изменение, допълнение и продължаване действието на Споразумението за предоставяне на безвъзмездна помощ по Програма “Превенция и контрол на ХИВ/СПИН в България” между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19977",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и Световната организация по здравеопазване на животните (OIE) за учредяване на Регионално представителство на OIE за Източна Европа в София",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20036",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20036",
+      "textSha256": "b6ee80f199761547b404768da66ff44cf8d24a18e74fc56fa9d424c01cc3353f",
+      "path": "materials/20036.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "20035",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20035",
+      "textSha256": "9f6060a50c0021fe915509f88004e02bd3496903298770ec7aef7e63cfe547a4",
+      "path": "materials/20035.md",
+      "targetLawCodes": [
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "20203",
+      "title": "Указ № 110 за насрочване на избори за Народно събрание на 5 юли 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20204",
+      "title": "Указ № 111 за назначаване на Централна избирателна комисия за произвеждане на избори за народни представители на 5 юли 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20204",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20205",
+      "title": "Указ № 112 за определяне на месечно възнаграждение на членовете на Централната избирателна комисия за периода на изборите за Четиридесет и първо Народно събрание",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20205",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20206",
+      "title": "Указ № 113 за определяне номерацията, наименованията и границите на избирателните райони за произвеждане на избори за народни представители на 5 юли 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20206",
+      "targetLawCodes": []
+    }
+  ]
+}

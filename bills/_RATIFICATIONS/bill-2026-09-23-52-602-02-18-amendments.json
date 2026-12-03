@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167565",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167565",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-18.rtf",
+    "filename": "52-602-02-18.rtf",
+    "expectedSignature": "52-602-02-18",
+    "pdfSha256": "875388cf0c27d98765fb9b7ffd8ec80209c0f16cecea660d9fab4351a693e6b8",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "a67b1fd4b4ec42ad7ee4b0560811f5e695b1d718b52f03440064e9f128398ea7",
+    "normalizedTextHash": "2d84e9f7ae08587dc8c3168b3981697e4f0ed3012edd9a192e4c3f1f40a5f9f1",
+    "parliamentTitle": "Законопроект за ратифициране на Споразумението за засилено партньорство и сътрудничество между Европейския съюз и неговите държави членки, от една страна, и Република Узбекистан, от друга страна",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-29T08:23:49.624Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното одобрение (ратификация) на ново споразумение за сътрудничество между Европейския съюз и Република Узбекистан. Това е важна стъпка за актуализиране на отношенията между двете страни, която заменя остаряло споразумение от 1996 г. с модерна правна рамка.\n\n* **Официално одобрение**: България ратифицира споразумението, за да може то да влезе в сила и да започне да действа.\n* **По-тясно сътрудничество**: Новият договор разширява обхвата на партньорството в ключови области, отразявайки съвременните политически и икономически реалности.\n* **Замяна на старата рамка**: Документът отменя споразумението от 1999 г., като поставя по-амбициозни цели за бъдещите отношения между ЕС и Узбекистан.",
+    "en": "The proposed legislation seeks the formal approval (ratification) of a new partnership and cooperation agreement between the European Union and the Republic of Uzbekistan. This move is designed to modernize diplomatic and economic ties, replacing an outdated 1996 agreement with a contemporary legal framework.\n\n* **Formal Ratification**: Bulgaria is officially endorsing the agreement to enable its full implementation and legal effect.\n* **Enhanced Partnership**: The new treaty expands the scope of cooperation across various sectors, aligning the relationship with current geopolitical and economic developments.\n* **Modernization of Ties**: By superseding the 1999 agreement, this framework establishes a more ambitious and relevant basis for long-term collaboration between the EU and Uzbekistan."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

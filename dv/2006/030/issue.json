@@ -1,0 +1,240 @@
+{
+  "number": 30,
+  "year": 2006,
+  "publishedAt": "2006-04-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1654",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1654",
+      "textSha256": "13a48bcdde8e83fdce3add519ec393697faf445e5e7bc310b91460e0d59f1175",
+      "path": "materials/1654.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZVO",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "1655",
+      "title": "Административнопроцесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1655",
+      "targetLawCodes": [],
+      "textSha256": "b50739e9d37ef75c3ccbb60dfede0dd7be5fe87059777ac6a32304346579e91f",
+      "path": "materials/1655.md"
+    },
+    {
+      "idMat": "1656",
+      "title": "Решение за промени в състава и ръководството на Комисията по парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1656",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1657",
+      "title": "Решение за промени в състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1657",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1658",
+      "title": "Решение за промени в състава на Комисията по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1658",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1659",
+      "title": "Решение за промени в състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1660",
+      "title": "Решение за промени в състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1661",
+      "title": "Решение за промени в състава на Комисията по местно самоуправление, регионална политика и благоустройство",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1662",
+      "title": "Решение за промени в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1662",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1663",
+      "title": "Решение за промяна в състава на Комисията по гражданското общество и медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1664",
+      "title": "Решение за попълване състава на Комисията по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1665",
+      "title": "Решение за попълване състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1665",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1666",
+      "title": "Решение за попълване състава на Комисията по отбраната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1667",
+      "title": "Решение за попълване състава на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1667",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1668",
+      "title": "Указ № 99 за назначаване на Венелин Димитров Лазаров за извънреден и пълномощен посланик на Република България в Ливанската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1669",
+      "title": "Постановление № 69 от 31 март 2006 г. за изменение на Постановление № 204 на Министерския съвет от 1999 г. за определяне на второстепенни разпоредители с бюджетни кредити към министъра на културата и за преобразуване и закриване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1670",
+      "title": "Постановление № 70 от 3 април 2006 г. за изменение на Устройствения правилник на Министерството на културата, приет с Постановление № 58 на Министерския съвет от 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1671",
+      "title": "Постановление № 71 от 3 април 2006 г. за изменение и допълнение на Правилника за прилагане на Закона за държавните помощи, приет с Постановление № 117 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1672",
+      "title": "Решение № 167 от 28 март 2006 г. за определяне на спечелилия конкурса кандидат за предоставяне на концесия за част от минералната вода, обект ­- изключителна държавна собственост, от находище “Велинград -­ Чепино”, Велинград, община Велинград, област Пазарджик",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1673",
+      "title": "Конвенция № 181 на Международната организация на труда относно частните бюра (агенции) по труда, 1997 г.",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1673",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1674",
+      "title": "Договор между правителството на Република България и правителството на Руската федерация за насърчаване и взаимна защита на инвестициите",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1675",
+      "title": "Протокол между правителството на Република България и правителството на Руската федерация към Договора между правителството на Република България и правителството на Руската федерация за насърчаване и взаимна защита на инвестициите",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1676",
+      "title": "Споразумение между правителството на Република България и правителството на Република Македония за обмен и взаимна защита на класифицираната информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1677",
+      "title": "Програма за сътрудничество в областта на науката, образованието и културата между правителството на Република България и правителството на Република Кипър за периода 2005 ­- 2007 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1677",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1678",
+      "title": "Наредба за изменение и допълнение на Наредба № I-167 от 2004 г. за определяне на категорията служители, осъществяващи правомощията си в униформено облекло, неговия вид и модел, реда за предоставянето му, както и другите принадлежности, свързани с изпълнението на служебните задължения на служителите, върху които са поставени символи и отличителни знаци на структурните звена на Министерството на вътрешните работи по чл. 208, ал. 2 ЗМВР",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1678",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1679",
+      "title": "Наредба № 34 от 23 март 2006 г. за изискванията за извършване на проверки на животни, зародишни продукти, странични животински продукти и продукти, получени от тях, при обмен между Република България и държавите -­ членки на Европейския съюз",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1679",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1680",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2001 г. за разпределение на учебното време за достигане на общообразователния минимум по класове, етапи и степени на образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1680",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52763",
+      "title": "Поправка в Наредба № 32 от 23 март 2006 г. на Министерството на земеделието и горите за окачествяване, съхраняване и предлагане на пазара на месо и субпродукти от домашни птици (ДВ, бр. 29 от 7 април 2006 г.)",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52763",
+      "targetLawCodes": []
+    }
+  ]
+}

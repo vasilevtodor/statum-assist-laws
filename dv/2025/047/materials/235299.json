@@ -1,0 +1,16 @@
+{
+  "idMat": "235299",
+  "title": "Закон за изменение и допълнение на Закона за енергията от възобновяеми източници",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235299",
+  "textSha256": "60d2d8de1ccac5c78d8db39d3bf3d04421e8042cbfe206aef9c7ab5a4bd0b1d7",
+  "path": "materials/235299.md",
+  "targetLawCodes": [
+    "ZEVI",
+    "ZE",
+    "ZEE",
+    "ZUT",
+    "ZDS2"
+  ]
+}

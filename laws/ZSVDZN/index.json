@@ -1,0 +1,51 @@
+{
+  "law_code": "ZSVDZN",
+  "law_title": "Закон за съхранение на въглероден диоксид в земните недра",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2012-02-17",
+      "path": "versions/2012-02-17.md"
+    },
+    {
+      "date": "2012-10-26",
+      "path": "versions/2012-10-26.md",
+      "diff_from_prev": "diffs/2012-02-17_to_2012-10-26.diff"
+    },
+    {
+      "date": "2015-02-20",
+      "path": "versions/2015-02-20.md",
+      "diff_from_prev": "diffs/2012-10-26_to_2015-02-20.diff"
+    },
+    {
+      "date": "2018-01-19",
+      "path": "versions/2018-01-19.md",
+      "diff_from_prev": "diffs/2015-02-20_to_2018-01-19.diff"
+    },
+    {
+      "date": "2018-03-27",
+      "path": "versions/2018-03-27.md",
+      "diff_from_prev": "diffs/2018-01-19_to_2018-03-27.diff"
+    },
+    {
+      "date": "2020-09-08",
+      "path": "versions/2020-09-08.md",
+      "diff_from_prev": "diffs/2018-03-27_to_2020-09-08.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2020-09-08_to_2023-10-06.diff"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2026-02-10.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+    }
+  ]
+}

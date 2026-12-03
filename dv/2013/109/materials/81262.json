@@ -1,0 +1,14 @@
+{
+  "idMat": "81262",
+  "title": "Закон за изменение на Закона за общинската собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81262",
+  "textSha256": "5d54261070625ac8a0222f43557d595c2b787be953d20e7040970c6df6b39bd2",
+  "path": "materials/81262.md",
+  "targetLawCodes": [
+    "ZOS",
+    "ZDS2",
+    "ZUT"
+  ]
+}

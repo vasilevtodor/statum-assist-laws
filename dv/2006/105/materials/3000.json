@@ -1,0 +1,12 @@
+{
+  "idMat": "3000",
+  "title": "Закон за допълнение на Закона за пътищата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3000",
+  "textSha256": "88fb64b473cb8f7a94fb7b176bd0c55486b4fc9cf64dd39d6eab5891325c807a",
+  "path": "materials/3000.md",
+  "targetLawCodes": [
+    "ZP3"
+  ]
+}

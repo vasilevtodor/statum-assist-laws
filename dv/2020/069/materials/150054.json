@@ -1,0 +1,25 @@
+{
+  "idMat": "150054",
+  "title": "Закон за изменение и допълнение на Закона за военното разузнаване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150054",
+  "textSha256": "1e8bccfb7f346af3cd3a6b98a7f84f042147bade2e0190d3f3761a74a0e8985e",
+  "path": "materials/150054.md",
+  "targetLawCodes": [
+    "ZVR",
+    "ZOVSRB",
+    "ZRVSRB",
+    "ZUFSZN",
+    "ZZKI",
+    "ZNSO",
+    "ZSRS",
+    "ZK",
+    "ZEU",
+    "ZMSIP",
+    "ZDRDOP",
+    "ZES",
+    "ZPT",
+    "ZDP"
+  ]
+}

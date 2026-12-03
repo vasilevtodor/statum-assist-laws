@@ -1,0 +1,122 @@
+{
+  "number": 45,
+  "year": 2011,
+  "publishedAt": "2011-06-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "51766",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51766",
+      "textSha256": "c7487c4a1f4083d6218b14e0d26e74b24212c4ff59877f0401619853823637df",
+      "path": "materials/51766.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "51767",
+      "title": "Закон за изменение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51767",
+      "textSha256": "0fe4237704035bec63e0343a999584dd746663e4480ccd48dea87db17fe13bd8",
+      "path": "materials/51767.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZSV",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "52175",
+      "title": "Решение за промяна в състава на постоянната Комисия по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52175",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52176",
+      "title": "Решение за промяна в състава на постоянната Комисия по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52176",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52177",
+      "title": "Решение за приемане на Правила за процедурата относно обсъждане и приемане на Законопроекта за изменение и допълнение на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52177",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52178",
+      "title": "Решение за отпускане на пенсия за особени заслуги към държавата и нацията на Росица Баталова",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52178",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52179",
+      "title": "Решение за отпускане на пенсия за особени заслуги към държавата и нацията на Рангел Вълчанов",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52179",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "52275",
+      "title": "Решение по Доклада за дейността на Комисията за установяване на имущество, придобито от престъпна дейност за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=52275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51856",
+      "title": "Решение № 7 от 31 май 2011 г. по конституционно дело № 21 от 2010 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51856",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51915",
+      "title": "Постановление № 155 от 6 юни 2011 г. за определяне на условията, критериите и реда за финансово подпомагане на общините за достъпа им до финансиране от Фонда за органите на местното самоуправление в България „ФЛАГ“ – ЕАД",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51217",
+      "title": "Меморандум за разбирателство относно изпълнението на Норвежката програма за сътрудничество за икономически растеж и устойчиво развитие в България между Република България (по-нататък наричана за краткост „България“) и Кралство Норвегия (по-нататък наричано за краткост „Норвегия“, заедно по-нататък наричани за краткост „страните“)",
+      "issuer": "Министър по управление на средствата от Европейския съюз",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51217",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51218",
+      "title": "Меморандум за разбирателство относно изпълнението на Финансовия механизъм на Европейското икономическо пространство 2004 – 2009 между Република България (наричана по-нататък „страна-бенефициент“) и Исландия, Княжество Лихтенщайн и Кралство Норвегия (наричани по-нататък „страни от ЕАСТ (Европейска асоциация за свободна търговия)“, заедно наричани по-нататък „страни“)",
+      "issuer": "Министър по управление на средствата от Европейския съюз",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51835",
+      "title": "Наредба № 25 от 24 август 2010 г. за придобиване на квалификация по професия „Сержант (Старшина за Военноморските сили) – техник“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51835",
+      "targetLawCodes": []
+    }
+  ]
+}

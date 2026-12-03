@@ -1,0 +1,226 @@
+{
+  "number": 97,
+  "year": 2025,
+  "publishedAt": "2025-11-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "238595",
+      "title": "Закон за ратифициране на Изменение и допълнение № 2 (Amendment 2) на Международен договор (LOA) BU-P-AAD „Sidewinder AIM 9X Блок II ракети, свързани материали и услуги“ (Sidewinder AIM 9X Block II Missiles, associated material and services)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238595",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238910",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238910",
+      "textSha256": "291bc55ddf54f61c47b9c8a5966f1c193d02048d3dd27b6ffc10a2168e797189",
+      "path": "materials/238910.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "238909",
+      "title": "Закон за изменение и допълнение на Закона за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238909",
+      "textSha256": "4f1e3d5ce5fa4b41fb00478e32d5ff3ed9739caa3c6c88214c94e7e7d3643870",
+      "path": "materials/238909.md",
+      "targetLawCodes": [
+        "ZEE",
+        "ZEVI",
+        "ZKPO",
+        "ZOD",
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "238911",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238911",
+      "textSha256": "384b37531184ab8b8269f9d5eca4664702a963870b84c544f118ac826d2d47b9",
+      "path": "materials/238911.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238932",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238932",
+      "textSha256": "8393328647a900763bdae47240e403fbe3976e4b509744c5c58096c22b8265b6",
+      "path": "materials/238932.md",
+      "targetLawCodes": [
+        "ZARIDS"
+      ]
+    },
+    {
+      "idMat": "238914",
+      "title": "Указ № 214 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България, приет от 51-вото Народно събрание на 30 октомври 2025 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238915",
+      "title": "Указ № 215 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход, приет от 51-вото Народно събрание на 7 ноември 2025 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238788",
+      "title": "Решение № 10 от 4 ноември 2025 г. по конституционно дело № 32 от 2024 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238788",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238882",
+      "title": "Постановление № 240 от 11 ноември 2025 г. за приемане на Тарифа за таксите, които се събират от Българската агенция по безопасност на храните",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238882",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238740",
+      "title": "Споразумение за изменение на Допълнителната договореност към Споразумението между правителството на Република България и Международната организация на франкофонията (МОФ) относно създаването в София на структура на Организацията и нейните привилегии и имунитети на българска територия, подписана на 9 октомври 2015 г. в гр. Ереван, което е подписано на 11 юли 2025 г. в гр. София",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238740",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238700",
+      "title": "Наредба за изменение на Наредба № 8121з-347 от 2014 г. за условията и реда за награждаване на служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238699",
+      "title": "Наредба за изменение на Наредба № 8121з-882 от 2014 г. за реда и условията за осъществяване на държавен противопожарен контрол",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238699",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238701",
+      "title": "Наредба за изменение на Наредба № 8121з-1175 от 2015 г. за условията и реда за осигуряване на държавните служители в Министерството на вътрешните работи на работно и униформено облекло, друго вещево имущество и снаряжение и ежегодно парична сума за облекло на неносещите униформа държавни служители",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238701",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238686",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2019 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238686",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238738",
+      "title": "Наредба № 66 от 6 ноември 2025 г. за придобиване на квалификация по професията „Боуен техника“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238738",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238718",
+      "title": "Наредба за изменение на Наредба № 7 от 1997 г. за продажба на движими вещи – частна държавна собственост",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238670",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 16 юли 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238671",
+      "title": "Наредба за допълнение на Наредба № 7 от 24 април 2014 г. за организацията и управлението на рисковете в банките",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238672",
+      "title": "Наредба за отменяне на Наредба № 21 от 26 ноември 2015 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238673",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 29 септември 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238673",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238674",
+      "title": "Наредба за изменение на Наредба № 30 от 2024 г. за изчисляване размера на дължимите от банките премийни вноски по Закона за гарантиране на влоговете в банките",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238674",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238851",
+      "title": "Решение № 7062 от 10 юни 2024 г. по административно дело № 2788 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238851",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238852",
+      "title": "Решение № 13203 от 5 декември 2024 г. по административно дело № 8906 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238852",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238656",
+      "title": "Решение № 7296 от 3 юли 2025 г. по административно дело № 11718 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238656",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "238657",
+      "title": "Решение № 10666 от 30 октомври 2025 г. по административно дело № 8042 от 2025 г. 125",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238657",
+      "targetLawCodes": []
+    }
+  ]
+}

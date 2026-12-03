@@ -1,0 +1,38 @@
+{
+  "number": 1,
+  "year": 2000,
+  "publishedAt": "2000-01-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200000101",
+      "title": "Закон за държавния бюджет на Република България за 2000 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "51007a92e5467e842260c252f327a2d748d75b5823db5bbb301eaa65ee68c9a1",
+      "path": "materials/99200000101.md"
+    },
+    {
+      "idMat": "99200000102",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2000 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "360af768131adbf4aa9bf7b68f75b3d76a2b476c996357b0dec53365be05297f",
+      "path": "materials/99200000102.md"
+    },
+    {
+      "idMat": "99200000103",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2000 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1cc24c9204d110a16a530a0aa09429d24f3cae9f7e2fbafa1a93871badb4f74d",
+      "path": "materials/99200000103.md"
+    }
+  ]
+}

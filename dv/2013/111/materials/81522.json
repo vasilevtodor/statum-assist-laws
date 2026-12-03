@@ -1,0 +1,12 @@
+{
+  "idMat": "81522",
+  "title": "Закон за изменение на Кодекса за социално осигуряване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=81522",
+  "textSha256": "ccb3cd0bec3f69d181b419325eac9c73039d87b9ece88224557290c8daec0c78",
+  "path": "materials/81522.md",
+  "targetLawCodes": [
+    "KSOI"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "number": 13,
+  "year": 2010,
+  "publishedAt": "2010-02-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "29683",
+      "title": "Закон за изменение и допълнение на Закона за експортния контрол на оръжия и изделия и технологии с двойна употреба",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29683",
+      "textSha256": "3f0482ee4641ae46fa717b31701db56fea9922c3448392848dc0d35fa7e3277c",
+      "path": "materials/29683.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29663",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29663",
+      "textSha256": "19755dda990c856e28d73a0f384ba4dc04e31b4df12a3a0da6df5c89a01679df",
+      "path": "materials/29663.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29664",
+      "title": "Закон за допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29664",
+      "textSha256": "ee1837a52c920595ed1b75c08caaf88a35095b32654009820003bea742a51904",
+      "path": "materials/29664.md",
+      "targetLawCodes": [
+        "ZZRK"
+      ]
+    },
+    {
+      "idMat": "29935",
+      "title": "Решение относно вътрешни правила на Постоянно действащата подкомисия към Комисията по правни въпроси, която осъществява парламентарен контрол и наблюдение на процедурите по разрешаване, прилагане и използване на специалните разузнавателни средства, съхраняването и унищожаването на получената чрез тях информация, както и за защита на правата и свободите на гражданите срещу незаконосъобразното използване на специални разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29844",
+      "title": "Указ № 19 за награждаване на Слободан Благоя Гавриловски с орден „За храброст“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29844",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29845",
+      "title": "Указ № 20 за награждаване на Гордана Младен Руфчевска с орден „За храброст“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29845",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29846",
+      "title": "Указ № 21 за награждаване на Георги Никола Костовски с орден „За храброст“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29846",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29847",
+      "title": "Указ № 22 за награждаване на Никола Михаил Костовски с орден „За храброст“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29847",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29848",
+      "title": "Указ № 23 за награждаване на Александър Гоце Мойсоски с орден „За храброст“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29848",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29731",
+      "title": "Постановление № 14 от 9 февруари 2010 г. за изменение и допълнение на Постановление № 194 на Министерския съвет от 2007 г. за управление на изпълнението на инфраструктурни проекти, финансирани със средства от Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29731",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29850",
+      "title": "Постановление № 15 от 11 февруари 2010 г. за изменение и допълнение на Наредбата за условията и реда за засаждане на нови лозя, презасаждане, присаждане и изкореняване на съществуващи лозя, приета с Постановление № 178 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29850",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29851",
+      "title": "Постановление № 16 от 11 февруари 2010 г. за предоставяне на хуманитарна помощ на Детския фонд на Организацията на обединените нации (УНИЦЕФ) за кампанията „Надежда за децата на Хаити“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29851",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29743",
+      "title": "Решение № 61 от 10 февруари 2010 г. за ограничаване издаването на разрешения за проучване на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29743",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29504",
+      "title": "Правилник за организацията и дейността на Националния съвет по туризъм",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29240",
+      "title": "Наредба № 3 от 25 януари 2010 г. за утвърждаване на Медицински стандарт „Кардиохирургия“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29120",
+      "title": "Наредба № 4 от 7 януари 2010 г. за придобиване на квалификация по професията „Организатор по експлоатация на автомобилния транспорт“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29569",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-14 от 2009 г. за начина на провеждане, обхвата и организацията на контролните проверки на пътя и в предприятията и за класифицирането на превозвачите и на лицата, извършващи превози за собствена сметка",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29569",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "number": 99,
+  "year": 2026,
+  "publishedAt": "2026-10-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "246672",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246672",
+      "textSha256": "3b300203d47fe4b1b060b8e2dc230051baa555ea383070d3f799cd2ded64ea4f",
+      "path": "materials/246672.md",
+      "targetLawCodes": [
+        "ZOBVVP",
+        "ZUT",
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "246673",
+      "title": "Закон за изменение и допълнение на Закона за управление на отпадъците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246673",
+      "textSha256": "8234927806143c1ae25596dd3fd6af3aece0ede12e715561c37410c6f8d9a99f",
+      "path": "materials/246673.md",
+      "targetLawCodes": [
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "246674",
+      "title": "Закон за изменение и допълнение на Закона за железопътния транспорт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246674",
+      "textSha256": "b813ee7a9054f7be9e72864c933405ec5285c8b96a40ef3a1abf3db74855e2ab",
+      "path": "materials/246674.md",
+      "targetLawCodes": [
+        "ZJT",
+        "ZNA"
+      ]
+    },
+    {
+      "idMat": "247167",
+      "title": "Решение № 17 от 20 октомври 2026 г. по конституционно дело № 15 от 2026 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247167",
+      "textSha256": "815bedea41685dcb3b839ac9369afd2bdbcb65019562348be729cf0a74a1ffcc",
+      "path": "materials/247167.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247129",
+      "title": "Постановление № 223 от 26 октомври 2026 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247129",
+      "textSha256": "3d7f9760383e8573c3b6b6c23433168d3bee0d443f88bba5af950cd4a5ff14ad",
+      "path": "materials/247129.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247110",
+      "title": "План за сътрудничество между Министерството на здравеопазването на Република България и Министерството на здравеопазването на Република Северна Македония за периода 2026 – 2028 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247110",
+      "textSha256": "a7db882bedbd3b08b5313806378ff647660ffab30c738ba35af90053d6b48834",
+      "path": "materials/247110.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247178",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2015 г. за придобиване на специалност в системата на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247178",
+      "textSha256": "02cccbfe1963979d342034b97c0700f27fe42f3e2b6c1bbc415655d00d46bfdd",
+      "path": "materials/247178.md",
+      "targetLawCodes": []
+    }
+  ]
+}

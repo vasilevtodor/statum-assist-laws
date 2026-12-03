@@ -1,0 +1,158 @@
+{
+  "number": 54,
+  "year": 2025,
+  "publishedAt": "2025-07-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "235619",
+      "title": "Закон за несъстоятелност на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235619",
+      "targetLawCodes": [],
+      "textSha256": "91feab475d307f6523fcf22cba7ae1a117a31265b772473f491e2409915a0176",
+      "path": "materials/235619.md"
+    },
+    {
+      "idMat": "235620",
+      "title": "Закон за изменение и допълнение на Закона за тютюна, тютюневите и свързаните с тях изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235620",
+      "textSha256": "5cef8d41d569b3df8f6de941b0280545f2178258f1afb5a841d4969a27a481eb",
+      "path": "materials/235620.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZZD3",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "235621",
+      "title": "Закон за пазарите на криптоактиви",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235621",
+      "textSha256": "fd89c2b65cc17d13c3c908d9ab36e0275ad57d1e15a963eea2c0d485ced9fc24",
+      "path": "materials/235621.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235699",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235699",
+      "textSha256": "fd85e18d24d9c7f97f490c01be1b5db333ebcc1df6282daa4a07f18313a32f00",
+      "path": "materials/235699.md",
+      "targetLawCodes": [
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "235703",
+      "title": "Закон за ратифициране на Устава на Асоциация „FOEDUS European Organ Exchange“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235703",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235829",
+      "title": "Решение за прекратяване на пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235829",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235768",
+      "title": "Постановление № 109 от 30 юни 2025 г. за приемане на Правилник за състава, финансирането, функциите, задачите и реда за осъществяване на дейността на Държавно-обществената консултативна комисия по проблемите на безопасността на движението по пътищата",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235818",
+      "title": "Постановление № 110 от 2 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Комисията за защита на конкуренцията за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235819",
+      "title": "Постановление № 111 от 2 юли 2025 г. за одобряване на допълнителен трансфер по бюджета на Община Сандански за организационно-техническа подготовка на новите избори за общински съветници в община Сандански, област Благоевград, произведени на 23 февруари 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235819",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235820",
+      "title": "Постановление № 112 от 2 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235821",
+      "title": "Постановление № 113 от 2 юли 2025 г. за откриване на филиал в структурата на Национална академия за театрално и филмово изкуство „Кръстьо Сарафов“ в гр. Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235822",
+      "title": "Постановление № 114 от 2 юли 2025 г. за изменение на Постановление № 38 на Министерския съвет от 2022 г. за създаване на Съвет по цифровото десетилетие при Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235823",
+      "title": "Постановление № 115 от 2 юли 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2025 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235696",
+      "title": "Правилник за организацията и дейността на Съвета по иновации и научни изследвания",
+      "issuer": "Министерство на иновациите и растежа, Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235696",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235708",
+      "title": "Наредба за изменение и допълнение на Наредба № 28 от 2008 г. за устройството, реда и организацията на работата на аптеките и номенклатурата на лекарствените продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235708",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235752",
+      "title": "Наредба № РД-09-1 от 30 май 2025 г. за условията и реда за вписване, актуализиране и удостоверяване на обстоятелства в Националния регистър по дейностите и операциите в орбита и определяне на национална контактна точка",
+      "issuer": "Министерство на иновациите и растежа",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235839",
+      "title": "Решение № 4246-НС от 3 юли 2025 г. относно обявяване на Васил Стефанов Стефанов за народен представител от Двадесет и трети изборен район – София, в Петдесет и първото Народно събрание",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235839",
+      "targetLawCodes": []
+    }
+  ]
+}

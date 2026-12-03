@@ -1,0 +1,105 @@
+{
+  "number": 18,
+  "year": 2024,
+  "publishedAt": "2024-03-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "208127",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208127",
+      "textSha256": "a48c822c65d924871b780a78caf0f94b344d879c0f3333b3ba0f5dd4d43fa098",
+      "path": "materials/208127.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZM3",
+        "ZVP",
+        "ZSV",
+        "ZEEZA",
+        "ZPP2"
+      ]
+    },
+    {
+      "idMat": "207940",
+      "title": "Закон за ратифициране на Спогодбата за социална сигурност между Република България и Република Албания, подписана на 15 март 2023 г. в Тирана и на 30 март 2023 г. в София",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208501",
+      "title": "Указ № 50 за насрочване на частичен избор за кмет на кметство Тръбач, община Лозница, област Разград, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208501",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208162",
+      "title": "Постановление № 31 от 23 февруари 2024 г. за приемане на Тарифа за таксите, които се събират в системата на Държавната агенция за метрологичен и технически надзор",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208162",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208244",
+      "title": "Постановление № 32 от 26 февруари 2024 г. за одобряване на допълнителни разходи/трансфери по бюджетите на първостепенни разпоредители с бюджет за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208244",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208163",
+      "title": "Решение № 132 от 23 февруари 2024 г. за констатиране на неизпълнение на т. 13.1 от Решение № 823 на Министерския съвет от 2011 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – мергели, от находище „Севлиево“, гр. Севлиево, община Севлиево, област Габрово, на „Напредък“ – АД, София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208163",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207521",
+      "title": "Правилник за устройството и дейността на Информационния център на Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207978",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-882 от 25 ноември 2014 г. за реда за осъществяване на държавен противопожарен контрол",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207978",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207960",
+      "title": "Наредба за изменение и допълнение на Наредба № 69 от 2006 г. за изискванията за Добрата производствена практика при производство на ветеринарномедицински продукти и активни субстанции",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207960",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "207480",
+      "title": "Наредба № 1 от 16 февруари 2024 г. за придобиване на квалификация по професията „Брокер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=207480",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "208080",
+      "title": "Наредба за изменение и допълнение на Наредба № РД-02-20-3 от 9.11.2022 г. за техническите изисквания към енергийните характеристики на сгради",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208080",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "number": 101,
+  "year": 2013,
+  "publishedAt": "2013-11-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "80402",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80402",
+      "textSha256": "de9c921fe3d32cca69eea85323d2baeef44de96b6ae46db6b9ca5e70cb5267e4",
+      "path": "materials/80402.md",
+      "targetLawCodes": [
+        "ZMDT",
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "80401",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80401",
+      "textSha256": "f4d127a3563a7c9eeed4b9a5bf5357266ef24a1a7cc59a86e0a752a49116f97d",
+      "path": "materials/80401.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZDP2",
+        "ZPZP"
+      ]
+    },
+    {
+      "idMat": "80360",
+      "title": "Закон за ратифициране на договори за прехвърляеми заеми с фиксирани лихвени проценти между Република България в качеството на Кредитополучател и Дойче Банк Акциенгезелшафт в качеството на Кредитор и Агент по плащанията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80400",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80400",
+      "textSha256": "7fd884abd09b65d797a56c761da0c20e9ff9f666caade50bdfa255721765b3d9",
+      "path": "materials/80400.md",
+      "targetLawCodes": [
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "80557",
+      "title": "Указ № 217 за награждаване на проф. д-р Роланд Валтер Марти с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80525",
+      "title": "Указ № 218 за назначаване на Катя Илиева Делева – извънреден и пълномощен посланик на Република България в Република Южна Африка, и за извънреден и пълномощен посланик на Република България в Република Замбия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80525",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80539",
+      "title": "Постановление № 260 от 18 ноември 2013 г. за одобряване на допълнителни средства за еднократно изплащане на допълнителна сума към пенсии за декември 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80539",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80579",
+      "title": "Решение № 714 от 18 ноември 2013 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 2 от Закона за подземните богатства – неметални полезни изкопаеми – индустриални минерали – кварцови пясъци, от находище „Брусарци“ – участъци „Смирненски“ и „Брусарци“, разположено в землищата на гр. Брусарци и с. Смирненски, община Брусарци, област Монтана, на „Индустриални минерали БГ“ – ЕООД, София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80579",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80410",
+      "title": "Спогодба между Република България и Конфедерация Швейцария за избягване на двойното данъчно облагане на доходите и имуществото",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80404",
+      "title": "Правилник за реда за вписване и водене на Централния професионален регистър на строителя",
+      "issuer": "Камара на строителите в България",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80404",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80473",
+      "title": "Наредба № 16-1594 от 13 ноември 2013 г. за обследване за енергийна ефективност, сертифициране и оценка на енергийните спестявания на сгради",
+      "issuer": "Министерство на икономиката и енергетиката, Министерство на регионалното развитие",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80473",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80485",
+      "title": "Наредба за допълнение на Наредба № 21 от 2010 г. за условията и реда за сертифициране на летателната годност на военните въздухоплавателни средства",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80485",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "number": 102,
+  "year": 2005,
+  "publishedAt": "2005-12-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1152",
+      "title": "Закон за изменение и допълнение на Закона за облагане доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1152",
+      "textSha256": "2dd837faa78e62baca21546a09a7971a7826c7949d7eb1393f0012c40373d161",
+      "path": "materials/1152.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1153",
+      "title": "Закон за изменение на Закона за бюджета на Националната здравноосигурителна каса за 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1153",
+      "textSha256": "48a30c8914f3bdc1b063ff6ff788f08ec4ffb2479512d9793bfa5b5c6937cb42",
+      "path": "materials/1153.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1154",
+      "title": "Закон за изпращане и използване на български въоръжени сили извън територията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1154",
+      "textSha256": "a2c47ce9455d8f428f76042ba177359c5036b4f5c39b5831fc34f8f41ddedc4a",
+      "path": "materials/1154.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1155",
+      "title": "Закон за преминаването през и пребиваването на територията на Република България на съюзнически и на чужди въоръжени сили",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1155",
+      "textSha256": "4210f51b37e4ea81e7e6d0af2ec968771d13aceb29bb23d37a15c690388661a0",
+      "path": "materials/1155.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1156",
+      "title": "Закон за изменение и допълнение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1156",
+      "textSha256": "310217e69dd98606dfc93d4fdabd1f8e7414c5766def2621d23bf9ccb6a5fd6d",
+      "path": "materials/1156.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "1157",
+      "title": "Закон за изменение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1157",
+      "textSha256": "eb57cdfd836f8091a1c81b77ac8716318c4fd2c0caf664bcb7b8bf0c8332c588",
+      "path": "materials/1157.md",
+      "targetLawCodes": [
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "1158",
+      "title": "Закон за ратифициране на Споразумението за съвместно финансиране на Постоянния секретариат на Междуправителствената комисия ТРАСЕКА (ПС на МПК ТРАСЕКА) между правителствата на страните по Основната многостранна спогодба за международен транспорт за развитието на коридора Европа - Кавказ - Азия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1158",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1159",
+      "title": "Закон за ратифициране на Споразумението между страните по Северноатлантическия договор за сътрудничество в областта на атомната информация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1159",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1160",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Япония за приемане на безвъзмездна помощ за културата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1160",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1161",
+      "title": "Закон за ратифициране на Европейската конвенция за защита на животните по време на международен транспорт (ревизирана)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1161",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1162",
+      "title": "Закон за ратифициране на Европейската конвенция за гражданството",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1162",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1163",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1163",
+      "textSha256": "d50c97c05414ef12bc977c32d0ce891b72c501daa186271669da6c600cf05ec4",
+      "path": "materials/1163.md",
+      "targetLawCodes": [
+        "ZKPO",
+        "ZS3",
+        "ZULNC",
+        "ZK3"
+      ]
+    },
+    {
+      "idMat": "1164",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1164",
+      "textSha256": "5af88777b94accae9240a61f892608eff3a7d589fcab3f0cae50637a7a61862a",
+      "path": "materials/1164.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1165",
+      "title": "Постановление № 266 от 9 декември 2005 г. за въвеждане на автономни мерки за суспендиране на митата от 1 януари 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1165",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1166",
+      "title": "Решение № 927 от 6 декември 2005 г. за удължаване срока на разрешение за търсене и проучване на газ в Блок 21 “ДВБ”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1166",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1171",
+      "title": "Наредба за изменение на Наредба № 7 от 1997 г. за продажба на движими вещи - частна държавна собственост",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1171",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1167",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 2004 г. за определяне на списъка на заболяванията, за чието домашно лечение Националната здравноосигурителна каса заплаща лекарствата напълно или частично",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1167",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1168",
+      "title": "Наредба за изменение и допълнение на Наредба № 39 от 2004 г. за профилактичните прегледи и диспансеризацията",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1168",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1169",
+      "title": "Наредба за изменение и допълнение на Наредба № 40 от 2004 г. за определяне на основния пакет от здравни дейности, гарантиран от бюджета на НЗОК",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1169",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1170",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2000 г. за проектиране на пътища",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1170",
+      "targetLawCodes": []
+    }
+  ]
+}

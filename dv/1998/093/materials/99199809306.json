@@ -1,0 +1,12 @@
+{
+  "idMat": "99199809306",
+  "title": "Закон за изменение и допълнение на Закона за народното здраве",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZO"
+  ],
+  "textSha256": "738c564110d9fc5dc59f412b9ebcb9c257c36b7ceed7fde0ec43f1969cfe99c8",
+  "path": "materials/99199809306.md"
+}

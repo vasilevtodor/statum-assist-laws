@@ -1,0 +1,74 @@
+{
+  "number": 16,
+  "year": 2018,
+  "publishedAt": "2018-02-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "122704",
+      "title": "Закон за Eвропейската заповед за разследване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122704",
+      "textSha256": "8ebdcde3ee182783ac1c859be295ba94a4e991e8bb801c273866dc6134a5072f",
+      "path": "materials/122704.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122976",
+      "title": "Поправка в Закона за пазарите на финансови инструменти (ДВ, бр. 15 от 2018 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122885",
+      "title": "Постановление № 20 от 14 февруари 2018 г. за приемане на Наредба за радиационна защита",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122885",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122922",
+      "title": "Постановление № 21 от 15 февруари 2018 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122923",
+      "title": "Постановление № 22 от 15 февруари 2018 г. за изменение на Наредбата за условията и реда за издаване на комплексни разрешителни",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122866",
+      "title": "Правилник за устройството и дейността на Института по психология на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122866",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122864",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-919 от 2017 г. за размера на основните месечни възнаграждения на държавните служители по чл. 142, ал. 1, т. 1 и ал. 3 от Закона за Министерството на вътрешните работи и размера на началните и максималните заплати за длъжност на лицата, работещи по трудово правоотношение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122864",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "122776",
+      "title": "Наредба за изменение на Наредба № 16 от 1999 г. за авиационния шум и за газовите емисии на авиационните двигатели",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122776",
+      "targetLawCodes": []
+    }
+  ]
+}

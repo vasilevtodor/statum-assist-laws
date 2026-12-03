@@ -1,0 +1,91 @@
+{
+  "law_code": "ZK2",
+  "law_title": "Закон за концесиите",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2017-12-01",
+      "path": "versions/2017-12-01.md"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-12-01_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-01-19",
+      "path": "versions/2018-01-19.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-01-19.diff"
+    },
+    {
+      "date": "2018-02-16",
+      "path": "versions/2018-02-16.md",
+      "diff_from_prev": "diffs/2018-01-19_to_2018-02-16.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-02-16_to_2019-01-01.diff"
+    },
+    {
+      "date": "2019-01-30",
+      "path": "versions/2019-01-30.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-01-30.diff"
+    },
+    {
+      "date": "2019-03-26",
+      "path": "versions/2019-03-26.md",
+      "diff_from_prev": "diffs/2019-01-30_to_2019-03-26.diff"
+    },
+    {
+      "date": "2019-07-30",
+      "path": "versions/2019-07-30.md",
+      "diff_from_prev": "diffs/2019-03-26_to_2019-07-30.diff"
+    },
+    {
+      "date": "2019-10-08",
+      "path": "versions/2019-10-08.md",
+      "diff_from_prev": "diffs/2019-07-30_to_2019-10-08.diff"
+    },
+    {
+      "date": "2021-02-26",
+      "path": "versions/2021-02-26.md",
+      "diff_from_prev": "diffs/2019-10-08_to_2021-02-26.diff"
+    },
+    {
+      "date": "2023-01-25",
+      "path": "versions/2023-01-25.md",
+      "diff_from_prev": "diffs/2021-02-26_to_2023-01-25.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-01-25_to_2023-10-06.diff"
+    },
+    {
+      "date": "2024-09-17",
+      "path": "versions/2024-09-17.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2024-09-17.diff"
+    },
+    {
+      "date": "2026-01-29",
+      "path": "versions/2026-01-29.md",
+      "diff_from_prev": "diffs/2024-09-17_to_2026-01-29.diff"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2026-01-29_to_2026-02-10.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2026-06-05_to_2026-06-16.diff"
+    }
+  ]
+}

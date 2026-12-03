@@ -1,0 +1,14 @@
+{
+  "idMat": "4032",
+  "title": "Закон за изменение и допълнение на Закона за горите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4032",
+  "textSha256": "efe1efb78e05aa973bf73434192b6e07be99c17579d272d16740ece73931b4d3",
+  "path": "materials/4032.md",
+  "targetLawCodes": [
+    "ZG",
+    "ZLOD",
+    "ZBR"
+  ]
+}

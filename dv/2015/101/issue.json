@@ -1,0 +1,231 @@
+{
+  "number": 101,
+  "year": 2015,
+  "publishedAt": "2015-12-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99471",
+      "title": "Закон за управление на средствата от Eвропейските структурни и инвестиционни фондове",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99471",
+      "textSha256": "51a2bdb9402ec9031240fa34181bdc9c6a86b668b3ee72fc399312bd3db92510",
+      "path": "materials/99471.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99472",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99472",
+      "textSha256": "69da80500261764b48b875fa18fd47e32362a377da0bf7c20b970754f18fd720",
+      "path": "materials/99472.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZKIR",
+        "ZUQK",
+        "ZTIP",
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "99473",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99473",
+      "textSha256": "092fa196d27338ccc0d439aa05d27efdfe5cbd80f35128b05161f0258fba16fa",
+      "path": "materials/99473.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "99505",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99505",
+      "textSha256": "c538c2adfe99d9ba45a659755755498e716bbb8c0f653ffa2fe642853c96a41b",
+      "path": "materials/99505.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "99507",
+      "title": "Закон за изменение и допълнение на Закона за убежището и бежанците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99507",
+      "textSha256": "4f5849fa3946586c29d84443fbb38aed0715c0c39604b33b4ebea2893d8bf89d",
+      "path": "materials/99507.md",
+      "targetLawCodes": [
+        "ZUB"
+      ]
+    },
+    {
+      "idMat": "99506",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99506",
+      "textSha256": "c6e57466841d7213824657dd7cbffb133aca9de58c25ebb803c94dc20213411c",
+      "path": "materials/99506.md",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZBR",
+        "ZV3",
+        "ZOOS",
+        "ZOPOEX"
+      ]
+    },
+    {
+      "idMat": "99474",
+      "title": "Закон за ратифициране на Споразумението за изменение на Споразумението за изменение и допълнение на Споразумението за предоставяне на безвъзмездна помощ по Програма „Укрепване на националната програма по туберкулоза в България“ между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99599",
+      "title": "Решение за приемане на Национална здравна стратегия 2020",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99600",
+      "title": "Решение по искането на главния прокурор на Република България, вх. № 527-00-9 от 30 ноември 2015 г., за даване на разрешение за възбуждане на наказателно преследване срещу Волен Николов Сидеров, народен представител в 43-то Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99601",
+      "title": "Решение по искането на главния прокурор на Република България, вх. № 527-00-10 от 30 ноември 2015 г., за даване на разрешение за възбуждане на наказателно преследване срещу Волен Николов Сидеров, народен представител в 43-то Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99636",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99636",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99570",
+      "title": "Указ № 266 за освобождаване на Веселин Петров Вълканов от длъжността извънреден и пълномощен посланик на Република България в Кралство Белгия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99570",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99571",
+      "title": "Указ № 267 за назначаване на Мая Николова Добрева за извънреден и пълномощен посланик на Република България в Кралство Белгия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99571",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99572",
+      "title": "Указ № 268 за награждаване на г-н Жозе Нунеш Либерато – началник на Кабинета на президента на Португалската република, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99572",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99573",
+      "title": "Указ № 269 за награждаване на посланик Луиза Бащош де Алмейда – старши съветник на президента на Португалската република по международните отношения, с орден „Мадарски конник“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99573",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99607",
+      "title": "Постановление № 362 от 17 декември 2015 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99607",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99608",
+      "title": "Постановление № 363 от 17 декември 2015 г. за одобряване на допълнителни разходи/трансфери за 2015 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни и общински училища през 2015 г., приета с Постановление № 40 на Министерския съвет от 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99609",
+      "title": "Постановление № 364 от 17 декември 2015 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на културата за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99610",
+      "title": "Постановление № 365 от 17 декември 2015 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99611",
+      "title": "Постановление № 366 от 17 декември 2015 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на правосъдието за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99612",
+      "title": "Постановление № 367 от 17 декември 2015 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2015 г. за финансово осигуряване на дейности по Национална програма „Информационни и комуникационни технологии (ИКТ) в училище“, одобрена с Решение № 299 на Министерския съвет от 2015 г. за одобряване на национални програми за развитие на средното образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99612",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99582",
+      "title": "Правилник за дейността на Помирителната комисия за платежни спорове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99582",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99583",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-15 от 2010 г. за условията, размерите и реда за изплащане на допълнителни възнаграждения за специфични условия при изпълнение на военната служба на военнослужещите и за специфични условия на труд на цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99583",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99552",
+      "title": "Инструкция № І-5 от 16 ноември 2015 г. за условията и реда за носене на служебно оръжие от държавните служители на Държавна агенция „Национална сигурност“",
+      "issuer": "Държавна агенция \"Национална сигурност\"",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99552",
+      "targetLawCodes": []
+    }
+  ]
+}

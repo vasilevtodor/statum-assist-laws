@@ -1,0 +1,216 @@
+{
+  "number": 103,
+  "year": 2009,
+  "publishedAt": "2009-12-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "27995",
+      "title": "Закон за изменение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27995",
+      "textSha256": "7dd27618f8f4179cba1fa4a30189ce8b20f09641e8274d7f701af30ed2bf3d59",
+      "path": "materials/27995.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "27997",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27997",
+      "textSha256": "18af13e505bc7e1c5a4ec9b082eb57a914226fad02515fd670801ef23728bab2",
+      "path": "materials/27997.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZK2",
+        "ZG",
+        "ZOZZ",
+        "ZBR",
+        "ZZT",
+        "ZLR",
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "28109",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28109",
+      "textSha256": "cd2176225ea59e060f00c821e13e00c913504d0b67f8d45aac735bd5a1573639",
+      "path": "materials/28109.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "28101",
+      "title": "Закон за изменение на Закона за Националния архивен фонд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28101",
+      "textSha256": "8f858f09f2b0b8589fee8369e693a6331a26d3da19c57eff7107273b4463e01e",
+      "path": "materials/28101.md",
+      "targetLawCodes": [
+        "ZNAF"
+      ]
+    },
+    {
+      "idMat": "28100",
+      "title": "Закон за изменение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28100",
+      "textSha256": "39e1c34b7dff6ac49b51f4d1d9883356149d2e25437037cd8b5f6a7882fc23e7",
+      "path": "materials/28100.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "28099",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28099",
+      "textSha256": "a452e131385d32d7e1379c1a55e496883f43f0e8055149efcbcd3bcd8f2ec044",
+      "path": "materials/28099.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "28108",
+      "title": "Закон за ратифициране на Протокола за Регистрите за изпускане и пренос на замърсители към Конвенцията за достъпа до информация, участието на обществеността в процеса на вземането на решения и достъпа до правосъдие по въпроси на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28108",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28180",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28180",
+      "textSha256": "7b57d24d549e0f7e1fc44722844609e1905113be1d0d9a7e9be30955d9b5a3f4",
+      "path": "materials/28180.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "28102",
+      "title": "Закон за изменение на Закона за политическа и гражданска реабилитация на репресирани лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28102",
+      "textSha256": "dde30cde82e6c1041251d03f0c38c937f52867e8882cce027e1c8d3743101d72",
+      "path": "materials/28102.md",
+      "targetLawCodes": [
+        "ZPGRRL"
+      ]
+    },
+    {
+      "idMat": "28110",
+      "title": "Решение за спиране на разпореждането с поземлени имоти, земеделски земи, гори, сгради и движими вещи, за които има постановени решения за признаване и възстановяване правото на собственост или са дадени като обезщетение на наследниците на бив­шите царе Фердинанд I и Борис III и за спиране на експлоатационната и строителната дейност в посочените имоти",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28110",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28181",
+      "title": "Решение за избиране на постоянно действаща подкомисия към Комисията по правни въпроси по чл. 24а",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28181",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28203",
+      "title": "Постановление № 316 от 23 декември 2009 г. за създаване на териториални дирекции на Държавна агенция „Национална сигурност“ и определяне на седалищата и районите им на действие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28187",
+      "title": "Постановление № 317 от 23 декември 2009 г. за одобряване на допълнителни средства за еднократно изплащане на допълнителна сума към пенсии за януари 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28187",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28235",
+      "title": "Постановление № 318 от 23 декември 2009 г. за внасяне на средства в републиканския бюджет от „ТЕРЕМ“ – ЕАД, за сметка на негови допълнителни резерви",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28235",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "28188",
+      "title": "Решение № 977 от 23 декември 2009 г. за обявяване на 4 януари за професионален празник на служителите от Държавна агенция „Национална сигурност“",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=28188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27887",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на регионалните инспекции по околната среда и водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27893",
+      "title": "Наредба № 47 от 11 декември 2009 г. за условията и реда за изследване, съобщаване и отчет на заразеност с вируса на синдрома на придобитата имунна недостатъчност",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27893",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27914",
+      "title": "Наредба № РД-16-1057 от 10 декември 2009 г. за условията и реда за извършване на обследване за енергийна ефективност и сертифициране на сгради, издаване на сертификати за енергийни характеристики и категориите сертификати",
+      "issuer": "Министерство на икономиката, енергетиката и туризма, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27888",
+      "title": "Наредба № РД-16-1058 от 10 декември 2009 г. за показателите за разход на енергия и енергийните характеристики на сградите",
+      "issuer": "Министерство на икономиката, енергетиката и туризма, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27888",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27913",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-2 от 2009 г. за реда и начина за осъществяване, координация и хармонизация на специфичните одитни дейности по фондове и програми на Европейския съюз",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27983",
+      "title": "Решение № 15416 от 15 декември 2009 г. по административно дело № 10137 от 2009 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27983",
+      "targetLawCodes": []
+    }
+  ]
+}

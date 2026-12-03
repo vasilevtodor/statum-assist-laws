@@ -1,0 +1,130 @@
+{
+  "number": 24,
+  "year": 2019,
+  "publishedAt": "2019-03-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "135546",
+      "title": "Закон за социалните услуги",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135546",
+      "textSha256": "6dda59af00c191e96ac743b88095b67cbfcb4273661839c1b9a14a8b97ff3e7d",
+      "path": "materials/135546.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135948",
+      "title": "Решение за избиране на председател на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135948",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135949",
+      "title": "Решение за избиране на заместник-председател на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135949",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135950",
+      "title": "Решение за избиране на заместник-председател на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135950",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135951",
+      "title": "Решение за избиране на заместник-председател на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135951",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135952",
+      "title": "Решение за избиране на секретар на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135952",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135799",
+      "title": "Указ № 47 за награждаване на о. р. генерал-майор Александър Панайотов Александров с орден „За военна заслуга“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135925",
+      "title": "Указ № 49 за освобождаване на Кирил Любомиров Топалов от длъжността извънреден и пълномощен посланик на Република България при Светия престол",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135926",
+      "title": "Указ № 50 за назначаване на Богдан Константинов Паташев за извънреден и пълномощен посланик на Република България при Светия престол",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135926",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135927",
+      "title": "Указ № 53 за насрочване на избори за членове на Европейския парламент от Република България на 26 май 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135964",
+      "title": "Указ № 54 за назначаване, считано от 21 март 2019 г., на членове на Централната избирателна комисия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135964",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135818",
+      "title": "Постановление № 47 от 15 март 2019 г. за изменение на Устройствения правилник на Държавната комисия по хазарта и на нейната администрация, приет с Постановление № 278 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135889",
+      "title": "Постановление № 48 от 18 март 2019 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Оперативна програма „Наука и образование за интелигентен растеж“, приет с Постановление № 237 на Министерския съвет от 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135889",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135777",
+      "title": "Решение № 146 от 15 март 2019 г. за продължаване срока на Разрешението за търсене и проучване на нефт и природен газ – подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в площта „Блок 1-21 Хан Аспарух“, разположена в изключителната икономическа зона на Република България в Черно море",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135777",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "135624",
+      "title": "Наредба № 12 от 8 февруари 2019 г. за придобиване на квалификация по професията „Сервитьор-барман“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=135624",
+      "targetLawCodes": []
+    }
+  ]
+}

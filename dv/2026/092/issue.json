@@ -1,0 +1,90 @@
+{
+  "number": 92,
+  "year": 2026,
+  "publishedAt": "2026-10-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "246095",
+      "title": "Закон за ратифициране на Пето споразумение за изменение и допълнение на Рамковото споразумение между правителството на Република България и Европейския инвестиционен фонд относно изпълнението на инициативата JEREMIE в Република България и на Пето споразумение за изменение и допълнение на Финансовото споразумение между правителството на Република България и Европейския инвестиционен фонд относно изпълнението на инициативата JEREMIE в Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246095",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246208",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246208",
+      "textSha256": "990bdfbc5dc5cd28c25a57aa761c8c51d241ed8d444a28c3a45cb69e9cbd4690",
+      "path": "materials/246208.md",
+      "targetLawCodes": [
+        "ZA",
+        "ZSV",
+        "KMQP"
+      ]
+    },
+    {
+      "idMat": "246271",
+      "title": "Закон за допълнение на Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246271",
+      "textSha256": "062cb022bf24bc5df6c0c9d026144b5687280dee5fbdbe3ac4f6c05adb385e4e",
+      "path": "materials/246271.md",
+      "targetLawCodes": [
+        "ZVERB"
+      ]
+    },
+    {
+      "idMat": "246272",
+      "title": "Закон за ратифициране на Изменение № 1 към Рамковото споразумение между Министерството на икономиката на Република България и Lockheed Martin Global INC относно Програмата за индустриално сътрудничество F-16 блок 70, подписано на 1 юни 2026 г. в София, Република България, и на 15 юни 2026 г. във Вашингтон, Съединени американски щати",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246201",
+      "title": "Решение № 14 от 29 септември 2026 г. по конституционно дело № 14 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246285",
+      "title": "Постановление № 176 от 2 октомври 2026 г. за приемане на Наредба за регистрацията на индивидуалните електрически превозни средства в общините",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246200",
+      "title": "Решение № 299 от 24 септември 2026 г. за изменение и допълнение на Правила за използване на радиочестотния спектър за наземни мрежи, позволяващи предоставяне на електронни съобщителни услуги след издаване на разрешение",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246287",
+      "title": "Решение № 310-ПВР от 2 октомври 2026 г. относно изменение и допълнение на Решение № 262-ПВР от 22 септември 2026 г. на ЦИК",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246286",
+      "title": "Решение № 315-МИ от 4 октомври 2026 г. относно изменение и допълнение на Решение № 302-МИ от 1 октомври 2026 г. на ЦИК",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246286",
+      "targetLawCodes": []
+    }
+  ]
+}

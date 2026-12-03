@@ -1,0 +1,83 @@
+{
+  "number": 35,
+  "year": 2014,
+  "publishedAt": "2014-04-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "84284",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Конфедерация Швейцария за изменение на Приложение 4 от Рамковото споразумение между правителството на Република България и Федералния съвет на Конфедерация Швейцария относно изпълнението на Българо-швейцарската програма за сътрудничество за намаляване на икономическите и социалните неравенства в рамките на разширения Европейски съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "84285",
+      "title": "Закон за изменение и допълнение на Закона за потребителския кредит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84285",
+      "textSha256": "25423f69dd179f84a2b87a94e6aba41a6c69602694c7af3cd2e8bbf04d8426b8",
+      "path": "materials/84285.md",
+      "targetLawCodes": [
+        "ZPK2",
+        "ZKI"
+      ]
+    },
+    {
+      "idMat": "84352",
+      "title": "Закон за изменение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84352",
+      "textSha256": "4010b5cd9ad08aafeeac598a967465f730275af2efaffd516c5ddc72913d19a0",
+      "path": "materials/84352.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "84446",
+      "title": "Закон за Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84446",
+      "targetLawCodes": [],
+      "textSha256": "14b5fb1df72b2d0908a80c1be24b11e58a0c2d3199960f50b4d2d6f1f2a71d6d",
+      "path": "materials/84446.md"
+    },
+    {
+      "idMat": "84445",
+      "title": "Решение за избиране на председател и членове на Комисията за защита на личните данни",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84445",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "84353",
+      "title": "Указ № 72 за назначаване на Лена Минкова Русенова за член на Управителния съвет на Българската народна банка, считано от 13 юни 2014 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "84321",
+      "title": "Наредба за изменение и допълнение на Наредба № I-157 от 2002 г. за условията и реда за издаване на свидетелство за управление на моторни превозни средства, отчета на водачите и тяхната дисциплина",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "84354",
+      "title": "Наредба № 6 от 11 април 2014 г. за условията и реда за осъществяване на програми за превенция на употребата на наркотични вещества",
+      "issuer": "Министерство на здравеопазването, Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=84354",
+      "targetLawCodes": []
+    }
+  ]
+}

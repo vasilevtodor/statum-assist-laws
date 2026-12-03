@@ -1,0 +1,133 @@
+{
+  "number": 11,
+  "year": 2023,
+  "publishedAt": "2023-02-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "185400",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185400",
+      "textSha256": "951b752c0778772c7eda4c5ed412dba473010f0aeb96c4874be7861f824de8b7",
+      "path": "materials/185400.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "185262",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185262",
+      "textSha256": "3ec3d569e3168c05cb5a26bcab726fab73d18feb2590b354396d12cb99e7182d",
+      "path": "materials/185262.md",
+      "targetLawCodes": [
+        "ZSV",
+        "ZG",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "185263",
+      "title": "Закон за изменение и допълнение на Закона за медиацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185263",
+      "textSha256": "4bbeb962c8fa0ad430f4c99b5b04d2de9164fe5a03c66fd9a2da6a044c504d8a",
+      "path": "materials/185263.md",
+      "targetLawCodes": [
+        "ZM",
+        "ZSV",
+        "KT",
+        "ZUES"
+      ]
+    },
+    {
+      "idMat": "185482",
+      "title": "Закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185482",
+      "textSha256": "f07d298799892afe7d4a8b9667125c222a53810526c2ad811b1c266e628c9ee2",
+      "path": "materials/185482.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185481",
+      "title": "Закон за изменение и допълнение на Закона за горите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185481",
+      "textSha256": "6c5442a0ffd417ea56675930990ab2ebce42fa74d18bec86939f4bd97b526032",
+      "path": "materials/185481.md",
+      "targetLawCodes": [
+        "ZG",
+        "ZLOD"
+      ]
+    },
+    {
+      "idMat": "185401",
+      "title": "Закон за изменение и допълнение на Закона за предучилищното и училищното образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185401",
+      "textSha256": "c9812921b9f88d9562730d1ec31a9987e17589fb6219da837ff07790bd93e5ed",
+      "path": "materials/185401.md",
+      "targetLawCodes": [
+        "ZPUO"
+      ]
+    },
+    {
+      "idMat": "185827",
+      "title": "Указ № 27 за назначаване на служебно правителство от 3 февруари 2023 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185827",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185828",
+      "title": "Указ № 28 за разпускане на Четиридесет и осмото Народно събрание на 3 февруари 2023 г. и насрочване на избори за Народно събрание на 2 април 2023 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185828",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185829",
+      "title": "Указ № 29 за определяне на номерацията, наименованията и границите на изборните райони за произвеждане на избори за народни представители на 2 април 2023 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185829",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185542",
+      "title": "Постановление № 15 от 30 януари 2023 г. за определяне на условията, реда и механизма за функциониране на Системата за управление на националните инвестиции (СУНИ)",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185542",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185543",
+      "title": "Постановление № 16 от 30 януари 2023 г. за изменение и допълнение на Правилника за прилагане на Закона за публичните предприятия, приет с Постановление № 85 на Министерския съвет от 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185543",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185421",
+      "title": "Наредба за изменение на Наредба № 18 от 4.03.1999 г. за безопасен превоз на опасни товари по въздуха",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185421",
+      "targetLawCodes": []
+    }
+  ]
+}

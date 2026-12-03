@@ -1,0 +1,111 @@
+{
+  "number": 93,
+  "year": 2009,
+  "publishedAt": "2009-11-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "26922",
+      "title": "Закон за денонсиране на Споразумението между Република България и Програмата за развитие на Организацията на обединените нации от 1992 г. и на Допълнителния протокол към него от 2004 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26935",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26935",
+      "textSha256": "dcd3009e5733ff151d4060e295a2dc0c44b327038666da46903e689d961fcd97",
+      "path": "materials/26935.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZZB",
+        "ZZKI",
+        "ZNAF",
+        "KSOI",
+        "ZAP",
+        "ZVPNRB",
+        "ZV3",
+        "ZDP",
+        "ZES",
+        "ZZ2",
+        "ZZBUT",
+        "ZKNVP",
+        "ZKI",
+        "ZKN",
+        "ZMSIP",
+        "ZOOS",
+        "ZOVSRB",
+        "ZPFI",
+        "ZPPCK",
+        "ZP3",
+        "ZPU",
+        "ZRR",
+        "ZRKZGT",
+        "ZRVKU",
+        "ZUT",
+        "ZQAV",
+        "ZH2",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "26963",
+      "title": "Закон за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26963",
+      "textSha256": "cb31a51263aaab91134cf71fc9c4e3489c11171413929eb6cb9fb6d42b389d90",
+      "path": "materials/26963.md",
+      "targetLawCodes": [
+        "ZZO",
+        "ZDRDOP",
+        "ZSRS",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "27103",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27068",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26899",
+      "title": "Постановление № 268 от 12 ноември 2009 г. за приемане на Устройствен правилник на Министерството на икономиката, енергетиката и туризма",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26936",
+      "title": "Постановление № 270 от 13 ноември 2009 г. за изменение и допълнение на Наредбата за условията и реда за събиране на таксите за ползване на пътната инфраструктура, за изминато разстояние, за ползване на отделни съоръжения по републиканските пътища и за специално ползване на републиканските пътища или на части от тях, приета с Постановление № 160 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26919",
+      "title": "Наредба № 1 от 5 ноември 2009 г. за показателите и реда за атестиране на съдия, прокурор, следовател, административен ръководител и заместник на административен ръководител",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26919",
+      "targetLawCodes": []
+    }
+  ]
+}

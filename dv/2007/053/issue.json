@@ -1,0 +1,80 @@
+{
+  "number": 53,
+  "year": 2007,
+  "publishedAt": "2007-06-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3884",
+      "title": "Закон за изменение на Закона за бюджета на държавното обществено осигуряване за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3884",
+      "textSha256": "6fb03a78c79f3199334dbcff025aeec667a1e6835c1435e29071f853045b4ace",
+      "path": "materials/3884.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3885",
+      "title": "Закон за изменение на Закона за търговския регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3885",
+      "textSha256": "3aefc6ab3eba91b918dd04164ee37baa30fce5b6824f929fe1e00ae6131af0bd",
+      "path": "materials/3885.md",
+      "targetLawCodes": [
+        "ZTRRUL"
+      ]
+    },
+    {
+      "idMat": "3886",
+      "title": "Решение за освобождаване на член на Комисията за регулиране на съобщенията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3886",
+      "textSha256": "b236dcf7bbaaaf39a463d433052dddb3015b97bff6fdd55893ac6d0d82c6fbb7",
+      "path": "materials/3886.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3887",
+      "title": "Постановление № 145 от 25 юни 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3887",
+      "textSha256": "a2a58fbd496f6fd65143363bd6852ac1dce5f6363818fae7613c2dfc3a1729c0",
+      "path": "materials/3887.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3888",
+      "title": "Споразумение между правителството на Република България и правителството на Република Гърция за защита на обменяна класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3888",
+      "textSha256": "af22e2d68dbab9fe9516c4e8754e9ae36eab3b3357ca1823a9af93d07c99ba88",
+      "path": "materials/3888.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3889",
+      "title": "Наредба № 1 от 5 юни 2007 г. за категоризиране на туристическите хижи и прилежащите към тях заведения за хранене",
+      "issuer": "Държавна агенция по туризъм",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3889",
+      "textSha256": "b6cde643b284e8feff87cad435d3efe887c4d0c578a635e62f8dda295d87902c",
+      "path": "materials/3889.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3890",
+      "title": "Инструкция № Iз-847 от 14 май 2007 г. за взаимодействие между Министерството на вътрешните работи и Министерството на земеделието и горите по опазване на горския фонд на Република България",
+      "issuer": "Министерство на вътрешните работи, Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3890",
+      "textSha256": "3ccabe193dfd0e131ef265ee1c5dd46af54af06bbb73b8ca2a21ff05365f4fa7",
+      "path": "materials/3890.md",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "number": 36,
+  "year": 2009,
+  "publishedAt": "2009-05-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "20344",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20344",
+      "textSha256": "e872995dcd1c9f9de56b5bf1f795a04ac270e2b2f0c6a52a0ac7572f7c3f1a83",
+      "path": "materials/20344.md",
+      "targetLawCodes": [
+        "ZQRB",
+        "ZVPNRB"
+      ]
+    },
+    {
+      "idMat": "20326",
+      "title": "Закон за изменение и допълнение на Закона за трансплантация на органи, тъкани и клетки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20326",
+      "textSha256": "1e99bb23426b4545f30ccfc22b48362f7b986857f93e2b76e344f8d396e6294f",
+      "path": "materials/20326.md",
+      "targetLawCodes": [
+        "ZTOTK",
+        "ZLZ",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "20327",
+      "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20327",
+      "textSha256": "665072c447ec176e257e82da08330d3416e421e0974667e7d67d800e102622cc",
+      "path": "materials/20327.md",
+      "targetLawCodes": [
+        "ZPOO",
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "20328",
+      "title": "Решение за изменение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20328",
+      "textSha256": "9bb50ea21fc147b641f0c6205d88e937f416e7a5492a1017e14e2d600a55fdd3",
+      "path": "materials/20328.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20658",
+      "title": "Решение за попълване състава на Комисията за контрол на Държавна агенция “Национална сигурност”",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20658",
+      "textSha256": "27aab477b67f4b525fb104ab2b399658a312cdf2e9df2db774f4eefc54b113b5",
+      "path": "materials/20658.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20562",
+      "title": "Решение № 1 от 12 май 2009 г. по конституционно дело № 5 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20562",
+      "textSha256": "01ae595d4f0d578106d4e90eed111351b46c6e1cceba675cf0aee88bc6c4a5e6",
+      "path": "materials/20562.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20431",
+      "title": "Постановление № 102 от 7 май 2009 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20431",
+      "textSha256": "b4dd1daeb15a14a4be920d08dc34c3bb1b3873c632036afa8dd307dab45fd750",
+      "path": "materials/20431.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20432",
+      "title": "Постановление № 103 от 7 май 2009 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20432",
+      "textSha256": "489df84c0ce2a9b6ac6332778afc90ca50dcc06981b0b4f97c272a759419e8fa",
+      "path": "materials/20432.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20417",
+      "title": "Постановление № 104 от 7 май 2009 г. за приемане на тарифа, по която партиите, коалициите на политическите партии и инициативните комитети заплащат диспутите, клиповете и предизборните хроники, излъчени по Българската национална телевизия, Българското национално радио и техните регионални центрове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20417",
+      "textSha256": "f640f1cabd3fa3ea2aa47eb2999df500e4c6d75293f171e68d629acce74a54ff",
+      "path": "materials/20417.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20433",
+      "title": "Постановление № 105 от 7 май 2009 г. за утвърждаване на разходите по подготовката и произвеждането на изборите за членове на Европейския парламент от Република България на 7 юни 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20433",
+      "textSha256": "9e784a048b7ca80615c5846c7336d0bad7387ffea1b8fbab4af099315013a0b3",
+      "path": "materials/20433.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20561",
+      "title": "Решение № 339 от 12 май 2009 г. за допускане на предварително изпълнение на решения на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20561",
+      "textSha256": "716ce6eae34e7acef02a9548360d85fc5b8c22d76f27fc813749c184af3f1479",
+      "path": "materials/20561.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20293",
+      "title": "Програма между правителството на Република България и правителството на Република Армения за сътрудничество в областта на образованието и науката за периода 2009 - 2012 г.",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20293",
+      "textSha256": "2360c9e8bcc0c817e682d33b9e9172e3d9e3070e4a5c448fad2b865df01011a5",
+      "path": "materials/20293.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20304",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Центъра за информационно осигуряване на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20304",
+      "textSha256": "891683c14e8784da5cc37db9c7e6643af474bc2d8374b805377ba0721c722fec",
+      "path": "materials/20304.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20069",
+      "title": "Протокол към Северноатлантическия договор относно присъединяването на Република Албания",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20069",
+      "textSha256": "af094bae69af44c58fd2c4684aac29819fb4bea060793a6f15569588a7fab045",
+      "path": "materials/20069.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20070",
+      "title": "Протокол към Северноатлантическия договор относно присъединяването на Република Хърватия",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20070",
+      "textSha256": "c96adec74576bea5e813e470d917d8ddba1a7289749299b746e7e6ebe59b5735",
+      "path": "materials/20070.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20400",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2003 г. за условията и реда за даване на съгласие за осиновяване от чужденец на лице - български гражданин",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20400",
+      "textSha256": "bddba42488b942e9c99778053ebff7a9641263b75ff642a707bd0633ad90186c",
+      "path": "materials/20400.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20153",
+      "title": "Наредба № 20 от 28 април 2009 г. за издаване на одобрения по чл. 11, ал. 3 от Закона за кредитните институции",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20153",
+      "textSha256": "5fe2c085daf304064ffad3bd8f9cb52a3c83efdf7f9a087b2e57159f71b933ca",
+      "path": "materials/20153.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20129",
+      "title": "Наредба № 26 от 23 април 2009 г. за финансовите институции",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20129",
+      "textSha256": "71a912bfe5abe763039669fc10dafb6425227286d9aacaee8e1e8f05c580e813",
+      "path": "materials/20129.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20128",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2006 г. за лицензите и разрешенията, издавани от Българската народна банка по Закона за кредитните институции",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20128",
+      "textSha256": "0e84e5cf60c34226e991dcd4bb13882878d161412198aa67d30dd5bb69a464ef",
+      "path": "materials/20128.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20399",
+      "title": "Инструкция № РД-595 от 27 април 2009 г. за реда за разпределянето на работното време, за неговото отчитане и за компенсирането на работата на държавните служители в Държавна агенция “Национална сигурност” извън редовното работно време",
+      "issuer": "Държавна агенция \"Национална сигурност\"",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20399",
+      "textSha256": "03f417f74b5d28a45545fd8876a2cbacfc3ace88809cbaf4db8e959db51f71df",
+      "path": "materials/20399.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20398",
+      "title": "Решение № 394 от 23 април 2009 г. за изменение и допълнение на Списъка на радиосъоръженията, използващи хармонизирани в рамките на Европейския съюз радиочестотни ленти, и крайните електронни съобщителни устройства",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20398",
+      "textSha256": "89a1c989c9b310b0f828d9db6435d23a89c3ea9f30f6eba556555b3a17c1dc9d",
+      "path": "materials/20398.md",
+      "targetLawCodes": []
+    }
+  ]
+}

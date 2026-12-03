@@ -1,0 +1,90 @@
+{
+  "number": 8,
+  "year": 2003,
+  "publishedAt": "2003-01-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "100317",
+      "title": "Закон за Комисията по финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100317",
+      "textSha256": "0414a5a4f648a1f818aae9dfb10dfb8b8ee9eac7f0b9c9d41574842a62ed3f6b",
+      "path": "materials/100317.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100318",
+      "title": "Решение за промени в състава на Комисията по външна политика, отбрана и сигурност",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100318",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100319",
+      "title": "Решение за промени в състава на Комисията по медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100319",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100320",
+      "title": "Решение за разрешаване увеличаването на личния състав на охранителната рота от Българската армия в Стабилизиращите сили (СфОР) в Босна и Херцеговина по мандат на Съвета за сигурност на ООН и под командването на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100320",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100321",
+      "title": "Указ № 10 за награждаване на полковник Ботьо Стефанов Ботев с орден „Стара планина\", без лента, първа степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100322",
+      "title": "Указ № 11 за награждаване на академик Цено Стоянов Хинковски с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100322",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100323",
+      "title": "Постановление № 12 от 20 януари 2003 г. за изпълнение от Република България на Общите позиции на Съвета на Европейския съюз (2000/599/CFSP, 2000/696/CFSP и 2001/155/CFSP) за отмяна на санкциите, наложени на Съюзна република Югославия и Република Сърбия, и за блокиране на средствата на г-н Милошевич и свързаните с него лица",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100323",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100324",
+      "title": "Решение № 36 от 21 януари 2003 г. за предоставяне на концесия за добив на неметални полезни изкопаеми - индустриални минерали - кварц - каолинова суровина - подземни богатства по чл. 2, т. 2 от Закона за подземните богатства, от находище „Есенниците - VIII участък\" в землището на Ветово, община Ветово, област Русе",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100324",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100325",
+      "title": "Международна конвенция за подготовка, противодействие и сътрудничество при замърсяване с нефт, 1990 г.",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100325",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100326",
+      "title": "Наредба № 5 от 16 януари 2003 г. за условията и реда за регистрация на ветеринарномедицински препарати",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100326",
+      "targetLawCodes": []
+    }
+  ]
+}

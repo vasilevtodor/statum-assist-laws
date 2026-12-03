@@ -1,0 +1,154 @@
+{
+  "number": 107,
+  "year": 2014,
+  "publishedAt": "2014-12-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "90819",
+      "title": "Закон за ратифициране на Споразумението между Министерството на икономиката на Република България и Федералното министерство на икономиката и енергетиката на Федерална република Германия за решаване по взаимно съгласие на щетата по казуса „Цемеко“ ООД – София, България, и на Споразумението между Министерството на икономиката на Република България и „Klosters Beteiligungsgesellschaft mbH“ – Кемпен, Германия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90819",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90887",
+      "title": "Закон за изменение на Закона за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90887",
+      "textSha256": "eae06478604807fac1f69230673ddf8b60be56de2cd769c2cf6eff727622ad0e",
+      "path": "materials/90887.md",
+      "targetLawCodes": [
+        "ZRA"
+      ]
+    },
+    {
+      "idMat": "90888",
+      "title": "Закон за изменение и допълнение на Закона за собствеността",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90888",
+      "textSha256": "6f3524b4ffdba21881a089321702ec43f768775c2decf97ac61e26ee05eb62aa",
+      "path": "materials/90888.md",
+      "targetLawCodes": [
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "90889",
+      "title": "Закон за изменение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90889",
+      "textSha256": "6d90e6791fce441905c0e3c2a5da0e628f831604563469aa62276bfeca9e5ee1",
+      "path": "materials/90889.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    },
+    {
+      "idMat": "90898",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90898",
+      "textSha256": "e69026ea60544e63b9e562ac2401e0a7075060be3f8f5a99d24bd995f94324ea",
+      "path": "materials/90898.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90899",
+      "title": "Закон за бюджета на Държавното обществено осигуряване за 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90899",
+      "textSha256": "e39c54bcc036c0a47ad6eaae622c9ff0bd591e5fe26f73ba0ba9bd415663ba8d",
+      "path": "materials/90899.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90900",
+      "title": "Закон за държавния бюджет на Република България за 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90900",
+      "textSha256": "aee66daea5d72482bf0ad23785df55c2805014b57f3fe1e59bfa12b56d4c63f0",
+      "path": "materials/90900.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90921",
+      "title": "Постановление № 437 от 22 декември 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта, информационните технологии и съобщенията за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90922",
+      "title": "Постановление № 438 от 22 декември 2014 г. за одобряване на допълнителни разходи/трансфери за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90923",
+      "title": "Постановление № 439 от 22 декември 2014 г. за допълнение на Постановление № 181 на Министерския съвет от 2009 г. за определяне на стратегическите обекти и дейности, които са от значение за националната сигурност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90924",
+      "title": "Постановление № 440 от 22 декември 2014 г. за преобразуване на национални музеи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90925",
+      "title": "Постановление № 441 от 22 декември 2014 г. за изменение на Постановление № 233 на Министерския съвет от 2014 г. за изменение и допълнение на Наредбата за условията, правилата и реда за регулиране и регистриране на цените на лекарствените продукти, приета с Постановление № 97 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90926",
+      "title": "Постановление № 442 от 22 декември 2014 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на здравеопазването за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90926",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90927",
+      "title": "Постановление № 443 от 22 декември 2014 г. за изменение на Постановление № 3 на Министерския съвет от 2014 г. за изпълнението на държавния бюджет на Република България за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90928",
+      "title": "Постановление № 444 от 22 декември 2014 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на финансите за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90929",
+      "title": "Постановление № 445 от 22 декември 2014 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерския съвет за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90929",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "number": 16,
+  "year": 2011,
+  "publishedAt": "2011-02-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "44977",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Република Гърция относно презгранични операции за Air Policing",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44976",
+      "title": "Закон за ратифициране на Конвенцията по касетъчните боеприпаси",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44976",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44975",
+      "title": "Закон за ограничаване на плащанията в брой",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44975",
+      "textSha256": "3b88e1d051ccc39d65d0c25a031f3d8b12f030f223fe3304d25dd6ed22529dc6",
+      "path": "materials/44975.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "44974",
+      "title": "Закон за изменение и допълнение на Закона за общинските бюджети",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=44974",
+      "textSha256": "5554e87124583873ff8d9efed9a4a01fd9d61f0ac68cf99ef088dc7e50f160ba",
+      "path": "materials/44974.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45198",
+      "title": "Постановление № 36 от 14 февруари 2011 г. за изменение на Устройствения правилник на Агенцията по вписванията, приет с Постановление № 89 на Министерския съвет от 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45199",
+      "title": "Постановление № 37 от 14 февруари 2011 г. за приемане на Тарифа за таксите, които се събират по Закона за лечебните заведения",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45200",
+      "title": "Постановление № 38 от 14 февруари 2011 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45201",
+      "title": "Постановление № 39 от 14 февруари 2011 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45415",
+      "title": "Постановление № 40 от 16 февруари 2011 г. за изменение на Устройствения правилник на Центъра за превенция и противодействие на корупцията и организираната престъпност към Министерския съвет, приет с Постановление № 280 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45415",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "45095",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите и данъчните складове",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=45095",
+      "targetLawCodes": []
+    }
+  ]
+}

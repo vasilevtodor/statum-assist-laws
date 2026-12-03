@@ -1,0 +1,58 @@
+{
+  "number": 67,
+  "year": 1999,
+  "publishedAt": "1999-07-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199906701",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Кралство Дания за сътрудничество в областта на опазване на околната среда Член единствен. Ратифицира Споразумението между правителството на Република България и правителството на Кралство Дания за сътрудничество в областта на опазване на околната среда, подписано на 14 юни 1999 г. в София. Законът е приет от XXXVIII Народно събрание на 15 юли 1999 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Йордан Соколов \"!##\u001e",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "7ba686996f51699f8cddf74dbf233cead8a3a5372ee9d090acd6c51befa39782",
+      "path": "materials/99199906701.md"
+    },
+    {
+      "idMat": "99199906702",
+      "title": "Закон за водите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1e1f750f2e8608ac9b3f371ca19e429af022f64b675ad0ecbabe78afda244020",
+      "path": "materials/99199906702.md"
+    },
+    {
+      "idMat": "99199906703",
+      "title": "Закон за степента на образование, общообразователния минимум и учебния план",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "5671f12fa76a5b7eb708b167bfece78dc7d9ad2a05db568e565e9ad75e8e31b4",
+      "path": "materials/99199906703.md"
+    },
+    {
+      "idMat": "99199906704",
+      "title": "Закон за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d15d596892e5b8f855486df7faabc686a066ca3cf52fc3999f56f21e655731a8",
+      "path": "materials/99199906704.md"
+    },
+    {
+      "idMat": "99199906705",
+      "title": "Закон за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "0eeff3481b392331a89bef94197e454d55841c79767b5f23be2802beba2e0d14",
+      "path": "materials/99199906705.md"
+    }
+  ]
+}

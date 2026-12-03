@@ -1,0 +1,215 @@
+{
+  "number": 71,
+  "year": 2013,
+  "publishedAt": "2013-08-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "78073",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78073",
+      "textSha256": "8cceb906295cf53de9672b04b24226143409a83b1b1dd5ecda6ed8994d20fbb9",
+      "path": "materials/78073.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78072",
+      "title": "Закон за изменение на Закона за публичност на имуществото на лица, заемащи висши държавни, обществени и други длъжности в публичния и частния сектор",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78072",
+      "textSha256": "feab89245e9468cbac95189fe6089ad6d5c5bff48247d71c0502dd91f59861c2",
+      "path": "materials/78072.md",
+      "targetLawCodes": [
+        "ZPP",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "78059",
+      "title": "Решение за попълване на състава на Комисията по вероизповеданията и парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78059",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78060",
+      "title": "Решение за попълване на състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78060",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78061",
+      "title": "Решение за попълване на състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78061",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78062",
+      "title": "Решение за промяна в състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78062",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78063",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78063",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78064",
+      "title": "Решение за промяна в състава на Комисията по правата на човека и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78064",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78065",
+      "title": "Решение за попълване на състава на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78065",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78066",
+      "title": "Решение за попълване на състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78066",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78067",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Интерпарламентарния съюз",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78067",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78068",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея на Организацията за сигурност и сътрудничество в Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78068",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78069",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Евросредиземноморската парламентарна асамблея",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78069",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78070",
+      "title": "Решение за избиране на постоянна делегация на Народното събрание в Парламентарната асамблея по франкофония",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78070",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78071",
+      "title": "Решение за попълване на състава на Комисията по земеделието и храните",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78071",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78200",
+      "title": "Постановление № 162 от 9 август 2013 г. за предоставяне на допълнителни средства от Държавен фонд „Земеделие“ по бюджета на Министерството на земеделието и храните за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78201",
+      "title": "Постановление № 163 от 9 август 2013 г. за изменение на Постановление № 152 на Министерския съвет от 2013 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на труда и социалната политика за 2013 г. за изплащане на еднократна финансова помощ на законните наследници на починалите лица при инцидента в рудник „Ораново“, община Симитли, на 16 юли 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78170",
+      "title": "Решение № 471 от 8 август 2013 г. за признаване на Съюза на военноинвалидите и военнопострадалите за национално представителна организация",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78170",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78113",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2008 г. за условията и реда за прилагане на мярка 211 „Плащания на земеделски стопани за природни ограничения в планинските райони“ и мярка 212 „Плащания на земеделски стопани в райони с ограничения, различни от планинските райони“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78113",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77937",
+      "title": "Наредба № 83 от 22 юли 2013 г. за придобиване на квалификация по професията „Сътрудник по управление на индустриални отношения“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77977",
+      "title": "Наредба № 84 от 22 юли 2013 г. за придобиване на квалификация по професията „Икономист-информатик“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77977",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78050",
+      "title": "Наредба № 85 от 22 юли 2013 г. за придобиване на квалификация по професията „Оператор на парни и водогрейни съоръжения“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78050",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78083",
+      "title": "Наредба за изменение и допълнение на Наредба № 57 от 2004 г. за постигане на оперативна съвместимост на националната железопътна система с железопътната система в рамките на Европейския съюз",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78083",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "78013",
+      "title": "Наредба № 1 от 1 август 2013 г. за условията и реда за съхраняване на запаси по Закона за запасите от нефт и нефтопродукти",
+      "issuer": "Държавна агенция \"Държавен резерв и военновременни запаси\" при Министерския съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=78013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77980",
+      "title": "Инструкция за изменение и допълнение на Инструкция № I-185 от 2002 г. за определяне реда за възстановяване на идентификационния номер на пътно превозно средство",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77980",
+      "targetLawCodes": []
+    }
+  ]
+}

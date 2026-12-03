@@ -1,0 +1,12 @@
+{
+  "idMat": "99200006402",
+  "title": "Закон за изменение и допълнение на Кодекса за задължително обществено осигуряване (ДВ, бр. 110 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZO"
+  ],
+  "textSha256": "f5e4afbec180dbcd9794345ff75d9f7b3a7832ad05d008ad39f9f131fe51bb03",
+  "path": "materials/99200006402.md"
+}

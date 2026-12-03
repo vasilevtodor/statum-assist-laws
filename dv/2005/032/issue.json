@@ -1,0 +1,188 @@
+{
+  "number": 32,
+  "year": 2005,
+  "publishedAt": "2005-04-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "15178",
+      "title": "Закон за ратифициране на Допълнителния протокол към Европейското споразумение за асоцииране между Европейските общности и техните държави членки, от една страна, и Република България, от друга страна, относно удължаване на срока, предвиден в чл. 9(4) на Протокол 2 към Европейското споразумение с измененията в него",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15178",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15179",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Великото херцогство Люксембург за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15179",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15180",
+      "title": "Закон за ратифициране на Протокола за привилегиите и имунитетите на Парламентарната асамблея на Организацията за Черноморско икономическо сътрудничество (ПАЧИС)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15180",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15181",
+      "title": "Закон за ратифициране на Международната конвенция по растителна защита (нов ревизиран текст от 1997 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15181",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15135",
+      "title": "Закон за ратифициране на Спогодбата за въздушен транспорт между правителството на Република България и правителството на Република Турция",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15182",
+      "title": "Закон за изменение и допълнение на Закона за Националния дарителски фонд “13 века България”",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15182",
+      "textSha256": "f51663262d619dc9f9282a9075ac45a89133d00de6c917921abc24e59cdfcfc2",
+      "path": "materials/15182.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15183",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15183",
+      "textSha256": "a49d798cdcffbb58fbb3a5d40c8d771423dcdb82ae5a7126b9d74f894f097436",
+      "path": "materials/15183.md",
+      "targetLawCodes": [
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "15184",
+      "title": "Закон за изменение и допълнение на Закона за регионалното развитие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15184",
+      "textSha256": "55c0167adaf592913a713f63ba3c013deab4867afbed791e4f90639d4be638dd",
+      "path": "materials/15184.md",
+      "targetLawCodes": [
+        "ZRR"
+      ]
+    },
+    {
+      "idMat": "15185",
+      "title": "Закон за ратифициране на Протокола за присъединяване на Европейската общност към Международната конвенция на Евроконтрол за сътрудничество по безопасност на въздухоплаването от 13 декември 1960 г. с последващите изменения и допълнения и консолидирана с Протокола от 27 юни 1997 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15185",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15186",
+      "title": "Закон за изменение и допълнение на Закона за избиране на народни представители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15186",
+      "textSha256": "aaefebb80bd6064196b17a5f9f0274366bcbd021d57db7cb0c6bc910b459e9e6",
+      "path": "materials/15186.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15187",
+      "title": "Постановление № 60 от 5 април 2005 г. за изменение и допълнение на Устройствения правилник на Българския спортен тотализатор, приет с Постановление № 163 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15187",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15188",
+      "title": "Постановление № 61 от 5 април 2005 г. за приемане на Наредба за единните държавни изисквания за придобиване на висше образование по специалността “Фармация” за образователно-квалификационна степен “магистър”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15189",
+      "title": "Решение № 217 от 29 март 2005 г. за приемане списък на радиосъоръженията, за които са въведени ограничения за пускането им в действие по чл. 209, ал. 2 от Закона за далекосъобщенията",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15136",
+      "title": "Конвенция за защита на правата на човека и на човешкото достойнство във връзка с прилагането на постиженията на биологията и медицината: Конвенция за правата на човека и биомедицината",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15190",
+      "title": "Правилник за устройството и дейността на Националния център по опазване на общественото здраве",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15191",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2001 г. за условията и реда за предписване и отпускане на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15191",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15192",
+      "title": "Споразумение между Министерството на околната среда и водите на Република България и Министерството на околната среда и управлението на водите на Румъния за сътрудничество в областта на управлението на водите",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15193",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Национална служба за растителна защита",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15194",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за данък върху добавената стойност",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15194",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15137",
+      "title": "Наредба № 2 от 21 март 2005 г. за условията и реда за предоставяне на средства за компенсиране на намалените приходи от прилагането на цени за пътуване по автомобилния транспорт, предвидени в нормативни актове за определени категории пътници",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15195",
+      "title": "Наредба № 9 от 14 февруари 2005 г. за придобиване на квалификация по професия “Заварчик”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15195",
+      "targetLawCodes": []
+    }
+  ]
+}

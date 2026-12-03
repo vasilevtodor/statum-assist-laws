@@ -1,0 +1,541 @@
+{
+  "number": 39,
+  "year": 2004,
+  "publishedAt": "2004-05-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "20982",
+      "title": "Закон за изменение и допълнение на Закона за туризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20982",
+      "textSha256": "2a4b48271e38de6fe90917646c311c565fa3f375fea00d06c4fd5a4f1e86e029",
+      "path": "materials/20982.md",
+      "targetLawCodes": [
+        "ZT2",
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "20983",
+      "title": "Указ № 118 за награждаване на д-р Суад Нуманович - министър в правителството на Република Черна гора, участвал лично в прегледа на оцелелите пътници и организирането на приемането им на територията на Черна гора, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20983",
+      "textSha256": "28154ac51c6106c2e81ea457aa5f9672851766d11c22602bc019c21fedeedefb",
+      "path": "materials/20983.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20984",
+      "title": "Указ № 119 за награждаване на г-н Тарзан Милошевич - кмет на община Биело поле, Черна гора, един от първите, пристигнали на мястото на инцидента и организирал спасителните операции и настаняването на пътниците, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20984",
+      "textSha256": "34b4cea331bbc83d0f14c4596241c7a2e4601c23392ef9bb00688d5546507d19",
+      "path": "materials/20984.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20985",
+      "title": "Указ № 120 за награждаване на г-н Стеван Пурич - кмет на община Приеполе, Сърбия, организирал приемането, престоя и отпътуването на оцелелите, както и на трагично загиналите, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20985",
+      "textSha256": "3e850b81ef358002d400868e104e5830ebf3063b8dcf16bed163d65658709263",
+      "path": "materials/20985.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20986",
+      "title": "Указ № 121 за награждаване на г-н Есад Кощреба от село Бродарево, един от първите, пристигнали на мястото на инцидента, спасил 14 души, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20986",
+      "textSha256": "864298c2debd575a07dd328759a754f49870ce027f22f651ae36d0e28846c037",
+      "path": "materials/20986.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20987",
+      "title": "Указ № 122 за награждаване на г-н Миле Вукович от Биело поле, участвал в спасителната операция като водолаз доброволец, приютил в личния си мотел “Дурмитор” 17 души, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20987",
+      "textSha256": "139db1f5a634d6ec1177ea3d57f5d9c0b1250fee708eacf35a6e48e8a88c95fa",
+      "path": "materials/20987.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20988",
+      "title": "Указ № 123 за награждаване на г-н Изудин Пушия от село Бродарево, един от първите, пристигнали на мястото на инцидента и активно участвал в спасяването на няколко човешки живота, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20988",
+      "textSha256": "dd635b24cbdbd085c6941d4b5e2dabcb1646d8f9902d90c2a1b127d7665d0acf",
+      "path": "materials/20988.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20989",
+      "title": "Указ № 124 за награждаване на г-н Желько Божович от Биело поле, първия, информирал за инцидента и участвал активно в спасителната операция, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20989",
+      "textSha256": "90addc0fa5b53b45f46723c320ec3fa8e7e67ae83f00f4dde920f59f1eea5604",
+      "path": "materials/20989.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20990",
+      "title": "Указ № 125 за награждаване на г-н Зухдия Ахметович от махала Гостун, село Бродарево, участвал с риск за живота си със собствената си лодка в спасителната операция, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20990",
+      "textSha256": "087429a7f2cfc325f64bc491212b7320beb1ad22899c1a216f5c77dfdaff842f",
+      "path": "materials/20990.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20991",
+      "title": "Указ № 126 за награждаване на г-н Заим Ахметович от махала Гостун, село Бродарево, участвал с риск за живота си със собствената си лодка в спасителната операция, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20991",
+      "textSha256": "0e372cb6d2ac0646c719f6eb28d3d343d5b16274d05c28bafeced355db87d424",
+      "path": "materials/20991.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20992",
+      "title": "Указ № 127 за награждаване на г-н Сафет Нишич от Биело поле, преплувал реката с риск за живота си, връзвайки въжето, по което са изтегляни пътниците от автобуса, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20992",
+      "textSha256": "2da3cddc5a25a632228852e862da8c3ff141df7516f99317013692bc782debb1",
+      "path": "materials/20992.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20993",
+      "title": "Указ № 128 за награждаване на г-н Сафет Баличевац от село Бродарево, участвал активно в спасителната операция, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20993",
+      "textSha256": "bf5cd7e44d407be4405f191eb8747bcfbd75b44ea85d148d0afce7d9e6e04960",
+      "path": "materials/20993.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20994",
+      "title": "Указ № 140 за изменение на Указ № 174 от 6 юни 2002 г. за утвърждаване длъжностите във Въоръжените сили на Република България, Националната разузнавателна служба и Националната служба за охрана, изискващи висши офицерски звания",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20994",
+      "textSha256": "2632bddc65ebaf5de680f873517084a131ec0160cdf7622082af0b3d1f529034",
+      "path": "materials/20994.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20995",
+      "title": "Указ № 141 за освобождаване на генерал-майор Иван Борисов Илевски от длъжността началник на Главно управление “Комуникационни и информационни системи” в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20995",
+      "textSha256": "56eb6e4419d16b3fcc2fda64bd99635b8ed34d2cfff06c213a40f6a901b5d34f",
+      "path": "materials/20995.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20996",
+      "title": "Указ № 142 за освобождаване на бригаден генерал Васил Петров Джелебов от длъжността заместник-началник на Военна академия “Г. С. Раковски”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20996",
+      "textSha256": "15166f2e02b1603c63daa19fb3a525cf42d4e3deb716bb8d0a47fba50bf25a33",
+      "path": "materials/20996.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20997",
+      "title": "Указ № 143 за освобождаване на бригаден генерал Симеон Христов Симеонов от длъжността командир на командване “Тактическа авиация”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20997",
+      "textSha256": "fda9651f0cb2398ddf76b0b857f2a318f91916231b3b90f5ef984f0c0c375566",
+      "path": "materials/20997.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20998",
+      "title": "Указ № 144 за освобождаване на контраадмирал Емил Иванов Люцканов от длъжността началник на Главния щаб на Военноморските сили",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20998",
+      "textSha256": "2d8b9916bf22eb33c13e0460c74ce2c366fee3b87a62f044fda87bdf1414239f",
+      "path": "materials/20998.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20999",
+      "title": "Указ № 145 за освобождаване на бригаден генерал Йохан Първанов Петков от длъжността командир на 2-ра зенитно-ракетна бригада",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20999",
+      "textSha256": "723adb7917030d14fb54bf29cbe2faa569e7115acc27a4a13bf498c1c4e86311",
+      "path": "materials/20999.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21000",
+      "title": "Указ № 146 за освобождаване на бригаден генерал Павломир Колев Кънчев от длъжността началник на управление “Личен състав” в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21000",
+      "textSha256": "c1025450c4f9c65e4da3b63ffa6df82cda92328dfaa20114287f2501d8c1dd47",
+      "path": "materials/21000.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21001",
+      "title": "Указ № 147 за освобождаване на генерал-майор Кольо Петков Бъчваров от длъжността заместник-началник на Главния щаб на Сухопътните войски по ресурсите и за назначаването му на длъжността командващ на Съвместното оперативно командване",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21001",
+      "textSha256": "ef533fdedf2d428b0d83580a92116a1f063f8339856b40d53b602b9eb9403d2a",
+      "path": "materials/21001.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21002",
+      "title": "Указ № 148 за освобождаване на бригаден генерал Галимир Стоянов Пехливанов от длъжността командир на Командването на оперативните сили и за назначаването му на длъжността началник на Главното оперативно управление в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21002",
+      "textSha256": "5f91f3d5259983fc5fe9b01a31afecbbcc2d3d3d15a347ec8e982c2d5bd9db57",
+      "path": "materials/21002.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21003",
+      "title": "Указ № 149 за освобождаване на бригаден генерал Динчо Иванов Карамунчев от длъжността командир на командване “Противовъздушна отбрана” и за назначаването му на длъжността началник на управление “Личен състав” в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21003",
+      "textSha256": "714c901b513dde2d10894992ba08230c5b6e44f96bc86c53cb35c39572286523",
+      "path": "materials/21003.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21004",
+      "title": "Указ № 150 за освобождаване на бригаден генерал Божин Владимиров Гаврилов от длъжността началник-щаб на командване “Противовъздушна отбрана” и за назначаването му на длъжността командир на командване “Противовъздушна отбрана”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21004",
+      "textSha256": "87f619ba6cb882bf0f95109a604a5331905ab66247436317dc90dee7bfbd627b",
+      "path": "materials/21004.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21005",
+      "title": "Указ № 151 за освобождаване на бригаден генерал Георги Танев Георгиев от длъжността началник на Централния учебен център за подготовка на младши командири и новобранци “Христо Ботев” и за назначаването му на длъжността началник на Националния военен университет “Васил Левски”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21005",
+      "textSha256": "859093a996a725ef137bfd2763fe5725c26ea11b9f6683b6670744c6e5e4d34f",
+      "path": "materials/21005.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21006",
+      "title": "Указ № 152 за освобождаване на бригаден генерал Янко Канев Янев от длъжността командир на 2-ра лека пехотна бригада и за назначаването му на длъжността началник на Централния учебен център за подготовка на младши командири и новобранци “Христо Ботев”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21006",
+      "textSha256": "39a5b55134675be3d682a86449a8aa7cb06cfdac3dbd85411b283b1f6dd5ce92",
+      "path": "materials/21006.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21007",
+      "title": "Указ № 153 за освобождаване на бригаден генерал Атанас Николов Самандов от длъжността командир на Командването на силите за специални операции и за назначаването му на длъжността командир на Командването на оперативните сили",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21007",
+      "textSha256": "0ecf0d563518248c52e941275b132c144a4185d481f53fcc142fa98ae4efd9b4",
+      "path": "materials/21007.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21008",
+      "title": "Указ № 154 за освобождаване на бригаден генерал Бойко Иванов Симитчиев от длъжността командир на Командването на стратегическите, комуникационните и информационните системи и за назначаването му на длъжността началник на Главно управление “Комуникационни и информационни системи” в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21008",
+      "textSha256": "c87faea513f7e16bb46b5207b767f17554cda239355f005f7ef5c1814d697eda",
+      "path": "materials/21008.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21009",
+      "title": "Указ № 155 за освобождаване на бригаден генерал Николай Василев Вълков от длъжността заместник главен инспектор на Министерството на отбраната и за назначаването му на длъжността заместник-началник на Военна академия “Г. С. Раковски”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21009",
+      "textSha256": "fe8972c66c387e2b12857dddb792afd2cffab1de7b3885beafab010aa2b74938",
+      "path": "materials/21009.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21010",
+      "title": "Указ № 156 за освобождаване на бригаден адмирал Минко Славов Кавалджиев от длъжността началник на управление “Планиране на отбраната и въоръжените сили” в Генералния щаб на Българската армия, за назначаването му на длъжността началник на Главния щаб на Военноморските сили и за удостояването му с висше военно звание “контраадмирал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21010",
+      "textSha256": "c552f0104f5638e31a4e9dec79871773454dba9e95e813de8ca729f6b99a1ff7",
+      "path": "materials/21010.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21011",
+      "title": "Указ № 157 за освобождаване на бригаден генерал Ангел Костадинов Златилов от длъжността началник на Националния военен университет “Васил Левски”, за назначаването му на длъжността национален военен представител в Националното военно представителство в Съюзното командване по операциите в Монс, Белгия, и за удостояването му с висше военно звание “генерал-майор”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21011",
+      "textSha256": "c04575ad9689f136d312a7e238ff9fd2866104503697a5a8902cda561148f09a",
+      "path": "materials/21011.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21012",
+      "title": "Указ № 158 за назначаване на капитан I ранг Николай Иванов Николов на длъжността началник на управление “Планиране на отбраната и въоръжените сили” в Генералния щаб на Българската армия и за удостояването му с висше военно звание “бригаден адмирал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21012",
+      "textSha256": "69cf5cfc0e488d913f7357effa7283a8177a1bafb894f875a9d4a768d8ca281c",
+      "path": "materials/21012.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21013",
+      "title": "Указ № 159 за назначаване на полковник Спас Ненчев Спасов на длъжността командир на командване “Тактическа авиация” и за удостояването му с висше военно звание “бригаден генерал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21013",
+      "textSha256": "388bb4c78878dd8b982a2827179633d15a4f8bdea754c6ed3b26db9555082eac",
+      "path": "materials/21013.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21014",
+      "title": "Указ № 160 за удостояване на бригаден генерал Валери Лазаров Лазаров - началник на Разузнавателното управление в Генералния щаб на Българската армия, с висше военно звание “генерал-майор”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21014",
+      "textSha256": "8c414c0e367ddcb6a51610ae731c9a496c79cd78c14376ad06943f4024dea6b9",
+      "path": "materials/21014.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21015",
+      "title": "Указ № 161 за удостояване на бригаден генерал Васил Василев Върбанов - началник на Главно управление “Материално-техническо и медицинско осигуряване” в Генералния щаб на Българската армия, с висше военно звание “генерал-майор”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21015",
+      "textSha256": "27e88bfa763e18b2e1272f70026f50aee8929e629d97f6492abcb52199e833bd",
+      "path": "materials/21015.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21016",
+      "title": "Указ № 162 за удостояване на полковник Володя Йорданов Цветанов - заместник-началник на Главния щаб на Военновъздушните сили по ресурсите, с висше военно звание “бригаден генерал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21016",
+      "textSha256": "75a8784bb35c60681d6a804ed79f0bfcbed87b6fd1e7b06aa0c014629f148402",
+      "path": "materials/21016.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21017",
+      "title": "Указ № 163 за удостояване на полковник Тодор Маринов Вангелов - командир на 61-ва механизирана бригада, с висше военно звание “бригаден генерал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21017",
+      "textSha256": "cf3686782465e3f5200a27b06c2c2f06a8b600e83ecf8f8cf52060ec29a5ce13",
+      "path": "materials/21017.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21018",
+      "title": "Указ № 164 за назначаване на полковник Нейко Ненов Ненов на длъжността командир на 2-ра лека пехотна бригада",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21018",
+      "textSha256": "ebe896346f5e44a162fb135d520b7e329a9aa8320fc8c4dfdaa9286a6ca61f0f",
+      "path": "materials/21018.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21019",
+      "title": "Указ № 165 за назначаване на полковник Димитър Неделчев Димитров на длъжността командир на Командването на силите за специални операции",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21019",
+      "textSha256": "9816268eeddffaa805f6bc8772a7e56a01a0bd5daab7a66d3c5792cf1eca2418",
+      "path": "materials/21019.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21020",
+      "title": "Указ № 166 за назначаване на полковник Никола Петров Митев на длъжността командир на Командването на стратегическите, комуникационните и информационните системи",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21020",
+      "textSha256": "694d2effb3a2047e4a5669d795560e1f972196de12f30163fe6e30d00ed810a2",
+      "path": "materials/21020.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21021",
+      "title": "Указ № 167 за назначаване на полковник Пламен Николов Богданов на длъжността началник-щаб на командване “Противовъздушна отбрана”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21021",
+      "textSha256": "fbe2d0c164675ae5cd95be5101d190073bb239d8375b140f64ed566f6ba278cd",
+      "path": "materials/21021.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21022",
+      "title": "Указ № 168 за удостояване на полковник Николай Николаев Ганчев - изпълняващ длъжността военно-апелативен прокурор на Военно-апелативната прокуратура, с висше военно звание “бригаден генерал”",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21022",
+      "textSha256": "1bdf58f07f55de381bb349e809c784a26ea4a3e11b7b1ffc205f4066957adc2b",
+      "path": "materials/21022.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21023",
+      "title": "Указ № 169 за освобождаване на генерал-майор Калчо Танев Танев от длъжността началник на Главното оперативно управление в Генералния щаб на Българската армия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21023",
+      "textSha256": "237426c9b4b816b44f53e2c4c784eecbeba30035e3d5cbacf93dbc0fbfec8f2e",
+      "path": "materials/21023.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21024",
+      "title": "Постановление № 85 от 30 април 2004 г. за изменение и допълнение на Правилника за прилагане на Закона за защита, рехабилитация и социална интеграция на инвалидите (ЗЗРСИИ), приет с Постановление № 269 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21024",
+      "textSha256": "2a2c8ca74de17f629a79d839d973a27e16d8dd0fc975b8d5dac6074316aa97d6",
+      "path": "materials/21024.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21025",
+      "title": "Постановление № 86 от 30 април 2004 г. за приемане на Наредба за определяне размера на обезщетенията за щети върху гори и земи от горския фонд",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21025",
+      "textSha256": "33ccc70877e3684bcde3424f25f6865bd4b5d20940c5eb8d0fe2299a68131954",
+      "path": "materials/21025.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21026",
+      "title": "Постановление № 87 от 30 април 2004 г. за приемане на Наредба за изискванията за третиране и транспортиране на отпадъците от производството на титанов диоксид",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21026",
+      "textSha256": "c38f3eb4e9f1060eb4b9cfc8003e3c7f4f996cc3aafe6385c5c12416c072eb72",
+      "path": "materials/21026.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21027",
+      "title": "Правилник за устройството и дейността на домовете за отглеждане и възпитание на деца, лишени от родителска грижа",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21027",
+      "textSha256": "188d738eb980b80b96faa76074043102761773301725b589a915f47a0a422f5e",
+      "path": "materials/21027.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21028",
+      "title": "Правилник за изменение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21028",
+      "textSha256": "52adab22c04322dade4f2ef7fe138eb74fd32f7c2d1d5cd267f37e641555b264",
+      "path": "materials/21028.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21030",
+      "title": "Наредба № 12 от 15 април 2004 г. за условията и реда за предоставяне на органи, тъкани и клетки, които не могат да се използват за трансплантация по медицински причини, за други лечебни, диагностични и научно-медицински цели",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21030",
+      "textSha256": "d988731095b1c77c7a483d6ba3c976b267349973ca26c6a9ce6bc1a174071ef0",
+      "path": "materials/21030.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21031",
+      "title": "Наредба № 13 от 15 април 2004 г. за условията, на които трябва да отговаря качеството на тъканите и клетките, предмет на международен обмен за нуждите на Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21031",
+      "textSha256": "be3797109bafbb2d96af4a4b6aa25aee8772e42619b4c9d0aec0d35296f5b42a",
+      "path": "materials/21031.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21032",
+      "title": "Наредба № 14 от 15 април 2004 г. за медицинските критерии и реда на установяване на смърт",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21032",
+      "textSha256": "c4e942cce89540d18954374cabfd5ad2ac98521b26668f1fd93e61024d7b16db",
+      "path": "materials/21032.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21033",
+      "title": "Наредба № 15 от 20 април 2004 г. за условията и реда за използване на животински органи, тъкани и клетки за трансплантация",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21033",
+      "textSha256": "a207790b4059d0e171cb062ca81ab689425d2609c9fcc6334a264eb3da31d107",
+      "path": "materials/21033.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21034",
+      "title": "Наредба № 101 от 8 януари 2004 г. за одобряване типа на нови моторни превозни средства от категория N по отношение на външните изпъкнали части пред задния панел на кабината",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21034",
+      "textSha256": "6ea8c53d67e9100929fa0379fcdfc3d617ae3fe034fac91695b1e3ab7903a9be",
+      "path": "materials/21034.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21035",
+      "title": "Решение № 382 от 3 май 2004 г. за обявяване за избрана за народен представител в 17. многомандатен избирателен район - Пловдивски, Весела Николова Караиванова-Начева на мястото на Гергана Христова Грънчарова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21035",
+      "textSha256": "c375b2b0c1f300b442758d107614e9c3d105227efca3049251e0629f1fb9f5d4",
+      "path": "materials/21035.md",
+      "targetLawCodes": []
+    }
+  ]
+}

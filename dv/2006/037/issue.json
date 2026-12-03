@@ -1,0 +1,172 @@
+{
+  "number": 37,
+  "year": 2006,
+  "publishedAt": "2006-05-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1832",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1832",
+      "textSha256": "5da03d0e963aac0ac568abe68f7bac42ecc1d8a92647fb81676d22ef1b9f7e08",
+      "path": "materials/1832.md",
+      "targetLawCodes": [
+        "ZOP",
+        "ZZKI",
+        "ZSP",
+        "ZZK",
+        "ZOD",
+        "ZBNB",
+        "ZJT",
+        "ZUT",
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "1833",
+      "title": "Закон за изменение и допълнение на Закона за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1833",
+      "textSha256": "7108cbf25d1236470d5b606e64b7d62a79d3576aae177eadf425662d5be316c9",
+      "path": "materials/1833.md",
+      "targetLawCodes": [
+        "ZPU"
+      ]
+    },
+    {
+      "idMat": "1834",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1834",
+      "textSha256": "e932d853f8fc9e2b9bc0311ae0997917fd2ff591a9f421fd5904078645af4672",
+      "path": "materials/1834.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "1835",
+      "title": "Указ № 193 за насрочване на частичен избор за кмет на община Белово, област Пазарджик, на 24 юни 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1835",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1836",
+      "title": "Указ № 194 за насрочване на частичен избор за кмет на кметство Виноград, община Стражица, област Велико Търново, на 24 юни 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1836",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1837",
+      "title": "Указ № 195 за насрочване на частичен избор за кмет на кметство Дъбник, община Поморие, област Бургас, на 8 юли 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1837",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1838",
+      "title": "Постановление № 93 от 25 април 2006 г. за изменение и допълнение на Постановление № 255 на Министерския съвет от 2002 г. за въвеждане на защитна мярка по вноса на кроненкоркови капачки в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1838",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1839",
+      "title": "Постановление № 94 от 25 април 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1839",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1840",
+      "title": "Постановление № 95 от 25 април 2006 г. за приемане на Наредба за условията и реда за предоставяне на информация за стоки и услуги, които представляват риск за потребителите, и за реда за осъществяване на сътрудничество между производителите, дистрибуторите, лицата, предоставящи услуги, и контролните органи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1840",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1841",
+      "title": "Постановление № 96 от 26 април 2006 г. за изменение и допълнение на Наредбата за условията и реда за осъществяване на закрила на деца с изявени дарби, приета с Постановление № 298 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1841",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1842",
+      "title": "Търговска спогодба между правителството на Република България и правителството на Република Индонезия",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1842",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1843",
+      "title": "Правилник за изменение на Устройствения правилник на Контролно-техническата инспекция към министъра на земеделието и горите",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1843",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1844",
+      "title": "Наредба № 2 от 5 април 2006 г. за дейността на националната система за мониторинг на шума в околната среда и за изискванията за провеждане на собствен мониторинг и предоставяне на информация от промишлените източници на шум в околната среда",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1844",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1845",
+      "title": "Наредба № 4 от 6 април 2006 г. за професионалната компетентност на лицата, завършили висше образование по специалността “кинезитерапия”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1845",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1846",
+      "title": "Наредба № 1 от 10 април 2006 г. за придобиване или признаване на правоспособност за работа с електрокари и мотокари в предприятията",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1846",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1847",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2002 г. за условията и реда за придобиване на правоспособност по заваряване",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1847",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1848",
+      "title": "Наредба за изменение на Наредба № 14 от 2005 г. за реда и начина за определяне на индивидуалните месечни работни заплати на персонала в средното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1848",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1849",
+      "title": "Наредба № 3 от 18 април 2006 г. за вземането на проби и методите за анализ за целите на контрола върху акцизните стоки",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1849",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "number": 107,
+  "year": 2020,
+  "publishedAt": "2020-12-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "154379",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на възмездни консултантски услуги „Подкрепа за териториална декарбонизация“ между Министерството на енергетиката и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154393",
+      "title": "Закон за допълнение на Закона за нотариусите и нотариалната дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154393",
+      "textSha256": "04a86665f43ddf5b968062f6eee1e5abc323a3cda341a6508bb99d6cf477eb7e",
+      "path": "materials/154393.md",
+      "targetLawCodes": [
+        "ZQSI"
+      ]
+    },
+    {
+      "idMat": "154367",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154367",
+      "textSha256": "e4d17603d843898a68833d77bc60d92198378ccc84ee68d406fa70e5315bbc0f",
+      "path": "materials/154367.md",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "154442",
+      "title": "Закон за ратифициране на Устава на Агенцията за ядрена енергия към Организацията за икономическо сътрудничество и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154442",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154394",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154394",
+      "textSha256": "da92a396e60575f63b2b225e740012510eef2e3e44039c983dbf474c7ed5fff7",
+      "path": "materials/154394.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "154443",
+      "title": "Закон за ратифициране на Споразумението за кредитна линия между Република България като кредитор и Единния съвет за преструктуриране като кредитополучател",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154395",
+      "title": "Закон за изменение на Закона за юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154395",
+      "textSha256": "0b1e73d4c9d8496c5383e376d2bcd96f988f13879aec914605756cfebd512b25",
+      "path": "materials/154395.md",
+      "targetLawCodes": [
+        "ZULNC"
+      ]
+    },
+    {
+      "idMat": "154391",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154391",
+      "textSha256": "489f04fb61eebbba6f34c9ebafcb9c5c8e0e230e35d544b4552ea5000748f556",
+      "path": "materials/154391.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "154392",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154392",
+      "textSha256": "99d178b2ddb6bb9bdac4315efe51be551f0588e227488ea238826e51ee1bc283",
+      "path": "materials/154392.md",
+      "targetLawCodes": [
+        "ZMSMA",
+        "ZAURB",
+        "ZOS",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "154543",
+      "title": "Постановление № 374 от 17 декември 2020 г. за изменение и допълнение на Наредбата за осъществяване правото на достъп до медицинска помощ, приета с Постановление № 119 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154543",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154509",
+      "title": "Решение № 926 от 15 декември 2020 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства – строителни материали – пясъци и чакъли, от находище „Лемище“, участък „Лемище – изток“ и участък „Лемище – запад“, разположено в землището на с. Владимирово, община Бойчиновци, област Монтана, на „Пътища М“ – ЕООД, гр. Монтана",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154506",
+      "title": "Наредба № 8121з-1353 от 15 декември 2020 г. за реда за организацията и разпределянето на работното време, за неговото отчитане, за компенсирането на работата извън редовното работно време, режима на дежурство, времето за отдих и почивките за държавните служители по чл. 142, ал. 1, т. 1 и ал. 3 от Закона за Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154504",
+      "title": "Наредба за изменение на Наредба № 8121з-919 от 2017 г. за размера на основните месечни възнаграждения на държавните служители по чл. 142, ал. 1, т. 1 и ал. 3 от Закона за Министерството на вътрешните работи и размера на началните и максималните заплати за длъжност на лицата, работещи по трудово правоотношение",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154505",
+      "title": "Инструкция за допълнение на Инструкция № 8121з-988 от 2015 г. за вида на личния знак, за условията и реда за ползването му и реда за носене на индивидуален идентификационен номер от служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154484",
+      "title": "Наредба за допълнение на Наредба № 4 от 2009 г. за условията и реда за предписване и отпускане на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154484",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154421",
+      "title": "Наредба № 3 от 20 ноември 2020 г. за реда за водене, съхраняване и достъп до регистрите на адвокатските колегии и единните адвокатски регистри",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154421",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154462",
+      "title": "Инструкция за изменение на Инструкция № И-5 от 2017 г. за условията и реда за организиране, поддържане и достъп до електронния регистър на военнослужещите и цивилните служители – „Автоматизирана система за управление на човешките ресурси“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154462",
+      "targetLawCodes": []
+    }
+  ]
+}

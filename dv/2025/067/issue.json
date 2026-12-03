@@ -1,0 +1,116 @@
+{
+  "number": 67,
+  "year": 2025,
+  "publishedAt": "2025-08-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "236530",
+      "title": "Закон за изменение и допълнение на Закона за договорите за финансово обезпечение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236530",
+      "textSha256": "b5b0a43fee4b7c77270edfcd14cc74a3a77d2aa9a02ede14aad60ff1efba81e1",
+      "path": "materials/236530.md",
+      "targetLawCodes": [
+        "ZBN",
+        "ZVPKII",
+        "ZPUPS",
+        "ZPO",
+        "ZPK"
+      ]
+    },
+    {
+      "idMat": "236529",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236529",
+      "textSha256": "66bded8f297c8f6b00edd728eec571e17418b6582a6c7e95529284ba678d2966",
+      "path": "materials/236529.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZKFN",
+        "ZKI",
+        "KZ",
+        "ZDSSIC"
+      ]
+    },
+    {
+      "idMat": "236531",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236531",
+      "textSha256": "2afbc8038b7573d892f8f6bb6d077606388a8a8aacba9f42ed37131974bad88d",
+      "path": "materials/236531.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZEVI",
+        "ZPB",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "236532",
+      "title": "Закон за изменение и допълнение на Закона за статистиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236532",
+      "textSha256": "43e3a1804e2ea27f893d7b9255ce9ca4a2d9a973d92d1ac1904cdb0d4e44662f",
+      "path": "materials/236532.md",
+      "targetLawCodes": [
+        "ZS2",
+        "ZEU"
+      ]
+    },
+    {
+      "idMat": "236732",
+      "title": "Указ № 139 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за държавната собственост, приет от 51-вото Народно събрание на 31 юли 2025 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236732",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236784",
+      "title": "Постановление № 157 от 13 август 2025 г. за допълнение на Правилника за устройството и дейността на Държавно предприятие „Кабиюк“ – Шумен, приет с Постановление № 228 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236784",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236785",
+      "title": "Постановление № 158 от 13 август 2025 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на икономиката и индустрията за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236785",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236786",
+      "title": "Постановление № 159 от 13 август 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236678",
+      "title": "Наредба за изменение и допълнение на Наредба № 15 от 2005 г. за имунизациите в Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236678",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "236729",
+      "title": "Наредба за изменение на Наредбата за изменение на Наредба № 15 от 2019 г. за статута и професионалното развитие на учителите, директорите и другите педагогически специалисти",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=236729",
+      "targetLawCodes": []
+    }
+  ]
+}

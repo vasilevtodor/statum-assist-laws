@@ -1,0 +1,196 @@
+{
+  "number": 108,
+  "year": 2008,
+  "publishedAt": "2008-12-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "13400",
+      "title": "Закон за изменение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13400",
+      "textSha256": "37311266aa39c44e46a0e94031d7fee4ed753bbb08b51ceacd40a6c3d682192e",
+      "path": "materials/13400.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "13404",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13404",
+      "textSha256": "a0e96a39b1b9e0efc38c4b5b2a9b6a6ae3fef88b04ceed26f0c076d498702b79",
+      "path": "materials/13404.md",
+      "targetLawCodes": [
+        "ZDS3"
+      ]
+    },
+    {
+      "idMat": "13405",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13405",
+      "textSha256": "9c61d8b060cf31c09686ac996fdefab52030c170e02157f7a8fe2f09223fcc47",
+      "path": "materials/13405.md",
+      "targetLawCodes": [
+        "KT",
+        "ZANN",
+        "ZZBUT"
+      ]
+    },
+    {
+      "idMat": "13406",
+      "title": "Закон за допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13406",
+      "textSha256": "847de7783a0b5793026ca0fafb7f82454b20de01fb35a228d56cd46e71d88fa5",
+      "path": "materials/13406.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13281",
+      "title": "Закон за ратифициране на Протокола за привилегиите и имунитетите на Международния орган за морското дъно",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13330",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Естония за избягване на двойното данъчно облагане и предотвратяване отклонението от облагане с данъци на доходите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13330",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13331",
+      "title": "Закон за ратифициране на измененията на Учредителния договор на Международния валутен фонд",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13331",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13407",
+      "title": "Закон за изменение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13407",
+      "textSha256": "ecbc87d933251c4206ea98b9181e7bbc1dbcf0fcf76a25721310558f6a2267b0",
+      "path": "materials/13407.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "13310",
+      "title": "Решение за приемане на Доклад за прилагането на закона и дейността на Прокуратурата и разследващите органи през 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13310",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13303",
+      "title": "Постановление № 302 от 10 декември 2008 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция “Българска служба за акредитация”, приет с Постановление № 375 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13303",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13343",
+      "title": "Постановление № 303 от 11 декември 2008 г. за определяне на седалищата и районите на действие на териториалните дирекции на Държавна агенция “Национална сигурност”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13343",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13344",
+      "title": "Постановление № 304 от 11 декември 2008 г. за предоставяне на финансова помощ като израз на солидарност и във връзка с международните усилия за преодоляване на тежките последствия от ураганите “Густав” и “Айк” в Република Куба и Република Хаити",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13344",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13363",
+      "title": "Постановление № 305 от 11 декември 2008 г. за създаване на Изпълнителна агенция “Одит на средствата от Европейския съюз”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13345",
+      "title": "Постановление № 306 от 11 декември 2008 г. за разрешаване на бюджетни кредити за сметка на държавни инвестиционни заеми",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13346",
+      "title": "Постановление № 307 от 11 декември 2008 г. за предоставяне на допълнителни средства по бюджета на Министерството на външните работи за 2008 г. за създаване на Доверителен фонд към ЮНЕСКО за участие в международното сътрудничество за развитие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13370",
+      "title": "Постановление № 309 от 11 декември 2008 г. за предоставяне на допълнителни средства от централния бюджет за 2008 г. по бюджета на съдебната власт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13371",
+      "title": "Постановление № 310 от 11 декември 2008 г. за предоставяне на средства от републиканския бюджет за закупуване на акции от държавата във връзка с увеличението на капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13372",
+      "title": "Постановление № 312 от 12 декември 2008 г. за изменение и допълнение на Постановление № 15 на Министерския съвет от 2008 г. за изпълнението на държавния бюджет на Република България за 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13304",
+      "title": "Решение № 781 от 10 декември 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 5 от Закона за подземните богатства - строителни материали - андезити, от находище “Змиярника” в землището на с. Гарваново, община Хасково, област Хасково, на “Пътстрой - 97” - АД, Хасково",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13304",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13224",
+      "title": "Спогодба между правителството на Република България и правителството на Хашемитско кралство Йордания за избягване на двойното данъчно облагане и предотвратяване отклонението от облагане с данъци на доходите",
+      "issuer": "Национална агенция за приходите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13224",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "13311",
+      "title": "Решение № 13627 от 11 декември 2008 г. по адм. дело № 11799 от 2008 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=13311",
+      "targetLawCodes": []
+    }
+  ]
+}

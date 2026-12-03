@@ -1,0 +1,223 @@
+{
+  "number": 82,
+  "year": 2009,
+  "publishedAt": "2009-10-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "25577",
+      "title": "Закон за изменение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25577",
+      "textSha256": "7aa9433f66b6ef6fd942e5980522963eeb4a0abc53ecd0d78b221ade13aa4b2f",
+      "path": "materials/25577.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    },
+    {
+      "idMat": "25652",
+      "title": "Закон за изменение и допълнение на Закона за българските документи за самоличност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25652",
+      "textSha256": "2ce4ddfeaeef84abc1472c3bb08e414538079f3414ffe664ed579d14ed16ca15",
+      "path": "materials/25652.md",
+      "targetLawCodes": [
+        "ZBG",
+        "ZGR",
+        "ZDDFL",
+        "ZDT",
+        "ZZKI",
+        "ZZLZVN",
+        "ZINZPS",
+        "ZNNDI",
+        "ZRB",
+        "ZUB",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "25670",
+      "title": "Закон за изменение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25670",
+      "textSha256": "05e59e3f59a3334ac24d2b25ab1eb948cf4068704316eeb9ff6a53b9c734ac94",
+      "path": "materials/25670.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25811",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25811",
+      "textSha256": "f44d020b7d4296d8c86172c1554de3baf449426b140cac8265ede51e5d2840c7",
+      "path": "materials/25811.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "25812",
+      "title": "Закон за изменение на Закона за регионалното развитие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25812",
+      "textSha256": "d75bbe4c60619a18ec237730313571f9eb9413e124c5cd9ca6fea948b68e3c4f",
+      "path": "materials/25812.md",
+      "targetLawCodes": [
+        "ZRR",
+        "ZP3",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "25806",
+      "title": "Закон за ратифициране на Споразумението за установяване на правила за приложение на Доверителния фонд между Европейската комисия от името на Европейската общност и Република България, Чешката репуб­лика, Федерална република Германия, Република Естония, Република Гърция, Кралство Испания, Френската република, Италианската република, Великото херцогство Люксембург, Република Австрия, Република Полша, Португалската република, Румъния, Република Финландия и Кралство Швеция като донори и Европейската инвестиционна банка като управител",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25793",
+      "title": "Закон за ратифициране на Учредителния договор на Международната банка за възстановяване и развитие (с измененията, в сила към 16 фев­руари 1989 г.) заедно с неговото изменение, прието с Решение № 596 на Управителния съвет на банката от 30 януари 2009 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25883",
+      "title": "Закон за изменение на Закона за електронната търговия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25883",
+      "textSha256": "9aef3cc1a32a1913d9bc4d8b527595d27e02e063e52df0a0d184a0fc212df86f",
+      "path": "materials/25883.md",
+      "targetLawCodes": [
+        "ZET"
+      ]
+    },
+    {
+      "idMat": "25884",
+      "title": "Закон за изменение на Закона за туризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25884",
+      "textSha256": "e0f4c105722f961c792182da2f0dbb0234491be817b3b29f5b80c159bd33cc93",
+      "path": "materials/25884.md",
+      "targetLawCodes": [
+        "ZT2",
+        "ZH",
+        "ZUQK",
+        "ZZ2",
+        "ZVOPS",
+        "ZBBR",
+        "ZVSN",
+        "ZV3",
+        "ZES",
+        "ZE",
+        "ZEE",
+        "ZZHOKT",
+        "ZZP",
+        "ZI",
+        "ZIT",
+        "ZKNVP",
+        "ZMSP",
+        "ZMI",
+        "ZNII",
+        "ZOP",
+        "ZPB",
+        "ZPZP",
+        "ZPK2",
+        "ZPFUR",
+        "ZPSK",
+        "ZRA",
+        "ZSBT",
+        "ZH2",
+        "ZQAV",
+        "ZOOS",
+        "ZGMO",
+        "ZEZ",
+        "ZZ",
+        "ZZR",
+        "ZISS",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "25798",
+      "title": "Закон за изменение и допълнение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25798",
+      "textSha256": "1cef00cd33b6b45bc7876a324d7a0a62f61c5ee39a356a2bf64cf2aebe0f498c",
+      "path": "materials/25798.md",
+      "targetLawCodes": [
+        "ZEU"
+      ]
+    },
+    {
+      "idMat": "25882",
+      "title": "Закон за изменение на Закона за задължителното депозиране на печатни и други произведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25882",
+      "textSha256": "46f9661318374698c5f8105de1ac1f30353e26e9c32849e8cabfe0e3600e1e85",
+      "path": "materials/25882.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25803",
+      "title": "Решение за възлагане на Сметната палата да извърши одит на Агенция „Пътна инфраструктура“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25933",
+      "title": "Поправка в Решение № 8 от 7 октомври 2009 г. по конституционно дело № 9 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25933",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25519",
+      "title": "Договор между Кралство Белгия, Фе­дерална република Германия, Кралство Испания, Френската република, Великото херцогство Люксембург, Кралство Нидерландия и Република Австрия относно засилване на презграничното сътрудничество, особено в борбата с тероризма, презграничната престъпност и нелегалната миграция",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25520",
+      "title": "Протокол за засилено тристранно сътрудничество в борбата срещу престъпността и особено трансграничната престъпност между правителството на Република България, правителството на Румъния и правителството на Република Сърбия",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25650",
+      "title": "Рeшение № 1212 от 25 септември 2009 г. за изменение и допълнение на Техническите изисквания за работа с електронни съобщителни мрежи от неподвижна радиослужба и съоръженията, свързани с тях, приети с Решение № 1308 от 25.Х.2007 г.",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25650",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "25671",
+      "title": "Рeшение № 1213 от 25 септември 2009 г. за изменение и допълнение на Техническите изисквания за работа на електронни съобщителни мрежи от радиослужби неподвижна-спътникова, подвижна-спътникова и съоръженията, свързани с тях, приети с Решение № 1475 от 20.ХІІ.2007 г.",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25671",
+      "targetLawCodes": []
+    }
+  ]
+}

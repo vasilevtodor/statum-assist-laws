@@ -1,0 +1,26 @@
+{
+  "law_code": "ZIP",
+  "law_title": "Закон за индустриалните паркове",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2021-03-12",
+      "path": "versions/2021-03-12.md"
+    },
+    {
+      "date": "2023-10-13",
+      "path": "versions/2023-10-13.md",
+      "diff_from_prev": "diffs/2021-03-12_to_2023-10-13.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2023-10-13_to_2024-05-10.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-16.diff"
+    }
+  ]
+}

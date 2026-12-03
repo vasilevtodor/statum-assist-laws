@@ -1,0 +1,122 @@
+{
+  "number": 8,
+  "year": 2011,
+  "publishedAt": "2011-01-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "43295",
+      "title": "Закон за Българската агенция по безопасност на храните",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43295",
+      "textSha256": "1d77be2f4251a96d7148f0b7fa2dcdb90428acef2eec990182cae358beffdc98",
+      "path": "materials/43295.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43193",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Австрия за избягване на двойното данъчно облагане на доходите и имуществото и на протокола към нея",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43194",
+      "title": "Закон за ратифициране на Меморандума за разбирателство на Секретариата на ЕВРИКА между членовете на инициативата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43194",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43482",
+      "title": "Решение за гласуване на доверие по цялостната политика на Министерския съвет с министър-председател Бойко Борисов",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43482",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43447",
+      "title": "Указ № 6 за награждаване на Светла Христова Оцетова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43447",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43448",
+      "title": "Указ № 7 за награждаване на Здравка Йорданова Йорданова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43448",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43514",
+      "title": "Постановление № 8 от 20 януари 2011 г. за предоставяне на допълнителни средства по бюджета на Министерството на регионалното развитие и благоустройството за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43514",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43275",
+      "title": "Споразумение между правителството на Република България и правителството на Република Сърбия за изграждане и функциониране на Съвместен контактен център за полицейско и митническо сътрудничество",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43218",
+      "title": "Наредба за изменение и допълнение на Наредба № Iз-1695 от 2006 г. за организацията, функциите и дейността на домовете за временно настаняване на пълнолетни лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43219",
+      "title": "Инструкция № Iз-59 от 11 януари 2011 г. за реда и условията за унищожаване на българските лични документи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43176",
+      "title": "Меморандум за разбирателство между правителството на Република България и Международната банка за възстановяване и развитие (Световната банка) във връзка със сътрудничеството по предлаганата Програма за реформа в железопътния сектор",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43176",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43358",
+      "title": "Наредба № 1 от 17 януари 2011 г. за условията, реда и начина за извършване на външни оценки за осигуряване на качеството на одитната дейност",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43296",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-1 от 2007 г. за условията и реда за финансово подпомагане от Държавната агенция за младежта и спорта на спортни дейности",
+      "issuer": "Министерство на финансите, Министерство на физическото възпитание и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43296",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "43135",
+      "title": "Процедура за акредитация BAS QR 2, версия 6, в сила от 01.11.2010 г.",
+      "issuer": "Изпълнителна агенция „Българска служба за акредитация“",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=43135",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "idMat": "134075",
+  "title": "Закон за изменение и допълнение на Наказателния кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134075",
+  "textSha256": "23e45a05e0ddd8cad4963af1617fb2f307699df474b13e46bd58eb79b6062ffb",
+  "path": "materials/134075.md",
+  "targetLawCodes": [
+    "ZADS",
+    "ZVP",
+    "ZEEZA",
+    "ZINZPS",
+    "ZM3"
+  ]
+}

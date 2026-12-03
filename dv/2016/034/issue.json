@@ -1,0 +1,256 @@
+{
+  "number": 34,
+  "year": 2016,
+  "publishedAt": "2016-05-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "103215",
+      "title": "Закон за изменение и допълнение на Закона за нормативните актове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103215",
+      "textSha256": "e56d7a8cb54ca60c7e941991a327cbf46c2956e4dedc58d31170c17c34a5dbfa",
+      "path": "materials/103215.md",
+      "targetLawCodes": [
+        "ZNA"
+      ]
+    },
+    {
+      "idMat": "103216",
+      "title": "Закон за изменение на Закона за ветеринарномедицинската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103216",
+      "textSha256": "963c13db012f3d48c0f7f7efc8517f98b2beda97a21ffd769d443c2445c9576f",
+      "path": "materials/103216.md",
+      "targetLawCodes": [
+        "ZVD"
+      ]
+    },
+    {
+      "idMat": "103217",
+      "title": "Закон за изменение и допълнение на Закона за защита на животните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103217",
+      "textSha256": "c84dd1c365d1b010d96f364633f54d8fd7db37765700aac9e834a4cea6bd69df",
+      "path": "materials/103217.md",
+      "targetLawCodes": [
+        "ZZJ"
+      ]
+    },
+    {
+      "idMat": "102978",
+      "title": "Закон за ратифициране на Гаранционното споразумение между Банката за развитие на Съвета на Европа в качеството на бенефициент и Република България в качеството на гарант",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102978",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103268",
+      "title": "Закон за допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103268",
+      "textSha256": "d33870aeb033362c3584a834a81d4f87630a2a8dfd7bf61b9d2a402a17645496",
+      "path": "materials/103268.md",
+      "targetLawCodes": [
+        "ZOP"
+      ]
+    },
+    {
+      "idMat": "103371",
+      "title": "Решение за прекратяване на пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103372",
+      "title": "Решение за избиране на член на Съвета за електронни медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103373",
+      "title": "Решение за избиране на член на Съвета за електронни медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103373",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103374",
+      "title": "Решение за предложение до Президента на Република България за награждаване с орден „Стара планина“ първа степен",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103374",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "102965",
+      "title": "Указ № 106 за насрочване на частичен избор за кмет на кметство Лиляч, община Невестино, област Кюстендил, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102965",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103354",
+      "title": "Указ № 115 за насрочване на частичен избор за кмет на кметство Загорско, община Момчилград, област Кърджали, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103354",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103355",
+      "title": "Указ № 116 за насрочване на нов избор за кмет на кметство Дяково, община Дупница, област Кюстендил, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103355",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103356",
+      "title": "Указ № 117 за насрочване на нов избор за общински съветници в община Ружинци, област Видин, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103356",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103281",
+      "title": "Постановление № 95 от 22 април 2016 г. за изменение и допълнение на Постановление № 31 на Министерския съвет от 2016 г. за утвърждаване на единни разходни стандарти за финансиране на държавните културни институти, осъществяващи дейности в областта на сценичните изкуства",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103282",
+      "title": "Постановление № 96 от 22 април 2016 г. за допълнение на Постановление № 380 на Министерския съвет от 2015 г. за изпълнението на държавния бюджет на Република България за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103283",
+      "title": "Постановление № 97 от 22 април 2016 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103284",
+      "title": "Постановление № 98 от 22 април 2016 г. за изменение на Устройствения правилник на Държавен фонд „Земеделие“, приет с Постановление № 151 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103285",
+      "title": "Постановление № 99 от 22 април 2016 г. за изменение и допълнение на Правилника за прилагане на Закона за опазване на земеделските земи, приет с Постановление № 240 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103300",
+      "title": "Постановление № 100 от 25 април 2016 г. за изменение и допълнение на Правилника за прилагане на Закона за собствеността и ползването на земеделските земи, приет с Постановление № 74 на Министерския съвет от 1991 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103333",
+      "title": "Постановление № 101 от 26 април 2016 г. за изменение и допълнение на Постановление № 385 на Министерския съвет от 2015 г. за дейността на Централния орган за обществени поръчки за нуждите на органите на изпълнителната власт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103333",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103334",
+      "title": "Постановление № 102 от 26 април 2016 г. за изменение и допълнение на Наредбата за оценка на поземлени имоти в горски територии, приета с Постановление № 236 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103438",
+      "title": "Споразумение за учредяване на Спешен доверителен фонд на Европейския съюз за стабилност и справяне с първопричините за незаконната миграция и разселените лица в Африка и за неговия вътрешен правилник",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103438",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "102975",
+      "title": "Сертификат за принос на донорите",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102975",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103199",
+      "title": "Допълнителен протокол към Европейската харта за местно самоуправление за правото на участие в делата на местната власт",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "102938",
+      "title": "Наредба за изменение и допълнение на Наредба № Із-1201 от 2010 г. за реда за временно настаняване на чужденци, за организацията и дейността на специалните домове за временно настаняване на чужденци",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102938",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "102939",
+      "title": "Наредба за допълнение на Наредба № 8121з-347 от 2014 г. за условията и реда за награждаване на служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "102985",
+      "title": "Наредба за изменение и допълнение на Наредба № 16 от 2007 г. за подготовка и представяне на искания до Европейската комисия относно земеделските продукти и храни със защитени географски означения и традиционно специфичен характер, за контрол за съответствие с продуктовата спецификация и поддържане на база данни на производителите и контролиращите лица",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102985",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103241",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-14 от 2006 г. за възстановяване на данък върху добавената стойност и акциз на дипломатически представителства, консулства, представителства на междуправителствени организации и членовете на техния персонал",
+      "issuer": "Министерство на финансите, Министерство на външните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103241",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103242",
+      "title": "Наредба за изменение и допълнение на Наредба № 14 от 1999 г. за митническото оформяне на стоки, внасяни и изнасяни от дипломатически представителства, консулства, представителства на международни организации и от членовете на техния персонал",
+      "issuer": "Министерство на финансите, Министерство на външните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103242",
+      "targetLawCodes": []
+    }
+  ]
+}

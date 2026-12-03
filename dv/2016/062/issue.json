@@ -1,0 +1,156 @@
+{
+  "number": 62,
+  "year": 2016,
+  "publishedAt": "2016-08-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "106311",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106311",
+      "textSha256": "c117ab4367098d11963588e2105c659106e277a4e6556aa35ce6ef1f3716cb2b",
+      "path": "materials/106311.md",
+      "targetLawCodes": [
+        "ZSV",
+        "KZ",
+        "ZZKI",
+        "ZKI",
+        "ZPPCK"
+      ]
+    },
+    {
+      "idMat": "106312",
+      "title": "Закон за допълнение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106312",
+      "textSha256": "7bede16bc7947ef8dbc97bf691dd845044bfa4c04c18c6fbd13483e46247231f",
+      "path": "materials/106312.md",
+      "targetLawCodes": [
+        "ZEU"
+      ]
+    },
+    {
+      "idMat": "106355",
+      "title": "Указ № 264 за назначаване на Радко Тодоров Влайков за извънреден и пълномощен посланик на Република България в Република Сърбия със седалище в гр. Белград",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106355",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106356",
+      "title": "Указ № 265 за назначаване на Валентин Петров Модев за извънреден и пълномощен посланик на Република България в Мексиканските съединени щати със седалище в гр. Мексико",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106356",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106357",
+      "title": "Указ № 266 за назначаване на Деяна Георгиева Костадинова за постоянен представител на Република България към Службата на ООН и други международни организации в Женева със седалище в гр. Женева, Конфедерация Швейцария",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106357",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106358",
+      "title": "Указ № 267 за назначаване на Мартин Иванов Иванов за извънреден и пълномощен посланик на Република България в Република Финландия със седалище в гр. Хелзинки",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106407",
+      "title": "Указ № 268 за награждаване на г-н Мохамед бен Али Алнуейми – извънреден и пълномощен посланик на Държавата Катар в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106407",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106408",
+      "title": "Указ № 269 за награждаване на г-н Серджо Матарела – президент на Италианската република, с орден „Стара планина“ с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106408",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106405",
+      "title": "Указ № 271 за насрочване на частичен избор за кмет на кметство Владо Тричков, община Своге, Софийска област, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106405",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106406",
+      "title": "Указ № 272 за насрочване на частичен избор за кмет на кметство Свидня, община Своге, Софийска област, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106466",
+      "title": "Указ № 273 за назначаване на Уляна Симеонова Богданска за извънреден и пълномощен посланик на Република България в Унгария със седалище в гр. Будапеща",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106437",
+      "title": "Постановление № 195 от 3 август 2016 г. за одобряване на допълнителен трансфер за Великотърновския университет „Св. св. Кирил и Методий“ за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106437",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106438",
+      "title": "Постановление № 196 от 3 август 2016 г. за изменение и допълнение на Правилника за прилагане на Закона за насърчаване на заетостта, приет с Постановление № 131 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106438",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106439",
+      "title": "Постановление № 197 от 3 август 2016 г. за изменение и допълнение на Наредбата за условията, правилата и реда за регулиране и регистриране на цените на лекарствените продукти, приета с Постановление № 97 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106440",
+      "title": "Постановление № 198 от 3 август 2016 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106342",
+      "title": "Меморандум за разбирателство между Министерството на отбраната на Република България и Министерството на отбраната на Унгария за сътрудничество в областта на военната география",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106342",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106162",
+      "title": "Наредба за изменение и допълнение на Наредба № 33 от 2006 г. за индивидуалните заявления за участие във фонд за допълнително задължително пенсионно осигуряване",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106162",
+      "targetLawCodes": []
+    }
+  ]
+}

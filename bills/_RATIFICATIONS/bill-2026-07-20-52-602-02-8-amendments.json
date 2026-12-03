@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167208",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167208",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-8.rtf",
+    "filename": "52-602-02-8.rtf",
+    "expectedSignature": "52-602-02-8",
+    "pdfSha256": "18be2df1c94d342a3899ac40adf9613a963494ff32db4332e2e6d718c735f597",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "938033d8692ae10fa4c5300ae8768053d0154da36904f5ffe308aa6bb73f096c",
+    "normalizedTextHash": "5f7d1a595dd35265983da40b61e3fb8a3c501c7e6ff47860d789868a8917bf60",
+    "parliamentTitle": "Законопроект за ратифициране на Поръчка за придобиване (“Acquisition order”) към Рамково споразумение № УД-04-29 от 19 юни 2025 г. между Министерството на отбраната на Република България и Министерството на отбраната на Френската република чрез Генералната дирекция по въоръженията (DGA) във връзка с реализацията на Проект „Придобиване на нови трикоординатни радари“, подписана на 12 юни 2026 г. в Париж, Франция, и на 22 юни 2026 г. в София, Република България",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:32:31.251Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект цели официалното одобрение на договор за **придобиване на нови трикоординатни радари** за нуждите на българската армия. Това споразумение е част от по-широко сътрудничество с Министерството на отбраната на Франция и е необходимо за модернизацията на отбранителните способности на страната. \n\n* **Модернизация на техниката**: България ще закупи съвременни радари, които ще подобрят възможностите за наблюдение и контрол на въздушното пространство.\n* **Международно сътрудничество**: Документът финализира поръчка по вече съществуващо рамково споразумение с Франция, подписано през 2025 г.\n* **Национална сигурност**: Инвестицията е насочена към повишаване на ефективността на отбранителните системи и осигуряване на по-добра защита на територията.",
+    "en": "This legislative proposal seeks the formal ratification of an acquisition order for **new three-dimensional radars** to support the Bulgarian Armed Forces. The agreement is part of an ongoing defense partnership with the French Ministry of Defense, aimed at upgrading the country's military infrastructure. \n\n* **Technological Upgrade**: Bulgaria will acquire advanced radar systems to enhance the monitoring and control of its airspace.\n* **International Cooperation**: The bill finalizes a specific order under an existing framework agreement with France, originally signed in 2025.\n* **National Security**: This investment is designed to improve the operational efficiency of defense systems and ensure better protection of national territory."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

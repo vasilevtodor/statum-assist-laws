@@ -1,0 +1,44 @@
+{
+  "number": 90,
+  "year": 2026,
+  "publishedAt": "2026-09-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "246125",
+      "title": "Закон за допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246125",
+      "textSha256": "a8a2743f3362d118773538e19d00b4ed8b835be00c361fd40eb3677b5e1f9dd1",
+      "path": "materials/246125.md",
+      "targetLawCodes": [
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "246103",
+      "title": "Решение № 13 от 24 септември 2026 г. по конституционно дело № 14 от 2026 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246092",
+      "title": "Наредба за допълнение на Наредба № 1 от 14 февруари 2007 г. за водене, съхраняване и достъп до търговския регистър и до регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "246058",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-13 от 2019 г. за съдържанието, сроковете, начина и реда за подаване и съхранение на данни от работодателите, осигурителите за осигурените при тях лица, както и от самоосигуряващите се лица",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=246058",
+      "targetLawCodes": []
+    }
+  ]
+}

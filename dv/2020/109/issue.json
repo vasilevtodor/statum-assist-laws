@@ -1,0 +1,132 @@
+{
+  "number": 109,
+  "year": 2020,
+  "publishedAt": "2020-12-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "154570",
+      "title": "Закон за изменение и допълнение на Закона за преброяване на населението и жилищния фонд в Република България през 2021 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154570",
+      "textSha256": "8351619e0e5cbf5d512a6f2e5b7fb26bf3b7db46560e047ffbf31b61f906cb0c",
+      "path": "materials/154570.md",
+      "targetLawCodes": [
+        "ZPNJFR"
+      ]
+    },
+    {
+      "idMat": "154625",
+      "title": "Закон за изменение и допълнение на Закона за мерките и действията по време на извънредното положение, обявено с решение на Народното събрание от 13 март 2020 г., и за преодоляване на последиците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154625",
+      "textSha256": "f8e0b4956774fef3b1d45e91ad995dd3bed3f24e2f355bc1bb34eae64af30ede",
+      "path": "materials/154625.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154540",
+      "title": "Закон за ратифициране на Споразумението за заем между Европейския съюз като заемодател и Република България като заемополучател",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154523",
+      "title": "Закон за изменение и допълнение на Закона за резерва на въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154523",
+      "textSha256": "44ffae6278a67d2b31c9a93a2d24eb9648ddca06907a6991831075c6c3844798",
+      "path": "materials/154523.md",
+      "targetLawCodes": [
+        "ZRVSRB",
+        "KT",
+        "KSOI",
+        "ZDS3",
+        "ZSV",
+        "ZOVSRB",
+        "ZVV"
+      ]
+    },
+    {
+      "idMat": "154573",
+      "title": "Закон за изменение и допълнение на Закона за административните нарушения и наказания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154573",
+      "textSha256": "85d9698c6d2ec863fc6adb471840b2b8991e1e6a7329e4f130d69897f85e898d",
+      "path": "materials/154573.md",
+      "targetLawCodes": [
+        "ZANN",
+        "ZDP",
+        "ZSV",
+        "ZG"
+      ]
+    },
+    {
+      "idMat": "154572",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154572",
+      "textSha256": "b6444dbba50a40e5f147d67078e6323b61247ab62f98502fb784ccac04c5ecb6",
+      "path": "materials/154572.md",
+      "targetLawCodes": [
+        "ZRT",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "154624",
+      "title": "Закон за ратифициране на Споразумението за подпомагане на препродажбата от и между Република България и Кралство Швеция и Janssen Pharmaceutica NV за целите на закупуването и доставката на ваксина срещу COVID-19 за България и на Споразумението между Кралство Швеция и Република България за препродажба на ваксина срещу COVID-19, разработена от Janssen Pharmaceutica NV",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154632",
+      "title": "Решение за приемане на Процедурни правила за условията и реда за предлагане на кандидати за генерален директор на Българската телеграфна агенция, представянето и публичното оповестяване на документите и изслушването на кандидатите в Комисията по културата и медиите, както и на процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154632",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154634",
+      "title": "Указ № 293 за освобождаване на Андрей Димитров Техов от длъжността извънреден и пълномощен посланик на Република България в Република Аржентина",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154634",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154635",
+      "title": "Указ № 294 за назначаване на Стоян Михайлов Михайлов за извънреден и пълномощен посланик на Република България в Република Аржентина със седалище в гр. Буенос Айрес",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154635",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154527",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и функциите на регионалните управления на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "154590",
+      "title": "Наредба за изменение и допълнение на Наредба № 32 от 2005 г. за условията и реда за извършване на индивидуален дозиметричен контрол на лицата, работещи с източници на йонизиращи лъчения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154590",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "number": 87,
+  "year": 2010,
+  "publishedAt": "2010-11-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "38618",
+      "title": "Закон за изменение на Закона за нотариусите и нотариалната дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38618",
+      "textSha256": "c5ed8b6b8c2137970f255f59655667d3e286ae3df4fd4d0dff35cb31befd3176",
+      "path": "materials/38618.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38695",
+      "title": "Закон за изменение и допълнение на Закона за задължителното депозиране на печатни и други произведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38695",
+      "textSha256": "aec43c56772cc267b0c62809cb4473d35c2185a864b62c52e581250d78edf0ff",
+      "path": "materials/38695.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38593",
+      "title": "Закон за ратифициране на Протокола между Република България и Република Армения за изменение на Спогодбата между Република България и Република Армения за избягване на двойното данъчно облагане с данъци на доходите и имуществото",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38593",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38594",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Държавата Катар за избягване на двойното данъчно облагане и предотвратяване на отклонението от облагане с данъци на доходите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38594",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38753",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38753",
+      "textSha256": "deb8ec0a1ae0265a585cece642233779088d2cc4e0e4eba95418380d49020862",
+      "path": "materials/38753.md",
+      "targetLawCodes": [
+        "ZDS2",
+        "ZOS",
+        "ZP3",
+        "ZJT",
+        "ZBIYE",
+        "ZUT",
+        "ZG",
+        "ZOZZ"
+      ]
+    },
+    {
+      "idMat": "38813",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38813",
+      "textSha256": "ee5f207ed8a8b6d1bf268637bc7ffe4b9d95d3295f192495deaaab735d9d5edf",
+      "path": "materials/38813.md",
+      "targetLawCodes": [
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "38745",
+      "title": "Решение № 770 от 25 октомври 2010 г. за предоставяне на концесия за добив на неметални полезни изкопаеми - индустриални минерали - фелдшпат-кварцови пясъци, от находище „Арчар“, разположено в землището на с. Градище, община Шумен, област Шумен",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38745",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38793",
+      "title": "Финансово споразумение между пра­вителството на Република България и Европейската инвестиционна банка, подписано на 29 юли 2010 г.",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "38773",
+      "title": "Програма за сътрудничество в областта на науката, образованието и културата между правителството на Република България и правителството на Корейската народно-демократична република за периода 2010 - 2013 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38773",
+      "targetLawCodes": []
+    }
+  ]
+}

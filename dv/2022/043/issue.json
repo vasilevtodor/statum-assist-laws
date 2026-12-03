@@ -1,0 +1,84 @@
+{
+  "number": 43,
+  "year": 2022,
+  "publishedAt": "2022-06-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "173843",
+      "title": "Закон за изменение и допълнение на Закона за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173843",
+      "textSha256": "db01a5a26d809bed5776071c03c33370d6dab9fb326eb9873a956a5f8d1a51cd",
+      "path": "materials/173843.md",
+      "targetLawCodes": [
+        "ZDRDOP"
+      ]
+    },
+    {
+      "idMat": "173930",
+      "title": "Указ № 143 за насрочване на частичен избор за кмет на кметство Юделник, община Сливо поле, област Русе, на 23 октомври 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173992",
+      "title": "Постановление № 114 от 8 юни 2022 г. за определяне на детайлни правила за предоставяне на средства на крайни получатели от Механизма за възстановяване и устойчивост",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173992",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173993",
+      "title": "Постановление № 115 от 8 юни 2022 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173924",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-273 от 10 март 2021 г. за приемане на курсанти, студенти и докторанти в Академията на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173752",
+      "title": "Наредба № 11 от 23 май 2022 г. за придобиване на квалификация по професията „Работник в заведенията за хранене и развлечения“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173768",
+      "title": "Наредба № 12 от 23 май 2022 г. за придобиване на квалификация по професията „Касиер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173902",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2016 г. за оценяване на резултатите от обучението на учениците",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "173900",
+      "title": "Поправка в приложението към член единствен на Наредбата за изменение и допълнение на Наредба № 11 от 17 октомври 2019 г. за приемане на фармако-терапевтично ръководство по медицинска онкология (обн. като притурка към бр. 38 от 2022 г.)",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=173900",
+      "targetLawCodes": []
+    }
+  ]
+}

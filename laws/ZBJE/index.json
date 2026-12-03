@@ -1,0 +1,16 @@
+{
+  "law_code": "ZBJE",
+  "law_title": "Закон за българския жестов език",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2021-02-05",
+      "path": "versions/2021-02-05.md"
+    },
+    {
+      "date": "2023-01-31",
+      "path": "versions/2023-01-31.md",
+      "diff_from_prev": "diffs/2021-02-05_to_2023-01-31.diff"
+    }
+  ]
+}

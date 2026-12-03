@@ -1,0 +1,48 @@
+{
+  "number": 37,
+  "year": 2026,
+  "publishedAt": "2026-04-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "242794",
+      "title": "Постановление № 47 от 16 април 2026 г. за изменение и допълнение на Устройствения правилник на Министерския съвет и на неговата администрация, приет с Постановление № 229 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242558",
+      "title": "Решение № 8126 от 23 юли 2025 г. по административно дело № 2313 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242559",
+      "title": "Решение № 3462 от 26 март 2026 г. по административно дело № 11612 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242638",
+      "title": "Решение № 4355 от 28 април 2025 г. по административно дело № 11179 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242638",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "242639",
+      "title": "Решение № 3737 от 2 април 2026 г. по административно дело № 8287 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242639",
+      "targetLawCodes": []
+    }
+  ]
+}

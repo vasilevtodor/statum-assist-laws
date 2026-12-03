@@ -1,0 +1,50 @@
+{
+  "number": 39,
+  "year": 2016,
+  "publishedAt": "2016-05-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104043",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104043",
+      "textSha256": "dfc75f82a152a4f30b514e06a55bfceb6ec43bb0ff6a0043cec72ab497b9573b",
+      "path": "materials/104043.md",
+      "targetLawCodes": [
+        "IK",
+        "ZSRS",
+        "ZGR",
+        "ZPP",
+        "ZMSMA",
+        "ZAURB",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "104040",
+      "title": "Решение за приемане на процедурни правила за условията и реда за предлагане на кандидати за председател, заместник-председател и членове на Комисията за защита на конкуренцията, представяне и публично оповестяване на документите и изслушването на кандидатите в Комисията по икономическа политика и туризъм, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104040",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104041",
+      "title": "Решение за попълване ръководството на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104041",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104032",
+      "title": "Решение № 3236-НС от 19 май 2016 г. относно обявяване за избран за народен представител в Двадесет и пети изборен район – София",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104032",
+      "targetLawCodes": []
+    }
+  ]
+}

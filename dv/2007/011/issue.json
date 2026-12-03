@@ -1,0 +1,142 @@
+{
+  "number": 11,
+  "year": 2007,
+  "publishedAt": "2007-02-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3217",
+      "title": "Закон за експортния контрол на оръжия и изделия и технологии с двойна употреба",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3217",
+      "targetLawCodes": [],
+      "textSha256": "6a73840d0363a0172b58c5b800941aa0bc9e8ed66403dcd34cca0b4f2e8029bc",
+      "path": "materials/3217.md"
+    },
+    {
+      "idMat": "3218",
+      "title": "Закон за допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3218",
+      "textSha256": "2534ca32e4ffa1f7639560977dde24222e41006c1206d5d2af9d2782c4235688",
+      "path": "materials/3218.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "3219",
+      "title": "Постановление № 10 от 22 януари 2007 г. за закриване на медицински колежи в структурата на Медицинския университет -­ Плевен",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3219",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3220",
+      "title": "Постановление № 11 от 22 януари 2007 г. за допълнение на Единния класификатор на длъжностите в администрацията, приет с Постановление № 47 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3221",
+      "title": "Постановление № 12 от 22 януари 2007 г. за изменение и допълнение на Устройствения правилник на Агенцията за хората с увреждания, приет с Постановление № 337 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3221",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3222",
+      "title": "Постановление № 13 от 22 януари 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3222",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3223",
+      "title": "Постановление № 14 от 22 януари 2007 г. за изменение на Устройствения правилник на Агенция “Митници”, приет с Постановление № 1 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3223",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3224",
+      "title": "Постановление № 15 от 23 януари 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3224",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3225",
+      "title": "Споразумение между Република България и Кралство Испания за взаимна защита и обмен на класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3225",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3226",
+      "title": "Наредба № 1 от 19 януари 2007 г. за условията и реда за провеждане на контрол на вноса и износа на разплодни животни и биологични продукти -­ сперма, яйцеклетки и ембриони, получени от разплодни животни",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3227",
+      "title": "Наредба за изменение и допълнение на Наредба № 74 от 2006 г. за определяне на изискванията, на които трябва да отговарят списъците със сортове на овощен посадъчен материал и овощни растения, които се поддържат от производителите и търговците",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3227",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3228",
+      "title": "Наредба за изменение и допълнение на Наредба № 100 от 2006 г. за търговията на посевен материал от маслодайни и влакнодайни култури на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3228",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3229",
+      "title": "Наредба № 5 от 4 декември 2006 г. за придобиване на квалификация по професия “Сътрудник в малък и среден бизнес”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3229",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3230",
+      "title": "Наредба № 6 от 4 декември 2006 г. за придобиване на квалификация по професия “Механизатор на горска техника”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3230",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3231",
+      "title": "Наредба № 7 от 4 декември 2006 г. за придобиване на квалификация по професия “Сервитьор-барман”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3232",
+      "title": "Наредба за изменение и допълнение на Наредба № 97 от 2004 г. за одобряване типа на нови моторни превозни средства за превоз на пътници с повече от осем места за сядане, без мястото на водача",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3232",
+      "targetLawCodes": []
+    }
+  ]
+}

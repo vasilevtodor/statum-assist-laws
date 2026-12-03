@@ -1,0 +1,61 @@
+{
+  "law_code": "ZH2",
+  "law_title": "Закон за храните",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2020-06-09",
+      "path": "versions/2020-06-09.md"
+    },
+    {
+      "date": "2020-07-21",
+      "path": "versions/2020-07-21.md",
+      "diff_from_prev": "diffs/2020-06-09_to_2020-07-21.diff"
+    },
+    {
+      "date": "2021-02-16",
+      "path": "versions/2021-02-16.md",
+      "diff_from_prev": "diffs/2020-07-21_to_2021-02-16.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2021-02-16_to_2023-01-01.diff"
+    },
+    {
+      "date": "2023-09-19",
+      "path": "versions/2023-09-19.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-09-19.diff"
+    },
+    {
+      "date": "2023-12-01",
+      "path": "versions/2023-12-01.md",
+      "diff_from_prev": "diffs/2023-09-19_to_2023-12-01.diff"
+    },
+    {
+      "date": "2023-12-08",
+      "path": "versions/2023-12-08.md",
+      "diff_from_prev": "diffs/2023-12-01_to_2023-12-08.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2023-12-08_to_2024-05-10.diff"
+    },
+    {
+      "date": "2024-10-08",
+      "path": "versions/2024-10-08.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2024-10-08.diff"
+    },
+    {
+      "date": "2025-07-04",
+      "path": "versions/2025-07-04.md",
+      "diff_from_prev": "diffs/2024-10-08_to_2025-07-04.diff"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2025-07-04_to_2026-06-16.diff"
+    }
+  ]
+}

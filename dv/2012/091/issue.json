@@ -1,0 +1,110 @@
+{
+  "number": 91,
+  "year": 2012,
+  "publishedAt": "2012-11-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "70287",
+      "title": "Закон за отменяне на Закона за приемане на декларация по смисъла на чл. 42, § 1 от Конвенцията за международни железопътни превози (COTIF), подписана на 9 май 1980 г. в Берн",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70287",
+      "textSha256": "d248af2e4ca184598d444e3b544d11a4801334b34bc2c07f6f4c024b2bb867e7",
+      "path": "materials/70287.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70317",
+      "title": "Закон за допълнение на Закона за опазване на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70317",
+      "textSha256": "a960f9a3d48ac26e616d1d406f2aebd745bf5c28c5532682946cb39d9b3c198c",
+      "path": "materials/70317.md",
+      "targetLawCodes": [
+        "ZOZZ"
+      ]
+    },
+    {
+      "idMat": "70316",
+      "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70316",
+      "textSha256": "a92dc292afffe8d94336e691ad3bd79cdd6ed58085315c50dadf953dc8ae7bb5",
+      "path": "materials/70316.md",
+      "targetLawCodes": [
+        "ZOS"
+      ]
+    },
+    {
+      "idMat": "70315",
+      "title": "Закон за изменение и допълнение на Закона за потребителския кредит",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70315",
+      "textSha256": "ad0fc924a9d11e66cf735c024341a1ab649a62b492fcd0952f2f09adb292b033",
+      "path": "materials/70315.md",
+      "targetLawCodes": [
+        "ZPK2"
+      ]
+    },
+    {
+      "idMat": "70548",
+      "title": "Определение № 2 от 15 ноември 2012 г. за обявяване за прекратени поради изтичане на определения срок мандатите на съдии от Конституционния съд, считано от 15 ноември 2012 г., и за полагане на клетва на новоизбрани съдии от Конституционния съд",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70577",
+      "title": "Решение № 945 от 15 ноември 2012 г. за разместване на почивни дни през 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70577",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70404",
+      "title": "Споразумение между правителството на Република България и правителството на Грузия за освобождаване от изискването за виза на притежателите на дипломатически и служебни паспорти",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70404",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70454",
+      "title": "Протокол за сътрудничество в областта на селското и горското стопанство между Министерството на земеделието и храните на Република България и Министерството на земеделието на Палестинската власт",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70454",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70372",
+      "title": "Наредба за изменение и допълнение на Наредба № 32 от 2006 г. за окачествяване, съхраняване и предлагане на пазара на месо и черен дроб от домашни птици",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70379",
+      "title": "Правилник за организацията, задачите и функциите на Boeннатa инспекция за технически надзор на съоръженията с повишена опасност",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70371",
+      "title": "Наредба № РД-02-20-19 от 12 ноември 2012 г. за поддържане и текущ ремонт на пътищата",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70371",
+      "targetLawCodes": []
+    }
+  ]
+}

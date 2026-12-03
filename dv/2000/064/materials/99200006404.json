@@ -1,0 +1,12 @@
+{
+  "idMat": "99200006404",
+  "title": "Закон за изменение на Закона за здравословни и безопасни условия на труд",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZBUT"
+  ],
+  "textSha256": "646661e6af578d8cbd608a254447505253213214908709600d9c1c3b9b4cf8d8",
+  "path": "materials/99200006404.md"
+}

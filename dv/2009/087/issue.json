@@ -1,0 +1,111 @@
+{
+  "number": 87,
+  "year": 2009,
+  "publishedAt": "2009-11-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "26300",
+      "title": "Закон за изменение и допълнение на Закона за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26300",
+      "textSha256": "cc4f1dcd2997d1b63456942807a326022ba58cdf185abc78aa8c90a76d01acfa",
+      "path": "materials/26300.md",
+      "targetLawCodes": [
+        "ZPU",
+        "ZPUPS"
+      ]
+    },
+    {
+      "idMat": "26267",
+      "title": "Закон за ратифициране на Споразумението между Министерството на икономиката и енергетиката на Република България и Организацията за икономическо сътрудничество и развитие за предоставяне на целева финансова помощ в подкрепа на Инвестиционната харта на страните от Югоизточна Европа и анекса към него",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26267",
+      "textSha256": "1fd9be13b0b5d868af13b8a266a8315315e6a06d12930b8c55179a4b7e722c2f",
+      "path": "materials/26267.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26429",
+      "title": "Решение за удължаване срока на действие на Временната анкетна комисия за проверка на разходите, назначенията и сделките, извършени в последната една година от мандата на правителството на Сергей Станишев",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26429",
+      "textSha256": "9d1c058c72f8aa9f198f7bf3528b9cd91509fefa8f24402b12ba2ebebce6d09d",
+      "path": "materials/26429.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26422",
+      "title": "Решение за удължаване срока на действие на Временната анкетна комисия за проверка на сигналите за опорочаване на изборите за Народно събрание от 5 юли 2009 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26422",
+      "textSha256": "cc440bd59ae847aae08bbac9222d4019a1cb42bf4d4ccbdac9f8e34bde08e5ed",
+      "path": "materials/26422.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26492",
+      "title": "Решение за попълване състава на Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26492",
+      "textSha256": "cdb6606a61ed4695a4c0bad263e41e332103444dee2e1cdd1f4d7bc8cdbd6eac",
+      "path": "materials/26492.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26430",
+      "title": "Декларация относно системното неизпълнение на задълженията си като народни представители на Сергей Дмитриевич Станишев, избран от 3-ти Варненски избирателен район, и Ахмед Демир Доган от 9-и Кърджалийски избирателен район",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26430",
+      "textSha256": "9345d54479275b7f20e70116e2573970a076d4d29130b8e7e17602e85dac235a",
+      "path": "materials/26430.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26299",
+      "title": "Постановление № 253 от 23 октомври 2009 г. за изменение и допълне­ние на Постановление № 84 на Министерския съвет от 2009 г. за приемане на Списък на средищните училища в Република България, определяне на критерии за включване в Списъка на средищните училища и за приемане на финансови правила за разходване на средствата за допълнително финансиране за осигуряване обучението на пътуващите ученици от средищните училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26299",
+      "textSha256": "3d437475e819a4f27158d5dae3553b2ae57d9bbcf35122e2c5f74c5e4bcbe830",
+      "path": "materials/26299.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26362",
+      "title": "Постановление № 254 от 26 октомври 2009 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26362",
+      "textSha256": "ed6f4f0e6574e6f6b2b01f00ea4c889e587425464d7ac4967291eeb304e12c5b",
+      "path": "materials/26362.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26431",
+      "title": "Постановление № 255 от 28 октомври 2009 г. за приемане на Устройствен правилник на Държавен фонд „Земеделие“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26431",
+      "textSha256": "6d813b2c585e29af70b7553527407355f597fdc8495c1a5aef0947e04494671d",
+      "path": "materials/26431.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "26286",
+      "title": "Наредба за изменение на Наредба № І-5 от 2009 г. за условията и реда, при които се изплаща допълнително възнаграждение за постигнати резул­тати в служебната дейност въз основа на оценка на служителите на Държавна агенция „Национална сигурност“",
+      "issuer": "Държавна агенция \"Национална сигурност\"",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=26286",
+      "textSha256": "e5d4aec866bc140fc80c4a5c9d93b1ddcf7ec53cc7ba4d9502c726a35ab0ca4f",
+      "path": "materials/26286.md",
+      "targetLawCodes": []
+    }
+  ]
+}

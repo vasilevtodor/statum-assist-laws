@@ -1,0 +1,263 @@
+{
+  "number": 103,
+  "year": 2016,
+  "publishedAt": "2016-12-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "110405",
+      "title": "Закон за изменение и допълнение на Закона за отнемане в полза на държавата на незаконно придобито имущество",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110405",
+      "textSha256": "ee145a7bd00dca514e3e56bd39ff0b0a90c5e823c72369872040f88b8caecf8f",
+      "path": "materials/110405.md",
+      "targetLawCodes": [
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "110406",
+      "title": "Закон за изменение и допълнение на Закона за съсловната организация на медицинските сестри, акушерките и асоциираните медицински специалисти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110406",
+      "textSha256": "5369664b84ecd5d680efbc63c737974debecb46d809264395cb612e3f8795f3a",
+      "path": "materials/110406.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "110355",
+      "title": "Закон за ратифициране на Изменение на Заемно споразумение „Проект за развитие на общинската инфраструктура“ между Република България и Международната банка за възстановяване и развитие от 1 февруари 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110355",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110439",
+      "title": "Закон за противодействие на тероризма",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110439",
+      "textSha256": "9d2605f47c64e60f0f7b9fc3c95c1f80945f5d5b83a2865ba9358332d70597fb",
+      "path": "materials/110439.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110506",
+      "title": "Закон за изменение и допълнение на Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110506",
+      "textSha256": "245ba10d265ac1426cc0e929a8538b3fd243e4b71c0d2e46c7fa1befa67106d7",
+      "path": "materials/110506.md",
+      "targetLawCodes": [
+        "ZES",
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "110505",
+      "title": "Закон за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110505",
+      "textSha256": "13a84b2b6faab24b4905437d3c10413ca41ad02a7177b7a1ca9a8ccadca2e59b",
+      "path": "materials/110505.md",
+      "targetLawCodes": [
+        "ZOBVVP"
+      ]
+    },
+    {
+      "idMat": "110507",
+      "title": "Закон за изменение и допълнение на Закона за резерва на въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110507",
+      "textSha256": "c73a50a4a2b4d02f4b0c4783c73842c2ae59da6f9d3e96baab3cafe095e93bce",
+      "path": "materials/110507.md",
+      "targetLawCodes": [
+        "ZRVSRB"
+      ]
+    },
+    {
+      "idMat": "110581",
+      "title": "Постановление № 365 от 21 декември 2016 г. за приемане на Наредба за детските и ученическите туристически пътувания с обща цена, инициирани от институциите в системата на предучилищното и училищното образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110582",
+      "title": "Постановление № 366 от 21 декември 2016 г. за приемане на Наредба за изискванията за предотвратяване на аварии при търсене и проучване или проучване, или добив на подземни богатства – нефт и природен газ, в териториалното море, континенталния шелф и в изключителната икономическа зона на Република България в Черно море",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110582",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110599",
+      "title": "Постановление № 367 от 22 декември 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110600",
+      "title": "Постановление № 368 от 22 декември 2016 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерския съвет за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110601",
+      "title": "Постановление № 369 от 22 декември 2016 г. за определяне размера на линията на бедност за страната за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110602",
+      "title": "Постановление № 370 от 22 декември 2016 г. за одобряване на вътрешнокомпенсирани промени на утвърдени разходи по области на политики/бюджетни програми по бюджета на Министерството на вътрешните работи за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110603",
+      "title": "Постановление № 371 от 22 декември 2016 г. за приемане на Наредба за нормите за водопотребление",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110640",
+      "title": "Постановление № 372 от 22 декември 2016 г. за определяне на нов размер на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110640",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110641",
+      "title": "Постановление № 373 от 22 декември 2016 г. за приемане на Правилник за прилагане на Закона за подпомагане и финансова компенсация на пострадали от престъпления",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110641",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110643",
+      "title": "Постановление № 375 от 22 декември 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г. за изплащане на стипендии по Програмата на мерките за закрила на деца с изявени дарби от държавни и общински училища през 2016 г., приета с Постановление № 68 на Министерския съвет от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110677",
+      "title": "Постановление № 376 от 23 декември 2016 г. за изменение на Постановление № 73 на Министерския съвет от 2015 г. за определяне на второстепенните разпоредители с бюджет към министъра на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110677",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110644",
+      "title": "Решение № 1077 от 22 декември 2016 г. за определяне на дните за религиозни празници на вероизповеданията, различни от източноправославното, през 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110644",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110617",
+      "title": "Правилник за организацията на дейността на Инспектората към Висшия съдебен съвет и за дейността на администрацията и на експертите",
+      "issuer": "Инспекторат към Висшия съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110617",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110455",
+      "title": "Правилник за отменяне на Правилник № 0-33 за проектиране и устройство на медицински рентгенови кабинети и експлоатация на медицински рентгенови уредби с максимално върхово напрежение до 300 KV",
+      "issuer": "Министерство на здравеопазването, Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110456",
+      "title": "Правилник за отменяне на Правилник № 0-34 за лъчезащита при използуване на рентгенови лъчи с енергия до 300 KeV за медицински цели",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110456",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110551",
+      "title": "Наредба № 13 от 16 декември 2016 г. за осигуряване на радиационна защита при работа с рентгенови уредби за медицински цели",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110461",
+      "title": "Наредба за изменение и допълнение на Наредба № 37 от 2008 г. за ползването на язовирите – държавна собственост, в рибностопанско отношение и правилата за извършване на стопански, любителски риболов и аквакултури в обектите – държавна собственост по чл. 3, ал. 1 от Закона за рибарството и аквакултурите",
+      "issuer": "Министерство на околната среда и водите, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110461",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110614",
+      "title": "Наредба № 23 от 16 декември 2016 г. за условията и реда за изплащане на гарантираните размери по влоговете",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110614",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110615",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 2009 г. за Централния кредитен регистър",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110616",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2016 г. за Регистъра на банковите сметки и сейфове",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110500",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за ползване и изплащане на паричните помощи за профилактика и рехабилитация",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110500",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "110586",
+      "title": "Правила за изменение и допълнение на Правила за предоставяне на достъп до газопреносните и/или газоразпределителните мрежи и за достъп до съоръженията за съхранение на природен газ",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110586",
+      "targetLawCodes": []
+    }
+  ]
+}

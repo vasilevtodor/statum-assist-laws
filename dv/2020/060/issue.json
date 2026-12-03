@@ -1,0 +1,251 @@
+{
+  "number": 60,
+  "year": 2020,
+  "publishedAt": "2020-07-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "149431",
+      "title": "Закон за допълнение на Закона за Българския Червен кръст",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149431",
+      "textSha256": "f0912f4be61382ebf58f20af522fe511585c835a7742bfad3f82de6336d0d2a4",
+      "path": "materials/149431.md",
+      "targetLawCodes": [
+        "ZBQK"
+      ]
+    },
+    {
+      "idMat": "149550",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149550",
+      "textSha256": "8b3e2b37e02c75244c58cae56a54285e0900027b82fa7681e8057ab56952e1ed",
+      "path": "materials/149550.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZDDFL",
+        "ZZKI",
+        "ZDP",
+        "ZRKZGT",
+        "ZZB",
+        "ZUT",
+        "ZQRB",
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "149451",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149451",
+      "textSha256": "8c0c6a8d1955683d44409c722c95731ccbee23c128b6760556e73e59912f7c6a",
+      "path": "materials/149451.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149452",
+      "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149452",
+      "textSha256": "93e3ed0d9e0c210af51495bfe7f2b98f7a4a962d7dd5971c1fe58077e67ab4a0",
+      "path": "materials/149452.md",
+      "targetLawCodes": [
+        "ZAP",
+        "ZDP",
+        "ZGV",
+        "ZMPVVP",
+        "ZT2",
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "149551",
+      "title": "Решение за приемане на Годишен доклад за дейността на Висшия съдебен съвет за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149552",
+      "title": "Решение за приемане на Доклад за дейността на Инспектората към Висшия съдебен съвет за 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149552",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149553",
+      "title": "Решение за приемане на Доклад за прилагането на закона и за дейността на Прокуратурата и на разследващите органи през 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149553",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149554",
+      "title": "Решение за приемане на Доклад за прилагането на закона и за дейността на административните съдилища през 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149554",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149555",
+      "title": "Решение за приемане на Доклад за прилагането на закона и за дейността на съдилищата през 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149628",
+      "title": "Решение по Доклад на Националното бюро за контрол на специалните разузнавателни средства за извършената дейност през 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149628",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149629",
+      "title": "Решение по Доклад за дейността на Комисията за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения през 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149629",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149618",
+      "title": "Постановление № 143 от 3 юли 2020 г. за изменение и допълнение на Тарифата за таксите, които се събират в системата на Министерството на околната среда и водите, приета с Постановление № 136 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149619",
+      "title": "Постановление № 144 от 3 юли 2020 г. за изменение на Постановление № 343 на Министерския съвет от 2011 г. за определяне размера на частта от продажната цена на дървесината и недървесните горски продукти по чл. 179, ал. 1 от Закона за горите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149619",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149620",
+      "title": "Постановление № 145 от 3 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149620",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149621",
+      "title": "Постановление № 146 от 3 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на младежта и спорта за 2020 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149621",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149622",
+      "title": "Постановление № 147 от 3 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149622",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149623",
+      "title": "Постановление № 148 от 3 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149623",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149624",
+      "title": "Постановление № 149 от 3 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149625",
+      "title": "Постановление № 150 от 3 юли 2020 г. за изменение и допълнение на Наредбата за стандартните условия за повторно използване на информация от обществения сектор и за нейното публикуване в отворен формат, приета с ПМС № 147 от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149626",
+      "title": "Постановление № 151 от 3 юли 2020 г. за определяне на условията и реда за изплащане на средства за запазване на заетостта на работници и служители след периода на извънредното положение, обявено с решение на Народното събрание от 13 март 2020 г., и извънредната епидемична обстановка, обявена с Решение № 325 и удължена с Решение № 378 на Министерския съвет от 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149626",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149627",
+      "title": "Решение № 445 от 3 юли 2020 г. за определяне на концесионер на морски плаж „Силистар“, община Царево, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149411",
+      "title": "Наредба № 15 от 18 юни 2020 г. за придобиване на квалификация по професията „Маникюрист-педикюрист“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149411",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149459",
+      "title": "Наредба за допълнение на Наредба № 33 от 1999 г. за обществен превоз на пътници и товари на територията на Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149459",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149429",
+      "title": "Наредба за допълнение на Наредба № 11 от 2002 г. за международен автомобилен превоз на пътници и товари",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149429",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149468",
+      "title": "Решение № 11603 от 31 юли 2019 г. по административно дело № 13721 от 2017 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149468",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149469",
+      "title": "Решение № 8294 от 26 юни 2020 г. по административно дело № 14350 от 2019 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149469",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149574",
+      "title": "Решение № 1832 от 2 юли 2020 г. относно изменение и допълнение на Правилника за организацията на дейността на Централната избирателна комисия, структурата и функциите на нейната администрация",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149574",
+      "targetLawCodes": []
+    }
+  ]
+}

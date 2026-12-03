@@ -1,0 +1,104 @@
+{
+  "number": 12,
+  "year": 2026,
+  "publishedAt": "2026-01-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "240984",
+      "title": "Указ № 25 за насрочване на частичен избор за кмет на кметство Долище, община Кърджали, област Кърджали, на 14 юни 2026 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240984",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240926",
+      "title": "Решение № 2 от 23 януари 2026 г. по конституционно дело № 12 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240926",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240956",
+      "title": "Постановление № 17 от 26 януари 2026 г. за приемане на Наредба за правилата и нормите за проектиране, изграждане и премахване на физическа инфраструктура, предназначена за разполагане на електронни съобщителни мрежи и приемно-предавателни станции",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240956",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240957",
+      "title": "Постановление № 18 от 26 януари 2026 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241031",
+      "title": "Постановление № 19 от 29 януари 2026 г. за приемане на Наредба за определяне на концесионното плащане за добив на подземни богатства по Закона за подземните богатства",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241031",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240958",
+      "title": "Решение № 87 от 26 януари 2026 г. за изменение и допълнение на Националния план за разпределение на радиочестотния спектър, приет с Решение № 545 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240958",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240959",
+      "title": "Решение № 89 от 26 януари 2026 г. за приемане на актуализиран Списък на изследователските висши училища",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240959",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240791",
+      "title": "Наредба № Н-1 от 19 януари 2026 г. за утвърждаване на медицински стандарт „Очни болести“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240792",
+      "title": "Наредба № Н-2 от 19 януари 2026 г. за утвърждаване на медицински стандарт „Пневмология и фтизиатрия“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240792",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240818",
+      "title": "Наредба № 30 от 19 януари 2026 г. за придобиване на квалификация по професията „Хотелиерство“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240823",
+      "title": "Наредба за изменение на Наредба № 4 от 20 април 2017 г. за нормиране и заплащане на труда",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "240830",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-78 от 2015 г. за реда за осъществяване на задържане, оборудването на помещенията за настаняване на задържани лица и реда в тях в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240830",
+      "targetLawCodes": []
+    }
+  ]
+}

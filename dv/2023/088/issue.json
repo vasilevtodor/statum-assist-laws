@@ -1,0 +1,116 @@
+{
+  "number": 88,
+  "year": 2023,
+  "publishedAt": "2023-10-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "200364",
+      "title": "Закон за изменение и допълнение на Закона за биологичното разнообразие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200364",
+      "textSha256": "f3caec8e3ec57e218cb9104cf6ed1b94b132a52ef75c58c60419ea056156de5d",
+      "path": "materials/200364.md",
+      "targetLawCodes": [
+        "ZBR",
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "200380",
+      "title": "Закон за изменение и допълнение на Закона за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200380",
+      "textSha256": "c4a1b191ec1a8af53f7df58ddc76dbce3071e9d878cdb842b4afe85e895f175f",
+      "path": "materials/200380.md",
+      "targetLawCodes": [
+        "ZZLPSI"
+      ]
+    },
+    {
+      "idMat": "200381",
+      "title": "Закон за изменение и допълнение на Закона за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200381",
+      "textSha256": "efacb6a6332ff435c4cb8915b4eb7fa58c981b196c6063e6fbe057595d0ca277",
+      "path": "materials/200381.md",
+      "targetLawCodes": [
+        "ZOP",
+        "ZAP",
+        "ZDRDOP",
+        "ZLPHM"
+      ]
+    },
+    {
+      "idMat": "200648",
+      "title": "Закон за допълнение на Закона за администрацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200648",
+      "textSha256": "afb25b5e992f87a219fab93fca496ecb9c8b21a6944de6d8cfb1c69c5db0e32b",
+      "path": "materials/200648.md",
+      "targetLawCodes": [
+        "ZA2"
+      ]
+    },
+    {
+      "idMat": "200728",
+      "title": "Указ № 192 за връщане за ново обсъждане в Народното събрание Закона за изменение и допълнение на Закона за енергетиката, приет от 49-ото Народно събрание на 5 октомври 2023 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200728",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200490",
+      "title": "Определение № 9 от 10 октомври 2023 г. по конституционно дело № 14 от 2023 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200490",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200687",
+      "title": "Постановление № 195 от 17 октомври 2023 г. за приемане на Наредба за оформяне, подаване и разглеждане на заявки за патенти за изобретения и полезни модели",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200687",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200661",
+      "title": "Поправка в Постановление № 185 на Министерския съвет от 5 октомври 2023 г. за изменение и допълнение на Устройствения правилник на Министерството на здравеопазването, приет с Постановление № 55 на Министерския съвет от 2019 г. (ДВ, бр. 85 от 2023 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200623",
+      "title": "Правилник за изменение на Правилника за организацията на работа и дейността на Център за асистирана репродукция",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200623",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200643",
+      "title": "Наредба за изменение и допълнение на Наредба № 42 от 2004 г. за въвеждане на класификационни статистически системи за кодиране на болестите и проблемите, свързани със здравето, и на медицинските процедури",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "200554",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-32 от 2011 г. за периодичните прегледи за проверка на техническата изправност на пътните превозни средства",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=200554",
+      "targetLawCodes": []
+    }
+  ]
+}

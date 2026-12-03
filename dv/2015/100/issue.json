@@ -1,0 +1,208 @@
+{
+  "number": 100,
+  "year": 2015,
+  "publishedAt": "2015-12-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99569",
+      "title": "Закон за изменение и допълнение на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99569",
+      "textSha256": "b46e643f8997e83161862e75fa9e94144f6c5a0d69c9546d00307f6116bbaf38",
+      "path": "materials/99569.md",
+      "targetLawCodes": [
+        "KRB"
+      ]
+    },
+    {
+      "idMat": "99293",
+      "title": "Закон за изменение на Закона за автомобилните превози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99293",
+      "textSha256": "f7ae681dce033c69c396c20ef124256eca432e26055a4bd00395fcf05fb7cc51",
+      "path": "materials/99293.md",
+      "targetLawCodes": [
+        "ZAP"
+      ]
+    },
+    {
+      "idMat": "99294",
+      "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99294",
+      "textSha256": "8275355cb1266676ae174440d67cca8e8b22499dcfe3fb0675f6ae2e7feedbb0",
+      "path": "materials/99294.md",
+      "targetLawCodes": [
+        "ZOZZ",
+        "ZS",
+        "ZG",
+        "ZEVI",
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "99433",
+      "title": "Указ № 263 за назначаване на Драгомир Здравков Димитров за председател на Държавна агенция „Разузнаване“",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99433",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99526",
+      "title": "Указ № 264 за насрочване на частичен избор за кмет на кметство Крушево, община Гърмен, област Благоевград, на 13 март 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99526",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99527",
+      "title": "Указ № 265 за насрочване на частичен избор за кмет на кметство Въглен, община Аксаково, област Варна, на 13 март 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99475",
+      "title": "Постановление № 358 от 12 декември 2015 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99476",
+      "title": "Постановление № 359 от 12 декември 2015 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99477",
+      "title": "Постановление № 360 от 12 декември 2015 г. за приемане на Устройствен правилник на Министерството на енергетиката",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99531",
+      "title": "Постановление № 361 от 15 декември 2015 г. за приемане на Правилник за прилагане на Закона за защита на лица, застрашени във връзка с наказателно производство",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99466",
+      "title": "Меморандум за сътрудничество в областта на европейската и евроатлантическата интеграция между правителството на Република България и правителството на Грузия",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99414",
+      "title": "Меморандум за разбирателство между Министерството на земеделието и храните на Република България и Министерството на селското стопанство на Грузия за сътрудничество в областта на селското стопанство",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99414",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99415",
+      "title": "Меморандум за разбирателство между Министерството на земеделието и храните на Република България и Генералната администрация за надзор на качеството, инспекция и карантина на Китайската народна република за сътрудничество в областта на санитарните и фитосанитарните въпроси",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99415",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99498",
+      "title": "Наредба № 22 от 14 декември 2015 г. за прилагане на подмярка 19.2 „Прилагане на операции в рамките на стратегии за Водено от общностите местно развитие“ на мярка 19 „Водено от общностите местно развитие“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99498",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99385",
+      "title": "Правилник за устройството и дейността на Националния институт за обучение и квалификация в системата на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99385",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99405",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2011 г. за оправомощаване и оттегляне на предоставените правомощия за извършване на прегледи на кораби и корабопритежатели",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99405",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99467",
+      "title": "Инструкция за отменяне на Инструкция № Із-849 от 2007 г. за условията и реда, при които органите на Министерството на вътрешните работи оказват съдействие на частните и държавните съдебни изпълнители при изпълнение на техните правомощия",
+      "issuer": "Министерство на вътрешните работи, Министерство на правосъдието, Камара на частните съдебни изпълнители",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99508",
+      "title": "Решение № 618 от 10 декември 2015 г. за изменение на Техническите изисквания за осъществяване на електронни съобщения чрез радиосъоръжения от любителската радиослужба",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99509",
+      "title": "Решение № 621 от 10 декември 2015 г. за изменение и допълнение на Техническите изисквания за работа с електронни съобщителни мрежи от неподвижна радиослужба и съоръженията, свързани с тях",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99486",
+      "title": "Решение № 6686 от 8 юни 2015 по административно дело № 1265 от 2014 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99486",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99478",
+      "title": "Решение № 8770 от 16 юли 2015 г. по административно дело № 4528 от 2014 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99478",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99487",
+      "title": "Решение № 12637 от 25 ноември 2015 г. по административно дело № 8986 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99487",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99500",
+      "title": "Решение № 13014 от 2 декември 2015 г. по административно дело № 4389 от 2015 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99500",
+      "targetLawCodes": []
+    }
+  ]
+}

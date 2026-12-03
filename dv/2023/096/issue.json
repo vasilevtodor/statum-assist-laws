@@ -1,0 +1,95 @@
+{
+  "number": 96,
+  "year": 2023,
+  "publishedAt": "2023-11-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "201222",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201222",
+      "textSha256": "6d8ce0800bb0e4d42823c5caff447489baa8fc53f5438c2dd4d8dd9d07910b67",
+      "path": "materials/201222.md",
+      "targetLawCodes": [
+        "ZE",
+        "ZKRPT",
+        "ZADS",
+        "ZOIK"
+      ]
+    },
+    {
+      "idMat": "201223",
+      "title": "Закон за изменение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201223",
+      "textSha256": "647609a29e42451201e641d9c27aec8b4b04c2452d759dee17ebfa3b97abf3d0",
+      "path": "materials/201223.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "201311",
+      "title": "Закон за изменение и допълнение на Закона за контрол по прилагане на ограничителните мерки с оглед на действията на Русия, дестабилизиращи положението в Украйна",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201311",
+      "textSha256": "eda480249bb110d832f5fcdce39915e1968664c4898b6098a453769be09d7dc4",
+      "path": "materials/201311.md",
+      "targetLawCodes": [
+        "ZKPOMO"
+      ]
+    },
+    {
+      "idMat": "201301",
+      "title": "Указ № 197 за награждаване на г-н Халед Ибрахим Емара – извънреден и пълномощен посланик на Арабска република Египет в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201301",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201233",
+      "title": "Постановление № 224 от 13 ноември 2023 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2023 г. за финансово осигуряване на дейности по национални програми за развитие на образованието, одобрени с Решение № 408 на Министерския съвет от 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201280",
+      "title": "Договор № РД-НС-01-3-1 от 2 ноември 2023 г. за изменение и допълнение на Националния рамков договор за денталните дейности между Националната здравноосигурителна каса и Българския зъболекарски съюз за 2023 – 2025 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201201",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националната здравноосигурителна каса",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201270",
+      "title": "Наредба за допълнение на Наредба № 3 от 2023 г. за условията и реда за прилагане на интервенциите под формата на директни плащания, включени в Стратегическия план, за проверките, намаления на плащанията и реда за налагане на административни санкции",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "201135",
+      "title": "Наредба № 18 от 3 ноември 2023 г. за придобиване на квалификация по професията „Растениевъд“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201135",
+      "targetLawCodes": []
+    }
+  ]
+}

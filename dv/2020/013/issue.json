@@ -1,0 +1,116 @@
+{
+  "number": 13,
+  "year": 2020,
+  "publishedAt": "2020-02-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "145829",
+      "title": "Закон за изменение и допълнение на Закона за защита на потребителите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145829",
+      "textSha256": "335caaf2210a54457101d49aea6afe4fe1881a5e8676336f1453490049012805",
+      "path": "materials/145829.md",
+      "targetLawCodes": [
+        "ZZP",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "145830",
+      "title": "Закон за изменение и допълнение на Закона за платежните услуги и платежните системи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145830",
+      "textSha256": "b58dabf051ff65ce91da161f36117af039756d43decafe7aa4d22013d99fc6d4",
+      "path": "materials/145830.md",
+      "targetLawCodes": [
+        "ZPUPS",
+        "ZBNB",
+        "ZKI",
+        "ZANN",
+        "ZDS3",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "145881",
+      "title": "Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145881",
+      "textSha256": "4f41f825473f98b1b6d4b5e4b849ada1fa512d25514532ecfbbef4bc1ab3cd00",
+      "path": "materials/145881.md",
+      "targetLawCodes": [
+        "ZVD",
+        "ZDRVZ",
+        "ZJ"
+      ]
+    },
+    {
+      "idMat": "145895",
+      "title": "Указ № 20 за насрочване на частичен избор за кмет на кметство Къпиновци, община Исперих, област Разград, на 14 юни 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145896",
+      "title": "Указ № 21 за насрочване на частичен избор за кмет на кметство Бозвелийско, община Провадия, област Варна, на 14 юни 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145897",
+      "title": "Указ № 22 за насрочване на частичен избор за кмет на кметство Соколаре, община Бяла Слатина, област Враца, на 14 юни 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145828",
+      "title": "Решение № 1 от 4 февруари 2020 г. по конституционно дело № 17 от 2018 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145828",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145949",
+      "title": "Поправка в Постановление № 18 на Министерския съвет от 6 февруари 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет (ДВ, бр. 12 от 11 февруари 2020 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145949",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145890",
+      "title": "Наредба № 1 от 5 февруари 2020 г. за публичните регистри в Министерството на младежта и спорта",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145927",
+      "title": "Наредба за изменение и допълнение на Наредба № 18 от 2001 г. за сигнализация на пътищата с пътни знаци",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи, Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145860",
+      "title": "Инструкция № І-1 от 30 януари 2020 г. за реда за извършване на съвместни проверки на място на лицата по чл. 108, ал. 6, т. 1 от Закона за мерките срещу изпирането на пари от специализирана административна дирекция „Финансово разузнаване“ на Държавна агенция „Национална сигурност“ и Българската народна банка по прилагането на мерките за превенция на използването на финансовата система за целите на изпирането на пари",
+      "issuer": "Държавна агенция „Национална сигурност“, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145860",
+      "targetLawCodes": []
+    }
+  ]
+}

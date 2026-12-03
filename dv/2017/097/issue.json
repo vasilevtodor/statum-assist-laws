@@ -1,0 +1,105 @@
+{
+  "number": 97,
+  "year": 2017,
+  "publishedAt": "2017-12-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "120210",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120210",
+      "textSha256": "ddd2d3532f41fb02146da27aa5b1b8c05009ef23778d4306f15f594c67197f38",
+      "path": "materials/120210.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZADS",
+        "ZPU",
+        "ZTTSTI",
+        "ZKPO",
+        "ZDDFL",
+        "ZMDT",
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "120212",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120212",
+      "textSha256": "6fd922c01a42b05fd8c07f342d3ae33fa42bc96d99eca528d85368d783da6339",
+      "path": "materials/120212.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "KT",
+        "ZZB",
+        "ZNSSPE",
+        "ZZKI",
+        "ZQRB",
+        "ZTMTM",
+        "ZNAF",
+        "ZDP",
+        "ZMDT",
+        "ZBLDI"
+      ]
+    },
+    {
+      "idMat": "120213",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120213",
+      "textSha256": "e795dd95f7265dce2745587e1f76ccaaf4c957ac5c553edd34352dbba3a05ba0",
+      "path": "materials/120213.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "120211",
+      "title": "Закон за изменение и допълнение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120211",
+      "textSha256": "f29febb6ca1fa4aa3f5a4b8e5b8f504f1b9bc947da3dd33967eaef8823a260aa",
+      "path": "materials/120211.md",
+      "targetLawCodes": [
+        "ZZBUT",
+        "ZIT"
+      ]
+    },
+    {
+      "idMat": "120204",
+      "title": "Закон за ратифициране на Споразумението за учредяване и Устав на Организацията за европейско публично право",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120204",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "120482",
+      "title": "Закон за изменение и допълнение на Закона за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120482",
+      "textSha256": "87c539e870921a24a823c211b89448ab3b3d19dd1ddaf01daeb6193ced0c2347",
+      "path": "materials/120482.md",
+      "targetLawCodes": [
+        "ZKI",
+        "ZVPKII",
+        "ZBNB",
+        "ZPUPS"
+      ]
+    },
+    {
+      "idMat": "120520",
+      "title": "Решение за приемане на Позиция на Народното събрание по проекта на Програма на Република България за Председателството на Съвета на Европейския съюз (1 януари – 30 юни 2018 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=120520",
+      "targetLawCodes": []
+    }
+  ]
+}

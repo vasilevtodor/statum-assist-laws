@@ -1,0 +1,124 @@
+{
+  "number": 105,
+  "year": 2014,
+  "publishedAt": "2014-12-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "90498",
+      "title": "Закон за изменение и допълнение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90498",
+      "textSha256": "cd2639bca0d7bc064c835813876c4d63368112f18ea814b781b395a1196423d4",
+      "path": "materials/90498.md",
+      "targetLawCodes": [
+        "ZH"
+      ]
+    },
+    {
+      "idMat": "90499",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90499",
+      "textSha256": "92583d1965eb8d78a7ad8f3b4b50e5c1da43dd47ed99065b781687329135bd72",
+      "path": "materials/90499.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZADS",
+        "ZKPO",
+        "ZDP2",
+        "ZDDFL",
+        "ZMDT",
+        "ZDZP"
+      ]
+    },
+    {
+      "idMat": "90688",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90688",
+      "textSha256": "a58b300e438d325e1dc439e053f7707e4ddd626f5299409abd760714bff2720e",
+      "path": "materials/90688.md",
+      "targetLawCodes": [
+        "ZDS2",
+        "ZOS",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "90678",
+      "title": "Указ № 288 за назначаване на Метин Хюсеин Казак за извънреден и пълномощен посланик на Република България в Държавата Катар",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90678",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90799",
+      "title": "Постановление № 416 от 17 декември 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90800",
+      "title": "Постановление № 417 от 17 декември 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90801",
+      "title": "Постановление № 418 от 17 декември 2014 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на труда и социалната политика за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90802",
+      "title": "Постановление № 419 от 17 декември 2014 г. за определяне на нови размери на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90802",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90803",
+      "title": "Постановление № 420 от 17 декември 2014 г. за изменение и допълнение на Постановление № 308 на Министерския съвет от 2014 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90675",
+      "title": "Меморандум за разбирателство по отношение сътрудничеството в областта на селското стопанство между Министерството на земеделието и храните на Република България и Министерството на селското стопанство на Азербайджанската република",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90614",
+      "title": "Наредба № 8121з-968 от 10 декември 2014 г. за правилата и нормите за пожарна безопасност при извършване на дейности в земеделските земи",
+      "issuer": "Министерство на вътрешните работи, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90614",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "90608",
+      "title": "Поправка в Наредба № 8121з-647 от 2014 г. за правилата и нормите за пожарна безопасност при експлоатация на обектите (ДВ, бр. 89 от 2014 г.)",
+      "issuer": "Министерство на вътрешните работи, Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=90608",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "billId": "167532",
+  "lastScraped": "2026-10-21",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-09-03",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-09-08",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "withdrawn",
+      "status": "completed",
+      "date": "2026-09-16",
+      "outcome": "Оттеглен от вносителя",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по образованието и науката",
+      "leading": true,
+      "id": "3804"
+    },
+    {
+      "name": "Комисия по правата на човека, вероизповеданията и жалбите на гражданите",
+      "leading": false,
+      "id": "3812"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": 19,
+  "year": 2014,
+  "publishedAt": "2014-03-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "82965",
+      "title": "Изборен кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=82965",
+      "textSha256": "0b76e16c32fc7f25804656915b9e8e067db559e804c831d999789549dd03b02e",
+      "path": "materials/82965.md",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "number": 85,
+  "year": 2016,
+  "publishedAt": "2016-10-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "108677",
+      "title": "Закон за изменение и допълнение на Изборния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108677",
+      "textSha256": "ec4b519e7355acf58f65056c744c69a83ce6b0ba0e2f5bd20babe2619ca0bbd7",
+      "path": "materials/108677.md",
+      "targetLawCodes": [
+        "IK"
+      ]
+    },
+    {
+      "idMat": "108661",
+      "title": "Определение № 6 от 25 октомври 2016 г. по конституционно дело № 11 от 2015 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108609",
+      "title": "Постановление № 267 от 21 октомври 2016 г. за изменение на Тарифата за таксите, които се събират по Закона за държавната собственост, приета с Постановление № 26 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108523",
+      "title": "Наредба за отменяне на Наредба № 4 от 2001 г. за обращение на фуражните суровини",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108523",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108524",
+      "title": "Наредба за отменяне на Наредба № 44 от 2001 г. за търговия с комбинирани фуражи",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108524",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108525",
+      "title": "Наредба за отменяне на Наредба № 44 от 2002 г. за вземане на проби и методи за анализ при контрол на фуражите",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108525",
+      "targetLawCodes": []
+    }
+  ]
+}

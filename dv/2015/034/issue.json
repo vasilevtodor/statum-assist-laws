@@ -1,0 +1,115 @@
+{
+  "number": 34,
+  "year": 2015,
+  "publishedAt": "2015-05-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "94243",
+      "title": "Закон за изменение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94243",
+      "textSha256": "a4d141b3d649a1a5a1391be051f0c676076c9335233f7b910a31b1cfbc9804cd",
+      "path": "materials/94243.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "94242",
+      "title": "Закон за изменение и допълнение на Закона за пазарите на финансови инструменти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94242",
+      "textSha256": "6b42e33206f0d2351e04184306a8825e09ebf0d6f42e3fbb4b10a63280c8fa08",
+      "path": "materials/94242.md",
+      "targetLawCodes": [
+        "ZPFI",
+        "ZKFN",
+        "ZDKISD",
+        "ZPPCK"
+      ]
+    },
+    {
+      "idMat": "94382",
+      "title": "Решение за определяне на Комисия за одитиране на Годишните финансови отчети на Сметната палата за 2011, 2012, 2013 и 2014 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94382",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94383",
+      "title": "Декларация по повод 70-годишнината от капитулацията на нацистка Германия във Втората световна война и по повод Деня на Европа",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94264",
+      "title": "Постановление № 112 от 30 април 2015 г. за закриване на Колежа по икономика и управление в структурата на Стопанска академия „Димитър А. Ценов“ – Свищов",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94264",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94265",
+      "title": "Постановление № 113 от 30 април 2015 г. за одобряване на допълнителни разходи/трансфери за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94265",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94309",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националната служба за съвети в земеделието",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94309",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94310",
+      "title": "Наредба № 12 от 5 май 2015 г. за условията и реда за признаване на организации на производители на земеделски продукти, асоциации на организации на производители и между­браншови организации и на групи производители",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94310",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94240",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2001 г. за сигнализация на пътищата с пътна маркировка",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на вътрешните работи, Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94240",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94241",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2010 г. за вре­менната организация и безопасността на движението при извършване на строи­телни и монтажни работи по пътищата и улиците",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94241",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94247",
+      "title": "Инструкция № 8121з-470 от 27 април 2015 г. за организацията на дейността по установяване на дисциплинарни нарушения и налагане на дисциплинарни наказания, събирането и обработката на информация за състоянието на дисциплината и дисциплинарната практика в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94247",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "94288",
+      "title": "Решение № 14558 от 4 декември 2014 г. по административно дело № 4653 от 2014 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94288",
+      "targetLawCodes": []
+    }
+  ]
+}

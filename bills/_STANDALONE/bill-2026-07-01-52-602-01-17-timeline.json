@@ -1,0 +1,81 @@
+{
+  "billId": "167155",
+  "lastScraped": "2026-11-29",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-07-01",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-07-01",
+      "subEvents": [
+        {
+          "date": "2026-07-07",
+          "committee": "Комисия по бюджет и финанси"
+        },
+        {
+          "date": "2026-07-09",
+          "committee": "Комисия по здравеопазването"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-07-10",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-07-15",
+      "subEvents": [
+        {
+          "date": "2026-07-16",
+          "committee": "Комисия по бюджет и финанси",
+          "amendmentCount": 7
+        }
+      ]
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-07-22",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 68/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": true,
+      "id": "3793"
+    },
+    {
+      "name": "Комисия по здравеопазването",
+      "leading": false,
+      "id": "3806"
+    }
+  ]
+}

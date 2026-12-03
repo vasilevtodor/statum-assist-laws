@@ -1,0 +1,145 @@
+{
+  "number": 8,
+  "year": 2023,
+  "publishedAt": "2023-01-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "184264",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184264",
+      "textSha256": "f5e5eb444d7d3186b537d376edd2bb81b929a02940a342eb54b9ca6e117a32fa",
+      "path": "materials/184264.md",
+      "targetLawCodes": [
+        "ZARIDS",
+        "ZK2",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "184762",
+      "title": "Закон за изменение и допълнение на Закона за хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184762",
+      "textSha256": "dc235a9b92e58e5b0c6bc73d1e5dacd9505430a96d096fdba49b4ce1660426d0",
+      "path": "materials/184762.md",
+      "targetLawCodes": [
+        "ZHU",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "184763",
+      "title": "Закон за допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184763",
+      "textSha256": "3223ce8ddc5e95da4b9b69adecf8eb0b7a7df5aabcfe09918a59f0d87d912956",
+      "path": "materials/184763.md",
+      "targetLawCodes": [
+        "ZPGRRL"
+      ]
+    },
+    {
+      "idMat": "184764",
+      "title": "Закон за изменение и допълнение на Закона за трудовата миграция и трудовата мобилност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184764",
+      "textSha256": "48d4b36b2285df491326e6acbbf5cc0a6443eab5d06e34f956a3de33a2d9ccbf",
+      "path": "materials/184764.md",
+      "targetLawCodes": [
+        "ZTMTM",
+        "ZQRB",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "184765",
+      "title": "Закон за изменение и допълнение на Закона за кадастъра и имотния регистър",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184765",
+      "textSha256": "8bdad8515ee37fbd972bb993670976863313d3362e19391b4d789a3b49762877",
+      "path": "materials/184765.md",
+      "targetLawCodes": [
+        "ZKIR"
+      ]
+    },
+    {
+      "idMat": "184761",
+      "title": "Закон за ратифициране на Споразумение за финансиране по Механизма за възстановяване и устойчивост между Република България, представлявана от министъра на иновациите и растежа, и Европейския инвестиционен фонд за прилагане и управление на подкрепяните по Механизма за възстановяване и устойчивост в България капиталови операции",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184761",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "184766",
+      "title": "Закон за изменение и допълнение на Закона за пазарите на финансови инструменти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184766",
+      "textSha256": "cd9af7c96e140ba69c89f6dbd5eb8b7dc30e0bcf901ebf24d8c9bfd6546316c5",
+      "path": "materials/184766.md",
+      "targetLawCodes": [
+        "ZPFI",
+        "ZKFN",
+        "ZVPKII",
+        "ZPPCK",
+        "ZPUPS",
+        "ZOARAK"
+      ]
+    },
+    {
+      "idMat": "184263",
+      "title": "Закон за контрол по прилагане на ограничителните мерки с оглед на действията на Русия, дестабилизиращи положението в Украйна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184263",
+      "textSha256": "179ac1cae54835230ca91ac77b34023fa7db99db4c3ed49a71c8b59f81a90c4b",
+      "path": "materials/184263.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "184767",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184767",
+      "textSha256": "189cbf011abd2d272bdf0e6639c4021bd3c7d919e76908016927c73813465b89",
+      "path": "materials/184767.md",
+      "targetLawCodes": [
+        "ZLZ",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "184768",
+      "title": "Закон за ратифициране на Споразумението за придобиване и взаимно обслужване (BGR-USA-02) между Министерството на отбраната на Република България и Департамента по отбраната на Съединените американски щати",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "184867",
+      "title": "Решение за освобождаване на председателя на Сметната палата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=184867",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "185040",
+      "title": "Указ № 15 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за енергетиката, приет от 48-ото Народно събрание на 12 януари 2023 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=185040",
+      "targetLawCodes": []
+    }
+  ]
+}

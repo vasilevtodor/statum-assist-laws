@@ -1,0 +1,15 @@
+{
+  "idMat": "211720",
+  "title": "Закон за изменение и допълнение на Закона за Българската народна банка",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=211720",
+  "textSha256": "e04534f09753ab571a02b0b2978f5202690e4c2c36528486cfac38fd13169e3b",
+  "path": "materials/211720.md",
+  "targetLawCodes": [
+    "ZBNB",
+    "ZSP",
+    "ZAPSMP",
+    "ZO"
+  ]
+}

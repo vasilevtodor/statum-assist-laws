@@ -1,0 +1,224 @@
+{
+  "number": 21,
+  "year": 2021,
+  "publishedAt": "2021-03-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "156330",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156330",
+      "textSha256": "c697d94f9487d2a06cd389011cccefe8c881a6f3e28502fbf42b8b82cfe02ea0",
+      "path": "materials/156330.md",
+      "targetLawCodes": [
+        "ZZO",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "156356",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156356",
+      "textSha256": "ef158f887155e3e5c0c5bb59b521f6e6f5cfe3035da3d75d80e0380fdd211e84",
+      "path": "materials/156356.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "156337",
+      "title": "Закон за изменение и допълнение на Закона за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156337",
+      "textSha256": "5704df9a0db10ecdeb5a2caffb330bc8729f77940d8faff443bf063ddd530728",
+      "path": "materials/156337.md",
+      "targetLawCodes": [
+        "ZEE",
+        "ZE",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "156335",
+      "title": "Закон за изменение и допълнение на Закона за признаване на професионални квалификации",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156335",
+      "textSha256": "45bed3b511e386842d4e8d4565cec255102bb598e4a4cf0146cb19839dbcd000",
+      "path": "materials/156335.md",
+      "targetLawCodes": [
+        "ZPPK",
+        "ZRASRB"
+      ]
+    },
+    {
+      "idMat": "156352",
+      "title": "Закон за ратифициране на Рамковото споразумение за командироването на служители между Министерството на финансите на Република България и Организацията за икономическо сътрудничество и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156354",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156354",
+      "textSha256": "1999a58a37c42907f5f9634c03e38e5e042bfb217c66e66f9ba9a594dd8e841a",
+      "path": "materials/156354.md",
+      "targetLawCodes": [
+        "ZQRB",
+        "ZTMTM",
+        "ZNZ",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "156355",
+      "title": "Закон за изменение и допълнение на Закона за българското гражданство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156355",
+      "textSha256": "94fea966028bda6bad599f156038ee10d508be4bc2a847fd9f74e8012e9900a9",
+      "path": "materials/156355.md",
+      "targetLawCodes": [
+        "ZBG",
+        "ZBJRB",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "156334",
+      "title": "Закон за индустриалните паркове",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156334",
+      "textSha256": "50a0c9793a883207c16f78115b8eb559557d36182be194b867c60441eaaf90d6",
+      "path": "materials/156334.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156333",
+      "title": "Закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156333",
+      "textSha256": "bf52c1b5ccbb15e4a3d06c713d69b8acbbd0e2814a969900789f57bd02ab4826",
+      "path": "materials/156333.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156455",
+      "title": "Закон за изменение и допълнение на Закона за българските лични документи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156455",
+      "textSha256": "711a2ca1f51afc2719a3432fd66affbc5f24420ef63217d7b11f23befb4a0dc2",
+      "path": "materials/156455.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156503",
+      "title": "Постановление № 78 от 5 март 2021 г. за приемане на Наредба за държавните изисквания за организиране на дистанционна форма на обучение във висшите училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156504",
+      "title": "Постановление № 79 от 5 март 2021 г. за изменение и допълнение на Правилника за прилагане на Закона за резерва на въоръжените сили на Република България, приет с Постановление № 145 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156505",
+      "title": "Постановление № 80 от 5 март 2021 г. за одобряване на допълнителни разходи/трансфери за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156533",
+      "title": "Постановление № 81 от 9 март 2021 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156533",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156580",
+      "title": "Постановление № 82 от 10 март 2021 г. за изменение и допълнение на Наредбата за заплатите на служителите в държавната администрация, приета с Постановление № 129 на Министерския съвет от 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156580",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156534",
+      "title": "Решение № 201 от 9 март 2021 г. за откриване на процедура за възлагане на концесия за морски плаж „Свети Влас – централен“, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156534",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156157",
+      "title": "Споразумение за гаранция при първо поискване между първоначалните гаранти и присъединяващите се впоследствие гаранти и Европейската инвестиционна банка",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156157",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156396",
+      "title": "Правилник за администрацията на Върховния касационен съд",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156396",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156359",
+      "title": "Наредба № 4 от 24 февруари 2021 г. за утвърждаване на медицински стандарт „Пластично-възстановителна и естетична хирургия“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156381",
+      "title": "Наредба № 9 от 26 февруари 2021 г. за интегрирано производство на растения и растителни продукти и контрола върху интегрираното производство",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156541",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2015 г. за прилагане на мярка 11 „Биологично земеделие“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "156545",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2015 г. за прилагане на мярка 10 „Агроекология и климат“ от Програмата за развитие на селските райони 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156545",
+      "targetLawCodes": []
+    }
+  ]
+}

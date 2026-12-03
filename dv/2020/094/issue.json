@@ -1,0 +1,76 @@
+{
+  "number": 94,
+  "year": 2020,
+  "publishedAt": "2020-11-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "152971",
+      "title": "Закон за изменение и допълнение на Закона за регистър БУЛСТАТ",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152971",
+      "textSha256": "48864cf68d42bcb58b5224b4afbb1bef5f9004f912288d2d972abc1b1622d836",
+      "path": "materials/152971.md",
+      "targetLawCodes": [
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "153119",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153120",
+      "title": "Решение за промяна в състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153120",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153121",
+      "title": "Решение за промяна в състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153121",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153157",
+      "title": "Указ № 223 за насрочване на частичен избор за кмет на кметство Славовица, община Долна Митрополия, област Плевен, на 28 февруари 2021 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153157",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153133",
+      "title": "Постановление № 294 от 29 октомври 2020 г. за изменение на Постановление № 54 на Министерския съвет от 2017 г. за откриване на три института в структурата на Университета за национално и световно стопанство",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153133",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153134",
+      "title": "Постановление № 295 от 29 октомври 2020 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2020 г. за изплащане на стипендии",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153165",
+      "title": "Постановление № 296 от 30 октомври 2020 г. за изменение и допълнение на Постановление № 142 на Министерския съвет от 2019 г. за разработване на стратегическите и програмните документи на Република България за управление на средствата от фондовете на Европейския съюз за програмния период 2021 – 2027 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153165",
+      "targetLawCodes": []
+    }
+  ]
+}

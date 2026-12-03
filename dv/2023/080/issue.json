@@ -1,0 +1,224 @@
+{
+  "number": 80,
+  "year": 2023,
+  "publishedAt": "2023-09-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "199451",
+      "title": "Закон за допълнение на Закона за храните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199451",
+      "textSha256": "7f5b1a20b02982cca739acf45c2d2b92165b49e2ef5b112de440a8b414e2d313",
+      "path": "materials/199451.md",
+      "targetLawCodes": [
+        "ZH2",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "199540",
+      "title": "Закон за изменение и допълнение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199540",
+      "textSha256": "28b6212981af87494c09f77a63568775548c68a54e11e5b2dd436c1d38e55e3a",
+      "path": "materials/199540.md",
+      "targetLawCodes": [
+        "ZEU",
+        "KZ",
+        "ZANN",
+        "ZGR",
+        "ZOARAK",
+        "ZMDT",
+        "ZA2",
+        "ZT2"
+      ]
+    },
+    {
+      "idMat": "199661",
+      "title": "Решение за позицията на Република България относно удължаването на превантивните мерки по отношение на определени продукти с произход от Украйна след 15 септември 2023 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199688",
+      "title": "Решение за освобождаване и избиране на секретар на Четиридесет и деветото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199688",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199689",
+      "title": "Решение за промени в състава и попълване ръководството на Комисията по политиките за българите извън страната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199689",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199690",
+      "title": "Решение за промяна в състава и попълване ръководството на Комисията по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199691",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199691",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199692",
+      "title": "Решение за попълване състава на Комисията по правата на човека, вероизповеданията и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199693",
+      "title": "Решение за попълване състава на Комисията за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199694",
+      "title": "Решение за промени в състава и попълване на ръководството на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199695",
+      "title": "Решение за промяна в състава на Комисията по конституционни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199696",
+      "title": "Решение за промяна в състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199696",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199697",
+      "title": "Решение за промени в състава и ръководството на Комисията по въпросите на Европейския съюз, Шенгенското пространство и Еврозоната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199697",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199698",
+      "title": "Решение за промени в състава и попълване ръководството на Комисията за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199698",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199699",
+      "title": "Решение за попълване състава на Комисията по земеделието, храните и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199699",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199700",
+      "title": "Решение за промяна в състава на Комисията по превенция и противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199612",
+      "title": "Постановление № 141 от 13 септември 2023 г. за приемане на Тарифа, по която партиите, коалициите и инициативните комитети заплащат предизборните предавания по Българската национална телевизия и Българското национално радио и техните регионални центрове при произвеждането на първи и втори тур на изборите за общински съветници и за кметове на 29 октомври 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199612",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199613",
+      "title": "Постановление № 142 от 13 септември 2023 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2023 г. за увеличаване на разходите за персонал на Националния осигурителен институт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199613",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199625",
+      "title": "Постановление № 143 от 14 септември 2023 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199626",
+      "title": "Постановление № 144 от 14 септември 2023 г. за одобряване на допълнителен трансфер по бюджета на Столичната община за 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199626",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199581",
+      "title": "Наредба № 14 от 11 септември 2023 г. за условията и реда за предоставяне на финансова помощ по интервенциите в лозаро-винарския сектор, включени в Стратегическия план за развитие на земеделието и селските райони за периода 2023 – 2027 година",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199615",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2018 г. за условията и реда за изплащане, намаляване или отказ за изплащане, или за оттегляне на изплатената финансова помощ за мерките и подмерките по чл. 9б, т. 2 от Закона за подпомагане на земеделските производители",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199614",
+      "title": "Наредба за допълнение на Наредба № 4 от 2023 г. за условията и реда за подаване на заявления за подпомагане по интервенции за подпомагане на площ и за животни",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199614",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199500",
+      "title": "Наредба № 2 от 7 септември 2023 г. за приемане на фармако-терапевтично ръководство по кардиология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199500",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199561",
+      "title": "Инструкция № И-3 от 5 септември 2023 г. за организацията, готовността и реда за действие на дежурните сили и средства от Българската армия, осъществяващи контрол над въздухоплаването при охрана на въздушното пространство на Република България",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199561",
+      "targetLawCodes": []
+    }
+  ]
+}

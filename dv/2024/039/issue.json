@@ -1,0 +1,404 @@
+{
+  "number": 39,
+  "year": 2024,
+  "publishedAt": "2024-05-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "214106",
+      "title": "Закон за изменение и допълнение на Закона за българите, живеещи извън Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214106",
+      "textSha256": "36dd1777858fdb5bd166491a43ef5b1145ece6c2ec14486e68291202f09d52cb",
+      "path": "materials/214106.md",
+      "targetLawCodes": [
+        "ZBJRB"
+      ]
+    },
+    {
+      "idMat": "214105",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214105",
+      "textSha256": "34dbfd1f621f27d317063c92bd0fb778835577b2da90dd1dce66d0c186aa6f17",
+      "path": "materials/214105.md",
+      "targetLawCodes": [
+        "KMQP",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "214101",
+      "title": "Закон за допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214101",
+      "textSha256": "5926a725625142c34ed71b68fb400981f788061b33f3fbe08a5deaf083916b01",
+      "path": "materials/214101.md",
+      "targetLawCodes": [
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "214102",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214102",
+      "textSha256": "4ab56c4a46f4367f17da737d3936c6cff52c691897f70669ac1081a8905bb119",
+      "path": "materials/214102.md",
+      "targetLawCodes": [
+        "ZPZP",
+        "ZS"
+      ]
+    },
+    {
+      "idMat": "214107",
+      "title": "Закон за насърчаване на научните изследвания и иновациите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214107",
+      "textSha256": "87b17e94f3c05027b916d318198dfb405db73b1a7c456470478da9661a9e9a1c",
+      "path": "materials/214107.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214104",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214104",
+      "textSha256": "a26d12fa7520af510ac721ec5f6e9e58036dcd23afa4938afcd2451e399659a1",
+      "path": "materials/214104.md",
+      "targetLawCodes": [
+        "ZANN"
+      ]
+    },
+    {
+      "idMat": "214103",
+      "title": "Закон за изменение и допълнение на Закона за съсловните организации на медицинските сестри, акушерките и асоциираните медицински специалис­ти, на зъботехниците и на помощник-фармацевтите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214103",
+      "textSha256": "c6211f54afcf214aa4943f82768b0dae7b87a2c6f61a0c930433c75fc49e9e76",
+      "path": "materials/214103.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZZO",
+        "ZLPHM",
+        "ZLZ",
+        "ZPPK",
+        "ZUB",
+        "ZFVS",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "214321",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214321",
+      "textSha256": "39747682e89170ee49ac02fb3fbe5b104be29a7fd54bd6e36d261b0a813a25b3",
+      "path": "materials/214321.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "214324",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214324",
+      "textSha256": "ef278220d0c03bc46bd40d9dde5048e6bf8b9f87783be5e90dee548fc16fd1dc",
+      "path": "materials/214324.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "214323",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214323",
+      "textSha256": "4b0b5787b19f9986588c88d4d943a2dbe7b02803581ad90f902f875d12ed58a2",
+      "path": "materials/214323.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "214322",
+      "title": "Закон за изменение и допълнение на Закона за устройството на Черноморското крайбрежие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214322",
+      "textSha256": "bbb3c2b26c864f61406e97ff4adcfd7d5023a34a179c5d4ebca2a065149effcd",
+      "path": "materials/214322.md",
+      "targetLawCodes": [
+        "ZUQK",
+        "ZHU"
+      ]
+    },
+    {
+      "idMat": "214560",
+      "title": "Указ № 137 за освобождаване на полковник Милен Анчев Русев от длъжността заместник-началник на Националната служба за охрана, считано от 15 май 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214501",
+      "title": "Постановление № 123 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214501",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214502",
+      "title": "Постановление № 124 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Националния статистически институт за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214503",
+      "title": "Постановление № 125 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за защита на конкуренцията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214504",
+      "title": "Постановление № 126 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Държавна агенция „Държавен резерв и военновременни запаси“ за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214505",
+      "title": "Постановление № 127 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Агенцията за ядрено регулиране за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214506",
+      "title": "Постановление № 128 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Държавната комисия по сигурността на информацията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214507",
+      "title": "Постановление № 129 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214508",
+      "title": "Постановление № 130 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за публичен надзор над регистрираните одитори за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214509",
+      "title": "Постановление № 131 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за регулиране на съобщенията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214510",
+      "title": "Постановление № 132 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за про­тиводействие на корупцията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214511",
+      "title": "Постановление № 133 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за отнемане на незаконно придобитото имущество за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214540",
+      "title": "Постановление № 134 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на финансите за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214540",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214541",
+      "title": "Постановление № 135 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Комисията за защита на личните данни за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214542",
+      "title": "Постановление № 136 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214542",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214543",
+      "title": "Постановление № 137 от 29 април 2024 г. за одобряване на допълнителен трансфер по бюджета на Националната здравноосигурителна каса за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214543",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214544",
+      "title": "Постановление № 138 от 29 април 2024 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2024 г. за възстановяване на транспортните разходи или на разходите за наем на педагогическите специалисти в институциите в системата на предучилищното и училищното образование и за работа с деца и ученици от уязвими групи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214544",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214545",
+      "title": "Постановление № 139 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214545",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214546",
+      "title": "Постановление № 140 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на регионалното развитие и благоустройството за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214547",
+      "title": "Постановление № 141 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на иновациите и растежа за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214547",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214548",
+      "title": "Постановление № 142 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на енергетиката за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214549",
+      "title": "Постановление № 143 от 29 април 2024 г. за одобряване на допълнителни разходи за персонал по бюджета на Министерството на туризма за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214549",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214550",
+      "title": "Постановление № 144 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта и съобщенията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214551",
+      "title": "Постановление № 145 от 29 април 2024 г. за одобряване на допълнителен трансфер по бюджета на държавното обществено осигуряване за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214552",
+      "title": "Постановление № 146 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214552",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214553",
+      "title": "Постановление № 147 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214553",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214554",
+      "title": "Постановление № 148 от 29 април 2024 г. за одобряване на допълнителни разходи по бюджета на Министерството на икономиката и индустрията за 2024 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214554",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214555",
+      "title": "Постановление № 149 от 29 април 2024 г. за допълнение на Постановление № 64 на Министерския съвет от 2016 г. за условията и реда за утвърждаване на броя на приеманите за обучение студенти и докторанти в държавните висши училища и за приемане на Списък на приоритетните професионални направления и на Списък на защитените специалности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214556",
+      "title": "Постановление № 150 от 29 април 2024 г. за изменение и допълнение на Правилника за прилагане на Закона за мерките срещу изпирането на пари, приет с Постановление № 357 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214260",
+      "title": "Протокол към Северноатлантическия договор относно присъединяването на Република Финландия",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214261",
+      "title": "Протокол към Северноатлантическия договор относно присъединяването на Кралство Швеция",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "214080",
+      "title": "Решение № 11553 от 23 ноември 2023 г. по административно дело № 3194 от 2023 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=214080",
+      "targetLawCodes": []
+    }
+  ]
+}

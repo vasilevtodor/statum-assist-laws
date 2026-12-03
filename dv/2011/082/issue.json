@@ -1,0 +1,80 @@
+{
+  "number": 82,
+  "year": 2011,
+  "publishedAt": "2011-10-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "57510",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57510",
+      "textSha256": "5b1b241ed280a46a39406a2391595f293f70d86f766d06237836cb809e5bb090",
+      "path": "materials/57510.md",
+      "targetLawCodes": [
+        "KT",
+        "ZZBUT",
+        "ZZO",
+        "ZIKRSM"
+      ]
+    },
+    {
+      "idMat": "57511",
+      "title": "Закон за изменение и допълнение на Закона за митниците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57511",
+      "textSha256": "98a34695aae78b008573abbec8938b7664f67e80eb127cd8654cc24de94f3c05",
+      "path": "materials/57511.md",
+      "targetLawCodes": [
+        "ZM3",
+        "ZADS",
+        "ZSV",
+        "ZQSI",
+        "ZA",
+        "ZPP2"
+      ]
+    },
+    {
+      "idMat": "57695",
+      "title": "Постановление № 279 от 13 октомври 2011 г. за пренасочване на неусвоените средства за екологичните обекти по приложение № 7 към чл. 12, ал. 1 от Закона за държавния бюджет на Република България за 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "57755",
+      "title": "Решение № 750 от 14 октомври 2011 г. за приемане на План за управление на Природен парк „Врачански Балкан“",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "57754",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2009 г. за условията и реда за придобиване и отнемане на правоспособност за работа със земеделска и горска техника",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "57659",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-15 от 2010 г. за условията, размерите и реда за изплащане на допълнителни възнаграждения за специфични условия при изпълнение на военната служба на военнослужещите и за специфични условия на труд на цивилните служители от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "57658",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2005 г. за съдържанието, създаването и поддържането на кадастралната карта и кадастралните регистри",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57658",
+      "targetLawCodes": []
+    }
+  ]
+}

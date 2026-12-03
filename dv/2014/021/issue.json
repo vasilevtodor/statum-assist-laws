@@ -1,0 +1,85 @@
+{
+  "number": 21,
+  "year": 2014,
+  "publishedAt": "2014-03-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "83184",
+      "title": "Закон за изменение и допълнение на Закона за защита на лица, застрашени във връзка с наказателно производство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83184",
+      "textSha256": "328666ef3b0fe92794ab533b656fdeb76f5fc15121325e6aee5bb2a981930db0",
+      "path": "materials/83184.md",
+      "targetLawCodes": [
+        "ZZLZVN",
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "83186",
+      "title": "Закон за изменение и допълнение на Наказателно-процесуалния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83186",
+      "textSha256": "32ad7237644edb3b9fed4aa1a0b3035a9f5b6950e081a363a6a9a55c667dbb1d",
+      "path": "materials/83186.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "83188",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83188",
+      "textSha256": "3cc2d0972118c76a8cdcffef8715873aaee86839129380ff47c57b5c9e6d673e",
+      "path": "materials/83188.md",
+      "targetLawCodes": [
+        "ZFVS"
+      ]
+    },
+    {
+      "idMat": "83187",
+      "title": "Закон за изменение и допълнение на Закона за признаване на професионални квалификации",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83187",
+      "textSha256": "9fc9496cfca088566f8f6c35cee58eb54d9c219d37597962b5cd063ea3e9506f",
+      "path": "materials/83187.md",
+      "targetLawCodes": [
+        "ZPPK"
+      ]
+    },
+    {
+      "idMat": "83222",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83222",
+      "textSha256": "cbd1e5097448a50b2cb92d73a3b1a36f82bc152250fbf9512d43f8d771a0069e",
+      "path": "materials/83222.md",
+      "targetLawCodes": [
+        "ZAPSMP"
+      ]
+    },
+    {
+      "idMat": "83314",
+      "title": "Решение за приемане на процедурни правила за предложения за състав на Централната избирателна комисия, изслушване на кандидатите и избор на председател, заместник-председатели и секретар на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83227",
+      "title": "Меморандум за разбирателство между Министерството на отбраната на Република България и министъра на отбраната на Кралство Белгия за сътрудничество в областта на отбраната и военните отношения",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83227",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "idMat": "99199906904",
+  "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZMSMA",
+    "ZAURB",
+    "ZOVSRB",
+    "ZNNDI",
+    "ZBSPPM"
+  ],
+  "textSha256": "dec03a20633373eaf0676890df1b80fa2a3faa8806a0f00a5725f3821b369e93",
+  "path": "materials/99199906904.md"
+}

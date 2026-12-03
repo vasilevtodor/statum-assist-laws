@@ -1,0 +1,216 @@
+{
+  "number": 69,
+  "year": 2008,
+  "publishedAt": "2008-08-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "7230",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Република Гърция за съвместен контрол при преминаване на границата",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7230",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7280",
+      "title": "Закон за изменение и допълнение на Закона за счетоводството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7280",
+      "textSha256": "231c330d6a6e479c3157419ba0cb8ea699ecc51a5a62861a40b5698ef8df0b57",
+      "path": "materials/7280.md",
+      "targetLawCodes": [
+        "ZS3",
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "7281",
+      "title": "Закон за кредитиране на студенти и докторанти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7281",
+      "textSha256": "c0a440812bca87cb5a00cc537fb499e5921335454c19e99c5dc5f37dd09acb28",
+      "path": "materials/7281.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7279",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7279",
+      "textSha256": "0a0a700b3542452ee64d16ad001ff02a20c13fd293c475933401d2e2ea413018",
+      "path": "materials/7279.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZVOPS",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "7316",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7316",
+      "textSha256": "4d669cd0c22ec7dd8aaac112136822a9733d28ee2f13978ce49ed8011c193fce",
+      "path": "materials/7316.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "KZ",
+        "ZDP",
+        "ZZKI",
+        "ZP3",
+        "ZDRDOP",
+        "ZUT",
+        "ZG",
+        "ZZB",
+        "ZNII",
+        "ZOORPS",
+        "ZRKZGT",
+        "ZVPNRB",
+        "ZKNVP",
+        "ZKI",
+        "ZMSIP",
+        "ZPFI",
+        "ZPPCK",
+        "ZH2",
+        "ZQOD",
+        "ZES",
+        "ZZD3",
+        "ZLOD",
+        "ZQRB",
+        "ZA",
+        "ZNNDI",
+        "ZSV",
+        "ZQSI"
+      ]
+    },
+    {
+      "idMat": "7318",
+      "title": "Закон за допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7318",
+      "textSha256": "45821ed5bb2d903df123731867bc0ee5b6dc4f2074058ab9a77adbc576ca425e",
+      "path": "materials/7318.md",
+      "targetLawCodes": [
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "7317",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Руската федерация за сътрудничество при създаването на газопровод за транзит на природен газ през територията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7317",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7377",
+      "title": "Решение във връзка с разискванията по питането на народния представител Иван Костов към министър-председателя на Република България Сергей Станишев относно общата политика за противодействие на скока на цените, за компенсиране обезценяването на доходите, за косвено регулиране на ценовите равнища",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7381",
+      "title": "Указ № 227 за награждаване на Димитър Димитров Герасимов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7313",
+      "title": "Постановление № 181 от 24 юли 2008 г. за предоставяне на допълнителни финансови средства от централния бюджет за 2008 г. по бюджета на Министерството на икономиката и енергетиката за довършване на подготовката, организацията и координацията на българското национално участие в световното изложение ЕКСПО 2008 в Сарагоса, Испания",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7313",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7314",
+      "title": "Постановление № 182 от 24 юли 2008 г. за определяне размера на еднократната целева помощ за ученици, записани в първи клас на държавно или общинско училище, за покриване на част от разходите в началото на учебната 2008/2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7321",
+      "title": "Постановление № 183 от 25 юли 2008 г. за предоставяне на допълнителни финансови средства от централния бюджет за 2008 г. по бюджета на Министерството на културата за консервация и реставрация на Софийската централна синагога - архитектурно-художествен паметник на културата с категория “национално значение”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7322",
+      "title": "Постановление № 184 от 25 юли 2008 г. за изменение на Устройствения правилник на Държавната комисия по сигурността на информацията и на нейната администрация, приет с Постановление № 50 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7322",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7379",
+      "title": "Постановление № 186 от 28 юли 2008 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7380",
+      "title": "Постановление № 187 от 28 юли 2008 г. за приемане на Наредба за реда за плащане на вноската при превишение на националната млечна квота",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7311",
+      "title": "Меморандум за разбирателство между Държавната агенция за информационни технологии и съобщения на Република България и Министерството на информатиката и съобщенията на Република Куба за сътрудничество в областта на индустрията на информационните технологии",
+      "issuer": "Държавна агенция за информационни технологии и съобщения",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7311",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7164",
+      "title": "Наредба № 1 от 17 юли 2008 г. за условията и реда за атестиране на дипломатическите служители",
+      "issuer": "Министерство на външните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7164",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7282",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2005 г. за реда за заплащане от републиканския бюджет на лечението на българските граждани за заболявания извън обхвата на задължителното здравно осигуряване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "6675",
+      "title": "Наредба № 23 от 14 юли 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка “Професионално обучение, информационни дейности и разпространение на научни знания” по Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7231",
+      "title": "Система за образуване на пощенските кодове на мрежите на операторите на универсалната пощенска услуга",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7231",
+      "targetLawCodes": []
+    }
+  ]
+}

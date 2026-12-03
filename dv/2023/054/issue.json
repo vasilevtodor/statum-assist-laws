@@ -1,0 +1,79 @@
+{
+  "number": 54,
+  "year": 2023,
+  "publishedAt": "2023-06-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "196462",
+      "title": "Закон за изменение и допълнение на Закона за държавните резерви и военновременните запаси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196462",
+      "textSha256": "e1898acd55b517591735bc917a4e5307be8e3f3513b766b18b3df75c9872aea1",
+      "path": "materials/196462.md",
+      "targetLawCodes": [
+        "ZDRVZ",
+        "ZZNN",
+        "ZADS",
+        "ZEVI"
+      ]
+    },
+    {
+      "idMat": "196502",
+      "title": "Указ № 93 за освобождаване на Боян Недялков Белев от длъжността извънреден и пълномощен посланик на Република България в Ливанската република",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196503",
+      "title": "Указ № 94 за назначаване на Ясен Руменов Томов за извънреден и пълномощен посланик на Република България в Ливанската република със седалище в гр. Бейрут",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196504",
+      "title": "Указ № 96 за освобождаване на бригаден генерал Радостин Илиев Илиев от длъжността директор на дирекция „Отбранителна политика и планиране“ и от военна служба, считано от 28 юни 2023 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196386",
+      "title": "Меморандум за разбирателство за морско сътрудничество между Министерството на транспорта и съобщенията на Република България и Министерството на морските работи на Ислямска република Пакистан",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196386",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196568",
+      "title": "Наредба № 8 от 20 юни 2023 г. за условията и реда за прилагане на интервенциите от Стратегическия план за развитие на земеделието и селските райони за периода 2023 – 2027 г. в сектора на пчеларството",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196539",
+      "title": "Наредба за допълнение на Наредба № 39 от 28 март 2019 г. за номиналната стойност, съдържанието, формата и дизайна на банкнотите и монетите, пускани в обращение",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196539",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "196540",
+      "title": "Задължително тълкуване на чл. 33, ал. 3 от Наредба № 1 от 9.02.2017 г. за конкурсите за магистрати и за избор на административни ръководители в органите на съдебната власт",
+      "issuer": "Висш съдебен съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=196540",
+      "targetLawCodes": []
+    }
+  ]
+}

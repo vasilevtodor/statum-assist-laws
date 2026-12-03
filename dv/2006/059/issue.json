@@ -1,0 +1,173 @@
+{
+  "number": 59,
+  "year": 2006,
+  "publishedAt": "2006-07-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2239",
+      "title": "Закон за допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2239",
+      "textSha256": "1b2731da7b606757e381794e607b9463392e31e6ca219ff8ecd8998e716a91fc",
+      "path": "materials/2239.md",
+      "targetLawCodes": [
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "2240",
+      "title": "Закон за изменение и допълнение на Закона за далекосъобщенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2240",
+      "textSha256": "3274d5804d466d88c1b03c707e13127131270e03ca83937744e0f643126e4d24",
+      "path": "materials/2240.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2241",
+      "title": "Закон за изменение и допълнение на Закона за малките и средните предприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2241",
+      "textSha256": "7b3d78f8ea1ea7aac1e116fd777ee5468a9c5a810c76277a5077c0f0c983210e",
+      "path": "materials/2241.md",
+      "targetLawCodes": [
+        "ZMSP"
+      ]
+    },
+    {
+      "idMat": "2242",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2242",
+      "textSha256": "37a4a8fb03d265c75e961f42cb0ca2602edf2205dd3798ecd24e71d8c9d16e57",
+      "path": "materials/2242.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "2243",
+      "title": "Закон за признаване, изпълнение и постановяване на актове за обезпечаване на имущество или доказателства",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2243",
+      "targetLawCodes": [],
+      "textSha256": "c5245d6e154806da7bac043e61bab348002880af5c4d2a245070da73bcf802b6",
+      "path": "materials/2243.md"
+    },
+    {
+      "idMat": "2244",
+      "title": "Закон за допълнителния надзор върху финансовите конгломерати",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2244",
+      "targetLawCodes": [],
+      "textSha256": "9a901dcc4fb2cc5293413694d16d70320e4d1a68c1da083440e98cba6b9482c5",
+      "path": "materials/2244.md"
+    },
+    {
+      "idMat": "2245",
+      "title": "Закон за кредитните институции",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2245",
+      "targetLawCodes": [],
+      "textSha256": "45da2e63f88b831e48fa233fbe54bd9553650f65de4c1a02a759d5794f4bae3a",
+      "path": "materials/2245.md"
+    },
+    {
+      "idMat": "2246",
+      "title": "Указ № 291 за награждаване на г-н Юрий Рълач - извънреден и пълномощен посланик на Украйна в Република България, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2246",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2247",
+      "title": "Постановление № 170 от 11 юли 2006 г. за предоставяне на допълнителни средства по бюджета на Министерството на регионалното развитие и благоустройството",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2247",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2248",
+      "title": "Постановление № 171 от 12 юли 2006 г. за одобряване на Тарифа за таксите, които се събират от Националната ветеринарномедицинска служба",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2248",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2249",
+      "title": "Постановление № 172 от 12 юли 2006 г. за изменение и допълнение на Наредбата за условията и реда за издаване на лицензии на лица за осъществяване на технически надзор на съоръжения с повишена опасност и за реда за водене на регистър на съоръженията, приета с Постановление № 187 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2250",
+      "title": "Постановление № 173 от 12 юли 2006 г. за изменение и допълнение на Устройствения правилник на Агенцията за социално подпомагане, приет с Постановление № 25 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2250",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51395",
+      "title": "Поправка в Правилника за прилагане на Закона за концесиите, приет с Постановление № 161 от 29 юни 2006 г. (ДВ, бр. 54 от 2006 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51395",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2251",
+      "title": "Наредба за допълнение на Наредба № I-45 от 2000 г. за регистрацията, отчета, пускането в движение и спирането от движение на моторните превозни средства и на ремаркета, теглени от тях",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2252",
+      "title": "Наредба за изменение и допълнение на Наредба № I-167 от 2004 г. за определяне на категориите служители, осъществяващи правомощията си в униформено облекло, неговия вид и модел, реда за предоставянето му, както и другите принадлежности, свързани с изпълнението на служебните задължения на служителите, върху които са поставени символи и отличителни знаци на структурните звена на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2252",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2253",
+      "title": "Поправка в Наредбата за изменение и допълнение на Наредба № 57 от 2004 г. за съществените изисквания към железопътната инфраструктура и подвижния състав за осигуряване на необходимите параметри на взаимодействие, оперативност и съвместимост с трансевропейската железопътна система (ДВ, бр. 55 от 2006 г.)",
+      "issuer": "Министерството на транспорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2253",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2254",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2002 г. за материалите и предметите от пластмаси, предназначени за контакт с храни",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2254",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51396",
+      "title": "Наредба за изменение и допълнение на Наредба № 24 от 2001 г. за материалите и предметите, различни от пластмаси, предназначени за контакт с храни",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51396",
+      "targetLawCodes": []
+    }
+  ]
+}

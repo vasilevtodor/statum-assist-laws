@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167516",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167516",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-13.rtf",
+    "filename": "52-602-02-13.rtf",
+    "expectedSignature": "52-602-02-13",
+    "pdfSha256": "24d4fc9147b51f1f07a2c63410cb0046e697c7c6a324e758ad39a2c09b56e73d",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "f299e79daa81b335622b1d24393b7f2b64832ee4d5f7de9ed604976caf9a935b",
+    "normalizedTextHash": "1ba269d69ef0b123718897b9ae4591ae8acc45f5f75032a01a57b644c7eef776",
+    "parliamentTitle": "Законопроект за ратифициране на актовете на 28-ия конгрес на Всемирния пощенски съюз",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:19:27.598Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното приемане (ратификация) на международни споразумения, приети от 28-ия конгрес на Всемирния пощенски съюз в Дубай през 2025 г. Чрез тези документи България потвърждава ангажимента си към глобалните правила за пощенски услуги.\n\n*   **Официално одобрение:** Държавата ратифицира протоколи към Устава и Правилника на Всемирния пощенски съюз, както и промени в пощенската конвенция.\n*   **Международно сътрудничество:** Осигурява се съответствие на българското законодателство с актуалните **международни стандарти** за обмен на поща и финансови пощенски услуги.\n*   **Ползи за гражданите:** Гарантира се безпроблемната работа на **пощенските оператори** и надеждността на международните пощенски пратки и плащания.",
+    "en": "The proposed legislation seeks the formal ratification of international agreements adopted at the 28th Congress of the Universal Postal Union held in Dubai in 2025. By doing so, Bulgaria reaffirms its commitment to global standards governing postal communications.\n\n*   **Formal Approval:** The bill ratifies updated protocols to the Universal Postal Union’s Constitution, General Regulations, and the Universal Postal Convention.\n*   **International Cooperation:** It ensures that national practices remain aligned with **global standards** for mail exchange and postal financial services.\n*   **Impact on Citizens:** These changes support the efficient operation of **postal services**, ensuring the continued reliability of international mail delivery and financial transactions."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

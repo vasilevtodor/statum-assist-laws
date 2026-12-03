@@ -1,0 +1,54 @@
+{
+  "number": 99,
+  "year": 2009,
+  "publishedAt": "2009-12-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "27579",
+      "title": "Закон за държавния бюджет на Република България за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27579",
+      "textSha256": "dc08393a5598191ea033886f338c859d233c5a509b628bb52b6f54357a0fbcb9",
+      "path": "materials/27579.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27580",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27580",
+      "textSha256": "a2ae2681acb358a6843c75c00694c3ddf21f7a104c7d0d64565853e334f78c18",
+      "path": "materials/27580.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27581",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27581",
+      "textSha256": "45b52c9f3f1aee4a88078f74f291017742b7732b910a8b7224c39c64f8f5b400",
+      "path": "materials/27581.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27668",
+      "title": "Постановление № 293 от 7 декември 2009 г. за приемане на Наредба за плаването и граничния режим във вът­решните морски води, в териториалното море и във вътрешните водни пътища на Република България на български и чуждестранни яхти, лодки и други плавателни средства за спорт, туризъм и развлечение, както и извършване на водноатракционни услуги с тях",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27688",
+      "title": "Постановление № 294 от 8 декември 2009 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27688",
+      "targetLawCodes": []
+    }
+  ]
+}

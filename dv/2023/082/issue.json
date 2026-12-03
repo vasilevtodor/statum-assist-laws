@@ -1,0 +1,127 @@
+{
+  "number": 82,
+  "year": 2023,
+  "publishedAt": "2023-09-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "199681",
+      "title": "Закон за изменение и допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199681",
+      "textSha256": "cfeabeb8f1d5cbf1995e073aae9e90c4011dea080059ed40f2e667d58c87b469",
+      "path": "materials/199681.md",
+      "targetLawCodes": [
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "199766",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199766",
+      "textSha256": "6ea23b9b672235f7426555885fddbad8d0d3d454da5a564dd050016b0ae2c714",
+      "path": "materials/199766.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "199765",
+      "title": "Закон за изменение и допълнение на Закона за достъп до обществена информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199765",
+      "textSha256": "aac0d9ee78eedb6aec0844cbe5b2302da58f86e176bd41bfaafb16a5936e718b",
+      "path": "materials/199765.md",
+      "targetLawCodes": [
+        "ZDOI"
+      ]
+    },
+    {
+      "idMat": "199768",
+      "title": "Закон за ратифициране на Споразумението за защита на инвестициите между Европейския съюз и неговите държави членки, от една страна, и Социалистическа република Виетнам, от друга страна, подписано на 30 юни 2019 г. в Ханой",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199767",
+      "title": "Закон за изменение и допълнение на Закона за управление на етажната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199767",
+      "textSha256": "6d452d031866cb97289a6ba3097a2333e7916aef242dcb2be04553cc90c619ef",
+      "path": "materials/199767.md",
+      "targetLawCodes": [
+        "ZUES",
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "199800",
+      "title": "Закон за изменение и допълнение на Валутния закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199800",
+      "textSha256": "16b9522fff7c5af72390ea899b809012c73c371ed08d5a56fcba09d3d0867238",
+      "path": "materials/199800.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZM3",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "199910",
+      "title": "Решение за създаване на Временна комисия за проучване на всички факти и обстоятелства, свързани със сигурността на машинното гласуване",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199910",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199942",
+      "title": "Решение за приемане на Правила за процедурата по обсъждане и приемане на Законопроект за изменение и допълнение на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199961",
+      "title": "Решение за попълване състава на постоянната делегация на Народното събрание в Парламентарната асамблея на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199961",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199993",
+      "title": "Решение за предоставяне на допълнителна военна помощ на Украйна",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199962",
+      "title": "Наредба за изменение на Наредба № 2 от 2023 г. за прилагане на подмярка 22.2 „Извънредно временно подпомагане за малки и средни предприятия, засегнати от последиците от руското нашествие в Украйна“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199962",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "199984",
+      "title": "Правилник за изменение и допълнение на Правилника за администрацията на Прокуратурата на Република България",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=199984",
+      "targetLawCodes": []
+    }
+  ]
+}

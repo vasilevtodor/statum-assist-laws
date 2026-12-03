@@ -1,0 +1,143 @@
+{
+  "number": 9,
+  "year": 2020,
+  "publishedAt": "2020-01-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "144768",
+      "title": "Закон за маслодайната роза",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=144768",
+      "textSha256": "ac064157d78e10f52de88f57025296e0b9c0880484f72f36b4b2e3958410bc8d",
+      "path": "materials/144768.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145390",
+      "title": "Закон за изменение и допълнение на Закона за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145390",
+      "textSha256": "54dedc369fe08062bd9952c3d01128dcfcdf0751624ec79ddbabe76094ef8c63",
+      "path": "materials/145390.md",
+      "targetLawCodes": [
+        "ZARIDS",
+        "ZADS"
+      ]
+    },
+    {
+      "idMat": "145563",
+      "title": "Указ № 5 за награждаване на г-н Штефан Горда – извънреден и пълномощен посланик на Република Молдова в Република България, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145564",
+      "title": "Указ № 6 за награждаване на проф. Соня Рув-Увалиева с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145564",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145561",
+      "title": "Указ № 8 за награждаване на проф. д-р Владимир Спасов Гетов с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145562",
+      "title": "Указ № 10 за освобождаване на полковник Росен Тинков Тодоров от длъжността заместник-началник на Националната служба за охрана, считано от 14 февруари 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145562",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145507",
+      "title": "Постановление № 8 от 27 януари 2020 г. за закриване на Координационния съвет по участието на Република България в дейността на Съвета на Европа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145508",
+      "title": "Постановление № 9 от 27 януари 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145509",
+      "title": "Постановление № 10 от 27 януари 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145510",
+      "title": "Постановление № 11 от 27 януари 2020 г. за изменение и допълнение на Устройствения правилник на Министерството на отбраната, приет с Постановление № 5 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145555",
+      "title": "Постановление № 12 от 28 януари 2020 г. за приемане на Наредба за условията и реда за осъществяване на техническата и безопасната експлоатация на язовирните стени и на съоръженията към тях и за осъществяване на контрол за техническото им състояние",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145556",
+      "title": "Постановление № 13 от 28 януари 2020 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145579",
+      "title": "Постановление № 14 от 29 януари 2020 г. за изменение и допълнение на Наредбата за административното обслужване, приета с Постановление № 246 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145579",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145458",
+      "title": "Наредба № H-1 от 24 януари 2020 г. за условията и реда за извършване на изследване за професионална и психологическа пригодност в Главна дирекция „Изпълнение на наказанията“ и в териториалните й служби",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145589",
+      "title": "Наредба за изменение и допълнение на Наредбата за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане чрез фискални устройства на продажбите в търговските обекти, изискванията към софтуерите за управлението им и изисквания към лицата, които извършват продажби чрез електронен магазин",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145589",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "145391",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-988 от 2015 г. за вида на личния знак, за условията и реда за ползването му и реда за носене на индивидуален идентификационен номер от служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=145391",
+      "targetLawCodes": []
+    }
+  ]
+}

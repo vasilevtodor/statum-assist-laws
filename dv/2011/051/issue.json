@@ -1,0 +1,99 @@
+{
+  "number": 51,
+  "year": 2011,
+  "publishedAt": "2011-07-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "53519",
+      "title": "Закон за ратифициране на Консулската конвенция между Република България и Черна гора",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53539",
+      "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53539",
+      "textSha256": "06b4e49f23ff8fcdce354527df8920d26e689316fe502bdf8bd57f4bb45849ad",
+      "path": "materials/53539.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZZD3",
+        "ZDDFL",
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "53518",
+      "title": "Закон за допълнение на Кодекса за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53518",
+      "textSha256": "2fc73933159940dadb24678837233e33200a4f5fa5c34bc4bf7c21e76a6aa8e9",
+      "path": "materials/53518.md",
+      "targetLawCodes": [
+        "KZ"
+      ]
+    },
+    {
+      "idMat": "53783",
+      "title": "Постановление № 179 от 29 юни 2011 г. за приемане на Правилник за прилагане на Закона за чужденците в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53815",
+      "title": "Постановление № 180 от 30 юни 2011 г. за определяне нов размер на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53629",
+      "title": "Договор за ползване на Европейската система CleanSeaNet за сателитен мониторинг на нефтеното замърсяване и идентифициране на корабите замърсители между правителството на Република България и Европейската агенция за морска безопасност (EMSA)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53629",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53628",
+      "title": "Меморандум за разбирателство между правителството на Република България, представлявано от министъра на регионалното развитие и благоустройството, и правителството на Република Турция, представлявано от генералния секретар по въпросите на Европейския съюз, за изпълнение на Програмата за трансгранично сътрудничество България – Турция по Инструмента за предприсъединителна помощ",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53628",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53735",
+      "title": "Наредба за изменение и допълнение на Наредба № 26 от 2007 г. за условията и реда за прилагане и наблюдение на прилагането на държавните помощи в земеделието",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53735",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53736",
+      "title": "Наредба за изменение на Наредба № 2 от 2010 г. за специалните изисквания за участие в одобрените схеми за национални доплащания и за специфично подпомагане за 2010 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53736",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53635",
+      "title": "Поправка в Меморандума за сътрудничество между Министерството на икономиката, енергетиката и туризма на Република България и Министерството на икономиката, търговията и бизнес средата на Румъния (ДВ, бр. 41 от 2011 г.)",
+      "issuer": "Министерство на икономиката, енергетиката и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53635",
+      "targetLawCodes": []
+    }
+  ]
+}

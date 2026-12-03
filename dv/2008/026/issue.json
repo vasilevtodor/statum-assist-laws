@@ -1,0 +1,154 @@
+{
+  "number": 26,
+  "year": 2008,
+  "publishedAt": "2008-03-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4901",
+      "title": "Закон за изменение и допълнение на Закона за политическа и гражданска реабилитация на репресирани лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4901",
+      "textSha256": "f9a0e10a3c64cdf779b767159aea2155447723937302259bf5a5594fb805eee9",
+      "path": "materials/4901.md",
+      "targetLawCodes": [
+        "ZPGRRL"
+      ]
+    },
+    {
+      "idMat": "4902",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4902",
+      "textSha256": "52fe1517239122855c8625c827f0a050504786ff069046e2ca4bca41a63b036d",
+      "path": "materials/4902.md",
+      "targetLawCodes": [
+        "ZNZ",
+        "ZPOO",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "4903",
+      "title": "Решение във връзка с разискванията по питането на народния представител Донка Михайлова към министъра на труда и социалната политика Емилия Масларова относно Националния план по заетост",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4904",
+      "title": "Указ № 45 за насрочване нов избор за кмет на кметство Чокоба, община Сливен, област Сливен, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4905",
+      "title": "Указ № 47 за награждаване на проф. д-р Исак Паси с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4905",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4906",
+      "title": "Указ № 48 за награждаване на проф. д-р Иван Николов Черноземски с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4906",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4907",
+      "title": "Указ № 49 за награждаване на Гиньо Гочев Ганев с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4907",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4908",
+      "title": "Постановление № 35 от 27 февруари 2008 г. за определяне на диференцирани нормативи по научни специалности за издръжка на обучението за един докторант в организациите по чл. 47, ал. 1 от Закона за висшето образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4908",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4909",
+      "title": "Постановление № 36 от 27 февруари 2008 г. за изменение и допълнение на Правилника за прилагане на Закона за тютюна и тютюневите изделия, приет с Постановление № 39 на Министерския съвет от 1994 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4909",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4910",
+      "title": "Постановление № 37 от 27 февруари 2008 г. за изменение и допълнение на Наредбата за изчисляване и изплащане на паричните обезщетения и помощи от държавното обществено осигуряване, приета с Постановление № 364 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4910",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4911",
+      "title": "Постановление № 39 от 27 февруари 2008 г. за приемане на Методика за определяне размера на концесионното плащане при предоставяне на концесия за услуга за морските плажове - обекти на концесия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4911",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4912",
+      "title": "Решение № 121 от 27 февруари 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - глини, от находище “Кошарник”, участък “Кошарник-2”, в землището на с. Кошарник, община Монтана, област Монтана, на “Стройкерамика” - ООД, Монтана",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4912",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4913",
+      "title": "Договор между Република България и Република Беларус за правна помощ по граждански дела",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4914",
+      "title": "Споразумение между правителството на Република България и правителството на Монголия за сътрудничество в областта на пощенските съобщения, далекосъобщенията и информационните технологии",
+      "issuer": "Държавна агенция за информационни технологии и съобщения",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4915",
+      "title": "Наредба за изменение и допълнение на Наредба № 47 от 2003 г. за производство и предлагане на пазара на елитни и племенни пчелни майки и отводки (рояци) и реда за водене на регистър",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4916",
+      "title": "Наредба № 16-116 от 8 февруари 2008 г. за техническа експлоатация на енергообзавеждането",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4916",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4917",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2004 г. за техническата експлоатация на електрически централи и мрежи",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4917",
+      "targetLawCodes": []
+    }
+  ]
+}

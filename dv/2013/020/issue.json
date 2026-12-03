@@ -1,0 +1,74 @@
+{
+  "number": 20,
+  "year": 2013,
+  "publishedAt": "2013-02-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "73630",
+      "title": "Закон за изменение и допълнение на Кодекса за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73630",
+      "textSha256": "264b6f55f6159e9179c1b86465d7c3e2509824e957fd0f79c161b39e2ecb7a1c",
+      "path": "materials/73630.md",
+      "targetLawCodes": [
+        "KZ",
+        "ZZO"
+      ]
+    },
+    {
+      "idMat": "73631",
+      "title": "Закон за изменение на Закона за електронното управление",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73631",
+      "textSha256": "d6e2d6f09fcd4421a7f3ec16f02d4ff5574f56e56803f86ed51c771c1b8c3e73",
+      "path": "materials/73631.md",
+      "targetLawCodes": [
+        "ZEU",
+        "ZPUGDV"
+      ]
+    },
+    {
+      "idMat": "73663",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73663",
+      "textSha256": "9cd814f88d9d1fb909dcf3f3dae8d60c12888651e3bdc50e3eb934e0d33a3533",
+      "path": "materials/73663.md",
+      "targetLawCodes": [
+        "ZLZ"
+      ]
+    },
+    {
+      "idMat": "73791",
+      "title": "Закон за допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73791",
+      "textSha256": "90ea6dbfb34d6c784fe79a1c3c636c76dd435e5bb6e3b954e0d04a0f6b99be29",
+      "path": "materials/73791.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "73790",
+      "title": "Указ № 37 за възлагане на Сергей Дмитриевич Станишев да състави правителство",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "73749",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за данък върху добавената стойност",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=73749",
+      "targetLawCodes": []
+    }
+  ]
+}

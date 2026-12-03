@@ -1,0 +1,217 @@
+{
+  "number": 67,
+  "year": 2020,
+  "publishedAt": "2020-07-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "149930",
+      "title": "Закон за изменение и допълнение на Закона за лекарствените продукти в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149930",
+      "textSha256": "2141ab331d746bfbd089106d094e062455dd35a269a4e8124678960ef37c2b8e",
+      "path": "materials/149930.md",
+      "targetLawCodes": [
+        "ZLPHM",
+        "ZOOS",
+        "ZZ2",
+        "ZZO",
+        "ZMI",
+        "ZHU"
+      ]
+    },
+    {
+      "idMat": "150051",
+      "title": "Решение за избиране на заместник-омбудсман",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150051",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150089",
+      "title": "Решение за изготвяне и внасяне на доклад от Главния прокурор на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150089",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150090",
+      "title": "Решение за попълване състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150090",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150091",
+      "title": "Решение за промяна в състава на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150091",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150092",
+      "title": "Решение за попълване състава на Комисията по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150093",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150093",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150094",
+      "title": "Решение за попълване състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150094",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150095",
+      "title": "Решение за попълване състава на Комисията по транспорт, информационни технологии и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150095",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150141",
+      "title": "Решение за избиране на заместник-председател на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150142",
+      "title": "Решение за избиране на член на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150142",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150143",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150144",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150144",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150125",
+      "title": "Указ № 145 за освобождаване на Мая Николова Добрева от длъжността извънреден и пълномощен посланик на Република България във Великото херцогство Люксембург",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150125",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150126",
+      "title": "Указ № 146 за назначаване на Пламен Любомиров Бончев – извънреден и пълномощен посланик на Република България в Кралство Белгия, и за извънреден и пълномощен посланик на Република България във Великото херцогство Люксембург със седалище в гр. Брюксел, Кралство Белгия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150127",
+      "title": "Указ № 148 за награждаване на Татяна Тодорова Сърбинска с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150021",
+      "title": "Постановление № 154 от 21 юли 2020 г. за приемане на Правила за плаване по река Дунав",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150021",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150078",
+      "title": "Постановление № 158 от 23 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на образованието и науката за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150078",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150079",
+      "title": "Постановление № 159 от 23 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на здравеопазването за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150079",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150145",
+      "title": "Постановление № 160 от 24 юли 2020 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2020 г. за финансово подпомагане на общините за ремонт, възстановяване, изграждане и довършване на военни паметници",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150145",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150146",
+      "title": "Постановление № 161 от 24 юли 2020 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150146",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150147",
+      "title": "Постановление № 162 от 24 юли 2020 г. за изменение и допълнение на Правилника за прилагане на Закона за отбраната и въоръжените сили на Република България, приет с Постановление № 46 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150147",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150009",
+      "title": "Правилник за изменение и допълнение на Правилника за организацията на дейността на Инспектората към Висшия съдебен съвет и за дейността на администрацията и на експертите",
+      "issuer": "Инспекторат към Висшия съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149989",
+      "title": "Наредба за изменение и допълнение на Наредба № І-157 от 2002 г. за условията и реда за издаване на свидетелство за управление на моторни превозни средства, отчета на водачите и тяхната дисциплина",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149989",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149970",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2008 г. за функциите и организацията на дейността на бюрата за съдимост",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149970",
+      "targetLawCodes": []
+    }
+  ]
+}

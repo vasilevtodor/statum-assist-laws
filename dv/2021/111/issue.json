@@ -1,0 +1,285 @@
+{
+  "number": 111,
+  "year": 2021,
+  "publishedAt": "2021-12-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "167166",
+      "title": "Закон за изменение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167166",
+      "textSha256": "d7dee51f0f064a2cbcfcfc8e8d75655082472402542863e1e9cd8dba693a8b80",
+      "path": "materials/167166.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "167195",
+      "title": "Решение за избиране на Комисия по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167196",
+      "title": "Решение за избиране на Комисия по конституционни и правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167196",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167197",
+      "title": "Решение за избиране на Комисия по икономическа политика и иновации",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167198",
+      "title": "Решение за избиране на Комисия по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167199",
+      "title": "Решение за избиране на Комисия по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167200",
+      "title": "Решение за избиране на Комисия по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167200",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167201",
+      "title": "Решение за избиране на Комисия по въпросите на Европейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167201",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167202",
+      "title": "Решение за избиране на Комисия по отбрана",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167202",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167203",
+      "title": "Решение за избиране на Комисия по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167203",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167204",
+      "title": "Решение за избиране на Комисия за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167204",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167205",
+      "title": "Решение за избиране на Комисия по земеделието, храните и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167205",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167206",
+      "title": "Решение за избиране на Комисия по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167206",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167207",
+      "title": "Решение за избиране на Комисия по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167207",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167208",
+      "title": "Решение за избиране на Комисия по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167208",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167209",
+      "title": "Решение за избиране на Комисия по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167209",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167210",
+      "title": "Решение за избиране на Комисия по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167210",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167211",
+      "title": "Решение за избиране на Комисия по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167211",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167212",
+      "title": "Решение за избиране на Комисия по електронно управление и информационни технологии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167212",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167213",
+      "title": "Решение за избиране на Комисия по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167213",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167214",
+      "title": "Решение за избиране на Комисия за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167214",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167215",
+      "title": "Решение за избиране на Комисия по правата на човека, вероизповеданията и жалбите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167215",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167216",
+      "title": "Решение за избиране на Комисия по политиките за българите извън страната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167216",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167217",
+      "title": "Решение за избиране на Комисия по превенция и противодействие на корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167217",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167218",
+      "title": "Решение за избиране на Комисия по туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167259",
+      "title": "Указ № 303 за наименуване на географски обекти в Антарктика",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167260",
+      "title": "Указ № 304 за насрочване на частичен избор за кмет на кметство Лесново, община Елин Пелин, област София, на 27 февруари 2022 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167189",
+      "title": "Постановление № 466 от 22 декември 2021 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерския съвет за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167190",
+      "title": "Постановление № 467 от 22 декември 2021 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167191",
+      "title": "Постановление № 468 от 22 декември 2021 г. за одобряване на допълнителни разходи по бюджета на Министерството на външните работи за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167191",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167192",
+      "title": "Постановление № 469 от 22 декември 2021 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на културата за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167193",
+      "title": "Постановление № 470 от 22 декември 2021 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта и съобщенията за 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167194",
+      "title": "Постановление № 471 от 22 декември 2021 г. за одобряване на допълнителни трансфери от резерва по чл. 1, ал. 2, раздел ІІ, т. 5.1 от Закона за държавния бюджет на Република България за 2021 г. за непредвидени и/или неотложни разходи за предотвратяване, овладяване и преодоляване на последиците от бедствия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167194",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "167230",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-28 от 5.11.2010 г. за критериите, условията и реда за атестиране на военнослужещите от Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=167230",
+      "targetLawCodes": []
+    }
+  ]
+}

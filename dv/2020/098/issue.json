@@ -1,0 +1,76 @@
+{
+  "number": 98,
+  "year": 2020,
+  "publishedAt": "2020-11-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "153496",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153496",
+      "textSha256": "f670ae4c1835ffad796f9d494c1dded674b397cb81a2ed6c05be44aa695e345c",
+      "path": "materials/153496.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153495",
+      "title": "Закон за изменение и допълнение на Закона за мерките и действията по време на извънредното положение, обявено с решение на Народното събрание от 13 март 2020 г., и за преодоляване на последиците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153495",
+      "textSha256": "96d8a7eb838a12511fec3fc64c56e531923944b8cb304e76db45c23888f2209d",
+      "path": "materials/153495.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "153630",
+      "title": "Закон за изменение и допълнение на Закона за публичните финанси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153630",
+      "textSha256": "2e2746e98614bf1e2fc86d8a03dc0b418840ff5d3be50e4832c19c067e119b6e",
+      "path": "materials/153630.md",
+      "targetLawCodes": [
+        "ZPF2"
+      ]
+    },
+    {
+      "idMat": "153552",
+      "title": "Постановление № 306 от 9 ноември 2020 г. за приемане на Правилник за прилагане на Закона за социалните услуги",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153552",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153539",
+      "title": "Кодекс за разследване на морски произшествия и морски инциденти",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153539",
+      "textSha256": "b0da2ce52c9a0d33c75780461ed1b677dbb87e2a8c7e5d44689d82d422e559ec",
+      "path": "materials/153539.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153560",
+      "title": "Наредба № 8121з-1243 от 9 ноември 2020 г. за условията и реда за възлагане и отчитане на изпълнението и/или управлението на проекти или програми и за формиране и изплащане на допълнителното възнаграждение по чл. 178, ал. 1, т. 6 от Закона за Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "153565",
+      "title": "Наредба за изменение на Наредба № 2 от 2016 г. за реда за получаване и заплащане на лекарствени продукти на военноинвалидите и военнопострадалите",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=153565",
+      "targetLawCodes": []
+    }
+  ]
+}

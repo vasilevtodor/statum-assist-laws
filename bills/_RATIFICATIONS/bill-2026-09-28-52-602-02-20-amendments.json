@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167575",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167575",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-20.rtf",
+    "filename": "52-602-02-20.rtf",
+    "expectedSignature": "52-602-02-20",
+    "pdfSha256": "0a0f7ff853fdc939d5eb9c99e4513edbedc1d6b91f981ababe24ae37100b77ee",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "67ffaa22a641638db7019e02700b13eb35482b2623e0688300dfa10302c83597",
+    "normalizedTextHash": "70ee6c65d29e732a3058bb466d35e37502c1a7d1744f56a43265f139b166ef22",
+    "parliamentTitle": "Законопроект за ратифициране на Конвенцията за Бюрото на Европейската конференция за гражданска авиация",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-29T08:03:00.417Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Предложеният законопроект цели официалното приемане на Конвенцията за Бюрото на Европейската конференция за гражданска авиация (ECAC). Чрез тази ратификация България се присъединява към усилията на 44 европейски държави да осигурят по-стабилна правна рамка за организацията, която отговаря за безопасността и ефективността на въздушния транспорт в Европа.\n\n* **Придаване на юридически статут:** Секретариатът на ECAC, който досега е функционирал без самостоятелна правна форма, ще получи официално признание, което намалява административните рискове при управлението на гражданското въздухоплаване.\n* **По-добра координация:** Членството в тази конвенция помага за по-лесното съгласуване на политиките за **безопасност и устойчивост** на полетите между европейските страни.\n* **Международно сътрудничество:** България затвърждава ангажимента си към общите европейски стандарти в авиацията, което гарантира по-добра сигурност и предвидимост за пътниците и авиокомпаниите.",
+    "en": "This legislative proposal seeks to officially ratify the Convention on the Secretariat of the European Civil Aviation Conference (ECAC). By joining this international agreement, Bulgaria supports the efforts of 44 European nations to establish a formal legal identity for the organization responsible for overseeing the safety and efficiency of air travel across the continent.\n\n* **Establishing Legal Status:** The ECAC Secretariat, which previously lacked a formal legal personality, will gain official status, thereby reducing administrative risks and operational uncertainties.\n* **Enhanced Coordination:** Ratification facilitates better alignment of **aviation safety and sustainability policies** among member states, ensuring a more unified approach to air transport.\n* **International Standards:** This step reinforces Bulgaria's commitment to common European aviation practices, which ultimately leads to improved security and operational stability for both airlines and passengers."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

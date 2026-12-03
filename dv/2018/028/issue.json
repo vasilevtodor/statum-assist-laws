@@ -1,0 +1,100 @@
+{
+  "number": 28,
+  "year": 2018,
+  "publishedAt": "2018-03-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "124491",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124491",
+      "textSha256": "15352111c46dc9f964e59e832b6caa640fb6fab9524cb7d87f48d14f328b3888",
+      "path": "materials/124491.md",
+      "targetLawCodes": [
+        "ZAPSMP",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "124492",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124492",
+      "textSha256": "0854e84ca76e223a287dafc5361303cc664df5d6f46ac69d5803dfaf5676d7d1",
+      "path": "materials/124492.md",
+      "targetLawCodes": [
+        "ZMPVVP",
+        "ZUT",
+        "ZUQK",
+        "ZRR"
+      ]
+    },
+    {
+      "idMat": "124521",
+      "title": "Закон за ратифициране на Конвенцията за Международната хидрографска организация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124520",
+      "title": "Закон за ратифициране на Международната конвенция за контрол и управление на корабните баластни води и седименти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124918",
+      "title": "Решение за приемане на процедурни правила за условията и реда за предлагане на кандидати, представяне, публично оповестяване на документите и изслушване на кандидатите за избор на член и заместник-председател на Националното бюро за контрол на специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124918",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124670",
+      "title": "Указ № 77 за награждаване на г-н Джей Бърджис – бивш заместник-помощник секретар за Европа и Азия в Департамента по търговия на Съединените американски щати, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124762",
+      "title": "Указ № 83 за насрочване на частичен избор за кмет на община Лозница, област Разград, на 20 май 2018 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124762",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124671",
+      "title": "Постановление № 41 от 23 март 2018 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Главна инспекция по труда“, приет с Постановление № 2 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124671",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124672",
+      "title": "Постановление № 42 от 23 март 2018 г. за изменение на Правилника за устройството и дейността на Държавно предприятие „Кабиюк“ – Шумен, приет с Постановление № 228 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124593",
+      "title": "Национален рамков договор за медицинските дейности между Националната здравноосигурителна каса и Българския лекарски съюз за 2018 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124593",
+      "targetLawCodes": []
+    }
+  ]
+}

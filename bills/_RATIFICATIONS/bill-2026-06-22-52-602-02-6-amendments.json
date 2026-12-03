@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167132",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167132",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-6.rtf",
+    "filename": "52-602-02-6.rtf",
+    "expectedSignature": "52-602-02-6",
+    "pdfSha256": "210625cb913a4b2e35aa6bc9146a6f39b3c8d9d4a538d1b72962bb3876ef9e95",
+    "pageCount": 1,
+    "ocrModel": "gemini-3.1-flash-lite",
+    "renderDpi": 300,
+    "rawOcrHash": "31f3775c1a34145f34e7162ffab445ccdb62e1f40ba67aa698682fe3f7de605a",
+    "normalizedTextHash": "67d2a4ae27a618ea84448482269302da7fe6c9f6b330521cc40db2767ec490b9",
+    "parliamentTitle": "Законопроект за ратифициране на Споразумението относно тълкуването и прилагането на Договора за Енергийната харта, подписано на 18 февруари 2026 г. в Брюксел",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-09-17T19:56:07.662Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект цели официалното приемане на споразумение, което изяснява правилата за уреждане на спорове по Договора за Енергийната харта. Основната цел е да се преустанови възможността инвеститори от държави в ЕС да съдят други държави членки чрез международни арбитражни съдилища по въпроси, свързани с енергийни инвестиции.\n\n*   **Прекратяване на арбитражни дела:** Потвърждава се, че клаузите за арбитраж в Договора за Енергийната харта не се прилагат за спорове между инвеститори и държави в рамките на Европейския съюз.\n*   **Съответствие с правото на ЕС:** Решението е в синхрон с практиката на Съда на Европейския съюз, който приема, че такива спорове трябва да се решават от националните съдилища или съдилищата на ЕС, а не от частни арбитражи.\n*   **Защита на публичния интерес:** Мярката цели да предотврати изплащането на големи суми по арбитражни решения, които често противоречат на европейското законодателство.",
+    "en": "This bill proposes the formal ratification of an agreement that clarifies how disputes under the Energy Charter Treaty should be handled. It aims to stop investors from EU member states from using international arbitration to sue other EU member states over energy-related investments.\n\n*   **Ending Arbitration Disputes:** It confirms that the arbitration clauses within the Energy Charter Treaty do not apply to disputes between investors and states within the European Union.\n*   **Alignment with EU Law:** The move ensures compliance with rulings from the Court of Justice of the European Union, which has determined that such disputes must be handled by national or EU courts rather than private arbitration tribunals.\n*   **Protecting Public Funds:** The measure is designed to prevent the enforcement of arbitration awards that conflict with European law, thereby protecting the state from potentially costly legal outcomes."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

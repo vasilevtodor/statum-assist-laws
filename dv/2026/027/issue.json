@@ -1,0 +1,39 @@
+{
+  "number": 27,
+  "year": 2026,
+  "publishedAt": "2026-03-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "241833",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241833",
+      "textSha256": "84f7c6c053f1e1920f6a1c9384a694fe74ddefdb7de40fc4292b1369bd961a47",
+      "path": "materials/241833.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "241886",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241886",
+      "textSha256": "59d22dd0a90f707974912a2a2867bcb302610b9b56c74baae0b0a4c3fdf8152a",
+      "path": "materials/241886.md",
+      "targetLawCodes": [
+        "ZS3",
+        "ZRB"
+      ]
+    },
+    {
+      "idMat": "241931",
+      "title": "Наредба за изменение на Наредба № 4 от 2017 г. за нормиране и заплащане на труда",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241931",
+      "targetLawCodes": []
+    }
+  ]
+}

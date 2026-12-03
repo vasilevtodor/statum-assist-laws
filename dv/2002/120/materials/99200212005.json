@@ -1,0 +1,14 @@
+{
+  "idMat": "99200212005",
+  "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZSP2",
+    "ZZD3",
+    "ZSPD"
+  ],
+  "textSha256": "ea73a7dd71915117b12a90cb04e6b0b737f7297fce578536d2fc73d9d9cea444",
+  "path": "materials/99200212005.md"
+}

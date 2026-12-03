@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167647",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167647",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-22.rtf",
+    "filename": "52-602-02-22.rtf",
+    "expectedSignature": "52-602-02-22",
+    "pdfSha256": "efc136593ee4e41db0e41717dcba7b2f8ef6f760084f636b5aeaa95e2e37df7b",
+    "pageCount": 1,
+    "ocrModel": "rtf",
+    "renderDpi": 300,
+    "rawOcrHash": "3ce3ef0f494a2ba80e69b195dbde904b6859cc186ff4136d7e04215b8c8e9a34",
+    "normalizedTextHash": "3ce3ef0f494a2ba80e69b195dbde904b6859cc186ff4136d7e04215b8c8e9a34",
+    "parliamentTitle": "Законопроект за ратифициране на Програмно споразумение № 2 между Федералното министерство на отбраната на Федерална република Германия и Министерството на отбраната на Република България относно съвместната покупка на IRIS-T SLM системи съгласно Меморандума за разбирателство относно съвместното закупуване на наземни системи за противовъздушна отбрана в рамките на инициативата „Щит на европейското небе“",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-11-28T19:16:21.343Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект предвижда ратифицирането на Програмно споразумение № 2 между министерствата на отбраната на България и Германия. Целта е съвместно придобиване на системи за противовъздушна отбрана **IRIS-T SLM** в рамките на инициативата „Щит на европейското небе“. \n\n*   Официално одобрение на споразумението, подписано от България на 6 ноември 2026 г. и от Германия на 8 ноември 2026 г.\n*   Реализиране на **съвместна покупка** на отбранителна техника за укрепване на националната и европейската сигурност.\n*   Решение споразумението **да не се обнародва** в „Държавен вестник“.",
+    "en": "This bill proposes the ratification of Program Agreement No. 2 between the defense ministries of Bulgaria and Germany. The agreement focuses on the joint procurement of **IRIS-T SLM** air defense systems under the \"European Sky Shield\" initiative. \n\n*   Formal approval of the agreement, which was signed by Bulgaria on November 6, 2026, and by Germany on November 8, 2026.\n*   Execution of a **joint purchase** of defense equipment to strengthen national and European security.\n*   A provision stating that the agreement **will not be published** in the State Gazette."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

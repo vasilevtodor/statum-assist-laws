@@ -1,0 +1,20 @@
+{
+  "idMat": "109662",
+  "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109662",
+  "textSha256": "e4713b4c92c984008cc2fb51fe1a84f8b60a98556208981ead6af8b4b630ee8d",
+  "path": "materials/109662.md",
+  "targetLawCodes": [
+    "ZOVSRB",
+    "ZPUO",
+    "ZPPPTR",
+    "ZVR",
+    "ZDDFL",
+    "ZLZ",
+    "ZISS",
+    "ZBTA",
+    "ZPP"
+  ]
+}

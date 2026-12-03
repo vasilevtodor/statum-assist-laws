@@ -1,0 +1,62 @@
+{
+  "billId": "167171",
+  "lastScraped": "2026-11-28",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-07-06",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-07-06",
+      "subEvents": [
+        {
+          "date": "2026-07-10",
+          "committee": "Комисия по правни въпроси"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-07-16",
+      "outcome": "Отхвърлено",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "skipped",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по правни въпроси",
+      "leading": true,
+      "id": "3816"
+    }
+  ]
+}

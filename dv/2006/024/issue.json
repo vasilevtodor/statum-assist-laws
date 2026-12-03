@@ -1,0 +1,144 @@
+{
+  "number": 24,
+  "year": 2006,
+  "publishedAt": "2006-03-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1555",
+      "title": "Закон за изменение и допълнение на Закона за държавния служител",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1555",
+      "textSha256": "a20273865bac787865dc3469046843015eec96063c0fc37ad8db0b5cd34f1266",
+      "path": "materials/1555.md",
+      "targetLawCodes": [
+        "ZDS3",
+        "KT"
+      ]
+    },
+    {
+      "idMat": "1556",
+      "title": "Закон за изменение и допълнение на Закона за администрацията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1556",
+      "textSha256": "6ab0a0370c4db3595c4df63509e0329688b407f38110f85b7caf8a9d784c9bc8",
+      "path": "materials/1556.md",
+      "targetLawCodes": [
+        "ZA2",
+        "ZDOI",
+        "ZDPNZR",
+        "ZMVR",
+        "ZOARAK",
+        "ZRR",
+        "ZSP",
+        "ZOSOI"
+      ]
+    },
+    {
+      "idMat": "1557",
+      "title": "Указ № 58 за освобождаване на Мартин Любенов Томов от длъжността извънреден и пълномощен посланик на Република България в Чешката република и за назначаване на Здравко Василев Попов за извънреден и пълномощен посланик на Република България в Чешката република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1558",
+      "title": "Постановление № 50 от 9 март 2006 г. за приемане на Наредба за изискванията за реда и начина за инвентаризация на оборудване, съдържащо полихлорирани бифенили, маркирането и почистването му, както и за третирането и транспортирането на отпадъци, съдържащи полихлорирани бифенили",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1559",
+      "title": "Постановление № 51 от 10 март 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1560",
+      "title": "Постановление № 52 от 10 март 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1561",
+      "title": "Постановление № 53 от 10 март 2006 г. за изменение и допълнение на Наредбата за реда за оправомощаване на лица за проверка на средства за измерване, които подлежат на метрологичен контрол, приета с Постановление № 31 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1562",
+      "title": "Постановление № 54 от 10 март 2006 г. за изменение на Устройствения правилник на Министерството на икономиката и енергетиката",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1562",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1563",
+      "title": "Постановление № 55 от 13 март 2006 г. за приемане на Наредба за специфичните изисквания за пускане на пазара на детергентите и на повърхностноактивните вещества, предназначени за детергенти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1564",
+      "title": "Решение № 137 от 10 март 2006 г. за изменение на Решение № 647 на Министерския съвет от 2004 г. за предоставяне на концесия за гражданско летище за обществено ползване Бургас и гражданско летище за обществено ползване Варна - публична държавна собственост",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1564",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1565",
+      "title": "Наредба № 28 от 1 март 2006 г. за здравните изисквания към водни животни и продукти от тях при пускането им на пазара и транспортирането им",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1565",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1566",
+      "title": "Наредба № 29 от 7 март 2006 г. за здравните изисквания към ембриони от говеда и биволи при обмена им между Република България и държавите - членки на Европейския съюз, и при внасянето им от трети страни",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1566",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1567",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 1997 г. за организиране и провеждане на детски и ученически отдих и туризъм",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1567",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1568",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2005 г. за паричните преводи и платежните системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1569",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2004 г. за признаване на организации за извършване на прегледи на кораби и корабопритежатели",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1569",
+      "targetLawCodes": []
+    }
+  ]
+}

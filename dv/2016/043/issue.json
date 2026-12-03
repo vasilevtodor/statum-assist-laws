@@ -1,0 +1,224 @@
+{
+  "number": 43,
+  "year": 2016,
+  "publishedAt": "2016-06-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104194",
+      "title": "Закон за изменение и допълнение на Закона за публичните финанси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104194",
+      "textSha256": "c7ee023b9ffcfcb36b2802f94be9b171bb6ff7825b453a286eb973ef23ceadcb",
+      "path": "materials/104194.md",
+      "targetLawCodes": [
+        "ZPF2",
+        "ZDD",
+        "ZFSAKM",
+        "ZMDT",
+        "ZOD",
+        "ZFVS",
+        "ZLPHM",
+        "ZBT",
+        "ZDZP",
+        "ZK2",
+        "ZOS",
+        "ZVOPS",
+        "ZMI",
+        "ZMSMA",
+        "ZNPLKS",
+        "ZPGRRL",
+        "ZT2",
+        "ZUNTOP",
+        "ZDFI",
+        "ZUES",
+        "ZFUKPS"
+      ]
+    },
+    {
+      "idMat": "104310",
+      "title": "Решение за приемане на Проект за инвестиционен разход „Придобиване на нов тип боен самолет“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104310",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104311",
+      "title": "Решение за приемане на Проект за инвестиционен разход „Придобиване на многофункционален модулен патрулен кораб за ВМС“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104311",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104360",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104361",
+      "title": "Решение за промяна в състава на Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104362",
+      "title": "Решение за промяна в състава на Комисията за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104363",
+      "title": "Решение за промяна в състава на Комисията за борба с корупцията, конфликт на интереси и парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104364",
+      "title": "Решение за промяна в състава на Комисията по труда, социалната и демографската политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104365",
+      "title": "Решение за промяна в състава и ръководството на Комисията по политиките за българите в чужбина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104365",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104366",
+      "title": "Решение за попълване състава на Комисията по регионална политика, благоустройство и местно самоуправление",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104367",
+      "title": "Решение за попълване състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104367",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104368",
+      "title": "Решение за попълване състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104369",
+      "title": "Решение за промяна в състава на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104369",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104370",
+      "title": "Решение за попълване състава и ръководството на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104274",
+      "title": "Указ № 157 за награждаване на г-н Григор Рубенович Сафарян, директор на 131-во училище „П. К. Яворов“ в Ереван и председател на Дружеството за културни връзки „Армения – България“, с орден „Мадарски конник“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104275",
+      "title": "Указ № 158 за награждаване на г-н Артур Хачатурович Нерсисян, отговорен секретар на Дружеството за културни връзки „Армения – България“, с орден „Мадарски конник“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104279",
+      "title": "Указ № 162 за насрочване на частичен избор за кмет на кметство Синьо бърдо, община Роман, област Враца, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104280",
+      "title": "Указ № 163 за насрочване на нов избор за кмет на кметство Веселиново, община Тунджа, област Ямбол, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104309",
+      "title": "Определение № 3 от 2 юни 2016 г. по конституционно дело № 5 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104309",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104198",
+      "title": "Споразумение между правителството на Република България, правителството на Република Гърция и правителството на Република Турция за изграждане и функциониране на Съвместен контактен център за полицейско и митническо сътрудничество",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104234",
+      "title": "Меморандум за разбирателство за икономическо сътрудничество между правителството на Република България и правителството на Народна република Бангладеш",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104234",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104231",
+      "title": "Наредба № 3 от 26 май 2016 г. за реда и условията за провеждане на диагностика, профилактика и контрол на сифилис, гонорея и урогенитална хламидийна инфекция",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104231",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104232",
+      "title": "Наредба № 4 от 25 май 2016 г. за придобиване на квалификация по професията „Маркшайдер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104232",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104256",
+      "title": "Решение № 306 от 27 май 2016 г. за изменение и допълнение на Правила за условията и реда за достъп до обществена информация в Комисията за регулиране на съобщенията",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104256",
+      "targetLawCodes": []
+    }
+  ]
+}

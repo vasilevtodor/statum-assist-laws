@@ -1,0 +1,97 @@
+{
+  "number": 52,
+  "year": 2020,
+  "publishedAt": "2020-06-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "148698",
+      "title": "Закон за храните",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148698",
+      "textSha256": "4895a0bb42445fa575fad3856e1cb27ede2b4f2c8fff0a69296736b69768c4e6",
+      "path": "materials/148698.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148706",
+      "title": "Закон за изменение и допълнение на Закона за управление на средствата от Европейските структурни и инвестиционни фондове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148706",
+      "textSha256": "43be3987342865e9a4e3c223ffcb4a66ba9cc4ddca4a1fdf02bdcc039874636e",
+      "path": "materials/148706.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148712",
+      "title": "Закон за изменение и допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148712",
+      "textSha256": "55b26bec929a71872bbeb78a377ac6ce5e4e46057ea69dbba7489ddb304e26a2",
+      "path": "materials/148712.md",
+      "targetLawCodes": [
+        "ZZRK",
+        "ZM2"
+      ]
+    },
+    {
+      "idMat": "148707",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на консултантски услуги между Министерството на образованието и науката и Изпълнителна агенция „Оперативна програма „Наука и образование за интелигентен растеж“ (Република България), от една страна, и Международната банка за възстановяване и развитие, от друга страна, подписано на 12 февруари 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148707",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148884",
+      "title": "Указ № 103 за награждаване на Христо Иванов Димитров с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148884",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148867",
+      "title": "Указ № 104 за насрочване на частичен избор за кмет на кметство Житница, община Добричка, област Добрич, на 27 септември 2020 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148867",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148887",
+      "title": "Постановление № 115 от 4 юни 2020 г. за допълнение на Правилника за прилагане на Закона за социално подпомагане, приет с Постановление № 243 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148908",
+      "title": "Постановление № 116 от 5 юни 2020 г. за изменение и допълнение на Наредбата за водноспасителната дейност и обезопасяването на водните площи, приета с Постановление № 182 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148908",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148909",
+      "title": "Постановление № 117 от 5 юни 2020 г. за одобряване на допълнителни разходи/трансфери за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148909",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "148868",
+      "title": "Правилник за изменение на Правилника за дейността на Комисията за защита на личните данни и на нейната администрация",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=148868",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "number": 100,
+  "year": 2013,
+  "publishedAt": "2013-11-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "80328",
+      "title": "Закон за допълнение на Закона за счетоводството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80328",
+      "textSha256": "b907cff8ef5ee8c1f5ed1d95d5cf9fe9b8041e3a44cb848f8896f6f863054ef2",
+      "path": "materials/80328.md",
+      "targetLawCodes": [
+        "ZS3"
+      ]
+    },
+    {
+      "idMat": "80327",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80327",
+      "textSha256": "d4494079f353bec1789b3f79ff67a5a1615792a3bb0bd164791acc3284997d3b",
+      "path": "materials/80327.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "80326",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80326",
+      "textSha256": "e6abb6b1cdfeb22747c0af4a30f808eb8d26e15b8398fc315cc6a7e5508494e1",
+      "path": "materials/80326.md",
+      "targetLawCodes": [
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "80504",
+      "title": "Указ № 215 за освобождаване на Мая Николова Добрева от длъжността извънреден и пълномощен посланик на Република България в Република Черна гора",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80505",
+      "title": "Указ № 216 за назначаване на Ангел Николаев Ганев за извънреден и пълномощен посланик на Република България в Република Беларус",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80462",
+      "title": "Постановление № 256 от 13 ноември 2013 г. за приемане на Наредба за излязлото от употреба електрическо и електронно оборудване",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80462",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80509",
+      "title": "Постановление № 257 от 14 ноември 2013 г. за изменение и допълнение на Наредбата за изискванията към напитките от плодове, приета с Постановление № 219 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80510",
+      "title": "Постановление № 258 от 14 ноември 2013 г. за предоставяне на допълнителни бюджетни кредити по бюджета на Министерството на правосъдието за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80511",
+      "title": "Постановление № 259 от 14 ноември 2013 г. за одобряване на допълнителни бюджетни кредити по бюджета на Министерството на вътрешните работи за 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80466",
+      "title": "Решение № 625 от 18 октомври 2013 г. за отчуждаване на имоти и части от имоти – частна собственост, за държавна нужда за изграждане на обект „Интермодален терминал в Южен – Централен район на планиране в България – Пловдив“ на територията на община „Родопи“, област Пловдив",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80502",
+      "title": "Решение № 697 от 14 ноември 2013 г. за разместване на почивни дни през 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80503",
+      "title": "Решение № 698 от 14 ноември 2013 г. за изменение и допълнение на Решение № 945 на Министерския съвет от 2012 г. за разместване на почивни дни през 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80294",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2007 г. за реда и условията за придобиване, регистриране, изплащане и търговия с държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80295",
+      "title": "Наредба за изменение и допълнение на Наредба № 31 от 2007 г. за сетълмент на държавни ценни книжа",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80295",
+      "targetLawCodes": []
+    }
+  ]
+}

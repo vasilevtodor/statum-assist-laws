@@ -1,0 +1,56 @@
+{
+  "law_code": "ZFVS",
+  "law_title": "Закон за физическото възпитание и спорта",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2019-01-20",
+      "path": "versions/2019-01-20.md"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2019-01-20_to_2019-02-26.diff"
+    },
+    {
+      "date": "2019-04-30",
+      "path": "versions/2019-04-30.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2019-04-30.diff"
+    },
+    {
+      "date": "2019-08-13",
+      "path": "versions/2019-08-13.md",
+      "diff_from_prev": "diffs/2019-04-30_to_2019-08-13.diff"
+    },
+    {
+      "date": "2020-03-01",
+      "path": "versions/2020-03-01.md",
+      "diff_from_prev": "diffs/2019-08-13_to_2020-03-01.diff"
+    },
+    {
+      "date": "2020-08-04",
+      "path": "versions/2020-08-04.md",
+      "diff_from_prev": "diffs/2020-03-01_to_2020-08-04.diff"
+    },
+    {
+      "date": "2020-11-10",
+      "path": "versions/2020-11-10.md",
+      "diff_from_prev": "diffs/2020-08-04_to_2020-11-10.diff"
+    },
+    {
+      "date": "2021-01-01",
+      "path": "versions/2021-01-01.md",
+      "diff_from_prev": "diffs/2020-11-10_to_2021-01-01.diff"
+    },
+    {
+      "date": "2024-05-01",
+      "path": "versions/2024-05-01.md",
+      "diff_from_prev": "diffs/2021-01-01_to_2024-05-01.diff"
+    },
+    {
+      "date": "2024-09-24",
+      "path": "versions/2024-09-24.md",
+      "diff_from_prev": "diffs/2024-05-01_to_2024-09-24.diff"
+    }
+  ]
+}

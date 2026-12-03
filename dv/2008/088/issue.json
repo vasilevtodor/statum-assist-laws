@@ -1,0 +1,68 @@
+{
+  "number": 88,
+  "year": 2008,
+  "publishedAt": "2008-10-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "9183",
+      "title": "Закон за ратифициране на Споразумението за привилегиите и имунитетите на Международния трибунал по морско право",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9183",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "9184",
+      "title": "Закон за ратифициране на Конвенцията за полицейско сътрудничество в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9184",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "9268",
+      "title": "Закон за изменение и допълнение на Закона за движението по пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9268",
+      "textSha256": "e21945ec09e627dc62e6fb5e77812b1dee2dbe316a9ce6b72e2cab5d4d80f9e9",
+      "path": "materials/9268.md",
+      "targetLawCodes": [
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "9012",
+      "title": "Корабен устав на Военноморските сили на Република България",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "9503",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Националната служба за растителна защита",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "9425",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия и на нейната администрация",
+      "issuer": "Комисия за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9425",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "9465",
+      "title": "Наредба № 9 от 3 октомври 2008 г. за определяне на условията и реда за допълнително материално стимулиране към основната заплата на служителите от централната администрация на Министерството на правосъдието, пряко ангажирани в подпомагане дейността на търговския регистър",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=9465",
+      "targetLawCodes": []
+    }
+  ]
+}

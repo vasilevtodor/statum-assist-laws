@@ -1,0 +1,151 @@
+{
+  "number": 62,
+  "year": 2026,
+  "publishedAt": "2026-07-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "244524",
+      "title": "Закон за изменение и допълнение на Закона за държавния дълг",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244524",
+      "textSha256": "bdd3b9780963853d15d1caa767ec189e4b58287fba96c5c575d49e94a3325fbe",
+      "path": "materials/244524.md",
+      "targetLawCodes": [
+        "ZDD",
+        "ZPPCK",
+        "ZOZ",
+        "ZPFI"
+      ]
+    },
+    {
+      "idMat": "244585",
+      "title": "Решение за възлагане на Сметната палата извършването на одит на социалните плащания от бюджета на Министерството на труда и социалната политика и бюджета на държавното обществено осигуряване в Националния осигурителен институт за периода от 1 януари 2020 г. до 30 юни 2026 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244586",
+      "title": "Решение за възлагане на Сметната палата извършването на одит в Министерството на финансите на публичните финанси за периода от 1 януари 2020 г. до 31 май 2026 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244587",
+      "title": "Решение за задължаване на председателя на Държавна агенция „Национална сигурност“ да предостави документи и информация, включително представляваща и класифицирана информация, във връзка с данни и проверки, отнасящи се до дейността на доц. д-р Петко Стефановски, управител на Националната здравноосигурителна каса, и проф. Момчил Мавров, подуправител на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244587",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244593",
+      "title": "Решение за възлагане на Сметната палата да извърши одити за съответствие при финансовото управление на Агенция „Пътна инфраструктура“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244593",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244404",
+      "title": "Решение № 9 от 25 юни 2026 г. по конституционно дело № 7 от 2026 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244404",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244555",
+      "title": "Постановление № 76 от 3 юли 2026 г. за приемане на актуализиран Списък на защитените от държавата професии за учебните години 2026/2027 и 2027/2028 и на актуализиран Списък с професии, по които е налице очакван недостиг от специалисти на пазара на труда за учебните години 2026/2027 и 2027/2028",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244555",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244556",
+      "title": "Постановление № 77 от 3 юли 2026 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244557",
+      "title": "Постановление № 78 от 3 юли 2026 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244538",
+      "title": "Правилник за устройството и дейността на Военно-географската служба",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244538",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244334",
+      "title": "Наредба № Н-8 от 15 юни 2026 г. за придобиване на квалификация по професията „Сержант (Старшина за ВМС) – медицинско осигуряване на въоръжените сили“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244335",
+      "title": "Наредба № Н-9 от 15 юни 2026 г. за придобиване на квалификация по професията „Военнослужещ – санитарен инструктор“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244568",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2023 г. за условията и реда за прилагане на интервенциите „Биологично растениевъдство“ и „Биологично пчеларство“, включени в Стратегическия план за развитието на земеделието и селските райони за периода 2023 – 2027 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244352",
+      "title": "Решение № 7648 от 9 юли 2025 г. по административно дело № 397 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244353",
+      "title": "Решение № 6658 от 17 юни 2026 г. по административно дело № 11411 от 2025 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244397",
+      "title": "Решение № 1592 от 12 февруари 2026 г. по административно дело № 8157 от 2024 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244397",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "244398",
+      "title": "Решение № 6765 от 18 юни 2026 г. по административно дело № 3950 от 2026 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244398",
+      "targetLawCodes": []
+    }
+  ]
+}

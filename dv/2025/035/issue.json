@@ -1,0 +1,79 @@
+{
+  "number": 35,
+  "year": 2025,
+  "publishedAt": "2025-04-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "234099",
+      "title": "Закон за изменение и допълнение на Закона за електронните съобщителни мрежи и физическа инфраструктура",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234099",
+      "textSha256": "842b4977d8d7ae7a17c72bbd5296278413dca7ad7ab865f29d754cfd80f2cd35",
+      "path": "materials/234099.md",
+      "targetLawCodes": [
+        "ZESMFI",
+        "ZG",
+        "ZUT",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "234267",
+      "title": "Решение по предложение за гласуване на недоверие на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234267",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234289",
+      "title": "Указ № 64 за насрочване на частичен избор за кмет на кметство Поленица, община Сандански, област Благоевград, на 15 юни 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234276",
+      "title": "Постановление № 31 от 22 април 2025 г. за приемане на Наредба за изискванията към плодовите конфитюри, желета, мармалади, желе-мармалади и подсладено пюре от кестени",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234308",
+      "title": "Постановление № 32 от 23 април 2025 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234308",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234277",
+      "title": "Решение № 239 от 22 април 2025 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, ал. 1, т. 6 от Закона за подземните богатства – скалнооблицовъчни материали – варовици, от находище „Големия връх“, разположено в землищата на с. Върбешница и с. Горна Кремена, община Мездра, област Враца, на „Йотов стоун“ ЕАД – гр. Мездра",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234128",
+      "title": "Наредба за отменяне на Наредба № 17 от 23 юли 2001 г. за регулиране на движението по пътищата със светлинни сигнали",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234128",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234228",
+      "title": "Наредба за изменение на Наредба № 11 от 17 октомври 2019 г. за приемане на фармако-терапевтично ръководство по медицинска онкология",
+      "issuer": "Национален съвет по цени и реимбурсиране на лекарствените продукти",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234228",
+      "targetLawCodes": []
+    }
+  ]
+}
