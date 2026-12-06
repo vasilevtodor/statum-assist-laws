@@ -1,0 +1,26 @@
+{
+  "number": 83,
+  "year": 2025,
+  "publishedAt": "2025-10-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "237738",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Репуб­лика България за 2025 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237738",
+      "textSha256": "7836b699e8cb762d67061e77edbbbc13aa177879262e6759406010fe1af4ca21",
+      "path": "materials/237738.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "237816",
+      "title": "Указ № 173 за награждаване на проф. Георги Димитров Тодоров с орден „Св. св. Кирил и Методий“ първа степен за неговите големи заслуги в област­та на образованието и науката",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=237816",
+      "targetLawCodes": []
+    }
+  ]
+}

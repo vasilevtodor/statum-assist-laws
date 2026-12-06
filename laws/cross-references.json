@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:33:01.917Z",
+  "generatedAt": "2026-12-06T20:10:45.262Z",
   "aliases": {
     "гпк": "GPK",
     "граждански процесуален кодекс": "GPK",
@@ -36,6 +36,7 @@
     "закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация": "ZDSSIC",
     "закон за държавната финансова инспекция": "ZDFI",
     "закон за държавните помощи": "ZDP2",
+    "закон за държавния бюджет на република българия за 2025 г.": "ZDBRB",
     "закон за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
     "закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
     "закон за европейската заповед за защита": "ZEZZ",
@@ -203,6 +204,7 @@
     "закона за дружествата със специална инвестиционна цел и за дружествата за секюритизация": "ZDSSIC",
     "закона за държавната финансова инспекция": "ZDFI",
     "закона за държавните помощи": "ZDP2",
+    "закона за държавния бюджет на република българия за 2025 г.": "ZDBRB",
     "закона за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
     "закона за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
     "закона за европейската заповед за защита": "ZEZZ",
@@ -382,6 +384,7 @@
     "zakon za chastnata ohranitelna deynost": "ZQOD",
     "zakon za darzhavnata finansova inspektsiya": "ZDFI",
     "zakon za darzhavnite pomoshti": "ZDP2",
+    "zakon za darzhavniya byudzhet na republika balgariya za 2025 g.": "ZDBRB",
     "zakon za darzhavniya byudzhet na republika balgariya za 2026 g.": "ZDBRB2",
     "zakon za darzhavniya fond za garantirane ustoychivost na darzhavnata pensionna sistema": "ZDFGUD",
     "zakon za deynostite po predostavyane na uslugi": "ZDPU",
@@ -536,6 +539,7 @@
     "zbnzk2": "ZBNZK2",
     "zbt": "ZBT",
     "zbta": "ZBTA",
+    "zdbrb": "ZDBRB",
     "zdbrb2": "ZDBRB2",
     "zddfl": "ZDDFL",
     "zdds": "ZDDS",
@@ -1065,6 +1069,12 @@
         {
           "lawCode": "ZPFI",
           "article": "301"
+        }
+      ],
+      "117а": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "113"
         }
       ]
     },
@@ -1689,6 +1699,10 @@
       ],
       "282": [
         {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
+        {
           "lawCode": "ZDBRB2",
           "article": "115"
         },
@@ -1698,6 +1712,10 @@
         }
       ],
       "283": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "87"
+        },
         {
           "lawCode": "ZDBRB2",
           "article": "50"
@@ -1954,6 +1972,10 @@
     "ZS3": {
       "2": [
         {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
+        {
           "lawCode": "ZKI",
           "article": "45"
         },
@@ -1979,6 +2001,10 @@
         }
       ],
       "19": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
         {
           "lawCode": "ZTIS",
           "article": "38"
@@ -2164,6 +2190,10 @@
           "article": "193"
         },
         {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
+        {
           "lawCode": "ZDBRB2",
           "article": "115"
         }
@@ -2176,6 +2206,10 @@
       ],
       "42": [
         {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
+        {
           "lawCode": "ZDBRB2",
           "article": "115"
         },
@@ -2185,6 +2219,10 @@
         }
       ],
       "43": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
         {
           "lawCode": "ZDBRB2",
           "article": "115"
@@ -2204,6 +2242,10 @@
         {
           "lawCode": "ZDDS",
           "article": "193"
+        },
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
         },
         {
           "lawCode": "ZDBRB2",
@@ -2238,6 +2280,10 @@
       ],
       "22г": [
         {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
+        {
           "lawCode": "ZDBRB2",
           "article": "115"
         },
@@ -2251,6 +2297,10 @@
         }
       ],
       "22в": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
         {
           "lawCode": "ZDBRB2",
           "article": "115"
@@ -2287,6 +2337,10 @@
         }
       ],
       "116": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
         {
           "lawCode": "ZDBRB2",
           "article": "115"
@@ -3758,14 +3812,29 @@
     "ZNLOZB": {
       "3": [
         {
+          "lawCode": "ZDBRB",
+          "article": "65"
+        },
+        {
           "lawCode": "ZDBRB2",
           "article": "62"
         }
       ]
     },
-    "ZSPIRP": {},
+    "ZSPIRP": {
+      "5": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        }
+      ]
+    },
     "ZSU": {
       "15": [
+        {
+          "lawCode": "ZDBRB",
+          "article": "115"
+        },
         {
           "lawCode": "ZDBRB2",
           "article": "115"
@@ -3777,6 +3846,42 @@
         {
           "lawCode": "ZPRZDB2",
           "article": "11"
+        }
+      ]
+    },
+    "ZDBRB": {
+      "53": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "4а"
+        }
+      ],
+      "70": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "67"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "3а"
+        }
+      ],
+      "113": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "94"
+        },
+        {
+          "lawCode": "ZDBRB2",
+          "article": "113"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "4а"
         }
       ]
     },
