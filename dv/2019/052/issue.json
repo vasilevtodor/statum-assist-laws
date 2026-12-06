@@ -1,0 +1,45 @@
+{
+  "number": 52,
+  "year": 2019,
+  "publishedAt": "2019-07-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "138906",
+      "title": "Закон за изменение и допълнение на Закона за защита от шума в околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138906",
+      "textSha256": "c2b26c1320ec128dc901d445ff9ab73e3dc0c24fe75e7a4c027e9083c11ce093",
+      "path": "materials/138906.md",
+      "targetLawCodes": [
+        "ZZWOS",
+        "ZSMM"
+      ]
+    },
+    {
+      "idMat": "139175",
+      "title": "Постановление № 156 от 27 юни 2019 г. за създаване на Национален координационен център за безопасно движение по пътищата",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139175",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138982",
+      "title": "Двугодишен застъпващ се работен план 2019 – 2020 г. за изпълнение на Плана за действие по програмата за страната 2018 – 2022 г. между Правителството на Република България и Фонда за децата на Организацията на обединените нации (УНИЦЕФ)",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138982",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139272",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане чрез фискални устройства на продажбите в търговските обекти, изискванията към софтуерите за управлението им и изиск­вания към лицата, които извършват продажби чрез електронен магазин",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139272",
+      "targetLawCodes": []
+    }
+  ]
+}

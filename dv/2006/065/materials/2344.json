@@ -1,0 +1,23 @@
+{
+  "idMat": "2344",
+  "title": "Закон за изменение и допълнение на Закона за водите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2344",
+  "textSha256": "becf8cf367ce15d10c3d6c4ac54904f145fc2d2d3e1d1e99d4843666e6372022",
+  "path": "materials/2344.md",
+  "targetLawCodes": [
+    "ZV3",
+    "ZOOS",
+    "ZZ2",
+    "ZK2",
+    "ZUT",
+    "ZRA",
+    "ZZT",
+    "ZNII",
+    "ZRVKU",
+    "ZE",
+    "ZLR",
+    "ZMPVVP"
+  ]
+}

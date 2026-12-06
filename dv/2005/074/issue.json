@@ -1,0 +1,112 @@
+{
+  "number": 74,
+  "year": 2005,
+  "publishedAt": "2005-09-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "818",
+      "title": "Закон за административното регулиране на производството и търговията с оптични дискове, матрици и други носители, съдържащи обекти на авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=818",
+      "textSha256": "a4931182ffcc654f2c3433aa062071baf4ba272e096345201835885f15336cd3",
+      "path": "materials/818.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "819",
+      "title": "Закон за изменение и допълнение на Закона за регистрация и контрол на земеделската и горската техника",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=819",
+      "textSha256": "872e1fb8081d75b6209080aca77d9a59199768afa49620b236f91c7347521908",
+      "path": "materials/819.md",
+      "targetLawCodes": [
+        "ZRKZGT"
+      ]
+    },
+    {
+      "idMat": "820",
+      "title": "Закон за защита от шума в околната среда",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=820",
+      "textSha256": "743a4ce7a4aee02e1da5903e962299333be82a2c0aa21e87cdc34a029a694910",
+      "path": "materials/820.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "821",
+      "title": "Решение за изменение и допълнение на Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "822",
+      "title": "Решение по доклада на Временната анкетна комисия, която да проучи дейността на правителството във връзка с обгазяването на Стара Загора през 2004 г. и 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "823",
+      "title": "Решение № 8 от 1 септември 2005 г. по конституционно дело № 7 от 2005 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "824",
+      "title": "Постановление № 195 от 2 септември 2005 г. за разширяване обхвата на оръжейното ембарго и налагане на ограничения върху пътуванията и финансовите активи спрямо Демократична република Конго",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "825",
+      "title": "Постановление № 197 от 10 септември 2005 г. за създаване на Държавна агенция за младежта и спорта към Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=825",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "826",
+      "title": "Решение № 739 от 7 септември 2005 г. за административно-териториална промяна в община Котел, област Сливен - закриване на населено място",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=826",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "827",
+      "title": "Решение № 740 от 7 септември 2005 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали ­- мергели, представляващи изключителна държавна собственост, от находище “Таньова могила”, разположено в землището на гр. Лясковец, община Лясковец, област Велико Търново",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=827",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "62659",
+      "title": "Поправка в Решение № 610 от 4.VII.2005 г. на Министерския съвет за отчуждаване на имоти и части от имоти - частна собственост, за държавна нужда за изграждане на национален инфраструктурен обект “Автомагистрала Тракия” Оризово - Бургас ЛОТ 2”, участък “Стара Загора - Нова Загора” от км 210 + 100 до км 241 + 900 на територията на област Стара Загора и област Сливен (ДВ, бр. 57 от 2005 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "828",
+      "title": "Конвенция за създаване на Агенция за многостранно гарантиране на инвестициите",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=828",
+      "targetLawCodes": []
+    }
+  ]
+}

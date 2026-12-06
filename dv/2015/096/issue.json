@@ -1,0 +1,18 @@
+{
+  "number": 96,
+  "year": 2015,
+  "publishedAt": "2015-12-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99252",
+      "title": "Закон за държавния бюджет на Република България за 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99252",
+      "textSha256": "3b6fd9851d3e1a8a190e4b7282cabe84c75eba242907f9a929768c481f5e7a47",
+      "path": "materials/99252.md",
+      "targetLawCodes": []
+    }
+  ]
+}

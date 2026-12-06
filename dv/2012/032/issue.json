@@ -1,0 +1,138 @@
+{
+  "number": 32,
+  "year": 2012,
+  "publishedAt": "2012-04-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "63693",
+      "title": "Закон за изменение и допълнение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63693",
+      "textSha256": "6f63a1442ce941ddf864c95d4b174210ebc904c2816817c058e7348510cfbead",
+      "path": "materials/63693.md",
+      "targetLawCodes": [
+        "ZSP2",
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "63694",
+      "title": "Закон за допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63694",
+      "textSha256": "a7713cb189b4488d31e0f4a8f993c38643fd4d94b0a1cb1d3293f43839e7a1f8",
+      "path": "materials/63694.md",
+      "targetLawCodes": [
+        "ZMPVVP",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "63695",
+      "title": "Закон за денонсиране на Споразумението за Международната организация за спътникови телекомуникации ИНТЕЛСАТ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63708",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63708",
+      "textSha256": "a605cc9124028a25fea5c22710c8ef1d3ba63702cefc0484a13aafcc77416a4b",
+      "path": "materials/63708.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZBR",
+        "ZZWOS",
+        "ZQAV",
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "63742",
+      "title": "Указ № 154 за освобождаване на Валентин Методиев Радомирски от длъжността извънреден и пълномощен посланик на Република България в Румъния",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63742",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63743",
+      "title": "Указ № 155 за назначаване на Александър Иванов Филипов за извънреден и пълномощен посланик на Република България в Румъния",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63743",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63744",
+      "title": "Указ № 156 за освобождаване на Петко Колев Дойков от длъжността извънреден и пълномощен посланик на Република България в Тунизийската република и в Ислямска република Мавритания със седалище в гр. Тунис",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63744",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63745",
+      "title": "Указ № 157 за назначаване на Михаил Ненов Николовски за извънреден и пълномощен посланик на Република България в Тунизийската република",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63745",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63718",
+      "title": "Постановление № 75 от 12 април 2012 г. за предоставяне на допълнителни средства по бюджета на Министерството на отбраната за 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63719",
+      "title": "Постановление № 76 от 12 април 2012 г. за предоставяне на допълнителни средства по бюджетите на общините Царево, Созопол, Поморие, Приморско и Бургас за проучване, консервация и реставрация на археологически обекти по Южното Черноморие по проекта „Виа Понтика“ през 2012 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63746",
+      "title": "Постановление № 77 от 18 април 2012 г. за изменение и допълнение на Правилника за организацията и дейността на Междуведомствената комисия за възстановяване и подпомагане към Министерския съвет, приет с Постановление № 58 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63746",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63706",
+      "title": "Програма за обмен в областта на културата, науката, образованието и спорта между правителството на Република България и правителството на Ислямска република Иран",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63706",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63705",
+      "title": "Меморандум за сътрудничество в областта на европейската и евро-атлантическата интеграция между правителството на Република България и правителството на Грузия",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63705",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "63696",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-6 от 2006 г. за реда и начина за организиране и провеждане на изпити за придобиване на сертификат „Вътрешен одитор в публичния сектор“",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=63696",
+      "targetLawCodes": []
+    }
+  ]
+}
