@@ -1,0 +1,105 @@
+{
+  "number": 26,
+  "year": 2014,
+  "publishedAt": "2014-03-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "83315",
+      "title": "Закон за изменение и допълнение на Закона за виното и спиртните напитки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83315",
+      "textSha256": "e8dace1a8033a0a77916fb37001f23f1b3a2263fcc25b0167ad5ac6d727ceb7e",
+      "path": "materials/83315.md",
+      "targetLawCodes": [
+        "ZVSN",
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "83432",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83432",
+      "textSha256": "70c8b9feb5322ae56664496471a7e47d206e2a34bd2d3cae22413557224ed0de",
+      "path": "materials/83432.md",
+      "targetLawCodes": [
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "83484",
+      "title": "Закон за ратифициране на Договора за търговия с оръжие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83484",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83703",
+      "title": "Решение за избиране на председател, заместник-председател и секретар и за разпределение на членовете на Централната избирателна комисия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83703",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83704",
+      "title": "Указ № 53 за назначаване членове на Централната избирателна комисия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83704",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83705",
+      "title": "Указ № 54 за насрочване избори за членове на Европейския парламент от Република България на 25 май 2014 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83705",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83434",
+      "title": "Женевска конвенция от 12 август 1949 г. за подобряване участта на ранените и болните в действащите въоръжени сили",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83434",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83435",
+      "title": "Женевска конвенция от 12 август 1949 г. за подобряване участта на ранените, болните и претърпелите корабокрушение от състава на морските въоръжени сили",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83435",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83475",
+      "title": "Женевска конвенция от 12 август 1949 г. относно третирането на военнопленниците",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83436",
+      "title": "Наредба № 1 от 11 март 2014 г. за изискванията за производството и/или търговията с медикаментозни фуражи и/или с междинни продукти за производството им",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83436",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "83447",
+      "title": "Наредба за изменение и допълнение на Наредба № 19 от 2004 г. за регистрация на пристанищата на Република България",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=83447",
+      "targetLawCodes": []
+    }
+  ]
+}

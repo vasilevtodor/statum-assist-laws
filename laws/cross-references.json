@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:02:56.436Z",
+  "generatedAt": "2026-12-03T21:33:01.917Z",
   "aliases": {
     "гпк": "GPK",
     "граждански процесуален кодекс": "GPK",
@@ -13,12 +13,14 @@
     "закон за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закон за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
     "закон за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закон за виното и спиртните напитки": "ZVSN",
     "закон за военната полиция": "ZVP",
     "закон за военните паметници": "ZVP2",
     "закон за военноинвалидите и военнопострадалите": "ZVV",
     "закон за военното разузнаване": "ZVR",
     "закон за въвеждане на еврото в република българия": "ZVERB",
     "закон за възстановяване на надвнесен акциз за употребявани автомобили": "ZVNAUA",
+    "закон за гарантиране на влоговете в банките": "ZGVB",
     "закон за генетично модифицирани организми": "ZGMO",
     "закон за горите": "ZG",
     "закон за данък върху добавената стойност": "ZDDS",
@@ -70,6 +72,8 @@
     "закон за кредитите за недвижими имоти на потребители": "ZKNIP",
     "закон за кредитните институции": "ZKI",
     "закон за лекарствените продукти в хуманната медицина": "ZLPHM",
+    "закон за лицата, обслужващи кредити, и купувачите на кредити": "ZLOKKK",
+    "закон за личната помощ": "ZLP",
     "закон за марките и географските означения": "ZMGO",
     "закон за маслодайната роза": "ZMR",
     "закон за медицинските изделия": "ZMI",
@@ -97,6 +101,7 @@
     "закон за потребителския кредит": "ZPK2",
     "закон за почвите": "ZP",
     "закон за правната помощ": "ZPP2",
+    "закон за преброяване на населението и жилищния фонд в република българия през 2021 г.": "ZPNJFR",
     "закон за предоставяне на финансови услуги от разстояние": "ZPFUR",
     "закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки": "ZPCSCU",
     "закон за предприятията на социалната и солидарна икономика": "ZPSSI",
@@ -114,7 +119,9 @@
     "закон за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
     "закон за противодействие на корупцията сред лица, заемащи публични длъжности": "ZPKSLZ",
     "закон за противодействие на тероризма": "ZPT",
+    "закон за пряко участие на гражданите в държавната власт и местното самоуправление": "ZPUGDV",
     "закон за публичните предприятия": "ZPP3",
+    "закон за равнопоставеност на жените и мъжете": "ZRJM",
     "закон за развитието на академичния състав в република българия": "ZRASRB",
     "закон за регионалното развитие": "ZRR",
     "закон за регистър булстат": "ZRB",
@@ -157,12 +164,14 @@
     "закона за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
     "закона за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закона за виното и спиртните напитки": "ZVSN",
     "закона за военната полиция": "ZVP",
     "закона за военните паметници": "ZVP2",
     "закона за военноинвалидите и военнопострадалите": "ZVV",
     "закона за военното разузнаване": "ZVR",
     "закона за въвеждане на еврото в република българия": "ZVERB",
     "закона за възстановяване на надвнесен акциз за употребявани автомобили": "ZVNAUA",
+    "закона за гарантиране на влоговете в банките": "ZGVB",
     "закона за генетично модифицирани организми": "ZGMO",
     "закона за горите": "ZG",
     "закона за данък върху добавената стойност": "ZDDS",
@@ -214,6 +223,8 @@
     "закона за кредитите за недвижими имоти на потребители": "ZKNIP",
     "закона за кредитните институции": "ZKI",
     "закона за лекарствените продукти в хуманната медицина": "ZLPHM",
+    "закона за лицата, обслужващи кредити, и купувачите на кредити": "ZLOKKK",
+    "закона за личната помощ": "ZLP",
     "закона за марките и географските означения": "ZMGO",
     "закона за маслодайната роза": "ZMR",
     "закона за медицинските изделия": "ZMI",
@@ -241,6 +252,7 @@
     "закона за потребителския кредит": "ZPK2",
     "закона за почвите": "ZP",
     "закона за правната помощ": "ZPP2",
+    "закона за преброяване на населението и жилищния фонд в република българия през 2021 г.": "ZPNJFR",
     "закона за предоставяне на финансови услуги от разстояние": "ZPFUR",
     "закона за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки": "ZPCSCU",
     "закона за предприятията на социалната и солидарна икономика": "ZPSSI",
@@ -258,7 +270,9 @@
     "закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
     "закона за противодействие на корупцията сред лица, заемащи публични длъжности": "ZPKSLZ",
     "закона за противодействие на тероризма": "ZPT",
+    "закона за пряко участие на гражданите в държавната власт и местното самоуправление": "ZPUGDV",
     "закона за публичните предприятия": "ZPP3",
+    "закона за равнопоставеност на жените и мъжете": "ZRJM",
     "закона за развитието на академичния състав в република българия": "ZRASRB",
     "закона за регионалното развитие": "ZRR",
     "закона за регистър булстат": "ZRB",
@@ -351,6 +365,7 @@
     "zakon za finansovoto upravlenie i kontrol v publichniya sektor": "ZFUKPS",
     "zakon za fiskalen savet i avtomatichni korektivni mehanizmi": "ZFSAKM",
     "zakon za fizicheskoto vazpitanie i sporta": "ZFVS",
+    "zakon za garantirane na vlogovete v bankite": "ZGVB",
     "zakon za genetichno modifitsirani organizmi": "ZGMO",
     "zakon za gorite": "ZG",
     "zakon za hazarta": "ZH",
@@ -373,6 +388,8 @@
     "zakon za kreditite za nedvizhimi imoti na potrebiteli": "ZKNIP",
     "zakon za kreditnite institutsii": "ZKI",
     "zakon za lekarstvenite produkti v humannata meditsina": "ZLPHM",
+    "zakon za lichnata pomosht": "ZLP",
+    "zakon za litsata, obsluzhvashti krediti, i kupuvachite na krediti": "ZLOKKK",
     "zakon za markite i geografskite oznacheniya": "ZMGO",
     "zakon za maslodaynata roza": "ZMR",
     "zakon za meditsinskite izdeliya": "ZMI",
@@ -399,6 +416,7 @@
     "zakon za pokritite obligatsii": "ZPO",
     "zakon za potrebitelskiya kredit": "ZPK2",
     "zakon za pravnata pomosht": "ZPP2",
+    "zakon za prebroyavane na naselenieto i zhilishtniya fond v republika balgariya prez 2021 g.": "ZPNJFR",
     "zakon za predostavyane na finansovi uslugi ot razstoyanie": "ZPFUR",
     "zakon za predostavyane na tsifrovo sadarzhanie i tsifrovi uslugi i za prodazhba na stoki": "ZPCSCU",
     "zakon za predpriyatiyata na sotsialnata i solidarna ikonomika": "ZPSSI",
@@ -413,7 +431,9 @@
     "zakon za priznavane, izpalnenie, postanovyavane i izprashtane na aktove za obezpechavane na imushtestvo (zagl. izm. - dv, br. 16 ot 2018 g., izm. - dv, br. 56 ot 2022 g.)": "ZPIPIA",
     "zakon za protivodeystvie na koruptsiyata sred litsa, zaemashti publichni dlazhnosti": "ZPKSLZ",
     "zakon za protivodeystvie na terorizma": "ZPT",
+    "zakon za pryako uchastie na grazhdanite v darzhavnata vlast i mestnoto samoupravlenie": "ZPUGDV",
     "zakon za publichnite predpriyatiya": "ZPP3",
+    "zakon za ravnopostavenost na zhenite i mazhete": "ZRJM",
     "zakon za razvitieto na akademichniya sastav v republika balgariya": "ZRASRB",
     "zakon za regionalnoto razvitie": "ZRR",
     "zakon za registar bulstat": "ZRB",
@@ -440,6 +460,7 @@
     "zakon za ustroystvoto i zastroyavaneto na stolichnata obshtina": "ZUZSO",
     "zakon za vavezhdane na evroto v republika balgariya": "ZVERB",
     "zakon za vazstanovyavane na nadvnesen aktsiz za upotrebyavani avtomobili": "ZVNAUA",
+    "zakon za vinoto i spirtnite napitki": "ZVSN",
     "zakon za voennata politsiya": "ZVP",
     "zakon za voennite pametnitsi": "ZVP2",
     "zakon za voennoinvalidite i voennopostradalite": "ZVV",
@@ -489,6 +510,7 @@
     "zfvs": "ZFVS",
     "zg": "ZG",
     "zgmo": "ZGMO",
+    "zgvb": "ZGVB",
     "zh": "ZH",
     "zh2": "ZH2",
     "zhu": "ZHU",
@@ -508,6 +530,8 @@
     "zkrpt": "ZKRPT",
     "zks": "ZKS",
     "zksd": "ZKSD",
+    "zlokkk": "ZLOKKK",
+    "zlp": "ZLP",
     "zlphm": "ZLPHM",
     "zm2": "ZM2",
     "zm4": "ZM4",
@@ -542,6 +566,7 @@
     "zpk": "ZPK",
     "zpk2": "ZPK2",
     "zpkslz": "ZPKSLZ",
+    "zpnjfr": "ZPNJFR",
     "zpo": "ZPO",
     "zpp2": "ZPP2",
     "zpp3": "ZPP3",
@@ -550,10 +575,12 @@
     "zprzdb2": "ZPRZDB2",
     "zpssi": "ZPSSI",
     "zpt": "ZPT",
+    "zpugdv": "ZPUGDV",
     "zpuo": "ZPUO",
     "zqod": "ZQOD",
     "zrasrb": "ZRASRB",
     "zrb": "ZRB",
+    "zrjm": "ZRJM",
     "zrr": "ZRR",
     "zrvsrb": "ZRVSRB",
     "zs3": "ZS3",
@@ -581,6 +608,7 @@
     "zvp": "ZVP",
     "zvp2": "ZVP2",
     "zvr": "ZVR",
+    "zvsn": "ZVSN",
     "zvv": "ZVV",
     "zzaqp": "ZZAQP",
     "zzb": "ZZB",
@@ -711,6 +739,12 @@
           "article": "18"
         }
       ],
+      "15": [
+        {
+          "lawCode": "ZVSN",
+          "article": "27"
+        }
+      ],
       "7а": [
         {
           "lawCode": "ZESMFI",
@@ -720,6 +754,10 @@
     },
     "KZ": {
       "12": [
+        {
+          "lawCode": "ZGVB",
+          "article": "11"
+        },
         {
           "lawCode": "ZDNFK",
           "article": "23"
@@ -805,6 +843,10 @@
         {
           "lawCode": "ZDP",
           "article": "1661"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "11"
         }
       ],
       "560": [
@@ -1053,6 +1095,16 @@
       ]
     },
     "ZZP": {
+      "9": [
+        {
+          "lawCode": "ZVSN",
+          "article": "75"
+        },
+        {
+          "lawCode": "ZVSN",
+          "article": "170"
+        }
+      ],
       "12": [
         {
           "lawCode": "ZEE",
@@ -1384,6 +1436,10 @@
         }
       ],
       "23": [
+        {
+          "lawCode": "ZLOKKK",
+          "article": "9"
+        },
         {
           "lawCode": "ZSVDZN",
           "article": "39"
@@ -1870,6 +1926,24 @@
           "article": "172"
         }
       ],
+      "25": [
+        {
+          "lawCode": "ZLP",
+          "article": "12"
+        },
+        {
+          "lawCode": "ZLP",
+          "article": "13"
+        },
+        {
+          "lawCode": "ZLP",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZLP",
+          "article": "38"
+        }
+      ],
       "48": [
         {
           "lawCode": "ZOP",
@@ -2212,6 +2286,10 @@
           "article": "60"
         },
         {
+          "lawCode": "ZGVB",
+          "article": "33"
+        },
+        {
           "lawCode": "ZDKISD",
           "article": "277"
         },
@@ -2398,6 +2476,22 @@
     "ZKI": {
       "1": [
         {
+          "lawCode": "ZGVB",
+          "article": "16"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "18"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "31"
+        },
+        {
           "lawCode": "ZDSSIC",
           "article": "3"
         },
@@ -2458,6 +2552,14 @@
           "article": "650"
         },
         {
+          "lawCode": "ZGVB",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "11"
+        },
+        {
           "lawCode": "ZDNFK",
           "article": "23"
         },
@@ -2488,6 +2590,16 @@
         {
           "lawCode": "ZVERB",
           "article": "47"
+        },
+        {
+          "lawCode": "ZLOKKK",
+          "article": "59"
+        }
+      ],
+      "57": [
+        {
+          "lawCode": "ZGVB",
+          "article": "30"
         }
       ],
       "60": [
@@ -2586,6 +2698,10 @@
         {
           "lawCode": "ZKNIP",
           "article": "84"
+        },
+        {
+          "lawCode": "ZLOKKK",
+          "article": "3"
         }
       ],
       "79в": [
@@ -2618,6 +2734,12 @@
       ]
     },
     "ZH2": {
+      "6": [
+        {
+          "lawCode": "ZVSN",
+          "article": "225"
+        }
+      ],
       "14": [
         {
           "lawCode": "ZLPHM",
@@ -2672,6 +2794,32 @@
         {
           "lawCode": "ZUAV",
           "article": "11"
+        }
+      ]
+    },
+    "ZVSN": {
+      "1": [
+        {
+          "lawCode": "ZH2",
+          "article": "1"
+        }
+      ],
+      "121": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "182": [
+        {
+          "lawCode": "ZUAV",
+          "article": "15"
+        }
+      ],
+      "193": [
+        {
+          "lawCode": "ZUAV",
+          "article": "16"
         }
       ]
     },
@@ -2964,6 +3112,14 @@
         }
       ]
     },
+    "ZLP": {
+      "13": [
+        {
+          "lawCode": "ZPRZDB",
+          "article": "3"
+        }
+      ]
+    },
     "ZDFI": {
       "19": [
         {
@@ -3171,6 +3327,22 @@
         {
           "lawCode": "ZZO",
           "article": "66"
+        }
+      ]
+    },
+    "ZGVB": {
+      "20": [
+        {
+          "lawCode": "ZKI",
+          "article": "36"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "156"
+        },
+        {
+          "lawCode": "ZPO",
+          "article": "51"
         }
       ]
     },
@@ -3519,6 +3691,20 @@
         }
       ]
     },
+    "ZLOKKK": {
+      "7": [
+        {
+          "lawCode": "ZKI",
+          "article": "56"
+        }
+      ],
+      "9": [
+        {
+          "lawCode": "ZKI",
+          "article": "56"
+        }
+      ]
+    },
     "ZKNIP": {
       "24": [
         {
@@ -3535,7 +3721,14 @@
         }
       ]
     },
-    "IK": {},
+    "IK": {
+      "178": [
+        {
+          "lawCode": "ZPUGDV",
+          "article": "16"
+        }
+      ]
+    },
     "ZVP": {
       "13": [
         {

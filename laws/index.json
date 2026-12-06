@@ -415,6 +415,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZGVB",
+    "bgCode": "ЗГВБ",
+    "title": "Закон за гарантиране на влоговете в банките",
+    "aliases": [
+      "Zakon Za Garantirane Na Vlogovete V Bankite"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 18
+  },
+  {
     "code": "ZH",
     "bgCode": "ЗХ",
     "title": "Закон за хазарта",
@@ -608,6 +618,26 @@
     ],
     "latestDate": "2026-01-23",
     "versionCount": 1
+  },
+  {
+    "code": "ZLOKKK",
+    "bgCode": "ЗЛОККК",
+    "title": "Закон за лицата, обслужващи кредити, и купувачите на кредити",
+    "aliases": [
+      "Zakon Za Litsata, Obsluzhvashti Krediti, I Kupuvachite Na Krediti"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 2
+  },
+  {
+    "code": "ZLP",
+    "bgCode": "ЗЛП",
+    "title": "Закон за личната помощ",
+    "aliases": [
+      "Zakon Za Lichnata Pomosht"
+    ],
+    "latestDate": "2022-01-28",
+    "versionCount": 4
   },
   {
     "code": "ZLPHM",
@@ -955,6 +985,16 @@
     "versionCount": 0
   },
   {
+    "code": "ZPNJFR",
+    "bgCode": "ЗПНЖФР",
+    "title": "Закон за преброяване на населението и жилищния фонд в република България през 2021 г.",
+    "aliases": [
+      "Zakon Za Prebroyavane Na Naselenieto I Zhilishtniya Fond V Republika Balgariya Prez 2021 G."
+    ],
+    "latestDate": "2020-12-22",
+    "versionCount": 2
+  },
+  {
     "code": "ZPO",
     "bgCode": "ЗПО",
     "title": "Закон за покритите облигации",
@@ -1035,6 +1075,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZPUGDV",
+    "bgCode": "ЗПУГДВ",
+    "title": "Закон за пряко участие на гражданите в държавната власт и местното самоуправление",
+    "aliases": [
+      "Zakon Za Pryako Uchastie Na Grazhdanite V Darzhavnata Vlast I Mestnoto Samoupravlenie"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 14
+  },
+  {
     "code": "ZPUO",
     "bgCode": "ЗПУО",
     "title": "Закон за предучилищното и училищното образование",
@@ -1073,6 +1123,16 @@
     ],
     "latestDate": "2025-06-17",
     "versionCount": 1
+  },
+  {
+    "code": "ZRJM",
+    "bgCode": "ЗРЖМ",
+    "title": "Закон за равнопоставеност на жените и мъжете",
+    "aliases": [
+      "Zakon Za Ravnopostavenost Na Zhenite I Mazhete"
+    ],
+    "latestDate": "2026-09-25",
+    "versionCount": 2
   },
   {
     "code": "ZRR",
@@ -1343,6 +1403,16 @@
     ],
     "latestDate": "2026-02-10",
     "versionCount": 1
+  },
+  {
+    "code": "ZVSN",
+    "bgCode": "ЗВСН",
+    "title": "Закон за виното и спиртните напитки",
+    "aliases": [
+      "Zakon Za Vinoto I Spirtnite Napitki"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 15
   },
   {
     "code": "ZVV",

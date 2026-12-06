@@ -2491,6 +2491,13 @@
       "materialCount": 9
     },
     {
+      "number": 42,
+      "year": 2012,
+      "publishedAt": "2012-06-05",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 27
+    },
+    {
       "number": 44,
       "year": 2012,
       "publishedAt": "2012-06-12",
@@ -2855,6 +2862,13 @@
       "materialCount": 11
     },
     {
+      "number": 26,
+      "year": 2014,
+      "publishedAt": "2014-03-21",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 11
+    },
+    {
       "number": 27,
       "year": 2014,
       "publishedAt": "2014-03-25",
@@ -3161,6 +3175,13 @@
       "publishedAt": "2015-12-08",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 17
+    },
+    {
+      "number": 96,
+      "year": 2015,
+      "publishedAt": "2015-12-09",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
     },
     {
       "number": 98,
