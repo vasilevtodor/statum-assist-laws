@@ -760,6 +760,16 @@
     "versionCount": 2
   },
   {
+    "code": "ZNLOZB",
+    "bgCode": "ЗНЛОЗБ",
+    "title": "Закон за награждаване на лица за особени заслуги към българската държава и нацията",
+    "aliases": [
+      "Zakon Za Nagrazhdavane Na Litsa Za Osobeni Zaslugi Kam Balgarskata Darzhava I Natsiyata"
+    ],
+    "latestDate": "2024-02-23",
+    "versionCount": 2
+  },
+  {
     "code": "ZNNII",
     "bgCode": "ЗННИИ",
     "title": "Закон за насърчаване на научните изследвания и иновациите",
@@ -778,6 +788,16 @@
     ],
     "latestDate": "2011-03-08",
     "versionCount": 1
+  },
+  {
+    "code": "ZNPLKS",
+    "bgCode": "ЗНПЛКС",
+    "title": "Закон за някои права на лицата, които са били президенти на република България",
+    "aliases": [
+      "Zakon Za Nyakoi Prava Na Litsata, Koito Sa Bili Prezidenti Na Republika Balgariya"
+    ],
+    "latestDate": "2016-06-07",
+    "versionCount": 4
   },
   {
     "code": "ZNS",
@@ -848,6 +868,26 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 2
+  },
+  {
+    "code": "ZOMRB",
+    "bgCode": "ЗОМРБ",
+    "title": "Закон за ордените и медалите на република България",
+    "aliases": [
+      "Zakon Za Ordenite I Medalite Na Republika Balgariya"
+    ],
+    "latestDate": "2011-04-19",
+    "versionCount": 4
+  },
+  {
+    "code": "ZONOPI",
+    "bgCode": "ЗОНОПИ",
+    "title": "Закон за ограничаване носенето на облекло, прикриващо или скриващо лицето",
+    "aliases": [
+      "Zakon Za Ogranichavane Noseneto Na Obleklo, Prikrivashto Ili Skrivashto Litseto"
+    ],
+    "latestDate": "2016-10-11",
+    "versionCount": 1
   },
   {
     "code": "ZONPI",
@@ -1543,6 +1583,16 @@
     ],
     "latestDate": "2026-02-10",
     "versionCount": 1
+  },
+  {
+    "code": "ZZMFOX",
+    "bgCode": "ЗЗМФОЩ",
+    "title": "Закон за задълженията към международния фонд за обезщетение при щети, причинени от замърсяване с нефт",
+    "aliases": [
+      "Zakon Za Zadalzheniyata Kam Mezhdunarodniya Fond Za Obezshtetenie Pri Shteti, Prichineni Ot Zamarsyavane S Neft"
+    ],
+    "latestDate": "2022-08-02",
+    "versionCount": 3
   },
   {
     "code": "ZZNN",

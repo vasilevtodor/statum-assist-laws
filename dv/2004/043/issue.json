@@ -1,0 +1,20 @@
+{
+  "number": 43,
+  "year": 2004,
+  "publishedAt": "2004-05-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "20941",
+      "title": "Закон за изменение и допълнение на Закона за ордените и медалите на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20941",
+      "textSha256": "d0c8fb0749fd6acf96dc7e389480d8046eef8c356d04bc865c54a0fedb4663a8",
+      "path": "materials/20941.md",
+      "targetLawCodes": [
+        "ZOMRB"
+      ]
+    }
+  ]
+}

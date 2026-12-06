@@ -45,6 +45,7 @@
     "закон за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
     "закон за енергийната ефективност": "ZEE",
     "закон за енергията от възобновяеми източници": "ZEVI",
+    "закон за задълженията към международния фонд за обезщетение при щети, причинени от замърсяване с нефт": "ZZMFOX",
     "закон за закриване на агенцията за чуждестранна помощ": "ZZAQP",
     "закон за запасите от нефт и нефтопродукти": "ZZNN",
     "закон за защита на животните": "ZZJ",
@@ -84,6 +85,7 @@
     "закон за меценатството": "ZM2",
     "закон за министерството на вътрешните работи": "ZMVR",
     "закон за младежта": "ZM4",
+    "закон за награждаване на лица за особени заслуги към българската държава и нацията": "ZNLOZB",
     "закон за насърчаване на научните изследвания и иновациите": "ZNNII",
     "закон за националната система за спешни повиквания с единен европейски номер 112": "ZNSSPE",
     "закон за националната служба за охрана": "ZNSO",
@@ -91,12 +93,15 @@
     "закон за националния архивен фонд": "ZNAF",
     "закон за независимите оценители": "ZNO",
     "закон за несъстоятелност на физическите лица": "ZNFL",
+    "закон за някои права на лицата, които са били президенти на република българия": "ZNPLKS",
     "закон за обществените библиотеки": "ZOB",
     "закон за обществените поръчки": "ZOP",
     "закон за обществения транспорт": "ZOT",
     "закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност": "ZOIBPA",
     "закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
     "закон за ограничаване на плащанията в брой": "ZOPB",
+    "закон за ограничаване носенето на облекло, прикриващо или скриващо лицето": "ZONOPI",
+    "закон за ордените и медалите на република българия": "ZOMRB",
     "закон за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
     "закон за отговорността за предотвратяване и отстраняване на екологични щети": "ZOPOEX",
     "закон за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)": "ZONPI",
@@ -204,6 +209,7 @@
     "закона за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
     "закона за енергийната ефективност": "ZEE",
     "закона за енергията от възобновяеми източници": "ZEVI",
+    "закона за задълженията към международния фонд за обезщетение при щети, причинени от замърсяване с нефт": "ZZMFOX",
     "закона за закриване на агенцията за чуждестранна помощ": "ZZAQP",
     "закона за запасите от нефт и нефтопродукти": "ZZNN",
     "закона за защита на животните": "ZZJ",
@@ -243,6 +249,7 @@
     "закона за меценатството": "ZM2",
     "закона за министерството на вътрешните работи": "ZMVR",
     "закона за младежта": "ZM4",
+    "закона за награждаване на лица за особени заслуги към българската държава и нацията": "ZNLOZB",
     "закона за насърчаване на научните изследвания и иновациите": "ZNNII",
     "закона за националната система за спешни повиквания с единен европейски номер 112": "ZNSSPE",
     "закона за националната служба за охрана": "ZNSO",
@@ -250,12 +257,15 @@
     "закона за националния архивен фонд": "ZNAF",
     "закона за независимите оценители": "ZNO",
     "закона за несъстоятелност на физическите лица": "ZNFL",
+    "закона за някои права на лицата, които са били президенти на република българия": "ZNPLKS",
     "закона за обществените библиотеки": "ZOB",
     "закона за обществените поръчки": "ZOP",
     "закона за обществения транспорт": "ZOT",
     "закона за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност": "ZOIBPA",
     "закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
     "закона за ограничаване на плащанията в брой": "ZOPB",
+    "закона за ограничаване носенето на облекло, прикриващо или скриващо лицето": "ZONOPI",
+    "закона за ордените и медалите на република българия": "ZOMRB",
     "закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
     "закона за отговорността за предотвратяване и отстраняване на екологични щети": "ZOPOEX",
     "закона за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)": "ZONPI",
@@ -418,6 +428,7 @@
     "zakon za metsenatstvoto": "ZM2",
     "zakon za ministerstvoto na vatreshnite raboti": "ZMVR",
     "zakon za mladezhta": "ZM4",
+    "zakon za nagrazhdavane na litsa za osobeni zaslugi kam balgarskata darzhava i natsiyata": "ZNLOZB",
     "zakon za nasarchavane na nauchnite izsledvaniya i inovatsiite": "ZNNII",
     "zakon za natsionalnata sistema za speshni povikvaniya s edinen evropeyski nomer 112": "ZNSSPE",
     "zakon za natsionalnata sluzhba za ohrana": "ZNSO",
@@ -425,12 +436,15 @@
     "zakon za natsionalniya arhiven fond": "ZNAF",
     "zakon za nesastoyatelnost na fizicheskite litsa": "ZNFL",
     "zakon za nezavisimite otseniteli": "ZNO",
+    "zakon za nyakoi prava na litsata, koito sa bili prezidenti na republika balgariya": "ZNPLKS",
     "zakon za obshtestvenite biblioteki": "ZOB",
     "zakon za obshtestveniya transport": "ZOT",
     "zakon za obshtite iziskvaniya za bezopasnost pri predostavyane na atraktsionni uslugi, predstavlyavashti iztochnik na povishena opasnost": "ZOIBPA",
     "zakon za ogranichavane na administrativnoto regulirane i administrativniya kontrol varhu stopanskata deynost": "ZOARAK",
     "zakon za ogranichavane na plashtaniyata v broy": "ZOPB",
+    "zakon za ogranichavane noseneto na obleklo, prikrivashto ili skrivashto litseto": "ZONOPI",
     "zakon za orazhiyata, boepripasite, vzrivnite veshtestva i pirotehnicheskite izdeliya": "ZOBVVP",
+    "zakon za ordenite i medalite na republika balgariya": "ZOMRB",
     "zakon za otgovornostta za predotvratyavane i otstranyavane na ekologichni shteti": "ZOPOEX",
     "zakon za otnemane na nezakonno pridobitoto imushtestvo (zagl. izm. - dv, br. 84 ot 2023 g., v sila ot 06.10.2023 g.)": "ZONPI",
     "zakon za pazarite na finansovi instrumenti": "ZPFI",
@@ -491,6 +505,7 @@
     "zakon za voennite pametnitsi": "ZVP2",
     "zakon za voennoinvalidite i voennopostradalite": "ZVV",
     "zakon za voennoto razuznavane": "ZVR",
+    "zakon za zadalzheniyata kam mezhdunarodniya fond za obezshtetenie pri shteti, prichineni ot zamarsyavane s neft": "ZZMFOX",
     "zakon za zakrivane na agentsiyata za chuzhdestranna pomosht": "ZZAQP",
     "zakon za zapasite ot neft i neftoprodukti": "ZZNN",
     "zakon za zashtita na konkurentsiyata": "ZZK",
@@ -571,8 +586,10 @@
     "zmvr": "ZMVR",
     "znaf": "ZNAF",
     "znfl": "ZNFL",
+    "znlozb": "ZNLOZB",
     "znnii": "ZNNII",
     "zno": "ZNO",
+    "znplks": "ZNPLKS",
     "zns": "ZNS",
     "znso": "ZNSO",
     "znsspe": "ZNSSPE",
@@ -580,6 +597,8 @@
     "zob": "ZOB",
     "zobvvp": "ZOBVVP",
     "zoibpa": "ZOIBPA",
+    "zomrb": "ZOMRB",
+    "zonopi": "ZONOPI",
     "zonpi": "ZONPI",
     "zop": "ZOP",
     "zopb": "ZOPB",
@@ -649,6 +668,7 @@
     "zzj": "ZZJ",
     "zzk": "ZZK",
     "zzlpsi": "ZZLPSI",
+    "zzmfox": "ZZMFOX",
     "zznn": "ZZNN",
     "zzo": "ZZO",
     "zzp": "ZZP",
@@ -3685,6 +3705,14 @@
         }
       ]
     },
+    "ZOMRB": {
+      "11": [
+        {
+          "lawCode": "ZDRDOP",
+          "article": "27"
+        }
+      ]
+    },
     "ZUFSZN": {
       "9": [
         {
@@ -3698,6 +3726,14 @@
         {
           "lawCode": "ZMVR",
           "article": "189"
+        }
+      ]
+    },
+    "ZNLOZB": {
+      "3": [
+        {
+          "lawCode": "ZDBRB2",
+          "article": "62"
         }
       ]
     },

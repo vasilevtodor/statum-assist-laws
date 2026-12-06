@@ -1,0 +1,90 @@
+{
+  "number": 54,
+  "year": 2003,
+  "publishedAt": "2003-06-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "107024",
+      "title": "Закон за ордените и медалите на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107024",
+      "textSha256": "a584298bb8958cfc2ab418410057c97914eba898089838decb83725e927b9e3e",
+      "path": "materials/107024.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107025",
+      "title": "Решение № 8 от 5 юни 2003 г. по конституционно дело № 6 от 2003 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107025",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107027",
+      "title": "Постановление № 124 от 6 юни 2003 г. за създаване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107027",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107028",
+      "title": "Постановление № 125 от 6 юни 2003 г. за приемане на Наредба за условията и реда за етикетиране на продукти за растителна защита",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107028",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107029",
+      "title": "Решение № 391 от 30 май 2003 г. за обявяване на с. Глоджево, община Ветово, област Русе, за град",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107029",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107030",
+      "title": "Решение № 407 от 6 юни 2003 г. за упълномощаване министъра на околната среда и водите да прекрати концесионния договор от 28 февруари 2000 г. за минерална вода от находище „Песнопой\", с. Песнопой, община Калояново, област Пловдив",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107030",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107031",
+      "title": "Решение № 408 от 6 юнни 2003 г. за упълномощаване министъра на околната среда и водите да прекрати концесионния договор от 22 март 2000 г. за част от минералната вода от находище „Гулийна баня\", с. Баня, община Разлог, област Благоевград, разкрита чрез сондаж № 4 и каптиран естествен извор № 6",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107031",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107032",
+      "title": "Наредба № 22 от 3 юни 2003 г. за одобрение на типа на нови колесни трактори по отношение на валовете за отвеждане на мощност и техните предпазни устройства",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107032",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107033",
+      "title": "Наредба № 23 от 3 юни 2003 г. за одобрение на типа на нови колесни трактори по отношение на монтирането, местоположението, действието и идентификацията на командните органи",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107033",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "107034",
+      "title": "Решение № 5484 от 3 юни 2003 г. по административно дело № 2034 от 2003 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=107034",
+      "targetLawCodes": []
+    }
+  ]
+}
