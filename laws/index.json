@@ -912,6 +912,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZP2",
+    "bgCode": "ЗП",
+    "title": "Закон за пчеларството",
+    "aliases": [
+      "Zakon Za Pchelarstvoto"
+    ],
+    "latestDate": "2023-12-08",
+    "versionCount": 17
+  },
+  {
     "code": "ZPCSCU",
     "bgCode": "ЗПЦСЦУ",
     "title": "Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки",
@@ -1513,6 +1523,16 @@
     ],
     "latestDate": "2025-07-29",
     "versionCount": 1
+  },
+  {
+    "code": "ZZK",
+    "bgCode": "ЗЗК",
+    "title": "Закон за защита на конкуренцията",
+    "aliases": [
+      "Zakon Za Zashtita Na Konkurentsiyata"
+    ],
+    "latestDate": "2026-06-26",
+    "versionCount": 19
   },
   {
     "code": "ZZLPSI",

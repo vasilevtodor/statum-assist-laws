@@ -48,6 +48,7 @@
     "закон за закриване на агенцията за чуждестранна помощ": "ZZAQP",
     "закон за запасите от нефт и нефтопродукти": "ZZNN",
     "закон за защита на животните": "ZZJ",
+    "закон за защита на конкуренцията": "ZZK",
     "закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения": "ZZLPSI",
     "закон за защита на потребителите": "ZZP",
     "закон за защита на растенията": "ZZR",
@@ -126,6 +127,7 @@
     "закон за противодействие на тероризма": "ZPT",
     "закон за пряко участие на гражданите в държавната власт и местното самоуправление": "ZPUGDV",
     "закон за публичните предприятия": "ZPP3",
+    "закон за пчеларството": "ZP2",
     "закон за равнопоставеност на жените и мъжете": "ZRJM",
     "закон за развитието на академичния състав в република българия": "ZRASRB",
     "закон за регионалното развитие": "ZRR",
@@ -205,6 +207,7 @@
     "закона за закриване на агенцията за чуждестранна помощ": "ZZAQP",
     "закона за запасите от нефт и нефтопродукти": "ZZNN",
     "закона за защита на животните": "ZZJ",
+    "закона за защита на конкуренцията": "ZZK",
     "закона за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения": "ZZLPSI",
     "закона за защита на потребителите": "ZZP",
     "закона за защита на растенията": "ZZR",
@@ -283,6 +286,7 @@
     "закона за противодействие на тероризма": "ZPT",
     "закона за пряко участие на гражданите в държавната власт и местното самоуправление": "ZPUGDV",
     "закона за публичните предприятия": "ZPP3",
+    "закона за пчеларството": "ZP2",
     "закона за равнопоставеност на жените и мъжете": "ZRJM",
     "закона за развитието на академичния състав в република българия": "ZRASRB",
     "закона за регионалното развитие": "ZRR",
@@ -431,6 +435,7 @@
     "zakon za otnemane na nezakonno pridobitoto imushtestvo (zagl. izm. - dv, br. 84 ot 2023 g., v sila ot 06.10.2023 g.)": "ZONPI",
     "zakon za pazarite na finansovi instrumenti": "ZPFI",
     "zakon za pazarite na kriptoaktivi": "ZPK",
+    "zakon za pchelarstvoto": "ZP2",
     "zakon za pochvite": "ZP",
     "zakon za podpomagane i finansova kompensatsiya na postradali ot prestapleniya": "ZPFKPP",
     "zakon za pokritite obligatsii": "ZPO",
@@ -488,6 +493,7 @@
     "zakon za voennoto razuznavane": "ZVR",
     "zakon za zakrivane na agentsiyata za chuzhdestranna pomosht": "ZZAQP",
     "zakon za zapasite ot neft i neftoprodukti": "ZZNN",
+    "zakon za zashtita na konkurentsiyata": "ZZK",
     "zakon za zashtita na litsata, podavashti signali ili publichno opovestyavashti informatsiya za narusheniya": "ZZLPSI",
     "zakon za zashtita na potrebitelite": "ZZP",
     "zakon za zashtita na rasteniyata": "ZZR",
@@ -580,6 +586,7 @@
     "zopoex": "ZOPOEX",
     "zot": "ZOT",
     "zp": "ZP",
+    "zp2": "ZP2",
     "zpcscu": "ZPCSCU",
     "zpfi": "ZPFI",
     "zpfkpp": "ZPFKPP",
@@ -640,6 +647,7 @@
     "zzaqp": "ZZAQP",
     "zzb": "ZZB",
     "zzj": "ZZJ",
+    "zzk": "ZZK",
     "zzlpsi": "ZZLPSI",
     "zznn": "ZZNN",
     "zzo": "ZZO",
@@ -2790,10 +2798,20 @@
           "article": "225"
         }
       ],
+      "9": [
+        {
+          "lawCode": "ZZK",
+          "article": "120"
+        }
+      ],
       "14": [
         {
           "lawCode": "ZLPHM",
           "article": "2623"
+        },
+        {
+          "lawCode": "ZP2",
+          "article": "30"
         }
       ],
       "24": [
@@ -2806,6 +2824,12 @@
         {
           "lawCode": "ZBABH",
           "article": "14"
+        }
+      ],
+      "38": [
+        {
+          "lawCode": "ZZK",
+          "article": "28а"
         }
       ],
       "96": [
@@ -3004,6 +3028,30 @@
         {
           "lawCode": "ZOP",
           "article": "54"
+        }
+      ]
+    },
+    "ZZK": {
+      "9": [
+        {
+          "lawCode": "ZET",
+          "article": "1"
+        }
+      ],
+      "15": [
+        {
+          "lawCode": "ZOP",
+          "article": "106"
+        },
+        {
+          "lawCode": "ZOP",
+          "article": "229а"
+        }
+      ],
+      "34": [
+        {
+          "lawCode": "ZMGO",
+          "article": "13"
         }
       ]
     },
@@ -3601,6 +3649,30 @@
         {
           "lawCode": "ZZP",
           "article": "56"
+        }
+      ]
+    },
+    "ZP2": {
+      "8": [
+        {
+          "lawCode": "ZG",
+          "article": "70"
+        }
+      ],
+      "32": [
+        {
+          "lawCode": "ZZR",
+          "article": "112а"
+        },
+        {
+          "lawCode": "ZZR",
+          "article": "175"
+        }
+      ],
+      "48": [
+        {
+          "lawCode": "ZUAV",
+          "article": "10"
         }
       ]
     },
