@@ -2,7 +2,9 @@
   "idMat": "3969",
   "title": "Решение № 8 от 12 юли 2007 г. по конституционно дело № 5 от 2007 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3969",
+  "textSha256": "e8f3f2b0ff36b7e18430d6fa33bac98ba28be7091466e4554554dc9aabf5579f",
+  "path": "materials/3969.md",
   "targetLawCodes": []
 }
