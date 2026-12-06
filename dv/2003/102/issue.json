@@ -1,0 +1,174 @@
+{
+  "number": 102,
+  "year": 2003,
+  "publishedAt": "2003-11-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123244",
+      "title": "Закон за кръвта, кръводаряването и кръвопреливането",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123244",
+      "textSha256": "e8d1da47ce46a5992b5e28c7021da1a8060ddbcd1abb468e0e028cbdd6d0284d",
+      "path": "materials/123244.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123245",
+      "title": "Закон за изменение и допълнение на Закона за храните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123245",
+      "textSha256": "d286e6f51ba47cfa4836746c88343d82f8014b786e8c66db111e0df14be8b10d",
+      "path": "materials/123245.md",
+      "targetLawCodes": [
+        "ZH2"
+      ]
+    },
+    {
+      "idMat": "123246",
+      "title": "Указ № 489 за награждаване на г-н Коичиро Мацуура - генерален директор на ЮНЕСКО, с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123246",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123247",
+      "title": "Указ № 494 за освобождаване на Михаил Крумов Антов от длъжността извънреден и пълномощен посланик на Република България в Република Судан и за назначаване на Александър Борисов Олшевски за извънреден и пълномощен посланик на Република България в Република Судан",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123247",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123248",
+      "title": "Указ № 495 за награждаване на г-н Ислам Абдуганиевич Каримов — президент на Република Узбекистан, с орден „Стара планина\" с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123248",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123249",
+      "title": "Указ № 496 за награждаване на г-жа Татяна Акбаровна Каримова — съпруга на президента на Република Узбекистан, с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123250",
+      "title": "Постановление № 256 от 7 ноември 2003 г. за приемане на Наредба за критериите и стандартите за социални услуги за деца",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123250",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123251",
+      "title": "Постановление № 262 от 11 ноември 2003 г. за изменение и допълнение на Устройствения правилник на Държавната агенция за закрила на детето, приет с Постановление № 38 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123252",
+      "title": "Постановление № 263 от 11 ноември 2003 г. за приемане на Наредба за криптографската сигурност на класифицираната информация",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123252",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123253",
+      "title": "Постановление № 264 от 11 ноември 2003 г. за изменение на Постановление № 215 на Министерския съвет от 1999 г. за приемане на Устройствен правилник на Министерството на финансите и за преобразуване и закриване на административни структури към министъра на финансите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123253",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123254",
+      "title": "Постановление № 265 от 12 ноември 2003 г. за приемане на Наредба за изискванията към екстрактите от кафе и цикория",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123254",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123255",
+      "title": "Решение № 779 от 12 ноември 2003 г. за изменение и допълнение на Решение № 429 на Министерския съвет от 2003 г. за утвърждаване на Национална здравна карта на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123255",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123256",
+      "title": "Решение № 780 от 12 ноември 2003 г. за предоставяне на концесия за добив на твърди горива - кафяви въглища - подземни богатства по чл. 2, т. 4 от Закона за подземните богатства, от находище „Пернишки въглищен басейн\", община Перник, област Перник",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123257",
+      "title": "Гражданска конвенция за корупцията",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123258",
+      "title": "Протокол за устойчивите органични замърсители към Конвенцията за трансгранично замърсяване на въздуха на далечни разстояния от 1979 г.",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123259",
+      "title": "Устройствен правилник на Института по тютюна и тютюневите изделия",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123260",
+      "title": "Наредба № 45 от 29 октомври 2003 г. за производство и търговия на семена от зърнени култури",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123261",
+      "title": "Наредба № 32 от 23 октомври 2003 г. за отчетността и бюджета на синдика на банка в несъстоятелност",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123262",
+      "title": "Наредба № 33 от 23 октомври 2003 г. за възнаграждението на синдика в банка в несъстоятелност",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123263",
+      "title": "Наредба № 34 от 23 октомври 2003 г. за събиране на информация и извършване на проверки относно дейността на синдика на банка в несъстоятелност",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123263",
+      "targetLawCodes": []
+    }
+  ]
+}

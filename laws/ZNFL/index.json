@@ -1,0 +1,16 @@
+{
+  "law_code": "ZNFL",
+  "law_title": "Закон за несъстоятелност на физическите лица",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2025-07-04",
+      "path": "versions/2025-07-04.md"
+    },
+    {
+      "date": "2025-10-17",
+      "path": "versions/2025-10-17.md",
+      "diff_from_prev": "diffs/2025-07-04_to_2025-10-17.diff"
+    }
+  ]
+}

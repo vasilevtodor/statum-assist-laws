@@ -1,0 +1,72 @@
+{
+  "billId": "167205",
+  "lastScraped": "2026-11-10",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-07-17",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-07-20",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "withdrawn",
+      "status": "completed",
+      "date": "2026-09-30",
+      "outcome": "Оттеглен от вносителя",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по околната среда и водите",
+      "leading": true,
+      "id": "3807"
+    },
+    {
+      "name": "Комисия по регионална политика, благоустройство и местно самоуправление",
+      "leading": false,
+      "id": "3796"
+    },
+    {
+      "name": "Комисия по здравеопазването",
+      "leading": false,
+      "id": "3806"
+    }
+  ]
+}

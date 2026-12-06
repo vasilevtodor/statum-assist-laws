@@ -24,6 +24,16 @@
     "versionCount": 28
   },
   {
+    "code": "KMQP",
+    "bgCode": "КМЧП",
+    "title": "Кодекс на международното частно право",
+    "aliases": [
+      "Kodeks Na Mezhdunarodnoto Chastno Pravo"
+    ],
+    "latestDate": "2026-10-06",
+    "versionCount": 7
+  },
+  {
     "code": "KZ",
     "bgCode": "КЗ",
     "title": "Кодекс за застраховането",
@@ -332,6 +342,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZET",
+    "bgCode": "ЗЕТ",
+    "title": "Закон за електронната търговия",
+    "aliases": [
+      "Zakon Za Elektronnata Targoviya"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 15
+  },
+  {
     "code": "ZEVI",
     "bgCode": "ЗЕВИ",
     "title": "Закон за енергията от възобновяеми източници",
@@ -570,6 +590,16 @@
     "versionCount": 2
   },
   {
+    "code": "ZKKK",
+    "bgCode": "ЗККК",
+    "title": "Закон за кръвта, кръводаряването и кръвопреливането",
+    "aliases": [
+      "Zakon Za Kravta, Kravodaryavaneto I Kravoprelivaneto"
+    ],
+    "latestDate": "2024-10-08",
+    "versionCount": 17
+  },
+  {
     "code": "ZKNIP",
     "bgCode": "ЗКНИП",
     "title": "Закон за кредитите за недвижими имоти на потребители",
@@ -720,6 +750,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZNFL",
+    "bgCode": "ЗНФЛ",
+    "title": "Закон за несъстоятелност на физическите лица",
+    "aliases": [
+      "Zakon Za Nesastoyatelnost Na Fizicheskite Litsa"
+    ],
+    "latestDate": "2025-10-17",
+    "versionCount": 2
+  },
+  {
     "code": "ZNNII",
     "bgCode": "ЗННИИ",
     "title": "Закон за насърчаване на научните изследвания и иновациите",
@@ -798,6 +838,16 @@
     ],
     "latestDate": "2026-02-10",
     "versionCount": 1
+  },
+  {
+    "code": "ZOIBPA",
+    "bgCode": "ЗОИБПА",
+    "title": "Закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност",
+    "aliases": [
+      "Zakon Za Obshtite Iziskvaniya Za Bezopasnost Pri Predostavyane Na Atraktsionni Uslugi, Predstavlyavashti Iztochnik Na Povishena Opasnost"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 2
   },
   {
     "code": "ZONPI",
@@ -1143,6 +1193,16 @@
     ],
     "latestDate": "2022-07-01",
     "versionCount": 1
+  },
+  {
+    "code": "ZRVKU",
+    "bgCode": "ЗРВКУ",
+    "title": "Закон за регулиране на водоснабдителните и канализационните услуги",
+    "aliases": [
+      "Zakon Za Regulirane Na Vodosnabditelnite I Kanalizatsionnite Uslugi"
+    ],
+    "latestDate": "2026-06-08",
+    "versionCount": 15
   },
   {
     "code": "ZRVSRB",
@@ -1513,5 +1573,15 @@
     ],
     "latestDate": "2019-04-05",
     "versionCount": 1
+  },
+  {
+    "code": "ZZWOS",
+    "bgCode": "ЗЗШОС",
+    "title": "Закон за защита от шума в околната среда",
+    "aliases": [
+      "Zakon Za Zashtita Ot Shuma V Okolnata Sreda"
+    ],
+    "latestDate": "2020-11-27",
+    "versionCount": 11
   }
 ]

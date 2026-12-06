@@ -41,6 +41,7 @@
     "закон за европейската заповед за разследване": "ZEZR",
     "закон за екстрадицията и европейската заповед за арест": "ZEEZA",
     "закон за електронната идентификация": "ZEI",
+    "закон за електронната търговия": "ZET",
     "закон за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
     "закон за енергийната ефективност": "ZEE",
     "закон за енергията от възобновяеми източници": "ZEVI",
@@ -51,6 +52,7 @@
     "закон за защита на потребителите": "ZZP",
     "закон за защита на растенията": "ZZR",
     "закон за защита на търговската тайна": "ZZTT",
+    "закон за защита от шума в околната среда": "ZZWOS",
     "закон за защита при бедствия": "ZZB",
     "закон за здравното осигуряване": "ZZO",
     "закон за изискванията за достъпност на продукти и услуги": "ZIDPU",
@@ -71,6 +73,7 @@
     "закон за кредитирането": "ZKI",
     "закон за кредитите за недвижими имоти на потребители": "ZKNIP",
     "закон за кредитните институции": "ZKI",
+    "закон за кръвта, кръводаряването и кръвопреливането": "ZKKK",
     "закон за лекарствените продукти в хуманната медицина": "ZLPHM",
     "закон за лицата, обслужващи кредити, и купувачите на кредити": "ZLOKKK",
     "закон за личната помощ": "ZLP",
@@ -86,9 +89,11 @@
     "закон за националната стандартизация": "ZNS",
     "закон за националния архивен фонд": "ZNAF",
     "закон за независимите оценители": "ZNO",
+    "закон за несъстоятелност на физическите лица": "ZNFL",
     "закон за обществените библиотеки": "ZOB",
     "закон за обществените поръчки": "ZOP",
     "закон за обществения транспорт": "ZOT",
+    "закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност": "ZOIBPA",
     "закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
     "закон за ограничаване на плащанията в брой": "ZOPB",
     "закон за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
@@ -125,6 +130,7 @@
     "закон за развитието на академичния състав в република българия": "ZRASRB",
     "закон за регионалното развитие": "ZRR",
     "закон за регистър булстат": "ZRB",
+    "закон за регулиране на водоснабдителните и канализационните услуги": "ZRVKU",
     "закон за резерва на въоръжените сили на република българия": "ZRVSRB",
     "закон за сметната палата": "ZSP",
     "закон за социалните услуги": "ZSU",
@@ -192,6 +198,7 @@
     "закона за европейската заповед за разследване": "ZEZR",
     "закона за екстрадицията и европейската заповед за арест": "ZEEZA",
     "закона за електронната идентификация": "ZEI",
+    "закона за електронната търговия": "ZET",
     "закона за електронните съобщителни мрежи и физическа инфраструктура": "ZESMFI",
     "закона за енергийната ефективност": "ZEE",
     "закона за енергията от възобновяеми източници": "ZEVI",
@@ -202,6 +209,7 @@
     "закона за защита на потребителите": "ZZP",
     "закона за защита на растенията": "ZZR",
     "закона за защита на търговската тайна": "ZZTT",
+    "закона за защита от шума в околната среда": "ZZWOS",
     "закона за защита при бедствия": "ZZB",
     "закона за здравното осигуряване": "ZZO",
     "закона за изискванията за достъпност на продукти и услуги": "ZIDPU",
@@ -222,6 +230,7 @@
     "закона за кредитирането": "ZKI",
     "закона за кредитите за недвижими имоти на потребители": "ZKNIP",
     "закона за кредитните институции": "ZKI",
+    "закона за кръвта, кръводаряването и кръвопреливането": "ZKKK",
     "закона за лекарствените продукти в хуманната медицина": "ZLPHM",
     "закона за лицата, обслужващи кредити, и купувачите на кредити": "ZLOKKK",
     "закона за личната помощ": "ZLP",
@@ -237,9 +246,11 @@
     "закона за националната стандартизация": "ZNS",
     "закона за националния архивен фонд": "ZNAF",
     "закона за независимите оценители": "ZNO",
+    "закона за несъстоятелност на физическите лица": "ZNFL",
     "закона за обществените библиотеки": "ZOB",
     "закона за обществените поръчки": "ZOP",
     "закона за обществения транспорт": "ZOT",
+    "закона за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност": "ZOIBPA",
     "закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност": "ZOARAK",
     "закона за ограничаване на плащанията в брой": "ZOPB",
     "закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия": "ZOBVVP",
@@ -276,6 +287,7 @@
     "закона за развитието на академичния състав в република българия": "ZRASRB",
     "закона за регионалното развитие": "ZRR",
     "закона за регистър булстат": "ZRB",
+    "закона за регулиране на водоснабдителните и канализационните услуги": "ZRVKU",
     "закона за резерва на въоръжените сили на република българия": "ZRVSRB",
     "закона за сметната палата": "ZSP",
     "закона за социалните услуги": "ZSU",
@@ -317,12 +329,16 @@
     "изборен кодекс": "IK",
     "изборния кодекс": "IK",
     "кодекс за застраховането": "KZ",
+    "кодекс на международното частно право": "KMQP",
     "кодекса за застраховането": "KZ",
+    "кодекса на международното частно право": "KMQP",
     "наказателно-процесуален кодекс": "NK2",
     "civil procedure code": "GPK",
     "gpk": "GPK",
     "ik": "IK",
     "izboren kodeks": "IK",
+    "kmqp": "KMQP",
+    "kodeks na mezhdunarodnoto chastno pravo": "KMQP",
     "kodeks za zastrahovaneto": "KZ",
     "kz": "KZ",
     "law on road traffic": "ZDP",
@@ -357,6 +373,7 @@
     "zakon za druzhestvata sas spetsialna investitsionna tsel i za druzhestvata za sekyuritizatsiya": "ZDSSIC",
     "zakon za ekstraditsiyata i evropeyskata zapoved za arest": "ZEEZA",
     "zakon za elektronnata identifikatsiya": "ZEI",
+    "zakon za elektronnata targoviya": "ZET",
     "zakon za elektronnite saobshtitelni mrezhi i fizicheska infrastruktura": "ZESMFI",
     "zakon za energiyata ot vazobnovyaemi iztochnitsi": "ZEVI",
     "zakon za energiynata efektivnost": "ZEE",
@@ -384,6 +401,7 @@
     "zakon za kompensirane na razhodite na potrebitelite za transport": "ZKRPT",
     "zakon za kontrol po prilagane na ogranichitelnite merki s ogled na deystviyata na rusiya, destabilizirashti polozhenieto v ukrayna": "ZKPOMO",
     "zakon za kontsesiite": "ZK2",
+    "zakon za kravta, kravodaryavaneto i kravoprelivaneto": "ZKKK",
     "zakon za kreditirane na studenti i doktoranti": "ZKSD",
     "zakon za kreditite za nedvizhimi imoti na potrebiteli": "ZKNIP",
     "zakon za kreditnite institutsii": "ZKI",
@@ -401,9 +419,11 @@
     "zakon za natsionalnata sluzhba za ohrana": "ZNSO",
     "zakon za natsionalnata standartizatsiya": "ZNS",
     "zakon za natsionalniya arhiven fond": "ZNAF",
+    "zakon za nesastoyatelnost na fizicheskite litsa": "ZNFL",
     "zakon za nezavisimite otseniteli": "ZNO",
     "zakon za obshtestvenite biblioteki": "ZOB",
     "zakon za obshtestveniya transport": "ZOT",
+    "zakon za obshtite iziskvaniya za bezopasnost pri predostavyane na atraktsionni uslugi, predstavlyavashti iztochnik na povishena opasnost": "ZOIBPA",
     "zakon za ogranichavane na administrativnoto regulirane i administrativniya kontrol varhu stopanskata deynost": "ZOARAK",
     "zakon za ogranichavane na plashtaniyata v broy": "ZOPB",
     "zakon za orazhiyata, boepripasite, vzrivnite veshtestva i pirotehnicheskite izdeliya": "ZOBVVP",
@@ -437,6 +457,7 @@
     "zakon za razvitieto na akademichniya sastav v republika balgariya": "ZRASRB",
     "zakon za regionalnoto razvitie": "ZRR",
     "zakon za registar bulstat": "ZRB",
+    "zakon za regulirane na vodosnabditelnite i kanalizatsionnite uslugi": "ZRVKU",
     "zakon za rezerva na vaorazhenite sili na republika balgariya": "ZRVSRB",
     "zakon za sabiraneto na prihodi i izvarshvaneto na razhodi prez 2025 g. do priemaneto na zakona za darzhavniya byudzhet na republika balgariya za 2025 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2025 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2025 g.": "ZSPIRP",
     "zakon za sabiraneto na prihodi i izvarshvaneto na razhodi prez 2026 g. do priemaneto na zakona za darzhavniya byudzhet na republika balgariya za 2026 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2026 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2026 g.": "ZSPIRP2",
@@ -472,6 +493,7 @@
     "zakon za zashtita na rasteniyata": "ZZR",
     "zakon za zashtita na targovskata tayna": "ZZTT",
     "zakon za zashtita na zhivotnite": "ZZJ",
+    "zakon za zashtita ot shuma v okolnata sreda": "ZZWOS",
     "zakon za zashtita pri bedstviya": "ZZB",
     "zakon za zdravnoto osiguryavane": "ZZO",
     "zarids": "ZARIDS",
@@ -502,6 +524,7 @@
     "zeeza": "ZEEZA",
     "zei": "ZEI",
     "zesmfi": "ZESMFI",
+    "zet": "ZET",
     "zevi": "ZEVI",
     "zezr": "ZEZR",
     "zezz": "ZEZZ",
@@ -525,6 +548,7 @@
     "zk": "ZK",
     "zk2": "ZK2",
     "zki": "ZKI",
+    "zkkk": "ZKKK",
     "zknip": "ZKNIP",
     "zkpomo": "ZKPOMO",
     "zkrpt": "ZKRPT",
@@ -540,6 +564,7 @@
     "zmr": "ZMR",
     "zmvr": "ZMVR",
     "znaf": "ZNAF",
+    "znfl": "ZNFL",
     "znnii": "ZNNII",
     "zno": "ZNO",
     "zns": "ZNS",
@@ -548,6 +573,7 @@
     "zoarak": "ZOARAK",
     "zob": "ZOB",
     "zobvvp": "ZOBVVP",
+    "zoibpa": "ZOIBPA",
     "zonpi": "ZONPI",
     "zop": "ZOP",
     "zopb": "ZOPB",
@@ -582,6 +608,7 @@
     "zrb": "ZRB",
     "zrjm": "ZRJM",
     "zrr": "ZRR",
+    "zrvku": "ZRVKU",
     "zrvsrb": "ZRVSRB",
     "zs3": "ZS3",
     "zsom": "ZSOM",
@@ -618,7 +645,8 @@
     "zzo": "ZZO",
     "zzp": "ZZP",
     "zzr": "ZZR",
-    "zztt": "ZZTT"
+    "zztt": "ZZTT",
+    "zzwos": "ZZWOS"
   },
   "backward": {
     "ZESMFI": {},
@@ -815,10 +843,22 @@
           "article": "16"
         }
       ],
+      "438": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "8"
+        }
+      ],
       "461": [
         {
           "lawCode": "ZDP",
           "article": "80а"
+        }
+      ],
+      "483": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "40"
         }
       ],
       "487": [
@@ -1173,6 +1213,10 @@
           "article": "388п"
         },
         {
+          "lawCode": "ZET",
+          "article": "22"
+        },
+        {
           "lawCode": "ZKNIP",
           "article": "62"
         },
@@ -1369,6 +1413,12 @@
         {
           "lawCode": "ZPKSLZ",
           "article": "27"
+        }
+      ],
+      "377а": [
+        {
+          "lawCode": "ZNFL",
+          "article": "105"
         }
       ],
       "175ж": [
@@ -2875,6 +2925,28 @@
         }
       ]
     },
+    "KMQP": {
+      "48": [
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        },
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZOP",
+          "article": "261"
+        },
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ]
+    },
     "ZDP": {
       "2": [
         {
@@ -2990,6 +3062,14 @@
         {
           "lawCode": "ZK2",
           "article": "146"
+        }
+      ]
+    },
+    "ZNFL": {
+      "13": [
+        {
+          "lawCode": "ZTRRUL",
+          "article": "41"
         }
       ]
     },
@@ -3144,11 +3224,57 @@
         }
       ]
     },
+    "ZET": {
+      "4": [
+        {
+          "lawCode": "ZT2",
+          "article": "70"
+        },
+        {
+          "lawCode": "ZT2",
+          "article": "78"
+        }
+      ],
+      "6": [
+        {
+          "lawCode": "ZZP",
+          "article": "68к"
+        }
+      ],
+      "16": [
+        {
+          "lawCode": "ZMGO",
+          "article": "116"
+        }
+      ]
+    },
     "ZT2": {
       "7": [
         {
           "lawCode": "ZFVS",
           "article": "36"
+        }
+      ],
+      "69": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "6"
+        }
+      ],
+      "165": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZOIBPA",
+          "article": "7"
+        }
+      ],
+      "167": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "40"
         }
       ]
     },
@@ -3446,6 +3572,18 @@
       ]
     },
     "ZRASRB": {},
+    "ZRVKU": {
+      "2": [
+        {
+          "lawCode": "ZIP",
+          "article": "36"
+        },
+        {
+          "lawCode": "ZS3",
+          "article": "78"
+        }
+      ]
+    },
     "ZPK2": {
       "11": [
         {
@@ -3467,7 +3605,14 @@
       ]
     },
     "ZNAF": {},
-    "ZDPD": {},
+    "ZDPD": {
+      "12": [
+        {
+          "lawCode": "ZZWOS",
+          "article": "10"
+        }
+      ]
+    },
     "ZUFSZN": {
       "9": [
         {
@@ -3657,6 +3802,14 @@
         }
       ]
     },
+    "ZZWOS": {
+      "24а": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ]
+    },
     "ZDNFK": {
       "3": [
         {
@@ -3721,6 +3874,7 @@
         }
       ]
     },
+    "ZKKK": {},
     "IK": {
       "178": [
         {
