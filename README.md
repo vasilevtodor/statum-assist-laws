@@ -3,7 +3,7 @@
 Bulgarian laws and the bills that propose to change them, as Markdown and JSON. The law texts are
 built from the State Gazette (Държавен вестник) by applying each amending act as printed.
 
-This copy holds 163 laws and 129 bills. More laws are added as their history is built.
+This copy holds 166 laws and 129 bills. More laws are added as their history is built.
 
 ## Structure
 
