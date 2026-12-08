@@ -1,0 +1,90 @@
+{
+  "number": 48,
+  "year": 2003,
+  "publishedAt": "2003-05-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "106191",
+      "title": "Закон за омбудсмана",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106191",
+      "textSha256": "4295edc52f878955bc03696112b5b3231804c278c8fbab803452f5aa2568c48c",
+      "path": "materials/106191.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106192",
+      "title": "Решение за освобождаване и избиране на член на Надзорния съвет на Агенцията за приватизация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106193",
+      "title": "Решение за промени в ръководството и състава на Комисията за борба с корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106194",
+      "title": "Указ № 160 за награждаване на г-н Петър Бурлак — Вълканов — бесарабски поет, с орден „Мадарски конник\" втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106194",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106195",
+      "title": "Постановление № 105 от 13 май 2003 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106196",
+      "title": "Постановление № 106 от 13 май 2003 г. за приемане на Правилник за устройството и дейността на Държавно предприятие „Фонд затворно дело\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106196",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106197",
+      "title": "Конвенция за преследване на незаконните действия, насочени срещу сигурността на морското корабоплаване",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106198",
+      "title": "Протокол за преследване на незаконните действия, насочени срещу сигурността на неподвижни платформи, разположени върху континенталния шелф",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106199",
+      "title": "Меморандум за разбирателство между Министерството на транспорта и съобщенията на Република България и Министерството на информацията и съобщенията на Република Корея за сътрудничество в областта на информационните и комуникационните технологии",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "106200",
+      "title": "Наредба № 19 от 10 май 2003 г. за ветеринарно-санитарните изисквания при внос на някои животни, сперма, яйцеклетки и ембриони",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=106200",
+      "targetLawCodes": []
+    }
+  ]
+}

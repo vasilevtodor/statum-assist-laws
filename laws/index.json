@@ -1012,6 +1012,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZO",
+    "bgCode": "ЗО",
+    "title": "Закон за омбудсмана",
+    "aliases": [
+      "Zakon Za Ombudsmana"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 14
+  },
+  {
     "code": "ZOARAK",
     "bgCode": "ЗОАРАК",
     "title": "Закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност",
@@ -1192,6 +1202,16 @@
     ],
     "latestDate": "2002-09-25",
     "versionCount": 2
+  },
+  {
+    "code": "ZPF2",
+    "bgCode": "ЗПФ",
+    "title": "Закон за публичните финанси",
+    "aliases": [
+      "Zakon Za Publichnite Finansi"
+    ],
+    "latestDate": "2020-11-17",
+    "versionCount": 5
   },
   {
     "code": "ZPFI",

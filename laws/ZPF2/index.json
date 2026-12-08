@@ -1,0 +1,31 @@
+{
+  "law_code": "ZPF2",
+  "law_title": "Закон за публичните финанси",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md"
+    },
+    {
+      "date": "2016-01-01",
+      "path": "versions/2016-01-01.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2016-01-01.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2016-01-01_to_2016-06-07.diff"
+    },
+    {
+      "date": "2017-11-14",
+      "path": "versions/2017-11-14.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2017-11-14.diff"
+    },
+    {
+      "date": "2020-11-17",
+      "path": "versions/2020-11-17.md",
+      "diff_from_prev": "diffs/2017-11-14_to_2020-11-17.diff"
+    }
+  ]
+}
