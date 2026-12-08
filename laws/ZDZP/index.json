@@ -1,0 +1,35 @@
+{
+  "law_code": "ZDZP",
+  "law_title": "Закон за данък върху застрахователните премии",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md"
+    },
+    {
+      "date": "2015-01-01",
+      "path": "versions/2015-01-01.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2015-01-01.diff"
+    },
+    {
+      "date": "2016-01-01",
+      "path": "versions/2016-01-01.md",
+      "diff_from_prev": "diffs/2015-01-01_to_2016-01-01.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2016-01-01_to_2016-06-07.diff"
+    },
+    {
+      "date": "2024-08-20",
+      "path": "versions/2024-08-20.md"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2024-08-20_to_2026-01-01.diff"
+    }
+  ]
+}

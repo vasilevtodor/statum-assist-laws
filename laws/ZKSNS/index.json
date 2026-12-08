@@ -1,0 +1,30 @@
+{
+  "law_code": "ZKSNS",
+  "law_title": "Закон за консултативен съвет за национална сигурност",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1994-02-11",
+      "path": "versions/1994-02-11.md"
+    },
+    {
+      "date": "2008-03-14",
+      "path": "versions/2008-03-14.md",
+      "diff_from_prev": "diffs/1994-02-11_to_2008-03-14.diff"
+    },
+    {
+      "date": "2009-05-12",
+      "path": "versions/2009-05-12.md",
+      "diff_from_prev": "diffs/2008-03-14_to_2009-05-12.diff"
+    },
+    {
+      "date": "2015-08-11",
+      "path": "versions/2015-08-11.md"
+    },
+    {
+      "date": "2015-11-01",
+      "path": "versions/2015-11-01.md",
+      "diff_from_prev": "diffs/2015-08-11_to_2015-11-01.diff"
+    }
+  ]
+}

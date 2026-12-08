@@ -332,6 +332,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZDZP",
+    "bgCode": "ЗДЗП",
+    "title": "Закон за данък върху застрахователните премии",
+    "aliases": [
+      "Zakon Za Danak Varhu Zastrahovatelnite Premii"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 6
+  },
+  {
     "code": "ZEE",
     "bgCode": "ЗЕЕ",
     "title": "Закон за енергийната ефективност",
@@ -698,6 +708,16 @@
     ],
     "latestDate": "2026-01-23",
     "versionCount": 1
+  },
+  {
+    "code": "ZKSNS",
+    "bgCode": "ЗКСНС",
+    "title": "Закон за консултативен съвет за национална сигурност",
+    "aliases": [
+      "Zakon Za Konsultativen Savet Za Natsionalna Sigurnost"
+    ],
+    "latestDate": "2015-11-01",
+    "versionCount": 5
   },
   {
     "code": "ZLOKKK",
@@ -1173,6 +1193,16 @@
     ],
     "latestDate": null,
     "versionCount": 0
+  },
+  {
+    "code": "ZPMSPZ",
+    "bgCode": "ЗПМСПЗ",
+    "title": "Закон за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти",
+    "aliases": [
+      "Zakon Za Prilagane Na Merkite Sreshtu Pazarnite Zloupotrebi S Finansovi Instrumenti"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 11
   },
   {
     "code": "ZPNJFR",

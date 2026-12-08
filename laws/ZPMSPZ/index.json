@@ -1,0 +1,61 @@
+{
+  "law_code": "ZPMSPZ",
+  "law_title": "Закон за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2016-09-30",
+      "path": "versions/2016-09-30.md"
+    },
+    {
+      "date": "2016-12-30",
+      "path": "versions/2016-12-30.md",
+      "diff_from_prev": "diffs/2016-09-30_to_2016-12-30.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2016-12-30_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-02-16",
+      "path": "versions/2018-02-16.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-02-16.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-02-16_to_2019-01-01.diff"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-02-26.diff"
+    },
+    {
+      "date": "2019-10-22",
+      "path": "versions/2019-10-22.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2019-10-22.diff"
+    },
+    {
+      "date": "2019-11-29",
+      "path": "versions/2019-11-29.md",
+      "diff_from_prev": "diffs/2019-10-22_to_2019-11-29.diff"
+    },
+    {
+      "date": "2022-07-01",
+      "path": "versions/2022-07-01.md",
+      "diff_from_prev": "diffs/2019-11-29_to_2022-07-01.diff"
+    },
+    {
+      "date": "2026-03-10",
+      "path": "versions/2026-03-10.md",
+      "diff_from_prev": "diffs/2022-07-01_to_2026-03-10.diff"
+    },
+    {
+      "date": "2026-08-07",
+      "path": "versions/2026-08-07.md",
+      "diff_from_prev": "diffs/2026-03-10_to_2026-08-07.diff"
+    }
+  ]
+}

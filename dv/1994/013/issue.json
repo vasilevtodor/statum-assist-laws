@@ -1,0 +1,18 @@
+{
+  "number": 13,
+  "year": 1994,
+  "publishedAt": "1994-02-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199401301",
+      "title": "Закон за Консултативен съвет за национална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "650666c034cde13cbd2f0592c4198cc2f6711017484b66618349f00a847e1de4",
+      "path": "materials/99199401301.md"
+    }
+  ]
+}

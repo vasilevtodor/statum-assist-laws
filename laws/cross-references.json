@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:20:04.888Z",
+  "generatedAt": "2026-12-08T11:03:51.519Z",
   "aliases": {
     "гпк": "GPK",
     "граждански процесуален кодекс": "GPK",
@@ -27,6 +27,7 @@
     "закон за герб на република българия": "ZGRB",
     "закон за горите": "ZG",
     "закон за данък върху добавената стойност": "ZDDS",
+    "закон за данък върху застрахователните премии": "ZDZP",
     "закон за данъците върху доходите на физическите лица": "ZDDFL",
     "закон за движението по пътищата": "ZDP",
     "закон за дейностите по предоставяне на услуги": "ZDPU",
@@ -79,6 +80,7 @@
     "закон за камарата на строителите": "ZKS",
     "закон за киберсигурност": "ZK",
     "закон за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
+    "закон за консултативен съвет за национална сигурност": "ZKSNS",
     "закон за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна": "ZKPOMO",
     "закон за концесиите": "ZK2",
     "закон за кредитиране на студенти и докторанти": "ZKSD",
@@ -141,6 +143,7 @@
     "закон за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции": "ZPIISR",
     "закон за признаване, изпълнение и постановяване на актове за обезпечаване на имущество или доказателства": "ZPIPIA",
     "закон за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)": "ZPIPIA",
+    "закон за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти": "ZPMSPZ",
     "закон за прилагане на разпоредби на закона за държавния бюджет на република българия за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.": "ZPRZDB",
     "закон за прилагане на разпоредби на закона за държавния бюджет на република българия за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.": "ZPRZDB2",
     "закон за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
@@ -208,6 +211,7 @@
     "закона за герб на република българия": "ZGRB",
     "закона за горите": "ZG",
     "закона за данък върху добавената стойност": "ZDDS",
+    "закона за данък върху застрахователните премии": "ZDZP",
     "закона за данъците върху доходите на физическите лица": "ZDDFL",
     "закона за движението по пътищата": "ZDP",
     "закона за дейностите по предоставяне на услуги": "ZDPU",
@@ -260,6 +264,7 @@
     "закона за камарата на строителите": "ZKS",
     "закона за киберсигурност": "ZK",
     "закона за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
+    "закона за консултативен съвет за национална сигурност": "ZKSNS",
     "закона за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна": "ZKPOMO",
     "закона за концесиите": "ZK2",
     "закона за кредитиране на студенти и докторанти": "ZKSD",
@@ -322,6 +327,7 @@
     "закона за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции": "ZPIISR",
     "закона за признаване, изпълнение и постановяване на актове за обезпечаване на имущество или доказателства": "ZPIPIA",
     "закона за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)": "ZPIPIA",
+    "закона за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти": "ZPMSPZ",
     "закона за прилагане на разпоредби на закона за държавния бюджет на република българия за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.": "ZPRZDB",
     "закона за прилагане на разпоредби на закона за държавния бюджет на република българия за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.": "ZPRZDB2",
     "закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество": "ZONPI",
@@ -409,6 +415,7 @@
     "zakon za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2025 g.": "ZBNZK",
     "zakon za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2026 g.": "ZBNZK2",
     "zakon za chastnata ohranitelna deynost": "ZQOD",
+    "zakon za danak varhu zastrahovatelnite premii": "ZDZP",
     "zakon za darzhavna agentsiya \"razuznavane\"": "ZDA",
     "zakon za darzhavnata finansova inspektsiya": "ZDFI",
     "zakon za darzhavnite pomoshti": "ZDP2",
@@ -452,6 +459,7 @@
     "zakon za kamarata na stroitelite": "ZKS",
     "zakon za kibersigurnost": "ZK",
     "zakon za kompensirane na razhodite na potrebitelite za transport": "ZKRPT",
+    "zakon za konsultativen savet za natsionalna sigurnost": "ZKSNS",
     "zakon za kontrol po prilagane na ogranichitelnite merki s ogled na deystviyata na rusiya, destabilizirashti polozhenieto v ukrayna": "ZKPOMO",
     "zakon za kontsesiite": "ZK2",
     "zakon za kravta, kravodaryavaneto i kravoprelivaneto": "ZKKK",
@@ -504,6 +512,7 @@
     "zakon za predpriyatiyata na sotsialnata i solidarna ikonomika": "ZPSSI",
     "zakon za preduchilishtnoto i uchilishtnoto obrazovanie": "ZPUO",
     "zakon za preminavaneto prez i prebivavaneto na teritoriyata na republika balgariya na sayuznicheski i na chuzhdi vaorazheni sili": "ZPPPTR",
+    "zakon za prilagane na merkite sreshtu pazarnite zloupotrebi s finansovi instrumenti": "ZPMSPZ",
     "zakon za prilagane na razporedbi na zakona za darzhavniya byudzhet na republika balgariya za 2021 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2021 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2021 g.": "ZPRZDB",
     "zakon za prilagane na razporedbi na zakona za darzhavniya byudzhet na republika balgariya za 2022 g., zakona za byudzheta na darzhavnoto obshtestveno osiguryavane za 2022 g. i zakona za byudzheta na natsionalnata zdravnoosiguritelna kasa za 2022 g.": "ZPRZDB2",
     "zakon za priznavane, izpalnenie i izprashtane na aktove za konfiskatsiya ili otnemane i resheniya za nalagane na finansovi sanktsii (zagl. izm. - dv, br. 56 ot 2022 g.)": "ZPIIAK",
@@ -590,6 +599,7 @@
     "zdrdop": "ZDRDOP",
     "zds": "ZDS",
     "zdssic": "ZDSSIC",
+    "zdzp": "ZDZP",
     "zee": "ZEE",
     "zeeza": "ZEEZA",
     "zei": "ZEI",
@@ -626,6 +636,7 @@
     "zkrpt": "ZKRPT",
     "zks": "ZKS",
     "zksd": "ZKSD",
+    "zksns": "ZKSNS",
     "zlokkk": "ZLOKKK",
     "zlp": "ZLP",
     "zlphm": "ZLPHM",
@@ -673,6 +684,7 @@
     "zpk": "ZPK",
     "zpk2": "ZPK2",
     "zpkslz": "ZPKSLZ",
+    "zpmspz": "ZPMSPZ",
     "zpnjfr": "ZPNJFR",
     "zpo": "ZPO",
     "zpp2": "ZPP2",
@@ -873,6 +885,22 @@
           "article": "11"
         },
         {
+          "lawCode": "ZDZP",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZDZP",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZDZP",
+          "article": "19"
+        },
+        {
+          "lawCode": "ZDZP",
+          "article": "22"
+        },
+        {
           "lawCode": "ZDNFK",
           "article": "23"
         }
@@ -887,6 +915,12 @@
         {
           "lawCode": "ZDNFK",
           "article": "23"
+        }
+      ],
+      "25": [
+        {
+          "lawCode": "ZDZP",
+          "article": "22"
         }
       ],
       "34": [
@@ -985,6 +1019,16 @@
         {
           "lawCode": "ZGVB",
           "article": "11"
+        },
+        {
+          "lawCode": "ZDZP",
+          "article": "8"
+        }
+      ],
+      "521": [
+        {
+          "lawCode": "ZDZP",
+          "article": "8"
         }
       ],
       "560": [
@@ -2782,6 +2826,12 @@
           "article": "212"
         }
       ],
+      "118": [
+        {
+          "lawCode": "ZPMSPZ",
+          "article": "24"
+        }
+      ],
       "122": [
         {
           "lawCode": "ZDDS",
@@ -3020,6 +3070,14 @@
         {
           "lawCode": "ZPFI",
           "article": "277"
+        },
+        {
+          "lawCode": "ZPMSPZ",
+          "article": "20"
+        },
+        {
+          "lawCode": "ZPMSPZ",
+          "article": "24"
         }
       ],
       "122": [
@@ -3548,6 +3606,12 @@
       ]
     },
     "ZDKISD": {
+      "37": [
+        {
+          "lawCode": "ZPMSPZ",
+          "article": "24"
+        }
+      ],
       "59": [
         {
           "lawCode": "ZKI",
