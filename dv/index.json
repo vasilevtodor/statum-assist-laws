@@ -356,6 +356,13 @@
       "materialCount": 0
     },
     {
+      "number": 48,
+      "year": 1998,
+      "publishedAt": "1998-04-28",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 52,
       "year": 1998,
       "publishedAt": "1998-05-08",
@@ -683,6 +690,20 @@
       "publishedAt": "2002-08-06",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
+    },
+    {
+      "number": 78,
+      "year": 2002,
+      "publishedAt": "2002-08-13",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 91,
+      "year": 2002,
+      "publishedAt": "2002-09-25",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
     },
     {
       "number": 93,
@@ -4337,6 +4358,13 @@
       "publishedAt": "2019-04-30",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 16
+    },
+    {
+      "number": 36,
+      "year": 2019,
+      "publishedAt": "2019-05-03",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 21
     },
     {
       "number": 37,

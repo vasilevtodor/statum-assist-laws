@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-11-13T10:23:13.453Z",
+    "validatedAt": "2026-12-08T14:08:57.599Z",
     "totalOperations": 12,
     "appliedOperations": 12,
     "skippedOperations": []
@@ -48,8 +48,8 @@
       "quotes": [
         "Чл. 25. Вреда, причинена във валута, се възстановява в същата валута или в евро по референтния обменен курс на Европейската централна банка към деня на нейното причиняване или откриване."
       ],
-      "beforeHash": "af6ef23657eed541724c618660938b8f79f5af0a4bd44176411db0bf5338597d",
-      "afterHash": "a64a8fd93fa946ebf02ea034cee81650823027d4a15fded2bf2dc18953e3c68f",
+      "beforeHash": "3a231a8eb46afc6efdbb743227b11eaa4f0ff908337a914b9c9c3c3aacb4f774",
+      "afterHash": "38f8e1aec80cc55d7f817a1516db7912311a03307409fd9e77e28bcdcd9884f1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -83,8 +83,8 @@
       "quotes": [
         "от 255,65 до 1533,88 евро"
       ],
-      "beforeHash": "a64a8fd93fa946ebf02ea034cee81650823027d4a15fded2bf2dc18953e3c68f",
-      "afterHash": "1e3022ddc66884968105198d98709a4502b45602654837f44831b28eafacb8d4",
+      "beforeHash": "38f8e1aec80cc55d7f817a1516db7912311a03307409fd9e77e28bcdcd9884f1",
+      "afterHash": "bf0ed27a53eff865831f2261007b9fda590cd4e634e0ad8627d208c9e456b739",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -128,8 +128,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "1e3022ddc66884968105198d98709a4502b45602654837f44831b28eafacb8d4",
-      "afterHash": "0e1dca75347a5bca374b2a2272b1869b01c541f57620a442453c327e50b1288d",
+      "beforeHash": "bf0ed27a53eff865831f2261007b9fda590cd4e634e0ad8627d208c9e456b739",
+      "afterHash": "e455a70bcbf89a832ebe779faccaf31a57d3136f3009638ba2bbca0b41b47421",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -175,8 +175,8 @@
       "quotes": [
         "от 255,65 до 306,78 евро"
       ],
-      "beforeHash": "0e1dca75347a5bca374b2a2272b1869b01c541f57620a442453c327e50b1288d",
-      "afterHash": "fff30be45f839e9fd297ff2631847180197ee2fffb3933cac406134138eb7f7a",
+      "beforeHash": "e455a70bcbf89a832ebe779faccaf31a57d3136f3009638ba2bbca0b41b47421",
+      "afterHash": "8c6a2cd7d91282878f782fd48cff780f0ff2ac263acb698a1e7597e756c368c7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -223,8 +223,8 @@
       "quotes": [
         "от 255,65 до 409,03 евро"
       ],
-      "beforeHash": "fff30be45f839e9fd297ff2631847180197ee2fffb3933cac406134138eb7f7a",
-      "afterHash": "b99e30810f73e15287cfc525ecbd719a7228631f32c9e07fb1f9a6f57826d4b7",
+      "beforeHash": "8c6a2cd7d91282878f782fd48cff780f0ff2ac263acb698a1e7597e756c368c7",
+      "afterHash": "b2a8f41d989c166a38bb0d2ff27870e5bf110f23519f0dc392cfcedcee14b6a3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -271,8 +271,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "b99e30810f73e15287cfc525ecbd719a7228631f32c9e07fb1f9a6f57826d4b7",
-      "afterHash": "d620ea24d549f8bf994f95807374d52c0106e7bf8a4f8fd47eda94a7ca808744",
+      "beforeHash": "b2a8f41d989c166a38bb0d2ff27870e5bf110f23519f0dc392cfcedcee14b6a3",
+      "afterHash": "ab695957310d9a236e229b1c6832e2564c7abd5977d1d153d4e26e8e9bf4ca97",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -318,8 +318,8 @@
       "quotes": [
         "от 255,65 до 1022,58 евро"
       ],
-      "beforeHash": "d620ea24d549f8bf994f95807374d52c0106e7bf8a4f8fd47eda94a7ca808744",
-      "afterHash": "26979dbf62fdda636841064161a4739cd5fbde18ae8fd0517dc616344c84fc8e",
+      "beforeHash": "ab695957310d9a236e229b1c6832e2564c7abd5977d1d153d4e26e8e9bf4ca97",
+      "afterHash": "1d844b0ff21c5be11d74a48571feaf9013ad10adcb4928fd0a10f183b2188430",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -366,8 +366,8 @@
       "quotes": [
         "от 127,82 до 511,29 евро"
       ],
-      "beforeHash": "26979dbf62fdda636841064161a4739cd5fbde18ae8fd0517dc616344c84fc8e",
-      "afterHash": "369ceb9236a76fe81bc12b2426e8e7df6dd5df06bd65d411b211439ead115b9f",
+      "beforeHash": "1d844b0ff21c5be11d74a48571feaf9013ad10adcb4928fd0a10f183b2188430",
+      "afterHash": "4aea3c2c2a8c285bfeac9dea578f74662b1e56b90927998ece17052c52158b55",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -412,8 +412,8 @@
       "quotes": [
         "от 511,29 до 2045,17 евро"
       ],
-      "beforeHash": "369ceb9236a76fe81bc12b2426e8e7df6dd5df06bd65d411b211439ead115b9f",
-      "afterHash": "69bdccc429522a7460fb9f063e18d0536e3e5a33b57cedb6de927e47c61bfcac",
+      "beforeHash": "4aea3c2c2a8c285bfeac9dea578f74662b1e56b90927998ece17052c52158b55",
+      "afterHash": "5e359f4b5b7b65181177919d31548acab8b2f05bfd31b03bb5b8081a85901582",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -454,8 +454,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "69bdccc429522a7460fb9f063e18d0536e3e5a33b57cedb6de927e47c61bfcac",
-      "afterHash": "3125980b8b6e8e806c1b2e5cde369ad832f936d3415d27905d26cec423b5076e",
+      "beforeHash": "5e359f4b5b7b65181177919d31548acab8b2f05bfd31b03bb5b8081a85901582",
+      "afterHash": "35c0ad6d5e6985032897fb43dc3df3e736e180ffdf16a0349c75b34f5bd30c8d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -487,8 +487,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "3125980b8b6e8e806c1b2e5cde369ad832f936d3415d27905d26cec423b5076e",
-      "afterHash": "dc2950f63dccf858f3f327f6ccd45c2819e54fce41da66aa88a7d8ef228140cb",
+      "beforeHash": "35c0ad6d5e6985032897fb43dc3df3e736e180ffdf16a0349c75b34f5bd30c8d",
+      "afterHash": "4a881288399fa27033a717c504ffb8fc20dac095eb35a5b8a591f917caa9f62f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -520,8 +520,8 @@
       "quotes": [
         "от 102,26 до 511,29 евро"
       ],
-      "beforeHash": "dc2950f63dccf858f3f327f6ccd45c2819e54fce41da66aa88a7d8ef228140cb",
-      "afterHash": "a1379aed8b5af51ec8470ec1accf9a14f60d28a1b20cc21b3d6a89136bb2110c",
+      "beforeHash": "4a881288399fa27033a717c504ffb8fc20dac095eb35a5b8a591f917caa9f62f",
+      "afterHash": "60cfa7c67a46fd3a3de4152a895f51fdf630842c4de20b87cd95e7524c1eb53b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2030,8 +2030,6 @@
       "",
       "Председател на Народното събрание: Георги Пирински",
       "",
-      "27878",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за държавната финансова инспекция",
       "",
       "(обн. - ДВ, бр. 11 от 2024 г., в сила от 06.02.2024 г.)",
@@ -2877,8 +2875,6 @@
       "Законът е приет от 40-то Народно събрание на 6 април 2006 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
       "Председател на Народното събрание: Георги Пирински",
-      "",
-      "27878",
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за държавната финансова инспекция",
       "",

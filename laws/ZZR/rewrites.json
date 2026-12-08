@@ -1,59 +1,47 @@
 [
   {
+    "date": "2014-07-25",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
+  },
+  {
+    "date": "2015-02-13",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
+  },
+  {
+    "date": "2016-06-10",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
+  },
+  {
+    "date": "2017-07-18",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2018-02-23",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-02-26",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-06-19",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
     "date": "2020-07-21",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2021-01-01",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2023-01-01",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2023-12-08",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2024-03-12",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2025-12-30",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
-  },
-  {
-    "date": "2026-02-03",
-    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
-  },
-  {
-    "date": "2026-02-03",
-    "reason": "Rebuilt from the State Gazette with every amending act applied literally (ДВ 61/2014 and 13 amending acts): the version taken from a consolidated text was a hint, not the source. Two quotations in amending acts that differ from the law by one word are recorded in errata.json (ДВ 21/2024 § 7, ДВ 102/2023 § 32). Bills proposed against the earlier text are rebased on it."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
   },
   {
     "date": "2020-07-21",
     "reason": "Rebuilt again after a fault of the reader was corrected: a quotation closed after the name inside it, where the clause goes on with \"а в изречение второ\", had its mark put after the next clause. The closing mark of \"Регламент (ЕС) 2017/625\" in чл. 7 (ДВ 65/2020), and чл. 136, ал. 2 (ДВ 102/2023 § 30, т. 2: first sentence changed, second sentence added; it had been read as repealed) are corrected in the versions that carry them. Bills proposed against the text are rebased."
   },
   {
-    "date": "2017-07-18",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2018-02-23",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-02-26",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2020-06-19",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
     "date": "2020-07-21",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-01-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
   },
   {
     "date": "2021-01-01",
@@ -61,7 +49,15 @@
   },
   {
     "date": "2023-01-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2023-01-01",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-12-08",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
   },
   {
     "date": "2023-12-08",
@@ -69,11 +65,27 @@
   },
   {
     "date": "2024-03-12",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2024-03-12",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2025-12-30",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2025-12-30",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-02-03",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2026-02-03",
+    "reason": "Rebuilt from the State Gazette with every amending act applied literally (ДВ 61/2014 and 13 amending acts): the version taken from a consolidated text was a hint, not the source. Two quotations in amending acts that differ from the law by one word are recorded in errata.json (ДВ 21/2024 § 7, ДВ 102/2023 § 32). Bills proposed against the earlier text are rebased on it."
   },
   {
     "date": "2026-02-03",

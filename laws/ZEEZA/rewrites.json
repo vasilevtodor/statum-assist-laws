@@ -1,10 +1,18 @@
 [
   {
+    "date": "2023-12-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
+  },
+  {
     "date": "2024-03-01",
-    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2024-03-01",
     "reason": "Rebuilt from the State Gazette with every amending act applied literally: the letter (d) of the appendix to чл. 37, ал. 1 (ДВ 55/2011 § 9) and the references to the new Наказателно-процесуален кодекс (ДВ 86/2005 § 10) are now in the text; each part is dated by its own entry into force. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2026-06-30",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
   }
 ]

@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-11-13T12:39:24.075Z",
+    "validatedAt": "2026-12-08T14:12:21.375Z",
     "totalOperations": 7,
     "appliedOperations": 7,
     "skippedOperations": [],
@@ -55,8 +55,8 @@
       "newText": "",
       "description": "Отменя чл. 9, ал. 4",
       "quotes": [],
-      "beforeHash": "f140c4a7a60e41f81975ba3c9f356a684a96d9da3f62ddcd1e27beef561cc5bc",
-      "afterHash": "599601f2fc3296acf1a9f1675e06e9f7e7c88f9f21a21ca3aa4638e125b256e6",
+      "beforeHash": "b06fdae373e44aac9852e84667622fc405de7859b622003a48a9e5d6f2f8015a",
+      "afterHash": "070dd0e4d8552156b2f1c2deacea4fb32341808a270c2a6450335fa3b57f883c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -87,8 +87,8 @@
       "newText": "",
       "description": "Изменя чл. 18",
       "quotes": [],
-      "beforeHash": "599601f2fc3296acf1a9f1675e06e9f7e7c88f9f21a21ca3aa4638e125b256e6",
-      "afterHash": "d12d487b395b0b9aeefdff64f3ae56dcecc453431c35ead3d1d774889323fc87",
+      "beforeHash": "070dd0e4d8552156b2f1c2deacea4fb32341808a270c2a6450335fa3b57f883c",
+      "afterHash": "992d8c1e69d8f416a6fc3a7ca80b8f1ebe30e22763955092b9ebdfe9635aeb34",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -118,8 +118,8 @@
       "newText": "",
       "description": "Отменя чл. 20, ал. 11",
       "quotes": [],
-      "beforeHash": "d12d487b395b0b9aeefdff64f3ae56dcecc453431c35ead3d1d774889323fc87",
-      "afterHash": "bdebea11dedae761a8b223e08f70fa070f70fdcd361211191141f20965e8109f",
+      "beforeHash": "992d8c1e69d8f416a6fc3a7ca80b8f1ebe30e22763955092b9ebdfe9635aeb34",
+      "afterHash": "2e478c62a64aa18a766c846f4380c5f179b20f180f438245c14d80b333aa0f6e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -155,8 +155,8 @@
       "newText": "",
       "description": "Изменя чл. 24, ал. 3",
       "quotes": [],
-      "beforeHash": "bdebea11dedae761a8b223e08f70fa070f70fdcd361211191141f20965e8109f",
-      "afterHash": "4e5f055d721d86fcd77a958652d9aed3f3713225d8b1eb6a7ad1d5c0c6c3d1f1",
+      "beforeHash": "2e478c62a64aa18a766c846f4380c5f179b20f180f438245c14d80b333aa0f6e",
+      "afterHash": "475a9b7644d5a131512aa6fffc569fb02404356a9d72289a01d101e9f4df8462",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -195,8 +195,8 @@
       "quotes": [
         "(4) Проверка на електронна идентичност по електронна заявка на държавни органи, лица, осъществяващи публични функции и на организации, предоставящи обществени услуги се извършва безвъзмездно от центъра по чл. 9, ал. 1."
       ],
-      "beforeHash": "4e5f055d721d86fcd77a958652d9aed3f3713225d8b1eb6a7ad1d5c0c6c3d1f1",
-      "afterHash": "b690df2a0d60b87d18c7bb53d4d9b1601c249625c3b84b704b5973bd59e38eca",
+      "beforeHash": "475a9b7644d5a131512aa6fffc569fb02404356a9d72289a01d101e9f4df8462",
+      "afterHash": "3ca60bcef59659f1d1e2e8ed642c6eb1046af957ba7043ee3d61e62035b13013",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -234,8 +234,8 @@
       "quotes": [
         "(5) Услугите по проверка на електронна идентичност, предоставяни от центровете по чл. 9, ал. 2, може да са възмездни."
       ],
-      "beforeHash": "b690df2a0d60b87d18c7bb53d4d9b1601c249625c3b84b704b5973bd59e38eca",
-      "afterHash": "0c50274263d209acbc2bd1d7d0b2bef232e275457d08bba2807ead703db5de56",
+      "beforeHash": "3ca60bcef59659f1d1e2e8ed642c6eb1046af957ba7043ee3d61e62035b13013",
+      "afterHash": "4e07b86a1e19b4630436bf247a5f068b4f268d0c6d9cfbfc21fe8684b5e1f798",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -261,8 +261,8 @@
       "quotes": [
         "Чл. 33. Удостоверения за овластяване се издават само по електронен път."
       ],
-      "beforeHash": "0c50274263d209acbc2bd1d7d0b2bef232e275457d08bba2807ead703db5de56",
-      "afterHash": "3b094f4f1599efbe6e94fed1d3d660c65eac49782744c23a67057cf884d7cc86",
+      "beforeHash": "4e07b86a1e19b4630436bf247a5f068b4f268d0c6d9cfbfc21fe8684b5e1f798",
+      "afterHash": "32e58ac36e32f327dfac2ea426e02b1438a7921a73b746b066439ecdbd6cd647",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1369,8 +1369,6 @@
       "",
       "Председател на Народното събрание: Цецка Цачева",
       "",
-      "3767",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за електронното управление",
       "",
       "(обн. - ДВ, бр. 50 от 2016 г., в сила от 01.07.2016 г.)",
@@ -1390,8 +1388,6 @@
       "Законът е приет от 43-то Народно събрание на 16 юни 2016 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
       "Председател на Народното събрание: Цецка Цачева",
-      "",
-      "4977",
       "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Закона за насърчаване на инвестициите",
       "",
@@ -2021,8 +2017,6 @@
       "",
       "Председател на Народното събрание: Цецка Цачева",
       "",
-      "3767",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за електронното управление",
       "",
       "(обн. - ДВ, бр. 50 от 2016 г., в сила от 01.07.2016 г.)",
@@ -2042,8 +2036,6 @@
       "Законът е приет от 43-то Народно събрание на 16 юни 2016 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
       "Председател на Народното събрание: Цецка Цачева",
-      "",
-      "4977",
       "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Закона за насърчаване на инвестициите",
       "",

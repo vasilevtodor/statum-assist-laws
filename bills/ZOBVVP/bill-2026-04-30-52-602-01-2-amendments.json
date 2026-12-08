@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-11-13T10:25:01.692Z",
+    "validatedAt": "2026-12-08T14:18:38.796Z",
     "totalOperations": 57,
     "appliedOperations": 54,
     "skippedOperations": [
@@ -80,8 +80,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "bd7ad29ab204783c71e4addcd9260bdf6b6e235756a590196a7aa5cdc5812acb",
-      "afterHash": "12c0828dfed785dff7f8bc041983c9bab63ed6833ec8d2b31abeeee97fa2a5f0",
+      "beforeHash": "99208335e06b0c6062dbe6e63592a937797658ea665c0a94cbecbe1104492c7c",
+      "afterHash": "aeed58b31a6ac5ab01b40a60c4306c7d7454e26fffa644567ef41ed571327015",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -119,8 +119,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "12c0828dfed785dff7f8bc041983c9bab63ed6833ec8d2b31abeeee97fa2a5f0",
-      "afterHash": "13ecd62c20566dde8c2aad531ec1f522d544828fd7826ee27d1c1d7bdb768db5",
+      "beforeHash": "aeed58b31a6ac5ab01b40a60c4306c7d7454e26fffa644567ef41ed571327015",
+      "afterHash": "43527aba9361a58764af7c6a3c199e1502dc51f0ea2be14df5923cc7ff9eec2c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -157,8 +157,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "13ecd62c20566dde8c2aad531ec1f522d544828fd7826ee27d1c1d7bdb768db5",
-      "afterHash": "f980ae5c45feb1709d5d643920297d6f221c29a05b3f2501506e7fc456bc4b02",
+      "beforeHash": "43527aba9361a58764af7c6a3c199e1502dc51f0ea2be14df5923cc7ff9eec2c",
+      "afterHash": "41a2c2e2988a7320f8bd5be6d0477bc6d0b37f65d7c2c537ef7c608bc06adfad",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -198,8 +198,8 @@
       "quotes": [
         "8"
       ],
-      "beforeHash": "f980ae5c45feb1709d5d643920297d6f221c29a05b3f2501506e7fc456bc4b02",
-      "afterHash": "2f2726ac85dd2fbecee949ea5731249483044bba8192d6a1db32d59bf74ef7fe",
+      "beforeHash": "41a2c2e2988a7320f8bd5be6d0477bc6d0b37f65d7c2c537ef7c608bc06adfad",
+      "afterHash": "90bb12cefeab24f7be90ee9454ecf00cbbce0ada89385cfeb947682978e85383",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -242,8 +242,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "2f2726ac85dd2fbecee949ea5731249483044bba8192d6a1db32d59bf74ef7fe",
-      "afterHash": "40267cbe9b3e5dc5e1a74a70d077c7137d67c598ccac3e0170f8fc4996e8713c",
+      "beforeHash": "90bb12cefeab24f7be90ee9454ecf00cbbce0ada89385cfeb947682978e85383",
+      "afterHash": "85dcd9d6236b075b16755bd58b4c63e54ea2597bf05ab02a80bd4d6a37f37d68",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -286,8 +286,8 @@
       "renumberTo": "6",
       "derived": true,
       "quotes": [],
-      "beforeHash": "40267cbe9b3e5dc5e1a74a70d077c7137d67c598ccac3e0170f8fc4996e8713c",
-      "afterHash": "bd5146762ce09528f8e7d6d10d5fe727b717b23a1dbc00baac16588456575d90",
+      "beforeHash": "85dcd9d6236b075b16755bd58b4c63e54ea2597bf05ab02a80bd4d6a37f37d68",
+      "afterHash": "0b2524a089b69e9b0d4c512a728fddb3200d0984894f3763c9720d781a74af79",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -332,8 +332,8 @@
       "renumberTo": "5",
       "derived": true,
       "quotes": [],
-      "beforeHash": "bd5146762ce09528f8e7d6d10d5fe727b717b23a1dbc00baac16588456575d90",
-      "afterHash": "a315035ba5d21dbb3f064366dfaa946069da3ea96f2b612cd3435d65134ae26f",
+      "beforeHash": "0b2524a089b69e9b0d4c512a728fddb3200d0984894f3763c9720d781a74af79",
+      "afterHash": "5cb2597d2aea9c00950ce8124489df86214d697dd129b6ef968a05f4094a1391",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -381,8 +381,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "a315035ba5d21dbb3f064366dfaa946069da3ea96f2b612cd3435d65134ae26f",
-      "afterHash": "e115b00993e944fb3d119872cbe35bf90acb070ebdb1560b9722419cb6edf8bd",
+      "beforeHash": "5cb2597d2aea9c00950ce8124489df86214d697dd129b6ef968a05f4094a1391",
+      "afterHash": "d6df06764c4e45a6c2da3e1c3771f6854d6787234b6877536e7eb050a001e996",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -433,8 +433,8 @@
       "quotes": [
         "В тези случаи не се прилага документ за платена такса."
       ],
-      "beforeHash": "e115b00993e944fb3d119872cbe35bf90acb070ebdb1560b9722419cb6edf8bd",
-      "afterHash": "328af146febf92d07442eee1a90f3ccec2146204f3824879bee7ecfca3a180a7",
+      "beforeHash": "d6df06764c4e45a6c2da3e1c3771f6854d6787234b6877536e7eb050a001e996",
+      "afterHash": "f97ba450c703c34e7da53840789ecc40e6116c8529d2ad9588898545bf90c4b4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -470,8 +470,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "328af146febf92d07442eee1a90f3ccec2146204f3824879bee7ecfca3a180a7",
-      "afterHash": "0487bef0373807e51cdb7dde2bc8066e1259232995c66c9e8cb1f107ba50e236",
+      "beforeHash": "f97ba450c703c34e7da53840789ecc40e6116c8529d2ad9588898545bf90c4b4",
+      "afterHash": "d6400a6fa60737354c151b413c7d8a7d1e0f5d0f04bafe5a22d466d9598803f3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -509,8 +509,8 @@
       "quotes": [
         "и информацията"
       ],
-      "beforeHash": "0487bef0373807e51cdb7dde2bc8066e1259232995c66c9e8cb1f107ba50e236",
-      "afterHash": "ef4c497ac0e0051ea9f34c78f53b4072a20215f270a921673a3686b1aeb963bf",
+      "beforeHash": "d6400a6fa60737354c151b413c7d8a7d1e0f5d0f04bafe5a22d466d9598803f3",
+      "afterHash": "cf489755b2d6c64d0d1cc2067d5759a4a5ebae9830e3e80169fc2ac36cb3b313",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -538,8 +538,8 @@
       "quotes": [
         "3. списък на персонала по чл. 36, ал. 1, нает по трудов договор, съдържащ и информация за номер, дата и издател на документа за придобита квалификация на всяко от лицата, съгласно изискванията на чл. 36, ал. 2, както и информацията и документацията по т. 5-7 за всяко от лицата;"
       ],
-      "beforeHash": "ef4c497ac0e0051ea9f34c78f53b4072a20215f270a921673a3686b1aeb963bf",
-      "afterHash": "7bfa122ca2863c021f4f474f4e753dedd4c44566395836292dd917374cddfbbc",
+      "beforeHash": "cf489755b2d6c64d0d1cc2067d5759a4a5ebae9830e3e80169fc2ac36cb3b313",
+      "afterHash": "1df904f0a5a86f86edb5e214ec021dbff1b2c3dcfd6cd8baebb529a38d8a0a07",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -577,8 +577,8 @@
       "quotes": [
         "(1) При постъпване на заявлението и документацията по чл. 37 ГДНП на МВР оценява пълнотата и съответствието на подадената документация с изискванията за издаване на разрешение и извършва проверка или я възлага на съответното РУ на МВР по местонахождение на складовете и/или търговските обекти, посочени в заявлението."
       ],
-      "beforeHash": "7bfa122ca2863c021f4f474f4e753dedd4c44566395836292dd917374cddfbbc",
-      "afterHash": "4c8132ed581d47e6b51658a022a9893ffcfebc5839fe651f62efd58ee09d93e3",
+      "beforeHash": "1df904f0a5a86f86edb5e214ec021dbff1b2c3dcfd6cd8baebb529a38d8a0a07",
+      "afterHash": "81cd3d82d69e31836db0268d49d72382d1acaeec6fa6eb6fa7e643870262af97",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -616,8 +616,8 @@
       "newText": "",
       "description": "Отменя чл. 41, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "4c8132ed581d47e6b51658a022a9893ffcfebc5839fe651f62efd58ee09d93e3",
-      "afterHash": "7cde55432f85d23facb12502c803b58632d8567d0ddc4ceec4c61b597f796daf",
+      "beforeHash": "81cd3d82d69e31836db0268d49d72382d1acaeec6fa6eb6fa7e643870262af97",
+      "afterHash": "81efcb8495bf418534b3791b23900098816f11937ea9b30a9fad704fdf553447",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -656,8 +656,8 @@
       "quotes": [
         "7. употребата на пиротехнически изделия в границите на урбанизираните територии за времето от 14,00 до 16,00 ч. и от 23,00 до 8,00 ч., с изключение на дните за посрещане на Нова година - 31 декември и 1 януари."
       ],
-      "beforeHash": "7cde55432f85d23facb12502c803b58632d8567d0ddc4ceec4c61b597f796daf",
-      "afterHash": "4cfb64e3840ac3a8a4deca940688f7999dcdbc2971579ad20264cf0ae0cdb5fe",
+      "beforeHash": "81efcb8495bf418534b3791b23900098816f11937ea9b30a9fad704fdf553447",
+      "afterHash": "bcf2c6bd951acf3b1a9e25ef41d0632f8eeb975f763bb7540cb6ea13141bcc90",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -695,8 +695,8 @@
       "newText": "",
       "description": "Отменя чл. 61, ал. 2, т. 1",
       "quotes": [],
-      "beforeHash": "4cfb64e3840ac3a8a4deca940688f7999dcdbc2971579ad20264cf0ae0cdb5fe",
-      "afterHash": "f3eb382cb0a487c1e87bc6ecb121ceddd492f111a344c5f49482ee87b3f98134",
+      "beforeHash": "bcf2c6bd951acf3b1a9e25ef41d0632f8eeb975f763bb7540cb6ea13141bcc90",
+      "afterHash": "4dbb7b11e4a135ee17751f3662305d2ce31c3338405854c937def14f451e786a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -739,8 +739,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "f3eb382cb0a487c1e87bc6ecb121ceddd492f111a344c5f49482ee87b3f98134",
-      "afterHash": "3b8ef79a1dfcc6af3dc83f051bc20d76dbb05fdd677fac7d266cd535f724e435",
+      "beforeHash": "4dbb7b11e4a135ee17751f3662305d2ce31c3338405854c937def14f451e786a",
+      "afterHash": "f77eef4bf01ec04acec210ab711a583415a681b1b3b735545aee9980b5748bb7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -780,8 +780,8 @@
       "quotes": [
         "1. номер и дата на издаване на разрешение за ползване или на документ за въвеждане в експлоатация на обекта, когато такъв се изисква съгласно Закона за устройство на територията, и орган, който го е издал;"
       ],
-      "beforeHash": "3b8ef79a1dfcc6af3dc83f051bc20d76dbb05fdd677fac7d266cd535f724e435",
-      "afterHash": "98abd60a6232291af670852bfe107f78eeb4ee359c616209aafeefb2ebf4ab29",
+      "beforeHash": "f77eef4bf01ec04acec210ab711a583415a681b1b3b735545aee9980b5748bb7",
+      "afterHash": "bcf43eb7c9ac85d15ecf7832a9cba00ef38374f30a5f33addb95e9df181602ee",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -821,8 +821,8 @@
       "quotes": [
         "2. декларация, че заявителят разполага със собствен или нает обект, в която се посочват индивидуализиращи данни за документа за собственост/ползване в зависимост от вида му, а ако същият подлежи на вписване, се посочват акт, том, година и служба по вписванията, в която е вписан;"
       ],
-      "beforeHash": "98abd60a6232291af670852bfe107f78eeb4ee359c616209aafeefb2ebf4ab29",
-      "afterHash": "6923f8fe1fad5a05293fb620c215475a48e042cd3823cd1c6865e0eaa9809cd6",
+      "beforeHash": "bcf43eb7c9ac85d15ecf7832a9cba00ef38374f30a5f33addb95e9df181602ee",
+      "afterHash": "538a38607c6a60dac256323bf7d46ca5137ced6c4b08c7628063546ce255057b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -862,8 +862,8 @@
       "quotes": [
         "номер, дата и издател на свидетелство за придобита правоспособност"
       ],
-      "beforeHash": "6923f8fe1fad5a05293fb620c215475a48e042cd3823cd1c6865e0eaa9809cd6",
-      "afterHash": "ba41a3be3ca68be4865f3f2c77f958d0efeb9f288ae6aa1308ae1de3f4c5e828",
+      "beforeHash": "538a38607c6a60dac256323bf7d46ca5137ced6c4b08c7628063546ce255057b",
+      "afterHash": "4c32fc3e568ab43d411970737e6326cadc0bb4895c4573bf7d8fc971bba01153",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -902,8 +902,8 @@
       "quotes": [
         "(2) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "ba41a3be3ca68be4865f3f2c77f958d0efeb9f288ae6aa1308ae1de3f4c5e828",
-      "afterHash": "dade334c76e85981b404681a4925889e92b57361f75c8b207ecfcd7ee393f2ab",
+      "beforeHash": "4c32fc3e568ab43d411970737e6326cadc0bb4895c4573bf7d8fc971bba01153",
+      "afterHash": "44e801808a7ae25c6b0d2040b77c698c6062c4fcd5c3bfbe289c4244fe2eaf29",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -930,8 +930,8 @@
       "newText": "",
       "description": "Изменя чл. 63а, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "dade334c76e85981b404681a4925889e92b57361f75c8b207ecfcd7ee393f2ab",
-      "afterHash": "69983a68c16d9b8e398cd836ffa34231ce015de7ff90b0cf3cc95ad1dbb48f8a",
+      "beforeHash": "44e801808a7ae25c6b0d2040b77c698c6062c4fcd5c3bfbe289c4244fe2eaf29",
+      "afterHash": "d8b3d65bf0d30fcbd3a5e8f691271cbd1c269f561d9a1a9c975814fca9832bda",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -969,8 +969,8 @@
       "quotes": [
         "4. информация за номер, дата и издател на документа за придобита квалификация, съгласно изискванията на чл. 63, ал. 2 за лицата по трудов договор."
       ],
-      "beforeHash": "69983a68c16d9b8e398cd836ffa34231ce015de7ff90b0cf3cc95ad1dbb48f8a",
-      "afterHash": "406a1e45cce959cb5bada1af9b386423fdc6f1d4bdb25b293089f7d7b4d74a8c",
+      "beforeHash": "d8b3d65bf0d30fcbd3a5e8f691271cbd1c269f561d9a1a9c975814fca9832bda",
+      "afterHash": "499982533cdf61f031d619a136f80c5990a87625f11718054c0f5972e4c5ba8a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -998,8 +998,8 @@
       "quotes": [
         "(2) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "406a1e45cce959cb5bada1af9b386423fdc6f1d4bdb25b293089f7d7b4d74a8c",
-      "afterHash": "1826c7955945181c11dde51b70e9ae398cebcc8cc8a97b251a0cfd663e68e95b",
+      "beforeHash": "499982533cdf61f031d619a136f80c5990a87625f11718054c0f5972e4c5ba8a",
+      "afterHash": "a80e6b2db2342477f01a20990117d0e598be44510cea40aa582b9fc418ea5422",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1027,8 +1027,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "1826c7955945181c11dde51b70e9ae398cebcc8cc8a97b251a0cfd663e68e95b",
-      "afterHash": "9e624c0d1bc17f8175fb59c8ccfc47fb46daa7a73f31009bdee7614dea207fc4",
+      "beforeHash": "a80e6b2db2342477f01a20990117d0e598be44510cea40aa582b9fc418ea5422",
+      "afterHash": "4f58a5dea78616cfac0e23f16d2f04522720c36a76031b062b6e3b235e7c6b0e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1071,8 +1071,8 @@
       "quotes": [
         "и информацията"
       ],
-      "beforeHash": "9e624c0d1bc17f8175fb59c8ccfc47fb46daa7a73f31009bdee7614dea207fc4",
-      "afterHash": "0325b67bf421512cf18581c5981abcbc230944c0b6e0b377338ae6502c626f23",
+      "beforeHash": "4f58a5dea78616cfac0e23f16d2f04522720c36a76031b062b6e3b235e7c6b0e",
+      "afterHash": "9d597fe15e0ce3e97d684643c0bfa0b49e8eac18d275960093ee8c19cd111307",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1112,8 +1112,8 @@
       "quotes": [
         "номер, дата и издател на свидетелство за придобита правоспособност"
       ],
-      "beforeHash": "0325b67bf421512cf18581c5981abcbc230944c0b6e0b377338ae6502c626f23",
-      "afterHash": "30f1288bdf4dd53f96b4ed39f32d1e5c8f4312c51da709d4ceb19f063bd187bd",
+      "beforeHash": "9d597fe15e0ce3e97d684643c0bfa0b49e8eac18d275960093ee8c19cd111307",
+      "afterHash": "5c60206bf7cefb7baaf78dd61b37ac15106fb8a4385f001adc64657e48009c40",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1158,8 +1158,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "30f1288bdf4dd53f96b4ed39f32d1e5c8f4312c51da709d4ceb19f063bd187bd",
-      "afterHash": "cba70e0786bf9482baea5a791675de1ee26eb719e054951c0333dd9572d58166",
+      "beforeHash": "5c60206bf7cefb7baaf78dd61b37ac15106fb8a4385f001adc64657e48009c40",
+      "afterHash": "62b4038be36d8f838e280b4ed8414b314f19a9307305ad358ff91a301cfcff46",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1207,8 +1207,8 @@
       "quotes": [
         "и информацията"
       ],
-      "beforeHash": "cba70e0786bf9482baea5a791675de1ee26eb719e054951c0333dd9572d58166",
-      "afterHash": "9e26d11ea1ce52af36408c1f410eaaf3bbedc9dba730aacfc03611b159d4ef31",
+      "beforeHash": "62b4038be36d8f838e280b4ed8414b314f19a9307305ad358ff91a301cfcff46",
+      "afterHash": "023ffbaf0376555fc95b5b857ba432c6319da6206390887528bb76ca0dec8268",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1251,8 +1251,8 @@
       "newText": "",
       "description": "Отменя чл. 70, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "9e26d11ea1ce52af36408c1f410eaaf3bbedc9dba730aacfc03611b159d4ef31",
-      "afterHash": "12bf7a4c22e9105fd35bfaadf3b522d83e027393c0038e336811f1cc53e3cdad",
+      "beforeHash": "023ffbaf0376555fc95b5b857ba432c6319da6206390887528bb76ca0dec8268",
+      "afterHash": "c68e48f63b091c54fc9b2bf19664a73c2274a3db77bb4146ea5394c0d079fde2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1288,8 +1288,8 @@
       "newText": "",
       "description": "Отменя чл. 77, ал. 5",
       "quotes": [],
-      "beforeHash": "12bf7a4c22e9105fd35bfaadf3b522d83e027393c0038e336811f1cc53e3cdad",
-      "afterHash": "6862c7420a693625996e3ce723638a7ffbe08c67eefe45d0712f35825032ac8a",
+      "beforeHash": "c68e48f63b091c54fc9b2bf19664a73c2274a3db77bb4146ea5394c0d079fde2",
+      "afterHash": "005f58166144e3978f88901d0749cbbe28ea3544825fae9431a4fd765e5487cb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1328,8 +1328,8 @@
       "newText": "",
       "description": "Отменя чл. 77, ал. 6",
       "quotes": [],
-      "beforeHash": "6862c7420a693625996e3ce723638a7ffbe08c67eefe45d0712f35825032ac8a",
-      "afterHash": "2b50c17683da1c1aecc2df7dd0e896a90b646211a36ed8d61114ae8b4d5c1448",
+      "beforeHash": "005f58166144e3978f88901d0749cbbe28ea3544825fae9431a4fd765e5487cb",
+      "afterHash": "0dd0f9102d6a76b7246c8c33c4de6771d2ac6e60fbb8102bd69c5b6fca1cefd0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1369,8 +1369,8 @@
       "quotes": [
         "Заявлението на лицата по ал. 1, които разполагат със складове за съхранение на огнестрелни оръжия и боеприпаси за тях, съдържа:"
       ],
-      "beforeHash": "2b50c17683da1c1aecc2df7dd0e896a90b646211a36ed8d61114ae8b4d5c1448",
-      "afterHash": "ba62901b14ba3c7676d326bb2f5934c670ccc819b706a966b3138788227fe8dc",
+      "beforeHash": "0dd0f9102d6a76b7246c8c33c4de6771d2ac6e60fbb8102bd69c5b6fca1cefd0",
+      "afterHash": "dea94784220d7c599981d730aef815a184c7112eb1c2904c8f67bd6650800f17",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1414,8 +1414,8 @@
       "quotes": [
         "1. номер и дата на издаване на разрешение за ползване или на документ за въвеждане в експлоатация на обекта, когато такъв се изисква съгласно Закона за устройство на територията, и орган, който го е издал;"
       ],
-      "beforeHash": "ba62901b14ba3c7676d326bb2f5934c670ccc819b706a966b3138788227fe8dc",
-      "afterHash": "ca21af08cc61991dac8112ac189b5887c939eb3a37b7b75405b37f28d677d588",
+      "beforeHash": "dea94784220d7c599981d730aef815a184c7112eb1c2904c8f67bd6650800f17",
+      "afterHash": "7ae1388be3341451801ea9abf987fc4978c8d506877c8e58ca6597263f9b38cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1459,8 +1459,8 @@
       "quotes": [
         "2. декларация, че заявителят разполага със собствен или нает обект, в която се посочват индивидуализиращи данни за документа за собственост/ползване в зависимост от вида му, а ако същият подлежи на вписване, се посочват акт, том, година и служба по вписванията, в която е вписан;"
       ],
-      "beforeHash": "ca21af08cc61991dac8112ac189b5887c939eb3a37b7b75405b37f28d677d588",
-      "afterHash": "faacff20751d860cf4384e9943a0f141cdd0f44a2a31c0ee807e01b34dfd1775",
+      "beforeHash": "7ae1388be3341451801ea9abf987fc4978c8d506877c8e58ca6597263f9b38cd",
+      "afterHash": "b38434823b073948360e184c587f042c2318bbf815b48fa61bd016ae1af19512",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1504,8 +1504,8 @@
       "quotes": [
         "5. списък на персонала по ал. 3, нает по трудов договор, съдържащ и информация за номер, дата и издател на документа за придобита квалификация съгласно изискванията на ал. 4, и документацията и информацията по чл. 61, ал. 4 за всяко от тези лица."
       ],
-      "beforeHash": "faacff20751d860cf4384e9943a0f141cdd0f44a2a31c0ee807e01b34dfd1775",
-      "afterHash": "4f251add3dea392e52da4d7fe76309300b708da4ac1cc8137410f6212857917c",
+      "beforeHash": "b38434823b073948360e184c587f042c2318bbf815b48fa61bd016ae1af19512",
+      "afterHash": "0be9023d3ba50b41a52283bc953b25ed4cccfa9fc8255fc823fee4d0738c6c4d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1548,8 +1548,8 @@
       "quotes": [
         "(3) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "4f251add3dea392e52da4d7fe76309300b708da4ac1cc8137410f6212857917c",
-      "afterHash": "5b75345ab8493f2e976279cf45ccd2d609a452205b0d0b3c91ac19e0be694dec",
+      "beforeHash": "0be9023d3ba50b41a52283bc953b25ed4cccfa9fc8255fc823fee4d0738c6c4d",
+      "afterHash": "c92fe5294d3d0ebc8c0bc474dd9ff52deb3c778871e8af0f565fc092dfe6da94",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1597,8 +1597,8 @@
       "quotes": [
         "4. списък на персонала по ал. 1, т. 2-4, нает по трудов договор, съдържащ и информация за номер, дата и издател на документа за придобита квалификация съгласно изискванията на ал. 2, както и документацията и информацията по чл. 61, ал. 4 за всяко от тези лица;"
       ],
-      "beforeHash": "5b75345ab8493f2e976279cf45ccd2d609a452205b0d0b3c91ac19e0be694dec",
-      "afterHash": "6ceb8da5b0d5e126c9bf7b4e3a4b2587ffa0e85328ca0dc4908478f4c089dc7c",
+      "beforeHash": "c92fe5294d3d0ebc8c0bc474dd9ff52deb3c778871e8af0f565fc092dfe6da94",
+      "afterHash": "db4859608fca0f5e1a0d12d44075cb553cd8064ffe6f080fcd0acb059e129ee0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1647,8 +1647,8 @@
       "quotes": [
         "(7) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "6ceb8da5b0d5e126c9bf7b4e3a4b2587ffa0e85328ca0dc4908478f4c089dc7c",
-      "afterHash": "286022e681ffa6b35a752b962af0fb045b2dab25bc8720b5c4de34850d8c0023",
+      "beforeHash": "db4859608fca0f5e1a0d12d44075cb553cd8064ffe6f080fcd0acb059e129ee0",
+      "afterHash": "f54fa003b873279cec9faba08adafda5bf0b0c921ffb9640d1e50452337d20ca",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1676,8 +1676,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "286022e681ffa6b35a752b962af0fb045b2dab25bc8720b5c4de34850d8c0023",
-      "afterHash": "298c2a95b472bd30aff4fa85623036ee3ab16c18d3838e65ab866a20b9693e2d",
+      "beforeHash": "f54fa003b873279cec9faba08adafda5bf0b0c921ffb9640d1e50452337d20ca",
+      "afterHash": "8aefdffc4c2ee4f1840f591d09f472453039b14de74093c9a3d68e07731f957c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1724,8 +1724,8 @@
       "quotes": [
         "2. номер и дата на издаване на разрешение за ползване или на документ за въвеждане в експлоатация на обекта, когато такъв се изисква съгласно Закона за устройство на територията, и органа, който го е издал;"
       ],
-      "beforeHash": "298c2a95b472bd30aff4fa85623036ee3ab16c18d3838e65ab866a20b9693e2d",
-      "afterHash": "5e7ffcab1c23bea04038544f53101c9898254891c5fff5007b2b89a3531c7c86",
+      "beforeHash": "8aefdffc4c2ee4f1840f591d09f472453039b14de74093c9a3d68e07731f957c",
+      "afterHash": "bdcff1e03879965615fe877eac10c4a5358fb9763afd052f2bb7b4b18a75e0b8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1772,8 +1772,8 @@
       "quotes": [
         "3. декларация, че заявителят разполага със собствен или нает обект, в която се посочват индивидуализиращи данни за документа за собственост/ползване в зависимост от вида му, а ако същият подлежи на вписване, се посочват акт, том, година и служба по вписванията, в която е вписан;"
       ],
-      "beforeHash": "5e7ffcab1c23bea04038544f53101c9898254891c5fff5007b2b89a3531c7c86",
-      "afterHash": "b7bc4e5f7de6e9614766079e088d03f353e5bbafed31c5a3023b6c38febdf13d",
+      "beforeHash": "bdcff1e03879965615fe877eac10c4a5358fb9763afd052f2bb7b4b18a75e0b8",
+      "afterHash": "3ebc56a56a530a571508bdb91bbc4a93964fbb9eb1705f353d229fcb6e45d4db",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1820,8 +1820,8 @@
       "quotes": [
         "номер и дата на документ за правоспособност"
       ],
-      "beforeHash": "b7bc4e5f7de6e9614766079e088d03f353e5bbafed31c5a3023b6c38febdf13d",
-      "afterHash": "8719c51e588627e7d4837b5651175658a5539302bcc190499f4ea0e6be5962bd",
+      "beforeHash": "3ebc56a56a530a571508bdb91bbc4a93964fbb9eb1705f353d229fcb6e45d4db",
+      "afterHash": "6c7161c9d33589b4ec0d88da391190e98a8f73d9d6e5fdebe5ccf5b252488e6b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1864,8 +1864,8 @@
       "quotes": [
         "(4) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "8719c51e588627e7d4837b5651175658a5539302bcc190499f4ea0e6be5962bd",
-      "afterHash": "7076b9a01778d3d284bafc63f34ad219bcc91c3dccde23f2d3ff8c3d2ada0898",
+      "beforeHash": "6c7161c9d33589b4ec0d88da391190e98a8f73d9d6e5fdebe5ccf5b252488e6b",
+      "afterHash": "1f8a344c370cf42bcad419cd99cdd4630400fc1ee390e35185ccdc2c26d39654",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1892,8 +1892,8 @@
       "newText": "",
       "description": "Изменя чл. 86, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "7076b9a01778d3d284bafc63f34ad219bcc91c3dccde23f2d3ff8c3d2ada0898",
-      "afterHash": "4bb92926b1dead3d0bc84e8f49d3223402e5ce121d89beeb6cb9a96899fa83c7",
+      "beforeHash": "1f8a344c370cf42bcad419cd99cdd4630400fc1ee390e35185ccdc2c26d39654",
+      "afterHash": "d6b5c6c9f9f308b21767f9ff337604bb863f7d2e2785f7dd55a167921c035a40",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1938,8 +1938,8 @@
       "quotes": [
         "и документи, свързани с промяна на постоянен адрес, като тези обстоятелства се отразяват в заявлението и се проверяват служебно"
       ],
-      "beforeHash": "4bb92926b1dead3d0bc84e8f49d3223402e5ce121d89beeb6cb9a96899fa83c7",
-      "afterHash": "fcfe01a648d57b7df9fa65528e7b4e2e023176ba5728ae831a0d7607f0a454ac",
+      "beforeHash": "d6b5c6c9f9f308b21767f9ff337604bb863f7d2e2785f7dd55a167921c035a40",
+      "afterHash": "552e1e1e542ca7ab82a804eca29fc30ae93e87df64aa9d3d205733b0537a95f8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1979,8 +1979,8 @@
       "follows": "на РУ на МВР",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "fcfe01a648d57b7df9fa65528e7b4e2e023176ba5728ae831a0d7607f0a454ac",
-      "afterHash": "5f5d7a45058d055160cb5c574772dfb1f133385c01f3dc26999ab5ecd0e97a2b",
+      "beforeHash": "552e1e1e542ca7ab82a804eca29fc30ae93e87df64aa9d3d205733b0537a95f8",
+      "afterHash": "cedf7b5975190547d175846bf67b0abbb257ebf16c9ced9ddf21311741c0382a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2020,8 +2020,8 @@
       "quotes": [
         "В 14-дневен срок от датата на подаване на уведомлението началникът на РУ на МВР по настоящ адрес уведомява издателя на разрешението за съхранение и/или носене и употреба на огнестрелно оръжие за постъпилото уведомление."
       ],
-      "beforeHash": "5f5d7a45058d055160cb5c574772dfb1f133385c01f3dc26999ab5ecd0e97a2b",
-      "afterHash": "1d453c3457dfb340fbff8d369eec59d4ffd8576df600c2ee03a8c4ef217c28a5",
+      "beforeHash": "cedf7b5975190547d175846bf67b0abbb257ebf16c9ced9ddf21311741c0382a",
+      "afterHash": "387ea1f35eb26cb96846d61037b7f22150d89ccb062a27c7f174fb73570ea0f5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2057,8 +2057,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "1d453c3457dfb340fbff8d369eec59d4ffd8576df600c2ee03a8c4ef217c28a5",
-      "afterHash": "fb2441166c72fcc5e1d107ad3d0b794e5e7c4ec152e70658e822508675756fa3",
+      "beforeHash": "387ea1f35eb26cb96846d61037b7f22150d89ccb062a27c7f174fb73570ea0f5",
+      "afterHash": "ca1f3941f5189f8c4d14c3ef46fb226c413a26f386a994023430348ab137790e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2104,8 +2104,8 @@
       "quotes": [
         "5. когато лицето по ал. 1 няма разрешение за съхранение - декларация, че разполага със собствен или нает обект, в която се посочват индивидуализиращи данни за документа за собственост/ползване в зависимост от вида му, а ако същият подлежи на вписване, се посочват акт, том, година и служба по вписванията, в която е вписан;"
       ],
-      "beforeHash": "fb2441166c72fcc5e1d107ad3d0b794e5e7c4ec152e70658e822508675756fa3",
-      "afterHash": "efaba458ddf6ced28079dd0ac44ee6c55bd3f2a6038c51d5956a491bd772638b",
+      "beforeHash": "ca1f3941f5189f8c4d14c3ef46fb226c413a26f386a994023430348ab137790e",
+      "afterHash": "7d1967e395b12db8dc7fc976d706e68d1c98d37cf485eda0078689b19fae3b55",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2150,8 +2150,8 @@
       "quotes": [
         "което съдържа"
       ],
-      "beforeHash": "efaba458ddf6ced28079dd0ac44ee6c55bd3f2a6038c51d5956a491bd772638b",
-      "afterHash": "95a3de7ffe195b1777211738275af372c229f7c1c028389b569069d5a0236620",
+      "beforeHash": "7d1967e395b12db8dc7fc976d706e68d1c98d37cf485eda0078689b19fae3b55",
+      "afterHash": "e7ae4ba8d309de8505d062584b68992ad21b0be147a044fdeecc62e8f059c42a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2190,8 +2190,8 @@
       "quotes": [
         "2. номер и дата на документ, удостоверяващ квалификацията на лицата по чл. 134, ал. 3;"
       ],
-      "beforeHash": "95a3de7ffe195b1777211738275af372c229f7c1c028389b569069d5a0236620",
-      "afterHash": "c2b5456f6de31d907b32ea718f2b601760a0e4d449581178dd9fef9cfef5580a",
+      "beforeHash": "e7ae4ba8d309de8505d062584b68992ad21b0be147a044fdeecc62e8f059c42a",
+      "afterHash": "37517bd0a36e1cd989586b964cb2cf2994ada2ed74e035c7bd940fba930c7a38",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2229,8 +2229,8 @@
       "quotes": [
         "(2) Когато административният орган не може да провери информацията по служебен път, изисква от заявителя съответните документи."
       ],
-      "beforeHash": "c2b5456f6de31d907b32ea718f2b601760a0e4d449581178dd9fef9cfef5580a",
-      "afterHash": "2521c169aa19687562aa0ce58839d19db64dd2e7a5f884825fc5b03fe2bfe079",
+      "beforeHash": "37517bd0a36e1cd989586b964cb2cf2994ada2ed74e035c7bd940fba930c7a38",
+      "afterHash": "97b8849929a5c4339d63b587356b38413a37b3b42acd6d6c0f849d2e09455ef8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2257,8 +2257,8 @@
       "newText": "",
       "description": "Отменя чл. 139, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "2521c169aa19687562aa0ce58839d19db64dd2e7a5f884825fc5b03fe2bfe079",
-      "afterHash": "3cee0acdc002fd23f09cd52d074e95c9d3fee37260bf96205cd1ec350f62f573",
+      "beforeHash": "97b8849929a5c4339d63b587356b38413a37b3b42acd6d6c0f849d2e09455ef8",
+      "afterHash": "223c7e85834e2fc5fccfe8cf8741edc6502529912de93e212e6286aadb7868a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9494,8 +9494,6 @@
       "",
       "Председател на Народното събрание: Цецка Цачева",
       "",
-      "8603",
-      "",
       "ПРЕХОДНИ И ЗАКЛЮЧИТЕЛНИ РАЗПОРЕДБИ към Закона за частната охранителна дейност",
       "",
       "(обн. - ДВ, бр. 10 от 2018 г., в сила от 30.01.2018 г.)",
@@ -9517,8 +9515,6 @@
       "Председател на Народното събрание:",
       "",
       "Цвета Караянчева",
-      "",
-      "2035",
       "",
       "Допълнителни разпоредби към Закона за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
       "",
@@ -9563,8 +9559,6 @@
       "",
       "Председател на Народното събрание: Цвета Караянчева",
       "",
-      "3304",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
       "",
       "(обн. - ДВ, бр. 100 от 2020 г., в сила от 24.11.2020 г.)",
@@ -9601,8 +9595,6 @@
       "",
       "Председател на Народното събрание: Цвета Караянчева",
       "",
-      "8702",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за защита на лица, застрашени във връзка с наказателно производство",
       "",
       "(обн. - ДВ, бр. 80 от 2021 г., в сила от 24.09.2021 г.)",
@@ -9627,8 +9619,6 @@
       "",
       "Председател на Народното събрание: Росен Желязков",
       "",
-      "7246",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Закона за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
       "",
       "(обн. - ДВ, бр. 41 от 2024 г., в сила от 10.05.2024 г.)",
@@ -9644,8 +9634,6 @@
       "Законът е приет от 49-ото Народно събрание на 26 април 2024 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
       "За председател на Народното събрание: Росица Кирова",
-      "",
-      "3133",
       "",
       "Приложение № 1 към чл. 29",
       "",
@@ -13588,8 +13576,6 @@
       "",
       "Председател на Народното събрание: Цецка Цачева",
       "",
-      "8603",
-      "",
       "ПРЕХОДНИ И ЗАКЛЮЧИТЕЛНИ РАЗПОРЕДБИ към Закона за частната охранителна дейност",
       "",
       "(обн. - ДВ, бр. 10 от 2018 г., в сила от 30.01.2018 г.)",
@@ -13611,8 +13597,6 @@
       "Председател на Народното събрание:",
       "",
       "Цвета Караянчева",
-      "",
-      "2035",
       "",
       "Допълнителни разпоредби към Закона за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
       "",
@@ -13657,8 +13641,6 @@
       "",
       "Председател на Народното събрание: Цвета Караянчева",
       "",
-      "3304",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
       "",
       "(обн. - ДВ, бр. 100 от 2020 г., в сила от 24.11.2020 г.)",
@@ -13695,8 +13677,6 @@
       "",
       "Председател на Народното събрание: Цвета Караянчева",
       "",
-      "8702",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за защита на лица, застрашени във връзка с наказателно производство",
       "",
       "(обн. - ДВ, бр. 80 от 2021 г., в сила от 24.09.2021 г.)",
@@ -13721,8 +13701,6 @@
       "",
       "Председател на Народното събрание: Росен Желязков",
       "",
-      "7246",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Закона за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
       "",
       "(обн. - ДВ, бр. 41 от 2024 г., в сила от 10.05.2024 г.)",
@@ -13738,8 +13716,6 @@
       "Законът е приет от 49-ото Народно събрание на 26 април 2024 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
       "За председател на Народното събрание: Росица Кирова",
-      "",
-      "3133",
       "",
       "Приложение № 1 към чл. 29",
       "",
