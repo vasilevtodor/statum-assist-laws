@@ -42,6 +42,7 @@
     "закон за държавните помощи": "ZDP2",
     "закон за държавния бюджет на република българия за 2025 г.": "ZDBRB",
     "закон за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
+    "закон за държавния дълг": "ZDD",
     "закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
     "закон за европейската заповед за защита": "ZEZZ",
     "закон за европейската заповед за разследване": "ZEZR",
@@ -226,6 +227,7 @@
     "закона за държавните помощи": "ZDP2",
     "закона за държавния бюджет на република българия за 2025 г.": "ZDBRB",
     "закона за държавния бюджет на република българия за 2026 г.": "ZDBRB2",
+    "закона за държавния дълг": "ZDD",
     "закона за държавния фонд за гарантиране устойчивост на държавната пенсионна система": "ZDFGUD",
     "закона за европейската заповед за защита": "ZEZZ",
     "закона за европейската заповед за разследване": "ZEZR",
@@ -421,6 +423,7 @@
     "zakon za darzhavnite pomoshti": "ZDP2",
     "zakon za darzhavniya byudzhet na republika balgariya za 2025 g.": "ZDBRB",
     "zakon za darzhavniya byudzhet na republika balgariya za 2026 g.": "ZDBRB2",
+    "zakon za darzhavniya dalg": "ZDD",
     "zakon za darzhavniya fond za garantirane ustoychivost na darzhavnata pensionna sistema": "ZDFGUD",
     "zakon za deynostite po predostavyane na uslugi": "ZDPU",
     "zakon za deynostta na kolektivnite investitsionni shemi i na drugi predpriyatiya za kolektivno investirane": "ZDKISD",
@@ -586,6 +589,7 @@
     "zda": "ZDA",
     "zdbrb": "ZDBRB",
     "zdbrb2": "ZDBRB2",
+    "zdd": "ZDD",
     "zddfl": "ZDDFL",
     "zdds": "ZDDS",
     "zdfgud": "ZDFGUD",
@@ -4048,6 +4052,32 @@
         {
           "lawCode": "ZS3",
           "article": "78"
+        }
+      ]
+    },
+    "ZDD": {
+      "35": [
+        {
+          "lawCode": "ZVERB",
+          "article": "38"
+        }
+      ],
+      "38": [
+        {
+          "lawCode": "ZVERB",
+          "article": "38"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "ZOD",
+          "article": "58"
+        }
+      ],
+      "17а": [
+        {
+          "lawCode": "ZPFI",
+          "article": "111"
         }
       ]
     },

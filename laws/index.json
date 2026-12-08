@@ -194,6 +194,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZDD",
+    "bgCode": "ЗДД",
+    "title": "Закон за държавния дълг",
+    "aliases": [
+      "Zakon Za Darzhavniya Dalg"
+    ],
+    "latestDate": "2028-01-07",
+    "versionCount": 20
+  },
+  {
     "code": "ZDDFL",
     "bgCode": "ЗДДФЛ",
     "title": "ЗАКОН ЗА ДАНЪЦИТЕ ВЪРХУ ДОХОДИТЕ НА ФИЗИЧЕСКИТЕ ЛИЦА",
@@ -1491,8 +1501,8 @@
     "aliases": [
       "Zakon Za Turizma"
     ],
-    "latestDate": "2026-02-10",
-    "versionCount": 1
+    "latestDate": "2026-09-24",
+    "versionCount": 37
   },
   {
     "code": "ZTIS",
