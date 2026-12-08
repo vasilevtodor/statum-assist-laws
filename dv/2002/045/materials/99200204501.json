@@ -1,0 +1,15 @@
+{
+  "idMat": "99200204501",
+  "title": "Закон за изменение и допълнение на Данъчния процесуален кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZDDS",
+    "ZKPO",
+    "ZMDT",
+    "ZOSOI"
+  ],
+  "textSha256": "77283bf6f00e66f6305510cc6cba085f163b8085406328ff9c50a6c47843cb0d",
+  "path": "materials/99200204501.md"
+}

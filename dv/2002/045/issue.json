@@ -1,0 +1,33 @@
+{
+  "number": 45,
+  "year": 2002,
+  "publishedAt": "2002-04-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200204501",
+      "title": "Закон за изменение и допълнение на Данъчния процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZDDS",
+        "ZKPO",
+        "ZMDT",
+        "ZOSOI"
+      ],
+      "textSha256": "77283bf6f00e66f6305510cc6cba085f163b8085406328ff9c50a6c47843cb0d",
+      "path": "materials/99200204501.md"
+    },
+    {
+      "idMat": "99200204502",
+      "title": "Закон за защита на класифицираната информация Г л а в а п ъ р в а",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "c978f61cdc009d951af6cd42dc5b55549fdc704433fd1b6698c2bb03050cf9d2",
+      "path": "materials/99200204502.md"
+    }
+  ]
+}

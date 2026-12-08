@@ -281,6 +281,16 @@
     "versionCount": 16
   },
   {
+    "code": "ZDFOPN",
+    "bgCode": "ЗДФОПН",
+    "title": "Закон за договорите за финансово обезпечение и за приключващото нетиране (загл. доп. - дв, бр. 67 от 2025 г.)",
+    "aliases": [
+      "Zakon Za Dogovorite Za Finansovo Obezpechenie I Za Priklyuchvashtoto Netirane (zagl. Dop. - Dv, Br. 67 Ot 2025 G.)"
+    ],
+    "latestDate": "2026-02-17",
+    "versionCount": 12
+  },
+  {
     "code": "ZDKISD",
     "bgCode": "ЗДКИСД",
     "title": "Закон за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
@@ -432,6 +442,16 @@
     ],
     "latestDate": "2026-10-16",
     "versionCount": 7
+  },
+  {
+    "code": "ZEKPSO",
+    "bgCode": "ЗЕКПСО",
+    "title": "Закон за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
+    "aliases": [
+      "Zakon Za Eksportniya Kontrol Na Produkti, Svarzani S Otbranata, I Na Izdeliya I Tehnologii S Dvoyna Upotreba"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 12
   },
   {
     "code": "ZESMFI",
@@ -890,6 +910,16 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 18
+  },
+  {
+    "code": "ZNAOOS",
+    "bgCode": "ЗНАООС",
+    "title": "Закон за националната акредитация на органи за оценяване на съответствието (загл. изм. - дв, бр. 41 от 2010 г., в сила от 01.06.2010 г.)",
+    "aliases": [
+      "Zakon Za Natsionalnata Akreditatsiya Na Organi Za Otsenyavane Na Saotvetstvieto (zagl. Izm. - Dv, Br. 41 Ot 2010 G., V Sila Ot 01.06.2010 G.)"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 16
   },
   {
     "code": "ZNFL",
@@ -1597,6 +1627,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZSVTSS",
+    "bgCode": "ЗСВТСС",
+    "title": "Закон за статистиката на вътресъюзната търговия със стоки (загл. изм. - дв, бр. 61 от 2022 г.)",
+    "aliases": [
+      "Zakon Za Statistikata Na Vatresayuznata Targoviya Sas Stoki (zagl. Izm. - Dv, Br. 61 Ot 2022 G.)"
+    ],
+    "latestDate": "2022-08-02",
+    "versionCount": 2
+  },
+  {
     "code": "ZT",
     "bgCode": "ЗТ",
     "title": "Закон за транслитерацията",
@@ -1705,6 +1745,16 @@
     ],
     "latestDate": "2025-06-01",
     "versionCount": 4
+  },
+  {
+    "code": "ZUZE",
+    "bgCode": "ЗУЗЕ",
+    "title": "Закон за уреждане на задължения на \"булгаргаз\" - еад, към държавата",
+    "aliases": [
+      "Zakon Za Urezhdane Na Zadalzheniya Na \"bulgargaz\" - Ead, Kam Darzhavata"
+    ],
+    "latestDate": "2002-04-30",
+    "versionCount": 2
   },
   {
     "code": "ZUZSO",
