@@ -1,0 +1,84 @@
+{
+  "number": 93,
+  "year": 2008,
+  "publishedAt": "2008-10-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "10005",
+      "title": "Закон за допълнение на Закона за общинския дълг",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10005",
+      "textSha256": "1ea01be67767d48a6d36260cb50ecf0d0dcc29e936964e186c734d13be9a0ac1",
+      "path": "materials/10005.md",
+      "targetLawCodes": [
+        "ZOD"
+      ]
+    },
+    {
+      "idMat": "10204",
+      "title": "Решение за приемане на Процедурни правила по прилагането на чл. 97л, ал. 1 от Правилника за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10204",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10163",
+      "title": "Указ № 288 за насрочване на частичен избор за кмет на кметство Кръвеник, община Севлиево, област Габрово, на 14 декември 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10163",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10164",
+      "title": "Указ № 289 за насрочване на нов избор за кмет на кметство Мусомища, община Гоце Делчев, област Благоевград, на 21 февруари 2009 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10164",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10143",
+      "title": "Постановление № 252 от 17 октомври 2008 г. за предоставяне на допълнителни средства за тържественото отбелязване на 150-ата годишнина на Болградската гимназия “Г. С. Раковски”, Болград, Одеска област, Украйна",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10142",
+      "title": "Постановление № 253 от 20 октомври 2008 г. за изменение и допълнение на Устройствения правилник на Агенцията по геодезия, картография и кадастър, приет с Постановление № 302 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10142",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10144",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10144",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10162",
+      "title": "Наредба № 36 от 21 октомври 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ за изпълнение на дейностите по Приоритетна ос № 5 “Техническа помощ” на Оперативната програма за развитие на сектор “Рибарство” за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10162",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "10028",
+      "title": "Наредба за изменение и допълнение на Наредба № 61 от 2003 г. за одобряване типа на нови моторни превозни средства по отношение на допустимото ниво на шум и за одобряване типа на изпускателната уредба",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10028",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "10005",
+  "title": "Закон за допълнение на Закона за общинския дълг",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10005",
+  "textSha256": "1ea01be67767d48a6d36260cb50ecf0d0dcc29e936964e186c734d13be9a0ac1",
+  "path": "materials/10005.md",
+  "targetLawCodes": [
+    "ZOD"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "idMat": "85459",
+  "title": "Закон за изменение и допълнение на Закона за кадастъра и имотния регистър",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85459",
+  "textSha256": "ca9fe494337aa533bdd33c761a663882dbcaad83ac6d2b56e808642e555bc136",
+  "path": "materials/85459.md",
+  "targetLawCodes": [
+    "ZKIR",
+    "ZGK",
+    "ZZKI",
+    "ZS",
+    "ZV3",
+    "ZUT"
+  ]
+}

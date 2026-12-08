@@ -1,0 +1,200 @@
+{
+  "number": 46,
+  "year": 2003,
+  "publishedAt": "2003-05-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104626",
+      "title": "Закон за допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104626",
+      "textSha256": "bbacf95e99bd09bedd210ac1a758db0e5b093b41672012a330ae3b09dd95da60",
+      "path": "materials/104626.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "104627",
+      "title": "Закон за борба с трафика на хора",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104627",
+      "textSha256": "25471684437e46aaa6478bdca83063267668ff65ed5a6e28afe1f11102e01d1e",
+      "path": "materials/104627.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104628",
+      "title": "Закон за дружествата със специална инвестиционна цел",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104628",
+      "textSha256": "f3ae0b0dd201f4cfb03f8a2a6f2a22d1301a43780019e14e803df0e310cd5881",
+      "path": "materials/104628.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104629",
+      "title": "Решение за осигуряване на финансови средства за лекарства за домашно лечение от бюджета на Националната здравноосигурителна каса за 2004 г. и във връзка с разискванията по питането на народните представители Емилия Масларова и Кръстьо Петков към министъра на здравеопазването Божидар Финков",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104629",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104630",
+      "title": "Решение за разрешаване прелитането и пребиваването на територията на Република България на чужди летателни апарати, наземна техника, техните екипажи, ръководен и обслужващ персонал и тяхното въоръжение за участие в учението на НАТО по „Партньорство за мир\" - „КООПЕРАТИВ КИМ 2003\"",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104631",
+      "title": "Решение за разрешаване изпращането на контингент от Българската армия за участие в учението в духа на „Партньорство за мир\" - „МИРЕН ЩИТ 2003\", на територията на Украйна",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104631",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104632",
+      "title": "Указ № 166 за награждаване на Стефан Еленков Иванов (посмъртно) с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104632",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104633",
+      "title": "Указ № 167 за награждаване на Михаил Василев Милков (посмъртно) с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104633",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104634",
+      "title": "Указ № 168 за награждаване на проф. д-р Исак Паси с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104634",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104635",
+      "title": "Указ № 169 за награждаване на проф. Светозар Стефанов Донев с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104635",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104636",
+      "title": "Указ № 170 за награждаване на Величка Велянова Пейкова с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104636",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104637",
+      "title": "Указ № 171 за награждаване на Гергина Иванова Тончева с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104637",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104638",
+      "title": "Указ № 172 за награждаване на Гинка Константинова Станчева с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104638",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104639",
+      "title": "Указ № 173 за награждаване на Емил Аспарухов Стойчев с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104639",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104640",
+      "title": "Решение № 6 от 8 май 2003 г. по конституционно дело № 23 от 2002 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104640",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104641",
+      "title": "Постановление № 98 от 10 май 2003 г. за изменение и допълнение на Правилника за дейността на Националната агенция за професионално образование и обучение, приет с Постановление № 32 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104641",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104642",
+      "title": "Постановление № 99 от 10 май 2003 г. за приемане на Наредба за задължителните общи условия за сигурност на автоматизираните информационни системи или мрежи, в които се създава, обработва, съхранява и пренася класифицирана информация",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104642",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104643",
+      "title": "Постановление № 100 от 10 май 2003 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104644",
+      "title": "Постановление № 101 от 10 май 2003 г. за одобряване на Тарифа за таксите, събирани за регистрация за извършване на посредническа дейност по наемане на работа по Закона за насърчаване на заетостта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104644",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104645",
+      "title": "Постановление № 102 от 10 май 2003 г. за създаване на държавен културен институт „Музикален център „Борис Христов\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104645",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104646",
+      "title": "Постановление № 103 от 10 май 2003 г. за одобряване на Тарифа за таксите, които се събират от Министерството на образованието и науката",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104646",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104647",
+      "title": "Постановление № 104 от 10 май 2003 г. за приемане на Наредба за учебниците и учебните помагала",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104647",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104648",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2001 г. за условията и реда за организиране, провеждане и участие в курсове за мотивация и квалификационни курсове на кадровите военнослужещи, подлежащи на освобождаване от кадрова военна служба, и уволнените от наборна военна служба в Министерството на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104648",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -154,6 +154,26 @@
     "versionCount": 1
   },
   {
+    "code": "ZBTH",
+    "bgCode": "ЗБТХ",
+    "title": "Закон за борба с трафика на хора",
+    "aliases": [
+      "Zakon Za Borba S Trafika Na Hora"
+    ],
+    "latestDate": "2019-10-15",
+    "versionCount": 9
+  },
+  {
+    "code": "ZDA",
+    "bgCode": "ЗДА",
+    "title": "Закон за държавна агенция \"разузнаване\"",
+    "aliases": [
+      "Zakon Za Darzhavna Agentsiya \"razuznavane\""
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 10
+  },
+  {
     "code": "ZDBRB",
     "bgCode": "ЗДБРБ",
     "title": "Закон за държавния бюджет на република България за 2025 г.",
@@ -433,6 +453,16 @@
     ],
     "latestDate": "2025-11-07",
     "versionCount": 1
+  },
+  {
+    "code": "ZGK",
+    "bgCode": "ЗГК",
+    "title": "Закон за геодезията и картографията",
+    "aliases": [
+      "Zakon Za Geodeziyata I Kartografiyata"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 22
   },
   {
     "code": "ZGMO",
@@ -878,6 +908,16 @@
     ],
     "latestDate": "2026-02-10",
     "versionCount": 1
+  },
+  {
+    "code": "ZOD",
+    "bgCode": "ЗОД",
+    "title": "Закон за общинския дълг",
+    "aliases": [
+      "Zakon Za Obshtinskiya Dalg"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 21
   },
   {
     "code": "ZODMKN",
@@ -1603,6 +1643,16 @@
     ],
     "latestDate": "2026-09-25",
     "versionCount": 29
+  },
+  {
+    "code": "ZZDNI",
+    "bgCode": "ЗЗДНИ",
+    "title": "Закон за защита от домашното насилие (загл. изм. - дв, бр. 102 от 2009 г., в сила от 22.12.2009 г.)",
+    "aliases": [
+      "Zakon Za Zashtita Ot Domashnoto Nasilie (zagl. Izm. - Dv, Br. 102 Ot 2009 G., V Sila Ot 22.12.2009 G.)"
+    ],
+    "latestDate": "2024-08-01",
+    "versionCount": 11
   },
   {
     "code": "ZZJ",
