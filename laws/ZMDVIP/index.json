@@ -1,0 +1,135 @@
+{
+  "law_code": "ZMDVIP",
+  "law_title": "Закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2020-03-13",
+      "path": "versions/2020-03-13.md"
+    },
+    {
+      "date": "2020-04-09",
+      "path": "versions/2020-04-09.md",
+      "diff_from_prev": "diffs/2020-03-13_to_2020-04-09.diff"
+    },
+    {
+      "date": "2020-04-16",
+      "path": "versions/2020-04-16.md",
+      "diff_from_prev": "diffs/2020-04-09_to_2020-04-16.diff"
+    },
+    {
+      "date": "2020-04-24",
+      "path": "versions/2020-04-24.md",
+      "diff_from_prev": "diffs/2020-04-16_to_2020-04-24.diff"
+    },
+    {
+      "date": "2020-05-14",
+      "path": "versions/2020-05-14.md",
+      "diff_from_prev": "diffs/2020-04-24_to_2020-05-14.diff"
+    },
+    {
+      "date": "2020-07-01",
+      "path": "versions/2020-07-01.md",
+      "diff_from_prev": "diffs/2020-05-14_to_2020-07-01.diff"
+    },
+    {
+      "date": "2020-07-07",
+      "path": "versions/2020-07-07.md",
+      "diff_from_prev": "diffs/2020-07-01_to_2020-07-07.diff"
+    },
+    {
+      "date": "2020-07-14",
+      "path": "versions/2020-07-14.md",
+      "diff_from_prev": "diffs/2020-07-07_to_2020-07-14.diff"
+    },
+    {
+      "date": "2020-07-18",
+      "path": "versions/2020-07-18.md",
+      "diff_from_prev": "diffs/2020-07-14_to_2020-07-18.diff"
+    },
+    {
+      "date": "2020-08-11",
+      "path": "versions/2020-08-11.md",
+      "diff_from_prev": "diffs/2020-07-18_to_2020-08-11.diff"
+    },
+    {
+      "date": "2020-08-31",
+      "path": "versions/2020-08-31.md",
+      "diff_from_prev": "diffs/2020-08-11_to_2020-08-31.diff"
+    },
+    {
+      "date": "2020-11-17",
+      "path": "versions/2020-11-17.md",
+      "diff_from_prev": "diffs/2020-08-31_to_2020-11-17.diff"
+    },
+    {
+      "date": "2020-12-07",
+      "path": "versions/2020-12-07.md",
+      "diff_from_prev": "diffs/2020-11-17_to_2020-12-07.diff"
+    },
+    {
+      "date": "2020-12-10",
+      "path": "versions/2020-12-10.md",
+      "diff_from_prev": "diffs/2020-12-07_to_2020-12-10.diff"
+    },
+    {
+      "date": "2020-12-11",
+      "path": "versions/2020-12-11.md",
+      "diff_from_prev": "diffs/2020-12-10_to_2020-12-11.diff"
+    },
+    {
+      "date": "2020-12-22",
+      "path": "versions/2020-12-22.md",
+      "diff_from_prev": "diffs/2020-12-11_to_2020-12-22.diff"
+    },
+    {
+      "date": "2021-01-01",
+      "path": "versions/2021-01-01.md",
+      "diff_from_prev": "diffs/2020-12-22_to_2021-01-01.diff"
+    },
+    {
+      "date": "2021-02-09",
+      "path": "versions/2021-02-09.md",
+      "diff_from_prev": "diffs/2021-01-01_to_2021-02-09.diff"
+    },
+    {
+      "date": "2021-02-17",
+      "path": "versions/2021-02-17.md",
+      "diff_from_prev": "diffs/2021-02-09_to_2021-02-17.diff"
+    },
+    {
+      "date": "2021-03-19",
+      "path": "versions/2021-03-19.md",
+      "diff_from_prev": "diffs/2021-02-17_to_2021-03-19.diff"
+    },
+    {
+      "date": "2021-05-01",
+      "path": "versions/2021-05-01.md",
+      "diff_from_prev": "diffs/2021-03-19_to_2021-05-01.diff"
+    },
+    {
+      "date": "2021-09-16",
+      "path": "versions/2021-09-16.md",
+      "diff_from_prev": "diffs/2021-05-01_to_2021-09-16.diff"
+    },
+    {
+      "date": "2022-02-18",
+      "path": "versions/2022-02-18.md",
+      "diff_from_prev": "diffs/2021-09-16_to_2022-02-18.diff"
+    },
+    {
+      "date": "2022-04-26",
+      "path": "versions/2022-04-26.md",
+      "diff_from_prev": "diffs/2022-02-18_to_2022-04-26.diff"
+    },
+    {
+      "date": "2022-07-01",
+      "path": "versions/2022-07-01.md",
+      "diff_from_prev": "diffs/2022-04-26_to_2022-07-01.diff"
+    },
+    {
+      "date": "2022-07-08",
+      "path": "versions/2022-07-08.md"
+    }
+  ]
+}

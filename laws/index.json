@@ -338,8 +338,8 @@
     "aliases": [
       "Zakon Za Energiynata Efektivnost"
     ],
-    "latestDate": "2025-11-14",
-    "versionCount": 1
+    "latestDate": "2026-06-16",
+    "versionCount": 14
   },
   {
     "code": "ZEEZA",
@@ -636,8 +636,8 @@
       "ЗКИ",
       "Zakon Za Kreditnite Institutsii"
     ],
-    "latestDate": "2026-08-07",
-    "versionCount": 2
+    "latestDate": "2027-01-11",
+    "versionCount": 85
   },
   {
     "code": "ZKKK",
@@ -750,6 +750,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZMDVIP",
+    "bgCode": "ЗМДВИП",
+    "title": "Закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)",
+    "aliases": [
+      "Zakon Za Merkite I Deystviyata Po Vreme Na Izvanrednoto Polozhenie, Obyaveno S Reshenie Na Narodnoto Sabranie Ot 13 Mart 2020 G. I Za Preodolyavane Na Posleditsite (zagl. Dop. - Dv, Br. 44 Ot 2020 G., V Sila Ot 14.05.2020 G.)"
+    ],
+    "latestDate": "2022-07-08",
+    "versionCount": 26
+  },
+  {
     "code": "ZMGO",
     "bgCode": "ЗМГО",
     "title": "Закон за марките и географските означения",
@@ -808,6 +818,16 @@
     ],
     "latestDate": "2025-10-17",
     "versionCount": 2
+  },
+  {
+    "code": "ZNFOIS",
+    "bgCode": "ЗНФОИС",
+    "title": "Закон за независимия финансов одит и изразяването на сигурност по устойчивостта (загл. доп. - дв, бр. 79 от 2024 г.)",
+    "aliases": [
+      "Zakon Za Nezavisimiya Finansov Odit I Izrazyavaneto Na Sigurnost Po Ustoychivostta (zagl. Dop. - Dv, Br. 79 Ot 2024 G.)"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 13
   },
   {
     "code": "ZNLOZB",
@@ -1632,7 +1652,7 @@
       "Zakon Za Zashtita Pri Bedstviya"
     ],
     "latestDate": "2020-07-07",
-    "versionCount": 1
+    "versionCount": 24
   },
   {
     "code": "ZZDI",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:40:53.374Z",
+  "generatedAt": "2026-12-08T07:20:04.888Z",
   "aliases": {
     "гпк": "GPK",
     "граждански процесуален кодекс": "GPK",
@@ -92,6 +92,8 @@
     "закон за марките и географските означения": "ZMGO",
     "закон за маслодайната роза": "ZMR",
     "закон за медицинските изделия": "ZMI",
+    "закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г.": "ZMDVIP",
+    "закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)": "ZMDVIP",
     "закон за меценатството": "ZM2",
     "закон за министерството на вътрешните работи": "ZMVR",
     "закон за младежта": "ZM4",
@@ -102,6 +104,8 @@
     "закон за националната стандартизация": "ZNS",
     "закон за националния архивен фонд": "ZNAF",
     "закон за независимите оценители": "ZNO",
+    "закон за независимия финансов одит": "ZNFOIS",
+    "закон за независимия финансов одит и изразяването на сигурност по устойчивостта (загл. доп. - дв, бр. 79 от 2024 г.)": "ZNFOIS",
     "закон за несъстоятелност на физическите лица": "ZNFL",
     "закон за някои права на лицата, които са били президенти на република българия": "ZNPLKS",
     "закон за обществените библиотеки": "ZOB",
@@ -269,6 +273,8 @@
     "закона за марките и географските означения": "ZMGO",
     "закона за маслодайната роза": "ZMR",
     "закона за медицинските изделия": "ZMI",
+    "закона за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г.": "ZMDVIP",
+    "закона за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)": "ZMDVIP",
     "закона за меценатството": "ZM2",
     "закона за министерството на вътрешните работи": "ZMVR",
     "закона за младежта": "ZM4",
@@ -279,6 +285,8 @@
     "закона за националната стандартизация": "ZNS",
     "закона за националния архивен фонд": "ZNAF",
     "закона за независимите оценители": "ZNO",
+    "закона за независимия финансов одит": "ZNFOIS",
+    "закона за независимия финансов одит и изразяването на сигурност по устойчивостта (загл. доп. - дв, бр. 79 от 2024 г.)": "ZNFOIS",
     "закона за несъстоятелност на физическите лица": "ZNFL",
     "закона за някои права на лицата, които са били президенти на република българия": "ZNPLKS",
     "закона за обществените библиотеки": "ZOB",
@@ -456,6 +464,7 @@
     "zakon za markite i geografskite oznacheniya": "ZMGO",
     "zakon za maslodaynata roza": "ZMR",
     "zakon za meditsinskite izdeliya": "ZMI",
+    "zakon za merkite i deystviyata po vreme na izvanrednoto polozhenie, obyaveno s reshenie na narodnoto sabranie ot 13 mart 2020 g. i za preodolyavane na posleditsite (zagl. dop. - dv, br. 44 ot 2020 g., v sila ot 14.05.2020 g.)": "ZMDVIP",
     "zakon za metsenatstvoto": "ZM2",
     "zakon za ministerstvoto na vatreshnite raboti": "ZMVR",
     "zakon za mladezhta": "ZM4",
@@ -467,6 +476,7 @@
     "zakon za natsionalniya arhiven fond": "ZNAF",
     "zakon za nesastoyatelnost na fizicheskite litsa": "ZNFL",
     "zakon za nezavisimite otseniteli": "ZNO",
+    "zakon za nezavisimiya finansov odit i izrazyavaneto na sigurnost po ustoychivostta (zagl. dop. - dv, br. 79 ot 2024 g.)": "ZNFOIS",
     "zakon za nyakoi prava na litsata, koito sa bili prezidenti na republika balgariya": "ZNPLKS",
     "zakon za obshtestvenite biblioteki": "ZOB",
     "zakon za obshtestveniya transport": "ZOT",
@@ -621,12 +631,14 @@
     "zlphm": "ZLPHM",
     "zm2": "ZM2",
     "zm4": "ZM4",
+    "zmdvip": "ZMDVIP",
     "zmgo": "ZMGO",
     "zmi": "ZMI",
     "zmr": "ZMR",
     "zmvr": "ZMVR",
     "znaf": "ZNAF",
     "znfl": "ZNFL",
+    "znfois": "ZNFOIS",
     "znlozb": "ZNLOZB",
     "znnii": "ZNNII",
     "zno": "ZNO",
@@ -889,6 +901,12 @@
           "article": "111"
         }
       ],
+      "126": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
       "233": [
         {
           "lawCode": "ZDNFK",
@@ -927,6 +945,12 @@
         {
           "lawCode": "ZDP",
           "article": "80а"
+        }
+      ],
+      "469": [
+        {
+          "lawCode": "ZNFOIS",
+          "article": "31"
         }
       ],
       "483": [
@@ -1073,6 +1097,14 @@
       ],
       "54": [
         {
+          "lawCode": "ZMDVIP",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "26б"
+        },
+        {
           "lawCode": "ZPFI",
           "article": "301"
         }
@@ -1093,6 +1125,10 @@
         {
           "lawCode": "ZK2",
           "article": "204"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ],
       "187": [
@@ -1112,6 +1148,12 @@
           "lawCode": "ZDBRB",
           "article": "113"
         }
+      ],
+      "39а": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
       ]
     },
     "ZMVR": {
@@ -1119,6 +1161,10 @@
         {
           "lawCode": "ZDRDOP",
           "article": "3"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "22"
         }
       ],
       "63": [
@@ -1137,6 +1183,10 @@
         {
           "lawCode": "ZZO",
           "article": "37"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         },
         {
           "lawCode": "ZPP2",
@@ -1217,6 +1267,12 @@
         {
           "lawCode": "ZDDFL",
           "article": "24"
+        }
+      ],
+      "187": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "8"
         }
       ],
       "236": [
@@ -1427,6 +1483,12 @@
           "article": "189"
         }
       ],
+      "329": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
       "342": [
         {
           "lawCode": "GPK",
@@ -1505,6 +1567,12 @@
         {
           "lawCode": "ZPKSLZ",
           "article": "118"
+        }
+      ],
+      "175в": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ],
       "139а": [
@@ -1881,6 +1949,10 @@
         {
           "lawCode": "ZG",
           "article": "120"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ],
       "45": [
@@ -2034,6 +2106,10 @@
         {
           "lawCode": "ZM2",
           "article": "21"
+        },
+        {
+          "lawCode": "ZNFOIS",
+          "article": "111"
         }
       ],
       "6": [
@@ -2058,6 +2134,10 @@
           "article": "115"
         },
         {
+          "lawCode": "ZNFOIS",
+          "article": "48"
+        },
+        {
           "lawCode": "ZTIS",
           "article": "38"
         }
@@ -2075,6 +2155,10 @@
         }
       ],
       "38": [
+        {
+          "lawCode": "ZNFOIS",
+          "article": "89"
+        },
         {
           "lawCode": "ZTRRUL",
           "article": "3б"
@@ -2308,6 +2392,12 @@
           "article": "11"
         }
       ],
+      "47": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
       "48": [
         {
           "lawCode": "ZDDS",
@@ -2330,6 +2420,22 @@
         {
           "lawCode": "ZZO",
           "article": "40"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
+      "51": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
+      "53": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ],
       "55": [
@@ -2420,6 +2526,10 @@
         {
           "lawCode": "ZDBRB2",
           "article": "115"
+        },
+        {
+          "lawCode": "ZNFOIS",
+          "article": "111"
         }
       ],
       "118": [
@@ -2530,6 +2640,10 @@
         {
           "lawCode": "ZK2",
           "article": "204"
+        },
+        {
+          "lawCode": "ZNFOIS",
+          "article": "111"
         },
         {
           "lawCode": "ZSV",
@@ -2800,6 +2914,10 @@
         {
           "lawCode": "ZDFGUD",
           "article": "3"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "6"
         }
       ],
       "10": [
@@ -2854,6 +2972,10 @@
         {
           "lawCode": "ZDFI",
           "article": "10"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         },
         {
           "lawCode": "ZSV",
@@ -3125,6 +3247,24 @@
         }
       ]
     },
+    "ZNFOIS": {
+      "20": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        },
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
+      "51": [
+        {
+          "lawCode": "ZPFI",
+          "article": "129"
+        }
+      ]
+    },
     "KMQP": {
       "48": [
         {
@@ -3247,6 +3387,18 @@
           "lawCode": "ZOPB",
           "article": "4а"
         }
+      ],
+      "16": [
+        {
+          "lawCode": "ZNFOIS",
+          "article": "111"
+        }
+      ],
+      "20": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
       ]
     },
     "ZONPI": {
@@ -3254,6 +3406,12 @@
         {
           "lawCode": "ZOBVVP",
           "article": "217"
+        }
+      ],
+      "38": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ],
       "54": [
@@ -3305,6 +3463,7 @@
         }
       ]
     },
+    "ZMDVIP": {},
     "ZPPPTR": {
       "43": [
         {
@@ -3439,6 +3598,12 @@
       ]
     },
     "ZINZPS": {
+      "111": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
       "155": [
         {
           "lawCode": "NK2",
@@ -3747,6 +3912,10 @@
           "article": "111"
         },
         {
+          "lawCode": "ZMDVIP",
+          "article": "14"
+        },
+        {
           "lawCode": "ZHU",
           "article": "73"
         }
@@ -3807,6 +3976,10 @@
         {
           "lawCode": "ZIP",
           "article": "36"
+        },
+        {
+          "lawCode": "ZNFOIS",
+          "article": "111"
         },
         {
           "lawCode": "ZS3",
@@ -4216,10 +4389,28 @@
     },
     "ZKKK": {},
     "IK": {
+      "23": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
+      "57": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
       "178": [
         {
           "lawCode": "ZPUGDV",
           "article": "16"
+        }
+      ],
+      "263": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
         }
       ]
     },
