@@ -1,0 +1,18 @@
+{
+  "number": 37,
+  "year": 2000,
+  "publishedAt": "2000-05-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200003701",
+      "title": "Закон за обявяване на комунистическия режим в България за престъпен",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "e1ab7ab3a2f54e94db89cd97fd5e22297f042936783de83bf3ab3c701f32d5df",
+      "path": "materials/99200003701.md"
+    }
+  ]
+}

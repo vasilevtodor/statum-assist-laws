@@ -332,6 +332,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZDSOMI",
+    "bgCode": "ЗДСОМИ",
+    "title": "Закон за денонсиране на споразумението за основаването на международната инвестиционна банка и на споразумението за организацията и дейността на международната банка за икономическо сътрудничество",
+    "aliases": [
+      "Zakon Za Denonsirane Na Sporazumenieto Za Osnovavaneto Na Mezhdunarodnata Investitsionna Banka I Na Sporazumenieto Za Organizatsiyata I Deynostta Na Mezhdunarodnata Banka Za Ikonomichesko Satrudnichestvo"
+    ],
+    "latestDate": "2023-02-10",
+    "versionCount": 1
+  },
+  {
     "code": "ZDSSIC",
     "bgCode": "ЗДССИЦ",
     "title": "Закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация",
@@ -990,6 +1000,16 @@
     "versionCount": 2
   },
   {
+    "code": "ZOKRBP",
+    "bgCode": "ЗОКРБП",
+    "title": "Закон за обявяване на комунистическия режим в България за престъпен",
+    "aliases": [
+      "Zakon Za Obyavyavane Na Komunisticheskiya Rezhim V Balgariya Za Prestapen"
+    ],
+    "latestDate": "2000-05-05",
+    "versionCount": 1
+  },
+  {
     "code": "ZOMRB",
     "bgCode": "ЗОМРБ",
     "title": "Закон за ордените и медалите на република България",
@@ -1109,6 +1129,16 @@
       "Zakon Za Podpomagane I Finansova Kompensatsiya Na Postradali Ot Prestapleniya"
     ],
     "latestDate": "2023-10-06",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPFPBK",
+    "bgCode": "ЗПФПБК",
+    "title": "Закон за предоставяне на финансова подкрепа на битови крайни клиенти на електрическа енергия",
+    "aliases": [
+      "Zakon Za Predostavyane Na Finansova Podkrepa Na Bitovi Krayni Klienti Na Elektricheska Energiya"
+    ],
+    "latestDate": "2025-02-21",
     "versionCount": 1
   },
   {
@@ -1255,6 +1285,26 @@
     "versionCount": 2
   },
   {
+    "code": "ZPPIZ",
+    "bgCode": "ЗППИЗ",
+    "title": "Закон за предоставяне на помощ за изплащане на задължения на \"национална електрическа компания\" - еад",
+    "aliases": [
+      "Zakon Za Predostavyane Na Pomosht Za Izplashtane Na Zadalzheniya Na \"natsionalna Elektricheska Kompaniya\" - Ead"
+    ],
+    "latestDate": "2016-09-30",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPPOB",
+    "bgCode": "ЗППОБ",
+    "title": "Закон за предоставяне на помощ за оздравяване на \"холдинг български държавни железници\" - еад",
+    "aliases": [
+      "Zakon Za Predostavyane Na Pomosht Za Ozdravyavane Na \"holding Balgarski Darzhavni Zheleznitsi\" - Ead"
+    ],
+    "latestDate": "2011-04-26",
+    "versionCount": 1
+  },
+  {
     "code": "ZPPPTR",
     "bgCode": "ЗПППТР",
     "title": "Закон за преминаването през и пребиваването на територията на република България на съюзнически и на чужди въоръжени сили",
@@ -1323,6 +1373,16 @@
     ],
     "latestDate": "2026-09-15",
     "versionCount": 23
+  },
+  {
+    "code": "ZPZSRB",
+    "bgCode": "ЗПЗСРБ",
+    "title": "Закон за преброяване на земеделските стопанства в република България през 2020 г.",
+    "aliases": [
+      "Zakon Za Prebroyavane Na Zemedelskite Stopanstva V Republika Balgariya Prez 2020 G."
+    ],
+    "latestDate": "2019-03-15",
+    "versionCount": 1
   },
   {
     "code": "ZQOD",
