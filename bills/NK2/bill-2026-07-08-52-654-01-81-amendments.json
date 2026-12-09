@@ -34,7 +34,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-08T14:05:01.343Z",
+    "validatedAt": "2026-12-09T16:32:37.067Z",
     "totalOperations": 20,
     "appliedOperations": 16,
     "skippedOperations": [
@@ -495,8 +495,8 @@
       "quotes": [
         "5"
       ],
-      "beforeHash": "3c4351cc31fd1a23f32b2868a0a3cbf1d0da41a7654c2b408572c3fafff92486",
-      "afterHash": "125f5d7bf646c49748ac996f47c5cad17747752720fb4fcaa6d4079274f7d24f",
+      "beforeHash": "46c6c977653d50717ef5cd680642272141b239069e619742cf6a3f2040eef85b",
+      "afterHash": "dc3b10731d00f1457fb881bee35dd2466ca9957e2e5aca29ff526c828e205687",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -534,8 +534,8 @@
       "quotes": [
         "шест месеца след изпращането на доклада по ал. 1. Срокът по предходното изречение\nможе да бъде удължен еднократно с три месеца по искане на прокурор."
       ],
-      "beforeHash": "125f5d7bf646c49748ac996f47c5cad17747752720fb4fcaa6d4079274f7d24f",
-      "afterHash": "dab16f60cebf360786dcf903c8124c21d52cff21b83189e768c1808aa24b7354",
+      "beforeHash": "dc3b10731d00f1457fb881bee35dd2466ca9957e2e5aca29ff526c828e205687",
+      "afterHash": "166c46b9ad6d470db51c86412756d76088586942d39aad1368466dca287115a8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -574,8 +574,8 @@
       "quotes": [
         "(4) След изтичане на сроковете по предходната алинея Сметната палата оповестява\nодитните доклади, като в тези случаи не се прилагат ограниченията по чл. 198 от\nНаказателно-процесуалния кодекс."
       ],
-      "beforeHash": "dab16f60cebf360786dcf903c8124c21d52cff21b83189e768c1808aa24b7354",
-      "afterHash": "5b20da4ce723142b0b03a2200714990fbee2d0ad4e8338c1c71f9c101fff39b9",
+      "beforeHash": "166c46b9ad6d470db51c86412756d76088586942d39aad1368466dca287115a8",
+      "afterHash": "ba4313777e4e5b8ba13c9852d315e0157036f75e128218effc3927e1a72b6b4a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
