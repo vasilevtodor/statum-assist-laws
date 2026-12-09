@@ -14,13 +14,17 @@
     },
     {
       "date": "2016-07-05",
-      "path": "versions/2016-07-05.md",
-      "diff_from_prev": "diffs/2010-04-27_to_2016-07-05.diff"
+      "path": "versions/2016-07-05.md"
+    },
+    {
+      "date": "2016-10-05",
+      "path": "versions/2016-10-05.md",
+      "diff_from_prev": "diffs/2016-07-05_to_2016-10-05.diff"
     },
     {
       "date": "2017-11-04",
       "path": "versions/2017-11-04.md",
-      "diff_from_prev": "diffs/2016-07-05_to_2017-11-04.diff"
+      "diff_from_prev": "diffs/2016-10-05_to_2017-11-04.diff"
     },
     {
       "date": "2023-09-01",

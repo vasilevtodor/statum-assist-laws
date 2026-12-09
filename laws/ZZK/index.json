@@ -28,9 +28,14 @@
       "diff_from_prev": "diffs/2010-12-10_to_2011-09-20.diff"
     },
     {
+      "date": "2011-10-22",
+      "path": "versions/2011-10-22.md",
+      "diff_from_prev": "diffs/2011-09-20_to_2011-10-22.diff"
+    },
+    {
       "date": "2012-07-01",
       "path": "versions/2012-07-01.md",
-      "diff_from_prev": "diffs/2011-09-20_to_2012-07-01.diff"
+      "diff_from_prev": "diffs/2011-10-22_to_2012-07-01.diff"
     },
     {
       "date": "2014-01-01",
