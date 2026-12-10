@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-08T14:06:34.270Z",
+    "validatedAt": "2026-12-10T17:03:38.333Z",
     "totalOperations": 3,
     "appliedOperations": 3,
     "skippedOperations": []
@@ -49,9 +49,9 @@
       "quotes": [
         "търговия или"
       ],
-      "beforeHash": "f32aec7b6a2b9c97075e3d464c99ce6741e4af41b8aed28becf976a47aebf271",
-      "afterHash": "2d8aa08295c114e2f57389dac39d114552f7baacdbc1f577ce02eb96f67220e8",
       "matchCount": 1,
+      "beforeHash": "17d6c9225bc319758183a9260df0d813b83ef208f349b9ba3b07a0c423b5c6b1",
+      "afterHash": "5f86f027dcf823c95e5224171e33b15d3a98e6c0ca90f6fe45eb1ef126f23aab",
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -76,9 +76,9 @@
       "description": "Изменя чл. 25а",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "2d8aa08295c114e2f57389dac39d114552f7baacdbc1f577ce02eb96f67220e8",
-      "afterHash": "582f515d91d80d2d35404eb40e327d47428b238146fb7ce01b9386930dc6f863",
       "matchCount": 1,
+      "beforeHash": "5f86f027dcf823c95e5224171e33b15d3a98e6c0ca90f6fe45eb1ef126f23aab",
+      "afterHash": "d8060c810cfadef7625343e90937a1ed02348ac1b721bb52d94086d5785f9626",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -108,9 +108,9 @@
       "quotes": [
         "Законът влиза в сила от дена на обнародването му в „Държавен вестник“."
       ],
-      "beforeHash": "582f515d91d80d2d35404eb40e327d47428b238146fb7ce01b9386930dc6f863",
-      "afterHash": "e64ece161caf6ba3c9c6f81de315a5ce27487d92955c47e55f8a1d960d36ab65",
       "matchCount": 1,
+      "beforeHash": "d8060c810cfadef7625343e90937a1ed02348ac1b721bb52d94086d5785f9626",
+      "afterHash": "d46c0373bed3ed8e0350316d2716af61b7ef839da97c328c981812c93e45b411",
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -863,7 +863,7 @@
       "",
       "## Глава четвърта \"а\".НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
       "",
-      "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
+      "## Член 27а.",
       "",
       "(Нов - ДВ, бр. 8 от 2023 г.)",
       "",
@@ -1851,7 +1851,7 @@
       "",
       "## Глава четвърта \"а\".НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
       "",
-      "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
+      "## Член 27а.",
       "",
       "(Нов - ДВ, бр. 8 от 2023 г.)",
       "",

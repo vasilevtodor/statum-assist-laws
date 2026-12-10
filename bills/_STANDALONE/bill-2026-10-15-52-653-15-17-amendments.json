@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-11-29T21:44:54.357Z",
+    "validatedAt": "2026-12-10T16:18:36.791Z",
     "totalOperations": 2,
     "appliedOperations": 0,
     "skippedOperations": [
@@ -235,13 +235,8 @@
       },
       {
         "sourceSection": "§ 50",
-        "kind": "unsupported-operation",
-        "detail": "Изменение на ал. 1 в Закона за защита на растенията относно пускането на пазара на амониево-нитратни торове и уведомяването на МВР."
-      },
-      {
-        "sourceSection": "§ 50",
         "kind": "incomplete-coverage",
-        "detail": "се изменя"
+        "detail": "ZZR"
       },
       {
         "sourceSection": "§ 51",

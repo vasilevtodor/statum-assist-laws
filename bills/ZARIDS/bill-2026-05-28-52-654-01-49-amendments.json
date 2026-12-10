@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-08T14:06:15.059Z",
+    "validatedAt": "2026-12-10T17:03:20.803Z",
     "totalOperations": 8,
     "appliedOperations": 8,
     "skippedOperations": []
@@ -49,9 +49,9 @@
       "newText": "",
       "description": "Отменя чл. 6, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "c85f307233f381699e621f9f61090d3987841ddb90127264745279147104c7e9",
-      "afterHash": "ea14a6cec025d5f3ee4cb95ebec24a5ddaf79bdd19c76cb99fd89dfd4631cd70",
       "matchCount": 1,
+      "beforeHash": "b48aee7627f6f5899be8fcd21c6a4e2139fd86bc016e561477704ab6ef3b9671",
+      "afterHash": "07ad8023f63dd96082bac56e98436d90a71aefd852e6cab9b8d57b7c09897310",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -89,9 +89,9 @@
       "quotes": [
         "2"
       ],
-      "beforeHash": "ea14a6cec025d5f3ee4cb95ebec24a5ddaf79bdd19c76cb99fd89dfd4631cd70",
-      "afterHash": "488c9eecd88270c09c9bb62a9ec202b30f69a9302ac96611313a25f887a46c10",
       "matchCount": 1,
+      "beforeHash": "07ad8023f63dd96082bac56e98436d90a71aefd852e6cab9b8d57b7c09897310",
+      "afterHash": "de78211fa7011efb9b2dbb3e9260ccf1220323875e600aedb8a0d3c053c3d398",
       "display": {
         "contextBefore": [
           "1. предлага мерки за оптимизация на контрола по спазването на закона, както и мерки за подобряване на взаимодействието между публичните институции, отговорни за прилагането му;"
@@ -135,9 +135,9 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "488c9eecd88270c09c9bb62a9ec202b30f69a9302ac96611313a25f887a46c10",
-      "afterHash": "7237d7079c8656e72ce1acf00170876a8dfdc77f4dd4ebddecfecc80b1892d36",
       "matchCount": 1,
+      "beforeHash": "de78211fa7011efb9b2dbb3e9260ccf1220323875e600aedb8a0d3c053c3d398",
+      "afterHash": "d70d1fef8e30664cdc464d977dcbfe9337065a4deacb7814ea89e67ed3643ea5",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -180,9 +180,9 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "7237d7079c8656e72ce1acf00170876a8dfdc77f4dd4ebddecfecc80b1892d36",
-      "afterHash": "5b25db1c46aa8e6b6d491c646bcdba6f4f8418c15e03464fd3a5c46bb7d6fba0",
       "matchCount": 1,
+      "beforeHash": "d70d1fef8e30664cdc464d977dcbfe9337065a4deacb7814ea89e67ed3643ea5",
+      "afterHash": "622c90cf013f31a18a3dfe73bb7a7fee588ad4f5ac724fd0effc7790f5917067",
       "display": {
         "contextBefore": [
           "4. (предишна т. 2 - ДВ, бр. 8 от 2023 г.) прави предложения за подобряване на съвместната работа на контролните органи по прилагането на закона;"
@@ -222,9 +222,9 @@
       "newText": "",
       "description": "Изменя чл. 4, ал. 1, т. 1",
       "quotes": [],
-      "beforeHash": "5b25db1c46aa8e6b6d491c646bcdba6f4f8418c15e03464fd3a5c46bb7d6fba0",
-      "afterHash": "8e47cb2915678099ddae68bdd7ec3aae43d15af60b45d0d843c01124af51a805",
       "matchCount": 1,
+      "beforeHash": "622c90cf013f31a18a3dfe73bb7a7fee588ad4f5ac724fd0effc7790f5917067",
+      "afterHash": "7a14929ac292a6ece04bd471332b3301e79b1c437b5ff1d6a899748e3470d5af",
       "display": {
         "contextBefore": [
           "**(1)** (Доп. - ДВ, бр. 8 от 2023 г.) Административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход, се осъществява от министъра на икономиката и индустрията, който:"
@@ -265,9 +265,9 @@
       "newText": "",
       "description": "Отменя чл. 4, ал. 1, т. 10",
       "quotes": [],
-      "beforeHash": "8e47cb2915678099ddae68bdd7ec3aae43d15af60b45d0d843c01124af51a805",
-      "afterHash": "1992b95cb479ab23eca6c1a0fe17b09f40957a1ecc27533749fa53b9283c8975",
       "matchCount": 1,
+      "beforeHash": "7a14929ac292a6ece04bd471332b3301e79b1c437b5ff1d6a899748e3470d5af",
+      "afterHash": "28c2976be2a487a44c5b33e43b983a911b54f9fed42f88b301cd0856309ee90c",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -301,9 +301,9 @@
       "newText": "",
       "description": "Изменя чл. 4, ал. 3",
       "quotes": [],
-      "beforeHash": "1992b95cb479ab23eca6c1a0fe17b09f40957a1ecc27533749fa53b9283c8975",
-      "afterHash": "e7d51a8658b8f445fa3c6c1e3d0a22a7164deed65fcc6cce8dc3d44da454e033",
       "matchCount": 1,
+      "beforeHash": "28c2976be2a487a44c5b33e43b983a911b54f9fed42f88b301cd0856309ee90c",
+      "afterHash": "2039a09f7d08db34b8801f7fff3fb5096b945d78f04a1f8db9cf9679948455b3",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -339,9 +339,9 @@
       "newText": "",
       "description": "Отменя глава четвърта \"а\"",
       "quotes": [],
-      "beforeHash": "e7d51a8658b8f445fa3c6c1e3d0a22a7164deed65fcc6cce8dc3d44da454e033",
-      "afterHash": "ad5c4c40b7a0bfc1a81741d6140257673b893585a77b0fb3d26ac6310bbf5442",
       "matchCount": 1,
+      "beforeHash": "2039a09f7d08db34b8801f7fff3fb5096b945d78f04a1f8db9cf9679948455b3",
+      "afterHash": "ad5c4c40b7a0bfc1a81741d6140257673b893585a77b0fb3d26ac6310bbf5442",
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -655,10 +655,6 @@
           "lines": [
             {
               "type": "delete",
-              "text": "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ"
-            },
-            {
-              "type": "delete",
               "text": "(Нов - ДВ, бр. 8 от 2023 г.)"
             },
             {
@@ -677,7 +673,6 @@
         }
       ],
       "originalLines": [
-        "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
         "",
         "(Нов - ДВ, бр. 8 от 2023 г.)",
         "",
@@ -1179,7 +1174,7 @@
           },
           {
             "type": "delete",
-            "text": "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ"
+            "text": "## Член 27а."
           },
           {
             "type": "delete",
@@ -2172,7 +2167,7 @@
       "",
       "## Глава четвърта \"а\".НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
       "",
-      "## Член 27а. НАЗНАЧАВАНЕ НА ОСОБЕН ТЪРГОВСКИ УПРАВИТЕЛ",
+      "## Член 27а.",
       "",
       "(Нов - ДВ, бр. 8 от 2023 г.)",
       "",
