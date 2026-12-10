@@ -15,6 +15,7 @@
     "закон за българската банка за развитие": "ZBBR",
     "закон за българската телеграфна агенция": "ZBTA",
     "закон за българския жестов език": "ZBJE",
+    "закон за българския червен кръст": "ZBQK",
     "закон за бюджета на държавното обществено осигуряване за 2025 г.": "ZBDOO",
     "закон за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закон за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
@@ -224,6 +225,7 @@
     "закона за българската банка за развитие": "ZBBR",
     "закона за българската телеграфна агенция": "ZBTA",
     "закона за българския жестов език": "ZBJE",
+    "закона за българския червен кръст": "ZBQK",
     "закона за бюджета на държавното обществено осигуряване за 2025 г.": "ZBDOO",
     "закона за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
@@ -464,6 +466,7 @@
     "zakon za balgarskata agentsiya po bezopasnost na hranite": "ZBABH",
     "zakon za balgarskata banka za razvitie": "ZBBR",
     "zakon za balgarskata telegrafna agentsiya": "ZBTA",
+    "zakon za balgarskiya cherven krast": "ZBQK",
     "zakon za balgarskiya zhestov ezik": "ZBJE",
     "zakon za bezmitnata targoviya": "ZBT",
     "zakon za borba s trafika na hora": "ZBTH",
@@ -657,6 +660,7 @@
     "zbje": "ZBJE",
     "zbnzk": "ZBNZK",
     "zbnzk2": "ZBNZK2",
+    "zbqk": "ZBQK",
     "zbt": "ZBT",
     "zbta": "ZBTA",
     "zbth": "ZBTH",
@@ -5125,6 +5129,7 @@
         }
       ]
     },
+    "ZBQK": {},
     "ZGMO": {
       "66": [
         {
