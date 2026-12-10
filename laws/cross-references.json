@@ -19,6 +19,7 @@
     "закон за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закон за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
     "закон за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закон за вероизповеданията": "ZV2",
     "закон за виното и спиртните напитки": "ZVSN",
     "закон за военната полиция": "ZVP",
     "закон за военните паметници": "ZVP2",
@@ -87,8 +88,10 @@
     "закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, свързаните с тях лица и техните действителни собственици": "ZIFODR",
     "закон за индустриалните паркове": "ZIP",
     "закон за инспектиране на труда": "ZIT",
+    "закон за информация относно необслужвани кредити": "ZINK",
     "закон за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества": "ZIKRSM",
     "закон за камарата на строителите": "ZKS",
+    "закон за камарите на архитектите и инженерите в инвестиционното проектиране": "ZKAIIP",
     "закон за киберсигурност": "ZK",
     "закон за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
     "закон за консултативен съвет за национална сигурност": "ZKSNS",
@@ -225,6 +228,7 @@
     "закона за бюджета на държавното обществено осигуряване за 2026 г.": "ZBDOO2",
     "закона за бюджета на националната здравноосигурителна каса за 2025 г.": "ZBNZK",
     "закона за бюджета на националната здравноосигурителна каса за 2026 г.": "ZBNZK2",
+    "закона за вероизповеданията": "ZV2",
     "закона за виното и спиртните напитки": "ZVSN",
     "закона за военната полиция": "ZVP",
     "закона за военните паметници": "ZVP2",
@@ -293,8 +297,10 @@
     "закона за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, свързаните с тях лица и техните действителни собственици": "ZIFODR",
     "закона за индустриалните паркове": "ZIP",
     "закона за инспектиране на труда": "ZIT",
+    "закона за информация относно необслужвани кредити": "ZINK",
     "закона за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества": "ZIKRSM",
     "закона за камарата на строителите": "ZKS",
+    "закона за камарите на архитектите и инженерите в инвестиционното проектиране": "ZKAIIP",
     "закона за киберсигурност": "ZK",
     "закона за компенсиране на разходите на потребителите за транспорт": "ZKRPT",
     "закона за консултативен съвет за национална сигурност": "ZKSNS",
@@ -506,6 +512,7 @@
     "zakon za hranite": "ZH2",
     "zakon za ikonomicheskite i finansovite otnosheniya s druzhestvata, registrirani v yurisdiktsii s preferentsialen danachen rezhim, kontroliranite ot tyah litsa i tehnite deystvitelni sobstvenitsi (zagl. izm. - dv, br. 48 ot 2016 g., v sila ot 01.07.2016 g.)": "ZIFODR",
     "zakon za industrialnite parkove": "ZIP",
+    "zakon za informatsiya otnosno neobsluzhvani krediti": "ZINK",
     "zakon za informirane i konsultirane s rabotnitsite i sluzhitelite v mnogonatsionalni predpriyatiya, grupi predpriyatiya i evropeyski druzhestva": "ZIKRSM",
     "zakon za inspektirane na truda": "ZIT",
     "zakon za iziskvaniyata za dostapnost na produkti i uslugi": "ZIDPU",
@@ -513,6 +520,7 @@
     "zakon za izpalnenie na nakazaniyata i zadarzhaneto pod strazha": "ZINZPS",
     "zakon za izpalnenie na reglament (es) 2019/125 na evropeyskiya parlament i na saveta ot 16 yanuari 2019 g. otnosno targoviyata s nyakoi stoki, koito biha mogli da badat izpolzvani s tsel izpalnenie na smartno nakazanie, iztezaniya ili drugi formi na zhestoko, nechoveshko ili unizitelno otnoshenie ili nakazanie": "ZIRE",
     "zakon za kamarata na stroitelite": "ZKS",
+    "zakon za kamarite na arhitektite i inzhenerite v investitsionnoto proektirane": "ZKAIIP",
     "zakon za kibersigurnost": "ZK",
     "zakon za kompensirane na razhodite na potrebitelite za transport": "ZKRPT",
     "zakon za konsultativen savet za natsionalna sigurnost": "ZKSNS",
@@ -621,6 +629,7 @@
     "zakon za ustroystvoto i zastroyavaneto na stolichnata obshtina": "ZUZSO",
     "zakon za vavezhdane na evroto v republika balgariya": "ZVERB",
     "zakon za vazstanovyavane na nadvnesen aktsiz za upotrebyavani avtomobili": "ZVNAUA",
+    "zakon za veroizpovedaniyata": "ZV2",
     "zakon za vinoto i spirtnite napitki": "ZVSN",
     "zakon za voennata politsiya": "ZVP",
     "zakon za voennite pametnitsi": "ZVP2",
@@ -697,12 +706,14 @@
     "zifodr": "ZIFODR",
     "zikkbk": "ZIKKBK",
     "zikrsm": "ZIKRSM",
+    "zink": "ZINK",
     "zinzps": "ZINZPS",
     "zip": "ZIP",
     "zire": "ZIRE",
     "zit": "ZIT",
     "zk": "ZK",
     "zk2": "ZK2",
+    "zkaiip": "ZKAIIP",
     "zki": "ZKI",
     "zkkk": "ZKKK",
     "zknip": "ZKNIP",
@@ -809,6 +820,7 @@
     "zutoss": "ZUTOSS",
     "zuze": "ZUZE",
     "zuzso": "ZUZSO",
+    "zv2": "ZV2",
     "zverb": "ZVERB",
     "zvnaua": "ZVNAUA",
     "zvp": "ZVP",
@@ -1744,6 +1756,10 @@
         {
           "lawCode": "ZBNZK2",
           "article": "8"
+        },
+        {
+          "lawCode": "ZV2",
+          "article": "40"
         },
         {
           "lawCode": "ZDBRB",
@@ -4030,6 +4046,12 @@
       ]
     },
     "ZRB": {
+      "3": [
+        {
+          "lawCode": "ZKAIIP",
+          "article": "36"
+        }
+      ],
       "6": [
         {
           "lawCode": "ZTRRUL",
@@ -4662,6 +4684,18 @@
         }
       ]
     },
+    "ZINK": {
+      "3": [
+        {
+          "lawCode": "ZDRDOP",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZDRDOP",
+          "article": "26"
+        }
+      ]
+    },
     "ZOMRB": {
       "11": [
         {
@@ -5033,6 +5067,24 @@
         {
           "lawCode": "ZMDVIP",
           "article": "28"
+        }
+      ]
+    },
+    "ZV2": {
+      "8": [
+        {
+          "lawCode": "ZPUO",
+          "article": "324"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZSPIRP",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
         }
       ]
     },

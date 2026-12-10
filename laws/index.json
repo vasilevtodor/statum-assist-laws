@@ -21,7 +21,7 @@
       "Civil Procedure Code"
     ],
     "latestDate": "2026-10-06",
-    "versionCount": 63
+    "versionCount": 65
   },
   {
     "code": "IK",
@@ -657,6 +657,16 @@
     "versionCount": 4
   },
   {
+    "code": "ZINK",
+    "bgCode": "ЗИНК",
+    "title": "Закон за информация относно необслужвани кредити",
+    "aliases": [
+      "Zakon Za Informatsiya Otnosno Neobsluzhvani Krediti"
+    ],
+    "latestDate": "2006-01-01",
+    "versionCount": 4
+  },
+  {
     "code": "ZINZPS",
     "bgCode": "ЗИНЗПС",
     "title": "Закон за изпълнение на наказанията и задържането под стража",
@@ -715,6 +725,16 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 18
+  },
+  {
+    "code": "ZKAIIP",
+    "bgCode": "ЗКАИИП",
+    "title": "Закон за камарите на архитектите и инженерите в инвестиционното проектиране",
+    "aliases": [
+      "Zakon Za Kamarite Na Arhitektite I Inzhenerite V Investitsionnoto Proektirane"
+    ],
+    "latestDate": "2025-10-17",
+    "versionCount": 15
   },
   {
     "code": "ZKI",
@@ -1454,7 +1474,7 @@
       "Zakon Za Protivodeystvie Na Terorizma"
     ],
     "latestDate": "2026-07-21",
-    "versionCount": 10
+    "versionCount": 11
   },
   {
     "code": "ZPUGDV",
@@ -1634,7 +1654,7 @@
       "Zakon Za Sadebnata Vlast"
     ],
     "latestDate": "2026-11-02",
-    "versionCount": 95
+    "versionCount": 97
   },
   {
     "code": "ZSVDZN",
@@ -1785,6 +1805,16 @@
     ],
     "latestDate": "2018-04-10",
     "versionCount": 9
+  },
+  {
+    "code": "ZV2",
+    "bgCode": "ЗВ",
+    "title": "Закон за вероизповеданията",
+    "aliases": [
+      "Zakon Za Veroizpovedaniyata"
+    ],
+    "latestDate": "2026-10-01",
+    "versionCount": 18
   },
   {
     "code": "ZVERB",
