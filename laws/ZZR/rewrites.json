@@ -90,5 +90,9 @@
   {
     "date": "2026-02-03",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-02-03",
+    "reason": "The name of a chapter no longer stands a second time as the title of its first article (чл. 143о): the act that created the chapter prints its name above the article, and the article has no title. Only those lines change."
   }
 ]

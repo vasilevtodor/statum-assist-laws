@@ -20,72 +20,156 @@
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2019-11-29",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2020-03-22",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-03-22",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2020-08-21",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2020-08-21",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2021-02-12",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-02-12",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2021-03-12",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2021-03-12",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2022-02-25",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-02-25",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2022-07-08",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2022-07-08",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2023-01-25",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-01-25",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2023-03-01",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2023-03-01",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2023-07-28",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-07-28",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2023-08-04",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2023-08-04",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2023-10-06",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-10-06",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2023-10-10",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2023-10-10",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2024-09-17",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2024-09-17",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2025-06-17",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2025-06-17",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2025-07-04",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2025-07-04",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2025-07-04",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2026-01-01",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2026-01-01",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2026-02-10",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-02-10",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-02-10",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2026-03-10",
@@ -96,19 +180,59 @@
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2026-03-10",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-03-10",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2026-06-05",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-06-05",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-06-05",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   },
   {
     "date": "2026-07-07",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2026-07-07",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-07-07",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2026-07-24",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
+    "date": "2026-07-24",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-07-24",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
+  },
+  {
     "date": "2026-08-07",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Глава двадесет и първа \"г\" is restored above чл. 227ц, as ДВ 54/2025 creates it (\"В дял седми се създава глава двадесет и първа „г“ с чл. 227ц\"); its name had stood as the title of чл. 227ц. Only those lines change."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Rebuilt from the State Gazette with every amending act applied as printed. ДВ 83/2019 (in force 22.10.2019) and ДВ 99/2025 (in force 21.11.2025, its parts on their own days) had been missing from the stored text until 22.03.2020 and 05.06.2026; the heading of глава двадесет и първа \"г\" (ДВ 54/2025 § 13, т. 14) and the second sentence of the name of дял седми (т. 13) are written; ДВ 25/2022 § 64 is read as meant (errata.json). Every other word difference was checked against its act: the rebuild follows the act."
   }
 ]
