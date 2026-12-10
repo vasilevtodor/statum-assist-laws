@@ -294,13 +294,17 @@
     },
     {
       "date": "2022-04-26",
-      "path": "versions/2022-04-26.md",
-      "diff_from_prev": "diffs/2021-10-15_to_2022-04-26.diff"
+      "path": "versions/2022-04-26.md"
+    },
+    {
+      "date": "2022-07-26",
+      "path": "versions/2022-07-26.md",
+      "diff_from_prev": "diffs/2022-04-26_to_2022-07-26.diff"
     },
     {
       "date": "2022-08-05",
       "path": "versions/2022-08-05.md",
-      "diff_from_prev": "diffs/2022-04-26_to_2022-08-05.diff"
+      "diff_from_prev": "diffs/2022-07-26_to_2022-08-05.diff"
     },
     {
       "date": "2023-06-02",
@@ -381,6 +385,11 @@
       "date": "2026-06-30",
       "path": "versions/2026-06-30.md",
       "diff_from_prev": "diffs/2026-06-05_to_2026-06-30.diff"
+    },
+    {
+      "date": "2026-08-01",
+      "path": "versions/2026-08-01.md",
+      "diff_from_prev": "diffs/2026-06-30_to_2026-08-01.diff"
     }
   ]
 }
