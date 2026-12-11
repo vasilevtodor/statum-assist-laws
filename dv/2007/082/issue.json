@@ -1,0 +1,386 @@
+{
+  "number": 82,
+  "year": 2007,
+  "publishedAt": "2007-10-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4246",
+      "title": "Закон за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4246",
+      "textSha256": "871485bde7a5c583b028ae26185353d2595565f5333f817f368d02de5cddc580",
+      "path": "materials/4246.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4280",
+      "title": "Указ № 308 за награждаване на г-н Дейвид Уелч - заместник-държавен секретар на Съединените американски щати, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4281",
+      "title": "Указ № 309 за награждаване на г-н Джефри ван Орден - депутат в Европейския парламент и докладчик за Република България, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4282",
+      "title": "Указ № 310 за награждаване на г-жа Катрин Ги-Кен - депутат в Европейския парламент и съпредседател на Съвместния парламентарен комитет “Европейски съюз - България”, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4283",
+      "title": "Указ № 311 за награждаване на г-н Тони Лойд - депутат в Парламентарната асамблея на Съвета на Европа, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4284",
+      "title": "Указ № 312 за награждаване на г-н Ханс-Герт Пьотеринг - председател на Европейския парламент, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4247",
+      "title": "Указ № 273 за награждаване на Нейно Величество Силвия - Кралица на Швеция, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4247",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4248",
+      "title": "Указ № 274 за награждаване на Нейно Кралско Височество Виктория - Кронпринцеса на Швеция, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4248",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4249",
+      "title": "Указ № 275 за награждаване на Негово Кралско Височество Карл Филип - Принц на Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4250",
+      "title": "Указ № 276 за награждаване на Нейно Кралско Височество Маделен - Принцеса на Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4250",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4251",
+      "title": "Указ № 277 за награждаване на Негово Превъзходителство г-н Ингемар Елиасон - маршал на Кралството, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4252",
+      "title": "Указ № 278 за награждаване на графиня Алис Троле-Вахтмайстер - главна дворцова дама, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4252",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4253",
+      "title": "Указ № 279 за награждаване на г-н Ларш-Ялмар Виде - първи маршал на Кралския двор, с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4253",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4254",
+      "title": "Указ № 280 за награждаване на баронеса Кирстине фон Бликсен-Финеке - първа дворцова дама, с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4254",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4255",
+      "title": "Указ № 281 за награждаване на генерал-лейтенант Мертил Мелин - началник на Кралските конюшни, с орден “Стара планина” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4255",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4256",
+      "title": "Указ № 282 за награждаване на генерал-майор Хокан Петерсон - началник на Военния кабинет на Негово Величество, с орден “Стара планина” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4257",
+      "title": "Указ № 283 за награждаване на баронеса Кристина фон Шверин - придворна дама, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4258",
+      "title": "Указ № 284 за награждаване на г-н Свен Ерик Рагнар - Лорд Чембърлейн, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4259",
+      "title": "Указ № 285 за награждаване на вицеадмирал Йорген Ериксон - адютант на Негово Величество, с орден “Мадарски конник” първа степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4260",
+      "title": "Указ № 286 за награждаване на д-р Ян Йостергрен - първи личен лекар на Негово Величество, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4261",
+      "title": "Указ № 287 за награждаване на подполковник Ханс Норлен - инспектор в Кралския двор, с орден “Мадарски конник” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4262",
+      "title": "Указ № 288 за награждаване на капитан III ранг Ханс Торнерйелм - адютант на Негово Величество Краля на Швеция, с орден “Мадарски конник” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4263",
+      "title": "Указ № 289 за награждаване на подполковник Рикард Бек-Фриис Хел - главен церемониалмайстор в Кралския двор, с орден “Мадарски конник” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4263",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4264",
+      "title": "Указ № 290 за награждаване на г-н Морган Герле - прессекретар в Кралския двор, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4264",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4265",
+      "title": "Указ № 291 за награждаване на г-н Бертил Рут - извънреден и пълномощен посланик на Кралство Швеция в Република България, с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4265",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4266",
+      "title": "Указ № 292 за награждаване на г-н Херман аф Троле - началник на Протокола на Министерството на външните работи на Кралство Швеция, с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4266",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4267",
+      "title": "Указ № 293 за награждаване на г-н Андерш Настрьом - заместник-началник на Протокола на Министерството на външните работи на Кралство Швеция, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4267",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4268",
+      "title": "Указ № 294 за награждаване на г-жа Мариане Норби - заместник-директор на Протокола на Министерството на външните работи на Кралство Швеция, с орден “Мадарски конник” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4268",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4269",
+      "title": "Указ № 295 за награждаване на г-н Пер Вестерберг - председател на Парламента на Кралство Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4269",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4270",
+      "title": "Указ № 296 за награждаване на г-н Фредрик Райнфелд - министър-председател на Кралство Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4271",
+      "title": "Указ № 297 за награждаване на г-н Карл Билт - министър на външните работи на Кралство Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4272",
+      "title": "Указ № 298 за награждаване на г-н Стен Толгфорш - министър на отбраната на Кралство Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4273",
+      "title": "Указ № 299 за награждаване на г-жа Ева Бьорлинг - министър на външната търговия на Кралство Швеция, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4274",
+      "title": "Указ № 300 за награждаване на г-жа Елисабет Анестад - главен полицейски интендант, с орден “Мадарски конник” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4275",
+      "title": "Указ № 301 за награждаване на г-н Бенгт Густавсон - полицейски интендант, с орден “Мадарски конник” втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4276",
+      "title": "Указ № 304 за награждаване на г-жа Ангела Меркел - канцлер на Федерална република Германия, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4277",
+      "title": "Указ № 305 за награждаване на г-н Тони Блеър - бивш премиер на Обединеното кралство Великобритания и Северна Ирландия, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4278",
+      "title": "Указ № 306 за награждаване на г-н Жозе Мануел Барозу - председател на Европейската комисия, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4279",
+      "title": "Указ № 307 за награждаване на г-жа Кондолиза Райс - държавен секретар на Съединените американски щати, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4285",
+      "title": "Решение № 641 от 4 октомври 2007 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - доломити и доломитни варовици, от находище “Студена - кариера ГУСВ”, с. Студена, община Перник, област Перник, на Държавно предприятие “Строителство и възстановяване” - София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4286",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 1998 г. за фитосанитарен контрол",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4287",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 2006 г. за максимално допустимите концентрации на нежелани субстанции и продукти във фуражите",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4288",
+      "title": "Наредба за изменение и допълнение на Наредба № 82 от 2006 г. за защитените зони в Европейската общност, изложени на особен фитосанитарен риск",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4289",
+      "title": "Наредба за изменение и допълнение на Наредба № 7 от 2001 г. за откриване, преобразуване, промени и закриване на частни детски градини и училища",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4290",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2003 г. за условията и реда за отпускане на целеви помощи за отопление",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4290",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4291",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2003 г. за проспектите при публично предлагане на ценни книжа и за разкриването на информация от публичните дружества и другите емитенти на ценни книжа",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4291",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4292",
+      "title": "Решение № 393 от 8 октомври 2007 г. за обявяване за избран за народен представител в 15. многомандатен избирателен район - Плевен, Александър Христов Филипов от листата на Национално движение Симеон Втори (НДСВ) на мястото на Анелия Йорданова Мингова",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4292",
+      "targetLawCodes": []
+    }
+  ]
+}

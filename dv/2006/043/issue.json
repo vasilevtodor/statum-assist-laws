@@ -1,0 +1,190 @@
+{
+  "number": 43,
+  "year": 2006,
+  "publishedAt": "2006-05-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1934",
+      "title": "Закон за ратифициране на Годишното финансово споразумение за 2005 г. между Република България и Комисията на Европейските общности от името на Европейската общност по Програма САПАРД (Специална присъединителна програма за развитие на земеделието и селските райони в Република България)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1934",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1935",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Европейската общност и България за изменение на Меморандума за разбирателство относно участието на България в многогодишната програма на Общността за действия в енергийния сектор “Интелигентна енергия -­ Европа” (2003 -­ 2006)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1936",
+      "title": "Решение за приемане на актуализирани Национална стратегия и План за действие за въвеждане на информационните и комуникационните технологии в българските училища",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1937",
+      "title": "Решение за приемане на актуализиран План за по-пълно обхващане на учениците в задължителна училищна възраст",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1938",
+      "title": "Решение за преименуване на Държавната музикална академия “Проф. Панчо Владигеров” в Национална музикална академия “Проф. Панчо Владигеров”",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1938",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1930",
+      "title": "Закон за изменение и допълнение на Валутния закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1930",
+      "textSha256": "51fa04273121e417cdaf3b6ef3ac5500cf3de5f43348331ab44c403f05a23fa3",
+      "path": "materials/1930.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1931",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1931",
+      "textSha256": "1fe497aca8013acc505577c46b953a1378ccc275ea022c720ad383495dde9802",
+      "path": "materials/1931.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "1932",
+      "title": "Закон за ратифициране на актовете на XXIII конгрес на Всемирния пощенски съюз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1932",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1933",
+      "title": "Закон за ратифициране на изменение на Устава на Организацията за Черноморско икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1933",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1939",
+      "title": "Указ № 214 за насрочване на частичен избор за кмет на кметство Болярци, община Садово, област Пловдив, на 8 юли 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1939",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1940",
+      "title": "Постановление № 111 от 15 май 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1940",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1941",
+      "title": "Постановление № 112 от 15 май 2006 г. за приемане на Наредба за означаване вида на материалите, използвани в основните части на обувките",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1942",
+      "title": "Постановление № 113 от 15 май 2006 г. за приемане на Наредба за етикетиране на аерозолните флакони и изискванията към тях",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1951",
+      "title": "Наредба № 5 от 20 април 2006 г. за осигуряване на здравословни и безопасни условия на труд на работниците по срочно трудово правоотношение или временно трудово правоотношение",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1951",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1943",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността и организацията на работа на Център “Фонд за лечение на деца”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1944",
+      "title": "Наредба № 45 от 20 април 2006 г. за здравните изисквания при придвижване на еднокопитни животни между Република България и държавите -­ членки на Европейския съюз, и внасянето от трети страни",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1944",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1945",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Комисията за защита на конкуренцията",
+      "issuer": "Комисия за защита на конкуренцията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1946",
+      "title": "Наредба № 46 от 20 април 2006 г. за общите ветеринарномедицински изисквания при внасяне на суровини и храни от животински произход",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1947",
+      "title": "Наредба № 47 от 20 април 2006 г. за изискванията към граничните инспекционни ветеринарни пунктове и условията и реда за провеждане на граничен инспекционен ветеринарен контрол",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1947",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1948",
+      "title": "Наредба № 1 от 9 май 2006 г. за условията и реда за лицензиране на зоологическите градини",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1948",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1949",
+      "title": "Наредба № 1 от 5 май 2006 г. за утвърждаване на Методика за определяне на допустимите загуби на вода във водоснабдителните системи",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1949",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1950",
+      "title": "Наредба № 2 от 8 май 2006 г. за условията и реда за начисляване и разходване на средствата за премахване на незаконно строителство, за развитие на материалната база, за повишаване на квалификацията и за стимулиране на служителите на Дирекцията за национален строителен контрол",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1950",
+      "targetLawCodes": []
+    }
+  ]
+}

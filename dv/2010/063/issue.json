@@ -1,0 +1,102 @@
+{
+  "number": 63,
+  "year": 2010,
+  "publishedAt": "2010-08-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "35522",
+      "title": "Закон за изменение на Закона за управление на отпадъците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35522",
+      "textSha256": "02a35bcc2dcce5497bbb2b3f339f5bd055eef71e73c07ae8d391407d6ca18287",
+      "path": "materials/35522.md",
+      "targetLawCodes": [
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "35537",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35537",
+      "textSha256": "25a654c342a52a034dc330a5725159d72a8f52998ed6301d8db7fec21e176cc3",
+      "path": "materials/35537.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "35538",
+      "title": "Закон за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35538",
+      "textSha256": "b3c7b47aa13f6873e6395202d2c547ab2c3eefa8657a1b782b2c84d14113fa50",
+      "path": "materials/35538.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35543",
+      "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35543",
+      "textSha256": "95b6e2f00a22598f3ead0ea63d148677726b14a7f5763d84a332a91baa87ff1b",
+      "path": "materials/35543.md",
+      "targetLawCodes": [
+        "ZGV"
+      ]
+    },
+    {
+      "idMat": "35739",
+      "title": "Постановление № 164 от 5 август 2010 г. за изменение на Постановление № 88 на Министерския съвет от 2010 г. за определяне на първостепенния и второстепенните разпоредители с бюджетни кредити в Министерството на правосъдието",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35739",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35776",
+      "title": "Постановление № 165 от 6 август 2010 г. за изменение и допълнение на Правилника за прилагане на Закона за отбраната и въоръжените сили на Република България, приет с Постановление № 46 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35776",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35661",
+      "title": "Споразумение между правителството на Република България и правителството на Република Индонезия за освобождаване от визи на притежателите на дипломатически и служебни паспорти",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35724",
+      "title": "Наредба № 33 от 2 август 2010 г. за утвърждаване на медицински стандарт „Нервни болести“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35763",
+      "title": "Наредба за допълнение на Наредба № 34 от 2005 г. за реда за заплащане от републиканския бюджет на лечението на български граждани за заболявания, извън обхвата на задължителното здравно осигуряване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35763",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34221",
+      "title": "Наредба № 23 от 11 юни 2010 г. за придобиване на квалификация по професията „Техник-механизатор“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34221",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "number": 10,
+  "year": 2000,
+  "publishedAt": "2000-02-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200001001",
+      "title": "Закон за защита от вредното въздействие на химичните вещества, препарати и продукти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "39bc31db95e107a6a6ef32d5a042bd7382c776c12599baf1e398a3cc515d9352",
+      "path": "materials/99200001001.md"
+    },
+    {
+      "idMat": "99200001002",
+      "title": "Закон за ратифициране на Споразумението между Република България и НАТО за участието на Република България в КФОР и на Споразумението между Република България и НАТО за финансовите условия за участие на Република България в КФОР",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200001003",
+      "title": "Закон за изменение и допълнение на Закона за лекарствените средства и аптеките в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOOS"
+      ],
+      "textSha256": "3313965fab10254cb39b946f95496de85534bc4ac33a2a42fe3f4c79d0a901a0",
+      "path": "materials/99200001003.md"
+    },
+    {
+      "idMat": "99200001004",
+      "title": "Закон за изменение на Закона за далекосъобщенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "da211cc062a74eecf5fa5e793d630bc3473a09b766c83589788c643985f51fa2",
+      "path": "materials/99200001004.md"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "number": 80,
+  "year": 2010,
+  "publishedAt": "2010-10-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "37522",
+      "title": "Закон за ратифициране на Споразумението между държавите - членки на Европейския съюз, Кралство Норвегия, Конфедерация Швейцария, Управляващия орган и Сертифициращия орган за изпълнението на Оперативна програма за междурегионално сътрудничество „ИНТЕРРЕГ IVC“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37521",
+      "title": "Закон за ратифициране на Протокола за изменение на Протокола относно преходните разпоредби, приложен към Договора за Европейския съюз, към Договора за функционирането на Европейския съюз и към Договора за създаване на Европейската общност за атомна енергия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37664",
+      "title": "Закон за изменение и допълнение на Закона за прилагане на Общите организации на пазарите на земеделски продукти на Европейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37664",
+      "textSha256": "40fbb3ae6e967cf6526c3c2b26fb9c11507d7d1eb15e6cbc816669b803f7ed8d",
+      "path": "materials/37664.md",
+      "targetLawCodes": [
+        "ZH2",
+        "ZMGO"
+      ]
+    },
+    {
+      "idMat": "37665",
+      "title": "Закон за изменение и допълнение на Закона за безопасно използване на ядрената енергия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37665",
+      "textSha256": "26557198f200c50706d0542f4d5f96f8da293b00359d5d5e81afc8a956457dd1",
+      "path": "materials/37665.md",
+      "targetLawCodes": [
+        "ZBIYE",
+        "ZOOS",
+        "ZTIP"
+      ]
+    },
+    {
+      "idMat": "37666",
+      "title": "Закон за допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37666",
+      "textSha256": "49dd874e72b155f39a4802fe064d53336d613d62849b3ba648a86332ad68c1c4",
+      "path": "materials/37666.md",
+      "targetLawCodes": [
+        "ZDANS"
+      ]
+    },
+    {
+      "idMat": "37843",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37843",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37929",
+      "title": "Решение по предложение за гласуване недоверие на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37844",
+      "title": "Указ № 275 за назначаване на Марин Райков Николов - извънреден и пълномощен посланик на Република България във Френската република, и за извънреден и пълномощен посланик на Република България в Княжество Монако със седалище в Париж",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37844",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37824",
+      "title": "Указ № 279 за освобождаване на бригаден генерал Милко Тодоров Чулев от длъжността заместник главен инс­пек­тор на Министерството на отбраната",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37825",
+      "title": "Указ № 280 за награждаване на Минчо Николаев Минчев с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37825",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37812",
+      "title": "Решение № 10 от 28 септември 2010 г. по конституционно дело № 10 от 2010 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37812",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37763",
+      "title": "Постановление № 224 от 4 октомври 2010 г. за изменение и допълнение на Правилника за прилагане на Закона за лова и опазване на дивеча, приет с Постановление № 151 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37763",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37753",
+      "title": "Постановление № 225 от 5 октомври 2010 г. за приемане на Правилник за устройството и дейността на Държавно предприятие „Фонд затворно дело“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37753",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37783",
+      "title": "Постановление № 226 от 5 октомври 2010 г. за приемане на Наредба за определяне на критериите за степента на риска при участие в операции и мисии извън територията на страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37743",
+      "title": "Решение № 718 от 4 октомври 2010 г. за издаване на разрешение за търсене и проучване на суров нефт и природен газ - подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в Блок 1-11 Вранино, разположен в област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37743",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37744",
+      "title": "Решение № 719 от 4 октомври 2010 г. за предоставяне на концесия за добив на природен газ - подземни богатства по чл. 2, ал. 1, т. 3 от Закона за подземните богатства, в находище „Калиакра“, разположено в континенталния шелф и в изключителната икономическа зона на Република България в Черно море",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37744",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37682",
+      "title": "Наредба № 38 от 28 септември 2010 г. за придобиване на квалификация по професията „Организатор в дърво­обработването и производството на мебели“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "37723",
+      "title": "Наредба № 39 от 28 септември 2010 г. за придобиване на квалификация по професията „Оператор в дървообработването“",
+      "issuer": "Министерство на образованието, младежта и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37723",
+      "targetLawCodes": []
+    }
+  ]
+}

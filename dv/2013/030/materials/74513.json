@@ -2,7 +2,9 @@
   "idMat": "74513",
   "title": "Решение № 1 от 12 март 2013 г. по конституционно дело № 5 от 2012 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=74513",
+  "textSha256": "84db77ba5d5c7834f764231fd8ea3b0a795c89c3a43d06246ffc42c6b00e3c6f",
+  "path": "materials/74513.md",
   "targetLawCodes": []
 }
