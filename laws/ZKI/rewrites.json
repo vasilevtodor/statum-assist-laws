@@ -624,12 +624,20 @@
     "reason": "Rebuilt from the State Gazette again with the current reader: two directorates are joined by „и“ as ДВ 14/2015 prints it (not „и/или“), § 4а stands in the additional provisions where ДВ 67/2026 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
+    "date": "2026-01-01",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
+  },
+  {
     "date": "2026-02-10",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Corrected from the State Gazette: the words ДВ 70/2024 puts at the start of the lead-in of чл. 79, ал. 3 had been put at the start of its т. 1. Nothing else changes. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2026-02-10",
     "reason": "Rebuilt from the State Gazette again with the current reader: two directorates are joined by „и“ as ДВ 14/2015 prints it (not „и/или“), § 4а stands in the additional provisions where ДВ 67/2026 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-02-10",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
   },
   {
     "date": "2026-03-10",
@@ -644,12 +652,20 @@
     "reason": "Rebuilt from the State Gazette again with the current reader: two directorates are joined by „и“ as ДВ 14/2015 prints it (not „и/или“), § 4а stands in the additional provisions where ДВ 67/2026 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
+    "date": "2026-03-10",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
+  },
+  {
     "date": "2026-06-05",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Corrected from the State Gazette: the words ДВ 70/2024 puts at the start of the lead-in of чл. 79, ал. 3 had been put at the start of its т. 1. Nothing else changes. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2026-06-05",
     "reason": "Rebuilt from the State Gazette again with the current reader: two directorates are joined by „и“ as ДВ 14/2015 prints it (not „и/или“), § 4а stands in the additional provisions where ДВ 67/2026 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2026-06-05",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
   },
   {
     "date": "2026-07-24",
@@ -662,6 +678,10 @@
   {
     "date": "2026-07-24",
     "reason": "The name of a chapter no longer stands a second time as the title of its first article (чл. 151б): the act that created the chapter prints its name above the article, and the article has no title. Only those lines change."
+  },
+  {
+    "date": "2026-07-24",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
   },
   {
     "date": "2026-08-07",
@@ -680,6 +700,10 @@
     "reason": "The name of a chapter no longer stands a second time as the title of its first article (чл. 151б): the act that created the chapter prints its name above the article, and the article has no title. Only those lines change."
   },
   {
+    "date": "2026-08-07",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
+  },
+  {
     "date": "2027-01-11",
     "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Corrected from the State Gazette: the words ДВ 70/2024 puts at the start of the lead-in of чл. 79, ал. 3 had been put at the start of its т. 1. Nothing else changes. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
@@ -690,5 +714,9 @@
   {
     "date": "2027-01-11",
     "reason": "The name of a chapter no longer stands a second time as the title of its first article (чл. 151б): the act that created the chapter prints its name above the article, and the article has no title. Only those lines change."
+  },
+  {
+    "date": "2027-01-11",
+    "reason": "ДВ 99/2025 § 67 is read as the act dates it: т. 1 (чл. 1, ал. 2, т. 3 and 4) from its publication, 21.11.2025, and т. 2 (the repeal of т. 3 and 4, by its rewrite of ДВ 70/2024 § 1, т. 2) from 01.01.2026, § 70. The version of 21.11.2025 is added; in the later versions only the notes of т. 3 and 4 change. errata.json no longer reads т. 1 in ал. 3."
   }
 ]
