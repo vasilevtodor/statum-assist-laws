@@ -1,13 +1,13 @@
 {
   "counts": {
-    "not-in-law": 42,
+    "not-in-law": 48,
     "already-there": 9,
     "ambiguous": 1,
     "unclear-renumbering": 3,
     "unclear-change": 17,
     "unread": 12,
     "untracked-law": 6,
-    "new-act": 45
+    "new-act": 43
   },
   "items": [
     {
@@ -273,6 +273,78 @@
       "kind": "not-in-law",
       "description": "Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2",
       "reason": "Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2: word-level target not found; refusing to replace the whole provision"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1",
+      "reason": "Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1: structured target not found"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2",
+      "reason": "Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2: structured target not found"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4",
+      "reason": "Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4: structured target not found"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6",
+      "reason": "Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6: structured target not found"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7",
+      "reason": "Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7: structured target not found"
+    },
+    {
+      "law": "ZDAS",
+      "bill": "2026-10-14-52-654-01-162",
+      "signature": "52-654-01-162",
+      "submitted": "2026-10-14",
+      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
+      "url": "https://www.parliament.bg/bg/bills/ID/167592",
+      "section": "§ 3",
+      "kind": "not-in-law",
+      "description": "Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10",
+      "reason": "Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10: structured target not found"
     },
     {
       "law": "ZDDS",
@@ -1038,30 +1110,6 @@
       "title": "Законопроект за бюджета на Националната здравноосигурителна каса за 2026 г.",
       "url": "https://www.parliament.bg/bg/bills/ID/167155",
       "section": "§ 16",
-      "kind": "new-act",
-      "description": "the law the § changes is not named",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "_STANDALONE",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 1",
-      "kind": "new-act",
-      "description": "the law the § changes is not named",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "_STANDALONE",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
       "kind": "new-act",
       "description": "the law the § changes is not named",
       "reason": "incomplete-coverage"

@@ -1,17 +1,17 @@
 # What the stored bills could not do
 
-135 items in 35 bills.
+139 items in 35 bills.
 
 | Kind | Items |
 |---|---|
-| Words or places the law does not have (slips of the bill) | 42 |
+| Words or places the law does not have (slips of the bill) | 48 |
 | Already in the law | 9 |
 | Ambiguous: the words stand more than once | 1 |
 | Renumbering the bill does not spell out | 3 |
 | Change the bill does not spell out | 17 |
 | Clauses no operation reads | 12 |
 | Laws that are not tracked | 6 |
-| §§ of new acts (no law named; expected) | 45 |
+| §§ of new acts (no law named; expected) | 43 |
 
 ## Words or places the law does not have (slips of the bill)
 
@@ -27,6 +27,12 @@
 | KZ | [52-654-01-138](https://www.parliament.bg/bg/bills/ID/167553) | § 4 | Добавя „банкова сметка“ след „адреса са кореспонденция“ в чл. 617, ал. 2 | Добавя „банкова сметка“ след „адреса са кореспонденция“ в чл. 617, ал. 2: expected exactly one normalized target match for "адреса са кореспонденция", found 0 |
 | KZ | [52-654-01-138](https://www.parliament.bg/bg/bills/ID/167553) | § 4 | Изменя чл. 617, ал. 4 | Изменя чл. 617, ал. 4: expected exactly one normalized target match for "застрахователни", found 0 |
 | ZDA | [52-602-01-54](https://www.parliament.bg/bg/bills/ID/167608) | § 34 | Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2 | Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2: word-level target not found; refusing to replace the whole provision |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1 | Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1: structured target not found |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2 | Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2: structured target not found |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4 | Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4: structured target not found |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6 | Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6: structured target not found |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7 | Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7: structured target not found |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10 | Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10: structured target not found |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 14 | Изменя чл. 79, ал. 4 | Изменя чл. 79, ал. 4: expected exactly one normalized target match for "дневника за продажбите и", found 0 |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 49 | Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1 | Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1: word-level target not found; refusing to replace the whole provision |
 | ZH | [52-654-01-130](https://www.parliament.bg/bg/bills/ID/167536) | § 2 | Заменя „в радио и телевизионни програми“ с „в аудио-визуални медийни услуги и радиоуслуги по смисъла на Закона…“ в чл. 10, ал. 1, т. 1 | Заменя „в радио и телевизионни програми“ с „в аудио-визуални медийни услуги и радиоуслуги по смисъла на Закона…“ в чл. 10, ал. 1, т. 1: word-level target not found; refusing to replace the whole provision |
@@ -144,8 +150,6 @@
 |---|---|---|---|---|
 | _STANDALONE | [52-602-01-17](https://www.parliament.bg/bg/bills/ID/167155) | § 14 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-602-01-17](https://www.parliament.bg/bg/bills/ID/167155) | § 16 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 1 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 1 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 2 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 3 | the law the § changes is not named | incomplete-coverage |
