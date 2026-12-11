@@ -66,6 +66,17 @@
     "versionCount": 78
   },
   {
+    "code": "VZ",
+    "bgCode": "ВЗ",
+    "title": "Валутен закон",
+    "aliases": [
+      "ВЗ",
+      "Валутен закон"
+    ],
+    "latestDate": "2026-06-16",
+    "versionCount": 25
+  },
+  {
     "code": "ZAG11",
     "bgCode": "ЗАГ",
     "title": "Закон за амнистия от 2002 г.",
