@@ -7,7 +7,7 @@
     "unclear-change": 17,
     "unread": 12,
     "untracked-law": 6,
-    "new-act": 43
+    "new-act": 41
   },
   "items": [
     {
@@ -1652,30 +1652,6 @@
       "section": "§ 51",
       "kind": "unread",
       "description": "се заменят, се създава",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "_STANDALONE",
-      "bill": "2026-10-20-52-602-01-50",
-      "signature": "52-602-01-50",
-      "submitted": "2026-10-20",
-      "title": "Законопроект за изменение на Валутния закон",
-      "url": "https://www.parliament.bg/bg/bills/ID/167603",
-      "section": "§ 1",
-      "kind": "new-act",
-      "description": "the law the § changes is not named",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "_STANDALONE",
-      "bill": "2026-10-20-52-602-01-50",
-      "signature": "52-602-01-50",
-      "submitted": "2026-10-20",
-      "title": "Законопроект за изменение на Валутния закон",
-      "url": "https://www.parliament.bg/bg/bills/ID/167603",
-      "section": "§ 2",
-      "kind": "new-act",
-      "description": "the law the § changes is not named",
       "reason": "incomplete-coverage"
     }
   ]

@@ -1,6 +1,6 @@
 # What the stored bills could not do
 
-139 items in 35 bills.
+137 items in 34 bills.
 
 | Kind | Items |
 |---|---|
@@ -11,7 +11,7 @@
 | Change the bill does not spell out | 17 |
 | Clauses no operation reads | 12 |
 | Laws that are not tracked | 6 |
-| §§ of new acts (no law named; expected) | 43 |
+| §§ of new acts (no law named; expected) | 41 |
 
 ## Words or places the law does not have (slips of the bill)
 
@@ -189,5 +189,3 @@
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 40 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 41 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 42 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-602-01-50](https://www.parliament.bg/bg/bills/ID/167603) | § 1 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-602-01-50](https://www.parliament.bg/bg/bills/ID/167603) | § 2 | the law the § changes is not named | incomplete-coverage |
