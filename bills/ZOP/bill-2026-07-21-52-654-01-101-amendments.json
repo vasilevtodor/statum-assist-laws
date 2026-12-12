@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-08T14:19:37.695Z",
+    "validatedAt": "2026-12-12T11:32:02.862Z",
     "totalOperations": 13,
     "appliedOperations": 13,
     "skippedOperations": []
@@ -50,9 +50,9 @@
       "quotes": [
         "(6) Агенцията по обществени поръчки приема и публикува методика за определяне на\nпубличноправни организации."
       ],
+      "matchCount": 1,
       "beforeHash": "893dfcf8bf004f887759d09784c64ecad427655f9d2dbf79eb42e02677bc24a9",
       "afterHash": "c34515e7389d140436171b753c36c5b9d44d64be927e37c0af26019a5121e434",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -79,9 +79,9 @@
       "quotes": [
         "(7) Ежегодно в срок, определен с правилника за прилагане на закона, публичните\nпредприятия и икономически обособените лица по чл. 13, ал. 4 от Закона за публичните\nфинанси прилагат методиката по ал. 6 и приемат решение за определяне като\nпубличноправна организация. Решенията се публикуват в платформата по чл. 39а."
       ],
+      "matchCount": 1,
       "beforeHash": "c34515e7389d140436171b753c36c5b9d44d64be927e37c0af26019a5121e434",
       "afterHash": "4be01024a03ce6195e6cfa674e49ca660d7d0bce3fa1ad93f825dc2086b4b292",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -91,7 +91,7 @@
     {
       "section": 2,
       "sourceSection": "§ 2",
-      "sourceExcerpt": "§ 2. В чл. 20, ал. 1, т. 1, буква “в” числото “1 466 850” се заменя с числото “500 000”:",
+      "sourceExcerpt": "числото “1 466 850” се заменя с числото “500 000”",
       "lawCode": "ZOP",
       "targetLocation": {
         "law": "ZOP",
@@ -106,13 +106,14 @@
       "paragraph": "1",
       "target": "1 466 850",
       "newText": "500 000",
-      "description": "Намаляване на стойностния праг за услуги по приложение № 2 в чл. 20, ал. 1, т. 1, буква „в“ от 1 466 850 лв. на 500 000 лв.",
+      "description": "Заменя „1 466 850“ с „500 000“ в чл. 20, ал. 1, т. 1, буква „в“",
+      "wholeWords": true,
       "quotes": [
         "500 000"
       ],
+      "matchCount": 1,
       "beforeHash": "4be01024a03ce6195e6cfa674e49ca660d7d0bce3fa1ad93f825dc2086b4b292",
       "afterHash": "333a77c2ec8b39e2006efa49d65dbd0b69899052856e097d2b598369a4650cb7",
-      "matchCount": 1,
       "display": {
         "contextBefore": [
           "б) (изм. - ДВ, бр. 86 от 2018 г., в сила от 01.03.2019 г., изм. - ДВ, бр. 102 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 88 от 2023 г., в сила от 01.01.2024 г.) 273 812 лв. - за доставки и услуги;"
@@ -159,9 +160,9 @@
       "quotes": [
         "6. съществени условия за изпълнение на поръчката, за чието неизпълнение е допустимо\nотстраняване по чл. 107, т. 2, буква “а"
       ],
+      "matchCount": 1,
       "beforeHash": "333a77c2ec8b39e2006efa49d65dbd0b69899052856e097d2b598369a4650cb7",
       "afterHash": "60e6baab592169cb9d2f299afead820a7558576521219a1175922fba8fbb7023",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -200,9 +201,9 @@
       "quotes": [
         "24. техническите предложения на кандидатите"
       ],
+      "matchCount": 1,
       "beforeHash": "60e6baab592169cb9d2f299afead820a7558576521219a1175922fba8fbb7023",
       "afterHash": "64f6b8a2841f46c4cb31eb367ab083580f0ecfbeb24af62a3d80e29336a50839",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -240,9 +241,9 @@
       "quotes": [
         "(15) Към централизираната електронна платформа по ал. 1 се изгражда и поддържа\nсистема с изкуствен интелект за подпомагане на изготвянето и проверката на\nнеобходимата документация за обществени поръчки."
       ],
+      "matchCount": 1,
       "beforeHash": "64f6b8a2841f46c4cb31eb367ab083580f0ecfbeb24af62a3d80e29336a50839",
       "afterHash": "28d18e37cd79a39872d24f27ef7e82dad6735b82848ffa32c0f6798b247d1974",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -269,9 +270,9 @@
       "quotes": [
         "(10) Алинеи 1-9 се прилагат и по отношение на необичайно благоприятно ценово\nпредложение за един или няколко от елементите от офертите, в случай, че за различни\nелементи се изисква посочване на единични цени."
       ],
+      "matchCount": 1,
       "beforeHash": "28d18e37cd79a39872d24f27ef7e82dad6735b82848ffa32c0f6798b247d1974",
       "afterHash": "10c65f03cafe39f1aeb15e2144c6e2ab5e9c79f632e1c6b61bd14e37085f6ba2",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -299,9 +300,9 @@
       "quotes": [
         "ако са били изрично упоменати в документа по чл. 31, ал. 1, т. 6"
       ],
+      "matchCount": 1,
       "beforeHash": "10c65f03cafe39f1aeb15e2144c6e2ab5e9c79f632e1c6b61bd14e37085f6ba2",
       "afterHash": "cb1858fd5050d77e51d30a4b9d214e2a82c1e9c18f0b3f94cd9f9a3fa07c7af4",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -329,9 +330,9 @@
       "quotes": [
         "10. Върховният административен съд е спрял производството по обжалване на основание чл. 109а, ал. 1, т. 4-9 и Министерският съвет е приел решение, че забавянето в изпълнението на предмета на процедурата може да застраши националната сигурност или извършването на дейности със стратегически приоритет за страната"
       ],
+      "matchCount": 1,
       "beforeHash": "cb1858fd5050d77e51d30a4b9d214e2a82c1e9c18f0b3f94cd9f9a3fa07c7af4",
       "afterHash": "1e1148441c172e419244f892276bfbac55c5fddab131ccf9a698bc8dbce200b4",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -370,9 +371,9 @@
       "quotes": [
         "4. възложителят, вкл. всеки от възложителите в случай на съвместно възлагане"
       ],
+      "matchCount": 1,
       "beforeHash": "1e1148441c172e419244f892276bfbac55c5fddab131ccf9a698bc8dbce200b4",
       "afterHash": "7c854595e22a739543616161f8064625438930c9e95f2d7fa00d511816408709",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -410,9 +411,9 @@
       "quotes": [
         "(4) Осъществяването на задължителния контрол се подпомага чрез системи с изкуствен интелект по ред, определен в правилника за прилагане на закона"
       ],
+      "matchCount": 1,
       "beforeHash": "7c854595e22a739543616161f8064625438930c9e95f2d7fa00d511816408709",
       "afterHash": "a4a6dca84167fc8af531cc48898691266908f37ee96b0d9da3ea65d8b2ea1098",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -440,9 +441,9 @@
       "quotes": [
         "както и по чл. 164, ал. 1, т. 3-7, т. 11-12 и т. 14."
       ],
+      "matchCount": 1,
       "beforeHash": "a4a6dca84167fc8af531cc48898691266908f37ee96b0d9da3ea65d8b2ea1098",
       "afterHash": "0476c97e3107654aa815dc7653256baf0728e2fdb866497282dea63173162ecf",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -474,9 +475,9 @@
       "quotes": [
         "Законът влиза в сила в тримесечен срок от обнародването му в Държавен вестник."
       ],
+      "matchCount": 1,
       "beforeHash": "0476c97e3107654aa815dc7653256baf0728e2fdb866497282dea63173162ecf",
       "afterHash": "09864a4e2ff374f6e27b66d6e5c7c55341479d54deb24f52c785d33738070c6f",
-      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
