@@ -28,7 +28,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-12T13:18:59.866Z",
+    "validatedAt": "2026-12-12T13:39:17.543Z",
     "totalOperations": 20,
     "appliedOperations": 20,
     "skippedOperations": []
@@ -58,9 +58,9 @@
       "quotes": [
         "назначава с указ на президента на републиката"
       ],
-      "matchCount": 1,
       "beforeHash": "6e1fa0fb2f6cc06ea711b38212f7cdfd72b66c5ab1408a3bf8ad6889f3f6847c",
       "afterHash": "d17a11ef06b98ac2c774036672c389c65ac75f459000a5c5bd686112b56c48ca",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -99,9 +99,9 @@
       "quotes": [
         "указ на президента на републиката"
       ],
-      "matchCount": 1,
       "beforeHash": "d17a11ef06b98ac2c774036672c389c65ac75f459000a5c5bd686112b56c48ca",
       "afterHash": "b798ee728cfe16f50b36649c838862ff185641f454aea3b7b855ffc5cf444769",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -143,9 +143,9 @@
       "quotes": [
         "президента на републиката с указ да назначи"
       ],
-      "matchCount": 1,
       "beforeHash": "b798ee728cfe16f50b36649c838862ff185641f454aea3b7b855ffc5cf444769",
       "afterHash": "52af792ffdf066a1c3690093ca86bef9b625abc34cf49eb38d9f1ec7f66cf64c",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -187,9 +187,9 @@
       "quotes": [
         "(11) Предложението по ал. 1 се внася след изслушване на кандидата от постоянната комисия на Народното събрание, осъществяваща парламентарния контрол върху дейността на агенцията. Комисията предоставя доклад от изслушването на Министерския съвет и на президента на републиката."
       ],
-      "matchCount": 1,
       "beforeHash": "52af792ffdf066a1c3690093ca86bef9b625abc34cf49eb38d9f1ec7f66cf64c",
       "afterHash": "dd2151482f5e9da8ee79c513a69f36cb189c793565364076ad7ab42aee9cdb29",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -214,9 +214,9 @@
       "quotes": [
         "Председателите на Държавна агенция „Национална сигурност“, Държавна агенция „Разузнаване“ и Държавна агенция „Технически операции“, избрани или назначени преди влизането в сила на този закон, продължават да изпълняват длъжността до изтичане на мандата си, освен ако бъдат предсрочно освободени по реда на съответния закон, изменен с този закон."
       ],
-      "matchCount": 1,
       "beforeHash": "dd2151482f5e9da8ee79c513a69f36cb189c793565364076ad7ab42aee9cdb29",
       "afterHash": "f8580861dd1217623c986028dc5b32aae3efb76412bd278d4f3e7cc12cca7629",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -241,9 +241,9 @@
       "quotes": [
         "Започналите и неприключили до влизането в сила на този закон процедури за избор от Народното събрание на председател на Държавна агенция „Национална сигурност“, Държавна агенция „Разузнаване“ или Държавна агенция „Технически операции“ се прекратяват."
       ],
-      "matchCount": 1,
       "beforeHash": "f8580861dd1217623c986028dc5b32aae3efb76412bd278d4f3e7cc12cca7629",
       "afterHash": "7fe7dff6d8b987a7395bcbbb040f83c4526ad1a5731be8400b3370877ce2d818",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -270,9 +270,9 @@
       "quotes": [
         "назначава с указ\nна президента на републиката"
       ],
-      "matchCount": 1,
       "beforeHash": "78579e9030bdf5983238ffd874ca7ab8bc5daddb9ac3e1882589dc7849037e8e",
       "afterHash": "7e63d0bac70365376e8392dc5ad885cbe930cc3d1b1ba00ef1344a3cd755daa1",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -308,9 +308,9 @@
       "quotes": [
         "преназначен"
       ],
-      "matchCount": 1,
       "beforeHash": "7e63d0bac70365376e8392dc5ad885cbe930cc3d1b1ba00ef1344a3cd755daa1",
       "afterHash": "c88d310bdc61716293c523325bd744a516a500913f0b495982fb74f549274031",
+      "matchCount": 1,
       "display": {
         "contextBefore": [
           "**(1)** (Изм. - ДВ, бр. 94 от 2025 г.) Държавна агенция \"Разузнаване\" се ръководи от председател, който се избира с решение на Народното събрание по предложение на Министерския съвет за срок 5 години."
@@ -346,9 +346,9 @@
       "quotes": [
         "(4) Предложението по ал. 1 се внася след изслушване на кандидата от постоянната\nкомисия на Народното събрание, осъществяваща парламентарния контрол върху\nдейността на Агенцията. Комисията предоставя доклад от изслушването на Министерския\nсъвет и на президента на републиката."
       ],
-      "matchCount": 1,
       "beforeHash": "c88d310bdc61716293c523325bd744a516a500913f0b495982fb74f549274031",
       "afterHash": "9b48251e54af3601a17f76f360648243ef76a12f243cddc75f970ebf794cfd82",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [],
@@ -375,9 +375,9 @@
       "quotes": [
         "назначавани"
       ],
-      "matchCount": 1,
       "beforeHash": "9b48251e54af3601a17f76f360648243ef76a12f243cddc75f970ebf794cfd82",
       "afterHash": "8015dee585d736450d8ed8b24e5ea7d9e66d4cf80a1ddaa32b8972fc4ed27866",
+      "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -417,9 +417,9 @@
       "quotes": [
         "указ на президента на\nрепубликата"
       ],
-      "matchCount": 1,
       "beforeHash": "8015dee585d736450d8ed8b24e5ea7d9e66d4cf80a1ddaa32b8972fc4ed27866",
       "afterHash": "447310d3b78b6fe49d53011bcdbfd6de2ae39f23f38e63326dea5404af2a01ca",
+      "matchCount": 1,
       "display": {
         "contextBefore": [
           "6. при смърт."
@@ -463,9 +463,9 @@
       "quotes": [
         "президента на републиката\nс указ да назначи"
       ],
-      "matchCount": 1,
       "beforeHash": "447310d3b78b6fe49d53011bcdbfd6de2ae39f23f38e63326dea5404af2a01ca",
       "afterHash": "fc23ffbb76ca10106124c22a0657144dd4dc56d9ac02839cd7a98993c20ab019",
+      "matchCount": 1,
       "display": {
         "contextBefore": [
           "**(2)** (Изм. - ДВ, бр. 94 от 2025 г.) В случаите по ал. 1 пълномощията на председателя се прекратяват с решение на Народното събрание по предложение на Министерския съвет, а на заместник-председател - с решение на Министерския съвет по предложение на председателя на Агенцията."
@@ -507,9 +507,9 @@
       "quotes": [
         "назначаване"
       ],
-      "matchCount": 1,
       "beforeHash": "fc23ffbb76ca10106124c22a0657144dd4dc56d9ac02839cd7a98993c20ab019",
       "afterHash": "34b6889943ddab21c9b8955ae4741eced9fb66b31fe3eb47f6e46cdd57e32d50",
+      "matchCount": 1,
       "display": {
         "contextBefore": [
           "**(3)** (Изм. - ДВ, бр. 94 от 2025 г.) При предсрочно прекратяване пълномощията на председателя Министерският съвет предлага в едномесечен срок на Народното събрание да избере нов председател, а при предсрочно прекратяване на пълномощията на заместник-председател председателят на Агенцията предлага в едномесечен срок на Министерския съвет да назначи нов заместник-председател."
@@ -549,9 +549,9 @@
       "quotes": [
         "назначава\nс указ на президента на републиката"
       ],
+      "beforeHash": "aeb6454d1f3597485e6598fdd7272af47f26744b5acd03b9502e6650972f6c9c",
+      "afterHash": "3e75c986c2a79c682af8435d401002d373ebaea5417621f450bcf10731b41bcb",
       "matchCount": 1,
-      "beforeHash": "6983fad7c5c766d53a23e6da478f879b88d21fe61367e881d05492cf2f381bc0",
-      "afterHash": "477a7c32b2cc33e7a66e139e1ddee445721560c5f833f78abe3adf55ea748dde",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -593,9 +593,9 @@
       "quotes": [
         "преназначаван"
       ],
+      "beforeHash": "3e75c986c2a79c682af8435d401002d373ebaea5417621f450bcf10731b41bcb",
+      "afterHash": "a9a5e22cd1ec9b4351d6a9c97ab5693028d5166875a650e452a75038cf205c00",
       "matchCount": 1,
-      "beforeHash": "477a7c32b2cc33e7a66e139e1ddee445721560c5f833f78abe3adf55ea748dde",
-      "afterHash": "561a1dc4ee709e758a65453585d5ad754e751eee29abd361c6c85720a1234e6f",
       "display": {
         "contextBefore": [
           "**(1)** (Изм. - ДВ, бр. 14 от 2015 г., доп. - ДВ, бр. 84 от 2017 г., изм. - ДВ, бр. 94 от 2025 г.) Държавна агенция \"Технически операции\" се ръководи от председател, който се избира с решение на Народното събрание по предложение на Министерския съвет за срок 5години."
@@ -639,9 +639,9 @@
       "quotes": [
         "назначавани"
       ],
+      "beforeHash": "a9a5e22cd1ec9b4351d6a9c97ab5693028d5166875a650e452a75038cf205c00",
+      "afterHash": "cb2cc898d28b4eba02eda8bb1265b63698c9975c13c651ae3317d51a165be31d",
       "matchCount": 1,
-      "beforeHash": "561a1dc4ee709e758a65453585d5ad754e751eee29abd361c6c85720a1234e6f",
-      "afterHash": "5772cea82291641d5a032ba60a424f0dd5951332a38a59eb553afb1c4098f9bc",
       "display": {
         "contextBefore": [
           "**(3)** (Предишна ал. 2 - ДВ, бр. 84 от 2017 г., изм. - ДВ, бр. 94 от 2025 г.) Председателят се подпомага от трима заместник-председатели, които се назначават от министър-председателя."
@@ -687,9 +687,9 @@
       "quotes": [
         "указ на президента на\nрепубликата"
       ],
+      "beforeHash": "cb2cc898d28b4eba02eda8bb1265b63698c9975c13c651ae3317d51a165be31d",
+      "afterHash": "778c2ffda5ab6e86a32ab537367040812c335fb6e2729ef474d70727b1a1e7d7",
       "matchCount": 1,
-      "beforeHash": "5772cea82291641d5a032ba60a424f0dd5951332a38a59eb553afb1c4098f9bc",
-      "afterHash": "ca59c22d388f2005b8c76830d9c76e05939668a08689406eee8c4bff38900e05",
       "display": {
         "contextBefore": [
           "6. (нова - ДВ, бр. 14 от 2015 г., предишна т. 6 - ДВ, бр. 84 от 2017 г.) при тежко нарушение или системно неизпълнение на служебните задължения, както и при действия, които накърняват престижа на агенцията;"
@@ -734,9 +734,9 @@
       "quotes": [
         "президента\nна републиката с указ да назначи"
       ],
+      "beforeHash": "778c2ffda5ab6e86a32ab537367040812c335fb6e2729ef474d70727b1a1e7d7",
+      "afterHash": "8ecf196dda548c801590fbb2b923f08941b926a5a9e94102eeb293fb04c781bf",
       "matchCount": 1,
-      "beforeHash": "ca59c22d388f2005b8c76830d9c76e05939668a08689406eee8c4bff38900e05",
-      "afterHash": "b4f9c434bcea131ed2709bfedc5983e8ce50afc70d5dd257b0a8aa6af6e1b6ff",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -779,9 +779,9 @@
       "quotes": [
         "назначаващия"
       ],
+      "beforeHash": "8ecf196dda548c801590fbb2b923f08941b926a5a9e94102eeb293fb04c781bf",
+      "afterHash": "8438ad7f951c3cecfc088e6747f3761d08f4f186e5bb03cbde63e9981c682677",
       "matchCount": 1,
-      "beforeHash": "b4f9c434bcea131ed2709bfedc5983e8ce50afc70d5dd257b0a8aa6af6e1b6ff",
-      "afterHash": "40bc2a4f7492e5f85eecd87d72026d49d4f1feef8660a52e0f6b321daee024ab",
       "display": {
         "contextBefore": [
           "**(9)** (Предишна ал. 8 - ДВ, бр. 84 от 2017 г.) Трудът на председателя и на заместник-председателите на агенцията се зачита като първа категория."
@@ -820,9 +820,9 @@
       "quotes": [
         "(11) Предложението по ал. 1 се внася след изслушване на кандидата от постоянната комисия на Народното събрание, осъществяваща парламентарен контрол върху дейността на агенцията. Комисията предоставя доклад от изслушването на Министерския съвет и на президента на републиката."
       ],
+      "beforeHash": "8438ad7f951c3cecfc088e6747f3761d08f4f186e5bb03cbde63e9981c682677",
+      "afterHash": "5fa35ce10fe7f8b1bb83cfc3de71b709f7b771dacd1f8aa1b857fd181bad16e3",
       "matchCount": 1,
-      "beforeHash": "40bc2a4f7492e5f85eecd87d72026d49d4f1feef8660a52e0f6b321daee024ab",
-      "afterHash": "daf04dc5136b04b528c479018dba0a12047b34bc914971b39ce3dbb8e925cbd0",
       "display": {
         "contextBefore": [],
         "contextAfter": [],
