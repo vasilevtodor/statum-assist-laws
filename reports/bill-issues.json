@@ -1,12 +1,12 @@
 {
   "counts": {
-    "not-in-law": 46,
-    "already-there": 9,
+    "not-in-law": 40,
+    "already-there": 10,
     "ambiguous": 1,
     "unclear-renumbering": 3,
     "unclear-change": 17,
-    "unread": 8,
-    "untracked-law": 7,
+    "unread": 5,
+    "untracked-law": 8,
     "new-act": 2
   },
   "items": [
@@ -282,81 +282,9 @@
       "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
       "url": "https://www.parliament.bg/bg/bills/ID/167592",
       "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1",
-      "reason": "Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1: structured target not found"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2",
-      "reason": "Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2: structured target not found"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4",
-      "reason": "Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4: structured target not found"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6",
-      "reason": "Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6: structured target not found"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7",
-      "reason": "Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7: structured target not found"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "not-in-law",
-      "description": "Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10",
-      "reason": "Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10: structured target not found"
-    },
-    {
-      "law": "ZDDS",
-      "bill": "2026-11-05-52-602-01-60",
-      "signature": "52-602-01-60",
-      "submitted": "2026-11-05",
-      "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
-      "url": "https://www.parliament.bg/bg/bills/ID/167624",
-      "section": "§ 14",
-      "kind": "not-in-law",
-      "description": "Изменя чл. 79, ал. 4",
-      "reason": "Изменя чл. 79, ал. 4: expected exactly one normalized target match for \"дневника за продажбите и\", found 0"
+      "kind": "untracked-law",
+      "description": "ZSRS",
+      "reason": "untracked-law"
     },
     {
       "law": "ZDDS",
@@ -413,10 +341,10 @@
       "submitted": "2026-11-05",
       "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
       "url": "https://www.parliament.bg/bg/bills/ID/167624",
-      "section": "§ 63",
-      "kind": "unread",
-      "description": "се изменя",
-      "reason": "incomplete-coverage"
+      "section": "§ 14",
+      "kind": "not-in-law",
+      "description": "Изменя чл. 79, ал. 4",
+      "reason": "Изменя чл. 79, ал. 4: expected exactly one normalized target match for \"дневника за продажбите и\", found 0"
     },
     {
       "law": "ZDDS",
@@ -657,18 +585,6 @@
       "kind": "not-in-law",
       "description": "Преномерира чл. 88, ал. 7",
       "reason": "Преномерира чл. 88, ал. 7: structured target not found"
-    },
-    {
-      "law": "ZPUO",
-      "bill": "2026-07-23-52-654-01-104",
-      "signature": "52-654-01-104",
-      "submitted": "2026-07-23",
-      "title": "Законопроект за изменение и допълнение на Закона за предучилищното и училищното образование",
-      "url": "https://www.parliament.bg/bg/bills/ID/167433",
-      "section": "§ 22",
-      "kind": "unread",
-      "description": "се изменя",
-      "reason": "incomplete-coverage"
     },
     {
       "law": "ZPUO",
@@ -1091,16 +1007,16 @@
       "reason": "untracked-law"
     },
     {
-      "law": "_STANDALONE",
+      "law": "ZTRRUL",
       "bill": "2026-06-26-52-654-01-74",
       "signature": "52-654-01-74",
       "submitted": "2026-06-26",
       "title": "Законопроект за регистрация на чуждестранните агенти",
       "url": "https://www.parliament.bg/bg/bills/ID/167146",
       "section": "§ 4",
-      "kind": "unread",
-      "description": "ZTRRUL",
-      "reason": "incomplete-coverage"
+      "kind": "already-there",
+      "description": "Създава чл. 6, ал. 4",
+      "reason": "Paragraph 4 already exists in Article 6"
     },
     {
       "law": "_STANDALONE",

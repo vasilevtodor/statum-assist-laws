@@ -1,16 +1,16 @@
 # What the stored bills could not do
 
-93 items in 34 bills.
+86 items in 33 bills.
 
 | Kind | Items |
 |---|---|
-| Words or places the law does not have (slips of the bill) | 46 |
-| Already in the law | 9 |
+| Words or places the law does not have (slips of the bill) | 40 |
+| Already in the law | 10 |
 | Ambiguous: the words stand more than once | 1 |
 | Renumbering the bill does not spell out | 3 |
 | Change the bill does not spell out | 17 |
-| Clauses no operation reads | 8 |
-| Laws that are not tracked | 7 |
+| Clauses no operation reads | 5 |
+| Laws that are not tracked | 8 |
 | §§ of new acts (no law named; expected) | 2 |
 
 ## Words or places the law does not have (slips of the bill)
@@ -27,14 +27,8 @@
 | KZ | [52-654-01-138](https://www.parliament.bg/bg/bills/ID/167553) | § 4 | Добавя „банкова сметка“ след „адреса са кореспонденция“ в чл. 617, ал. 2 | Добавя „банкова сметка“ след „адреса са кореспонденция“ в чл. 617, ал. 2: expected exactly one normalized target match for "адреса са кореспонденция", found 0 |
 | KZ | [52-654-01-138](https://www.parliament.bg/bg/bills/ID/167553) | § 4 | Изменя чл. 617, ал. 4 | Изменя чл. 617, ал. 4: expected exactly one normalized target match for "застрахователни", found 0 |
 | ZDA | [52-602-01-54](https://www.parliament.bg/bg/bills/ID/167608) | § 34 | Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2 | Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2: word-level target not found; refusing to replace the whole provision |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1 | Заменя „избира с решение на Народното събрание“ с „назначава с указ на президента на републиката“ в чл. 19в, ал. 1: structured target not found |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2 | Заменя „преизбран“ с „преназначаван“ в чл. 19в, ал. 2: structured target not found |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4 | Заменя „избирани, съответно назначавани“ с „назначавани“ в чл. 19в, ал. 4: structured target not found |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6 | Заменя „решение на Народното събрание“ с „указ на президента на републиката“ в чл. 19в, ал. 6: structured target not found |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7 | Заменя „Народното събрание с решение да избере“ с „президента на републиката с указ да назначи“ в чл. 19в, ал. 7: structured target not found |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10 | Заменя „избиращия, съответно назначаващия“ с „назначаващия“ в чл. 19в, ал. 10: structured target not found |
-| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 14 | Изменя чл. 79, ал. 4 | Изменя чл. 79, ал. 4: expected exactly one normalized target match for "дневника за продажбите и", found 0 |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 49 | Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1 | Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1: word-level target not found; refusing to replace the whole provision |
+| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 14 | Изменя чл. 79, ал. 4 | Изменя чл. 79, ал. 4: expected exactly one normalized target match for "дневника за продажбите и", found 0 |
 | ZH | [52-654-01-130](https://www.parliament.bg/bg/bills/ID/167536) | § 2 | Заменя „в радио и телевизионни програми“ с „в аудио-визуални медийни услуги и радиоуслуги по смисъла на Закона…“ в чл. 10, ал. 1, т. 1 | Заменя „в радио и телевизионни програми“ с „в аудио-визуални медийни услуги и радиоуслуги по смисъла на Закона…“ в чл. 10, ал. 1, т. 1: word-level target not found; refusing to replace the whole provision |
 | ZLPHM | [52-602-01-33](https://www.parliament.bg/bg/bills/ID/167502) | § 40 | Заменя „от 10 000 лв. до 20 000 лв.“ с „от 5112,92 до 10 225,84 евро“ в чл. 284б | Заменя „от 10 000 лв. до 20 000 лв.“ с „от 5112,92 до 10 225,84 евро“ в чл. 284б: expected exactly one normalized target match for "от 10 000 лв. до 20 000 лв.", found 0 |
 | ZLPHM | [52-602-01-33](https://www.parliament.bg/bg/bills/ID/167502) | § 41 | Заменя „от 10 000 лв. до 20 000 лв.“ с „от 5112,92 до 10 225,84 евро“ в чл. 284в, ал. 3 | Заменя „от 10 000 лв. до 20 000 лв.“ с „от 5112,92 до 10 225,84 евро“ в чл. 284в, ал. 3: expected exactly one normalized target match for "от 10 000 лв. до 20 000 лв.", found 0 |
@@ -77,6 +71,7 @@
 | ZPP3 | [52-654-01-62](https://www.parliament.bg/bg/bills/ID/167070) | § 2 | Създава чл. 33 | Article 33 already exists |
 | ZPUO | [52-654-01-125](https://www.parliament.bg/bg/bills/ID/167530) | § 4 | Създава чл. 228 | Article 228 already exists |
 | ZPUO | [52-654-01-136](https://www.parliament.bg/bg/bills/ID/167550) | § 4 | Създава чл. 88, ал. 2 | Paragraph 2 already exists in Article 88 |
+| ZTRRUL | [52-654-01-74](https://www.parliament.bg/bg/bills/ID/167146) | § 4 | Създава чл. 6, ал. 4 | Paragraph 4 already exists in Article 6 |
 
 ## Ambiguous: the words stand more than once
 
@@ -119,13 +114,10 @@
 | Law | Bill | § | What | Why |
 |---|---|---|---|---|
 | NK2 | [52-654-01-81](https://www.parliament.bg/bg/bills/ID/167175) | § 1 | Създават се | incomplete-coverage |
-| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 63 | се изменя | incomplete-coverage |
-| ZPUO | [52-654-01-104](https://www.parliament.bg/bg/bills/ID/167433) | § 22 | се изменя | incomplete-coverage |
 | ZSV | [52-654-01-37](https://www.parliament.bg/bg/bills/ID/167002) | § 8 | ZDS2 | incomplete-coverage |
 | ZSV | [52-653-123-6](https://www.parliament.bg/bg/bills/ID/167011) | § 23 | ZDS2 | incomplete-coverage |
 | ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | Добавя „Съвместно господстващо положение и прекомерно високи цени“ в края на § 1 | unsupported-operation |
 | ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | се създава | incomplete-coverage |
-| _STANDALONE | [52-654-01-74](https://www.parliament.bg/bg/bills/ID/167146) | § 4 | ZTRRUL | incomplete-coverage |
 
 ## Laws that are not tracked
 
@@ -133,6 +125,7 @@
 |---|---|---|---|---|
 | IK | [52-654-01-79](https://www.parliament.bg/bg/bills/ID/167173) | § 63 | § 63. В § 56 от Заключителните разпоредби към Закона за изменение и допълнение н | untracked-law |
 | IK | [52-653-02-6](https://www.parliament.bg/bg/bills/ID/167202) | § 76 | § 76. В § 56 от заключителните разпоредби към Закона за изменение и допълнение н | untracked-law |
+| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | ZSRS | untracked-law |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 99 | Закона за изменение и допълнение на Данъчно-осигурителния процесуален кодекс | untracked-law |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 100 | Закона за изменение и допълнение на Закона за независимия финансов одит | untracked-law |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 32 | Преходни и заключителни разпоредби § 32. В Закона за изменение и допълнение на З | untracked-law |

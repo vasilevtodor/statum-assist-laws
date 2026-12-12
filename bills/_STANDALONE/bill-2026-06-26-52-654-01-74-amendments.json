@@ -20,15 +20,15 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-10T16:18:20.848Z",
-    "totalOperations": 1,
+    "validatedAt": "2026-12-12T09:51:27.974Z",
+    "totalOperations": 2,
     "appliedOperations": 1,
-    "skippedOperations": [],
-    "coverageGaps": [
+    "skippedOperations": [
       {
+        "description": "Създава чл. 6, ал. 4",
         "sourceSection": "§ 4",
-        "kind": "incomplete-coverage",
-        "detail": "ZTRRUL"
+        "lawCode": "ZTRRUL",
+        "reason": "Paragraph 4 already exists in Article 6"
       }
     ]
   },
