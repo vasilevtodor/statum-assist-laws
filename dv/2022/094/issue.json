@@ -1,0 +1,18 @@
+{
+  "number": 94,
+  "year": 2022,
+  "publishedAt": "2022-11-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "180342",
+      "title": "Решение № 14 от 17 ноември 2022 г. по конституционно дело № 14 от 2022 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=180342",
+      "textSha256": "0640a9b22b55acaa15f735e320dc1df3aecb9bcda6e9b7884db319841f76afca",
+      "path": "materials/180342.md",
+      "targetLawCodes": []
+    }
+  ]
+}

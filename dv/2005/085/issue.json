@@ -1,0 +1,22 @@
+{
+  "number": 85,
+  "year": 2005,
+  "publishedAt": "2005-10-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "963",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=963",
+      "textSha256": "ed0777ef039959fa00075fc2bffde36edc5ac7bcdba184617d05c290ef9442f6",
+      "path": "materials/963.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZSOMSA",
+        "ZLZ"
+      ]
+    }
+  ]
+}

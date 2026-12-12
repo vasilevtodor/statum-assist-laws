@@ -1,0 +1,32 @@
+{
+  "number": 34,
+  "year": 2020,
+  "publishedAt": "2020-04-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "147391",
+      "title": "Закон за изменение и допълнение на Закона за мерките и действията по време на извънредното положение, обявено с решение на Народното събрание от 13 март 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147391",
+      "textSha256": "d09f79440ce450370ccecb225e540d5aefd09ce4d6feb50af26dbf39cbce87c6",
+      "path": "materials/147391.md",
+      "targetLawCodes": [
+        "ZMDVIP",
+        "ZDS2",
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "147392",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147392",
+      "textSha256": "18e8c16e0e9d7b6c1199b692966b675d24c4e14e91b84c042d599e1234c511d9",
+      "path": "materials/147392.md",
+      "targetLawCodes": []
+    }
+  ]
+}

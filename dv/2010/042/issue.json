@@ -1,0 +1,21 @@
+{
+  "number": 42,
+  "year": 2010,
+  "publishedAt": "2010-06-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "33363",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33363",
+      "textSha256": "7bf67d93402b86d940cf9612f3c56da9b9f4beffeffd191b18f8ccbb634a6854",
+      "path": "materials/33363.md",
+      "targetLawCodes": [
+        "ZZ2",
+        "ZZD3"
+      ]
+    }
+  ]
+}

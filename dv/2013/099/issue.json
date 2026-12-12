@@ -1,0 +1,31 @@
+{
+  "number": 99,
+  "year": 2013,
+  "publishedAt": "2013-11-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "80196",
+      "title": "Закон за изменение и допълнение на Закона за прилагане на Общите организации на пазарите на земеделски продукти на Европейския съюз",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80196",
+      "textSha256": "582c8ec920df970f622a63135fbe2213b92f79ca8beec63cd70de6458ef8bf6f",
+      "path": "materials/80196.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "80195",
+      "title": "Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80195",
+      "textSha256": "99d440c4f508db418e6a0e04da90f1e92738e3f96bc0b4501e8b4a133c0a3a0f",
+      "path": "materials/80195.md",
+      "targetLawCodes": [
+        "ZVD",
+        "ZZ2"
+      ]
+    }
+  ]
+}

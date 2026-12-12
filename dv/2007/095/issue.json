@@ -1,0 +1,52 @@
+{
+  "number": 95,
+  "year": 2007,
+  "publishedAt": "2007-11-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4418",
+      "title": "Закон за изменение и допълнение на Закона за здравето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4418",
+      "textSha256": "361ca79c8716ab832264fdccb75f1f8b1abe021c8cf3030473e1a6528e573783",
+      "path": "materials/4418.md",
+      "targetLawCodes": [
+        "ZZ2"
+      ]
+    },
+    {
+      "idMat": "4419",
+      "title": "Закон за приемане на декларация по смисъла на чл. 42, § 1 от Конвенцията за международни железопътни превози (COTIF), подписана на 9 май 1980 г. в Берн",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4419",
+      "textSha256": "ad92c6aebd0319394e505a51a3b421b437ae7c94f9993e3efffab893eb7b6704",
+      "path": "materials/4419.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4420",
+      "title": "Закон за изменение на Закона за контрол над взривните вещества, огнестрелните оръжия и боеприпасите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4420",
+      "textSha256": "fc455519d4a54ba67d0c4a335071f2094a52093b541f7b5fef3696fcb869a6bc",
+      "path": "materials/4420.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4421",
+      "title": "Закон за изменение и допълнение на Закона за защита на класифицираната информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4421",
+      "textSha256": "cd4615c95bebbf507471ff2409863ee9a8690c2121cc16a6a0ee5da94004fe1b",
+      "path": "materials/4421.md",
+      "targetLawCodes": [
+        "ZZKI"
+      ]
+    }
+  ]
+}

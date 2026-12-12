@@ -1,0 +1,20 @@
+{
+  "number": 45,
+  "year": 2006,
+  "publishedAt": "2006-06-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1989",
+      "title": "Закон за изменение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1989",
+      "textSha256": "5cbbabbe5035f2041291daaa4a9213ae957c7019b5e479e75479210ade97d74c",
+      "path": "materials/1989.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    }
+  ]
+}
