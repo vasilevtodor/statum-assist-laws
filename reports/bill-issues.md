@@ -1,17 +1,17 @@
 # What the stored bills could not do
 
-137 items in 34 bills.
+93 items in 34 bills.
 
 | Kind | Items |
 |---|---|
-| Words or places the law does not have (slips of the bill) | 48 |
+| Words or places the law does not have (slips of the bill) | 46 |
 | Already in the law | 9 |
 | Ambiguous: the words stand more than once | 1 |
 | Renumbering the bill does not spell out | 3 |
 | Change the bill does not spell out | 17 |
-| Clauses no operation reads | 12 |
-| Laws that are not tracked | 6 |
-| §§ of new acts (no law named; expected) | 41 |
+| Clauses no operation reads | 8 |
+| Laws that are not tracked | 7 |
+| §§ of new acts (no law named; expected) | 2 |
 
 ## Words or places the law does not have (slips of the bill)
 
@@ -63,8 +63,6 @@
 | ZUO | [52-654-01-8](https://www.parliament.bg/bg/bills/ID/166945) | § 4 | Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1 | Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1: expected exactly one normalized target match for "разрешение", found 0 |
 | ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 5а | Промяна на граматическото число на длъжността в чл. 19, ал. 5а: expected exactly one normalized target match for "двамата подуправители", found 0 |
 | ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а | Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а: expected exactly one normalized target match for "двамата подуправители", found 0 |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 22 | Заменя „Регламент (ЕО) № 850/2004“ с „Регламент (ЕС) № 2019/1021“ в заглавието на глава шеста | Заменя „Регламент (ЕО) № 850/2004“ с „Регламент (ЕС) № 2019/1021“ в заглавието на глава шеста: structured target not found |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 26 | Заменя „Регламент (ЕС) № 98/2013“ с „Регламент (ЕС) № 2019/1148“ в заглавието на глава шеста "а" | Заменя „Регламент (ЕС) № 98/2013“ с „Регламент (ЕС) № 2019/1148“ в заглавието на глава шеста "а": structured target not found |
 
 ## Already in the law
 
@@ -128,10 +126,6 @@
 | ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | Добавя „Съвместно господстващо положение и прекомерно високи цени“ в края на § 1 | unsupported-operation |
 | ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | се създава | incomplete-coverage |
 | _STANDALONE | [52-654-01-74](https://www.parliament.bg/bg/bills/ID/167146) | § 4 | ZTRRUL | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 50 | ZZR | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 51 | Заменя „Клиниката по токсикология на Университетската многопрофилна болница…“ с „Националният център по обществено здраве и анализи изпълнява функци…“ в § 51, ал. 2 | unsupported-operation |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 51 | Добавя „Информацията се предоставя от органа по ал. 2 на лечебни заведения…“ в края на § 51, ал. 3 | unsupported-operation |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 51 | се заменят, се създава | incomplete-coverage |
 
 ## Laws that are not tracked
 
@@ -143,6 +137,7 @@
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 100 | Закона за изменение и допълнение на Закона за независимия финансов одит | untracked-law |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 32 | Преходни и заключителни разпоредби § 32. В Закона за изменение и допълнение на З | untracked-law |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 35 | Закона за изменение и допълнение на Кодекса за социално осигуряване | untracked-law |
+| ZZVVHV | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 51 | ZZ2 | untracked-law |
 
 ## §§ of new acts (no law named; expected)
 
@@ -150,42 +145,3 @@
 |---|---|---|---|---|
 | _STANDALONE | [52-602-01-17](https://www.parliament.bg/bg/bills/ID/167155) | § 14 | the law the § changes is not named | incomplete-coverage |
 | _STANDALONE | [52-602-01-17](https://www.parliament.bg/bg/bills/ID/167155) | § 16 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 1 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 2 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 3 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 4 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 5 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 6 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 7 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 8 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 9 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 10 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 11 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 12 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 13 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 14 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 15 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 16 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 17 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 18 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 20 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 21 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 23 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 24 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 25 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 27 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 28 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 29 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 30 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 31 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 32 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 33 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 34 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 35 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 36 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 37 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 38 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 39 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 40 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 41 | the law the § changes is not named | incomplete-coverage |
-| _STANDALONE | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 42 | the law the § changes is not named | incomplete-coverage |
