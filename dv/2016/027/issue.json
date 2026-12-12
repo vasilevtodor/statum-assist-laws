@@ -1,0 +1,35 @@
+{
+  "number": 27,
+  "year": 2016,
+  "publishedAt": "2016-04-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "102199",
+      "title": "Закон за изменение и допълнение на Закона за признаване на професионални квалификации",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102199",
+      "textSha256": "b5d4bfc6ecc3bbcc882d13ad5370fadc34af3a11afff38609466f90b7277832c",
+      "path": "materials/102199.md",
+      "targetLawCodes": [
+        "ZPPK",
+        "ZKIR",
+        "ZZ2",
+        "ZKAIIP"
+      ]
+    },
+    {
+      "idMat": "102200",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу финансирането на тероризма",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102200",
+      "textSha256": "3456fee01fe14452cc8500799c3821b061f0cc3791d129e174f32bb50f409f9d",
+      "path": "materials/102200.md",
+      "targetLawCodes": [
+        "ZMSIP"
+      ]
+    }
+  ]
+}

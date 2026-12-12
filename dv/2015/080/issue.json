@@ -1,0 +1,24 @@
+{
+  "number": 80,
+  "year": 2015,
+  "publishedAt": "2015-10-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "97878",
+      "title": "Закон за изменение и допълнение на Закона за убежището и бежанците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=97878",
+      "textSha256": "3fa117cd736257ee98cc95c93b53575898fbd81050421fdf671e0d4d050acc6e",
+      "path": "materials/97878.md",
+      "targetLawCodes": [
+        "ZUB",
+        "ZQRB",
+        "ZBLDI",
+        "ZPPK",
+        "ZZ2"
+      ]
+    }
+  ]
+}

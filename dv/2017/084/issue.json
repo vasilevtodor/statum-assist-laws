@@ -1,0 +1,20 @@
+{
+  "number": 84,
+  "year": 2017,
+  "publishedAt": "2017-10-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "119002",
+      "title": "Закон за изменение и допълнение на Закона за специалните разузнавателни средства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119002",
+      "textSha256": "84992562fc4d6cc099c6c9c65996165bd2ec796ba68b04cb215adcce09e0117b",
+      "path": "materials/119002.md",
+      "targetLawCodes": [
+        "ZSRS"
+      ]
+    }
+  ]
+}

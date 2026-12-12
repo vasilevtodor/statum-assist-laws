@@ -1,0 +1,34 @@
+{
+  "number": 17,
+  "year": 2016,
+  "publishedAt": "2016-03-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "101233",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101233",
+      "textSha256": "ce40975b8c253933d12f550930b7e308d9b3d03a8c185252148e958423c2879d",
+      "path": "materials/101233.md",
+      "targetLawCodes": [
+        "ZVO",
+        "ZZ2",
+        "ZMSP"
+      ]
+    },
+    {
+      "idMat": "101414",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101414",
+      "textSha256": "5b3115c8ffd80bae78fffe226a2c334e9066ad906f267097f47d01726bb390c7",
+      "path": "materials/101414.md",
+      "targetLawCodes": [
+        "ZOVSRB"
+      ]
+    }
+  ]
+}

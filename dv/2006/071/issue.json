@@ -1,0 +1,21 @@
+{
+  "number": 71,
+  "year": 2006,
+  "publishedAt": "2006-09-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2434",
+      "title": "Закон за изменение и допълнение на Закона за трансплантация на органи, тъкани и клетки",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2434",
+      "textSha256": "8c14c02dd89f087c9fcf8269d2dbfb1fbd9690a1d8ba066905b6508f8fb21e7f",
+      "path": "materials/2434.md",
+      "targetLawCodes": [
+        "ZTOTK",
+        "ZZ2"
+      ]
+    }
+  ]
+}
