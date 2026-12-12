@@ -60,7 +60,9 @@
       "issuer": "Конституционен съд",
       "kind": "court-decision",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223781",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "d4596ea50c86f14f617935e4811c33cce82cbd3748bfa87bcef8ca3ce91ce391",
+      "path": "materials/223781.md"
     },
     {
       "idMat": "224540",

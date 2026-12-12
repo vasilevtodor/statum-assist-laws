@@ -1,0 +1,26 @@
+{
+  "law_code": "ZNPLKS",
+  "law_title": "Закон за някои права на лицата, които са били президенти на република България",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2003-07-01",
+      "path": "versions/2003-07-01.md"
+    },
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md",
+      "diff_from_prev": "diffs/2003-07-01_to_2007-01-01.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2014-01-01.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2016-06-07.diff"
+    }
+  ]
+}

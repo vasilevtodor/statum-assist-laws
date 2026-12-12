@@ -1,0 +1,36 @@
+{
+  "law_code": "ZCORHV",
+  "law_title": "Закон за центъра за оценка на риска по хранителната верига",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2016-06-10",
+      "path": "versions/2016-06-10.md"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2016-06-10_to_2017-07-18.diff"
+    },
+    {
+      "date": "2020-06-19",
+      "path": "versions/2020-06-19.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2020-06-19.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2020-06-19_to_2023-01-01.diff"
+    },
+    {
+      "date": "2023-12-08",
+      "path": "versions/2023-12-08.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-12-08.diff"
+    },
+    {
+      "date": "2024-03-19",
+      "path": "versions/2024-03-19.md",
+      "diff_from_prev": "diffs/2023-12-08_to_2024-03-19.diff"
+    }
+  ]
+}

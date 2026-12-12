@@ -1,15 +1,19 @@
 [
   {
-    "date": "2023-01-01",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from an earlier reading was replaced."
+    "date": "2017-10-24",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
   },
   {
-    "date": "2023-12-08",
-    "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. No bill is anchored to this law."
+    "date": "2023-01-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from an earlier reading was replaced."
   },
   {
     "date": "2023-01-01",
     "reason": "Rebuilt: a note on the text of an article with no number is written before a space, and the notes of later acts join it in the same brackets. It was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. The words of the law are unchanged."
+  },
+  {
+    "date": "2023-12-08",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. No bill is anchored to this law."
   },
   {
     "date": "2023-12-08",

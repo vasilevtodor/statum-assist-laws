@@ -1,0 +1,51 @@
+{
+  "law_code": "ZBQK",
+  "law_title": "Закон за българския червен кръст",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1995-09-29",
+      "path": "versions/1995-09-29.md"
+    },
+    {
+      "date": "1999-05-12",
+      "path": "versions/1999-05-12.md",
+      "diff_from_prev": "diffs/1995-09-29_to_1999-05-12.diff"
+    },
+    {
+      "date": "1999-07-05",
+      "path": "versions/1999-07-05.md",
+      "diff_from_prev": "diffs/1999-05-12_to_1999-07-05.diff"
+    },
+    {
+      "date": "2002-12-03",
+      "path": "versions/2002-12-03.md",
+      "diff_from_prev": "diffs/1999-07-05_to_2002-12-03.diff"
+    },
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md",
+      "diff_from_prev": "diffs/2002-12-03_to_2007-01-01.diff"
+    },
+    {
+      "date": "2007-05-22",
+      "path": "versions/2007-05-22.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2007-05-22.diff"
+    },
+    {
+      "date": "2011-10-14",
+      "path": "versions/2011-10-14.md",
+      "diff_from_prev": "diffs/2007-05-22_to_2011-10-14.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2011-10-14_to_2019-01-01.diff"
+    },
+    {
+      "date": "2020-07-07",
+      "path": "versions/2020-07-07.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2020-07-07.diff"
+    }
+  ]
+}

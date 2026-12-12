@@ -1,0 +1,162 @@
+{
+  "number": 33,
+  "year": 2008,
+  "publishedAt": "2008-03-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "5001",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5001",
+      "textSha256": "e4c4faa4c4af489e1da64e4cac3c9306901990407e009d48c4bc04c24def1cf0",
+      "path": "materials/5001.md",
+      "targetLawCodes": [
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "5002",
+      "title": "Закон за ратифициране на Конвенция № 122 на Международната организация на труда за политиката по заетостта, 1964 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5002",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5003",
+      "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5003",
+      "textSha256": "fe00aa0f09da38df3919fb7e56f1b423779ec691bed7b37eb3d3c0d9bfe899b1",
+      "path": "materials/5003.md",
+      "targetLawCodes": [
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "5004",
+      "title": "Закон за изменение на Закона за публичност на имуществото на лица, заемащи висши държавни длъжности",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5004",
+      "textSha256": "2f977ecba9e4dc811b56740635bfa68d59577f7472e41fed3e1b7a5420569e72",
+      "path": "materials/5004.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5005",
+      "title": "Закон за допълнение на Закона за защита на лица, застрашени във връзка с наказателно производство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5005",
+      "textSha256": "1d90a45ad1990aec7618af566749fe158c6064667b27a0415a8c90dcbcba8c23",
+      "path": "materials/5005.md",
+      "targetLawCodes": [
+        "ZZLZVN"
+      ]
+    },
+    {
+      "idMat": "5006",
+      "title": "Закон за допълнение на Закона за борба с трафика на хора",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5006",
+      "textSha256": "5aec2f19ed2330f2404b1056f273947aef625b681d6169d402ab91da6d2f6374",
+      "path": "materials/5006.md",
+      "targetLawCodes": [
+        "ZBTH"
+      ]
+    },
+    {
+      "idMat": "5007",
+      "title": "Указ № 68 за насрочване на нов избор за кмет на кметство Стожер, община Добричка, област Добрич, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5007",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5008",
+      "title": "Указ № 69 за насрочване на нов избор за кмет на кметство Елшица, община Панагюрище, област Пазарджик, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5008",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5009",
+      "title": "Указ № 70 за насрочване на нов избор за кмет на кметство Оборище, община Панагюрище, област Пазарджик, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5009",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5010",
+      "title": "Указ № 71 за насрочване на нов избор за кмет на кметство Струмешница, община Петрич, област Благоевград, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5010",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5011",
+      "title": "Указ № 72 за насрочване на нов избор за кмет на кметство Мусомища, община Гоце Делчев, област Благоевград, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5011",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5012",
+      "title": "Указ № 73 за насрочване на нов избор за кмет на община Роман, област Враца, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5013",
+      "title": "Указ № 74 за насрочване на частичен избор за кмет на кметство Михалци, община Павликени, област Велико Търново, на 7 юни 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5014",
+      "title": "Постановление № 53 от 19 март 2008 г. за приемане на Наредба за оформяне, подаване и експертиза на заявки за патенти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5015",
+      "title": "Постановление № 54 от 21 март 2008 г. за приемане на Актуализиран план за организационно изграждане и модернизация на въоръжените сили на основата на Плана за организационно изграждане и модернизация на въоръжените сили до 2015 г., приет с Постановление № 301 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5015",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5016",
+      "title": "Постановление № 57 от 21 март 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5016",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5017",
+      "title": "Споразумение между правителството на Република България и правителството на Руската федерация за сътрудничество в областта на туризма",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5017",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "number": 65,
+  "year": 2006,
+  "publishedAt": "2006-08-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2342",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2342",
+      "textSha256": "517d1cc63a31a03145cda0268b3a40a8ddb1354c0bc5ed12284e91a3cb14b67d",
+      "path": "materials/2342.md",
+      "targetLawCodes": [
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "2343",
+      "title": "Закон за изменение и допълнение на Закона за кръвта, кръводаряването и кръвопреливането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2343",
+      "textSha256": "0ccfed9ae6481986d101f7938d011a1c537f0df387db2366b4a46f42e1640ca2",
+      "path": "materials/2343.md",
+      "targetLawCodes": [
+        "ZKKK"
+      ]
+    },
+    {
+      "idMat": "2344",
+      "title": "Закон за изменение и допълнение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2344",
+      "textSha256": "becf8cf367ce15d10c3d6c4ac54904f145fc2d2d3e1d1e99d4843666e6372022",
+      "path": "materials/2344.md",
+      "targetLawCodes": [
+        "ZV3",
+        "ZOOS",
+        "ZZ2",
+        "ZK2",
+        "ZUT",
+        "ZRA",
+        "ZZT",
+        "ZNII",
+        "ZRVKU",
+        "ZE",
+        "ZLR",
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "2345",
+      "title": "Указ № 316 за освобождаване на Борислав Михайлов Борисов като член на Управителния съвет на Българската народна банка",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2346",
+      "title": "Постановление № 186 от 28 юли 2006 г. за приемане на Наредба за изискванията за етикетиране на битови уреди по отношение на шума, излъчван от тях във въздуха",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2347",
+      "title": "Постановление № 187 от 28 юли 2006 г. за приемане на Наредба за изискванията за етикетиране на битови уреди по отношение на консумацията на енергия и други ресурси",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2348",
+      "title": "Постановление № 195 от 1 август 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2349",
+      "title": "Постановление № 196 от 1 август 2006 г. за изменение и допълнение на Устройствения правилник на Министерството на регионалното развитие и благоустройството, приет с Постановление № 68 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2349",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2350",
+      "title": "Постановление № 197 от 1 август 2006 г. за приемане на Правилник за прилагане на Закона за държавната финансова инспекция",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2350",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2351",
+      "title": "Постановление № 198 от 1 август 2006 г. за допълнение на Постановление № 14 на Министерския съвет от 2006 г. за изпълнението на държавния бюджет на Република България за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2351",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2352",
+      "title": "Постановление № 199 от 1 август 2006 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2353",
+      "title": "Постановление № 200 от 1 август 2006 г. за допълнение на Наредбата за специфичните изисквания към наименованията и етикетирането на мляко и млечни продукти, предлагани на пазара, приета с Постановление № 28 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2354",
+      "title": "Постановление № 201 от 1 август 2006 г. за приемане на Правилник за прилагане на Закона за мерките срещу изпирането на пари",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2354",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2355",
+      "title": "Постановление № 202 от 2 август 2006 г. за приемане на Наредба за реда и начина за издаване и преразглеждане на разрешителни за емисии на парникови газове и осъществяване на мониторинг от операторите на инсталации, участващи в схемата за търговия с квоти за емисии на парникови газове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2355",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2356",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2004 г. за борба с ерозията и свлачищата в горския фонд и строежът на укрепителни съоръжения",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2356",
+      "targetLawCodes": []
+    }
+  ]
+}

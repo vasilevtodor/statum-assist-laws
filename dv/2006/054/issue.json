@@ -1,0 +1,178 @@
+{
+  "number": 54,
+  "year": 2006,
+  "publishedAt": "2006-07-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2140",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2140",
+      "textSha256": "9f8784a523a01d061f358409b228ab152ecf8da0509bd5dd84ce2b99ec8c6d67",
+      "path": "materials/2140.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZH"
+      ]
+    },
+    {
+      "idMat": "2141",
+      "title": "Закон за ратифициране на Договора за сътрудничество за хуманитарна помощ между Министерството на здравеопазването на Република България и Суверенния военен благотворителен орден на Св. Йоан от Йерусалим, Родос и Малта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2142",
+      "title": "Закон за изменение и допълнение на Кодекса за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2142",
+      "textSha256": "a25cdb266984b638b6e4022eddb1966fbe2aa623fad5b7d541474747dfd8da7c",
+      "path": "materials/2142.md",
+      "targetLawCodes": [
+        "KZ",
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "2143",
+      "title": "Решение по искането на Борис Велчев, главен прокурор на Република България, за даване на разрешение за възбуждане на наказателно преследване срещу Волен Николов Сидеров, народен представител в 40-то Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2144",
+      "title": "Решение за отпускане на пенсия за особени заслуги",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2144",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2145",
+      "title": "Решение по Доклада за дейността на омбудсмана на Република България за периода юни 2005 - март 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2145",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2146",
+      "title": "Постановление № 153 от 26 юни 2006 г. за изменение и допълнение на Правилника за прилагане на Закона за интеграция на хората с увреждания, приет с Постановление № 343 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2146",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2147",
+      "title": "Постановление № 154 от 26 юни 2006 г. за изменение и допълнение на Правилника за прилагане на Закона за социално подпомагане, приет с Постановление № 243 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2147",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2148",
+      "title": "Постановление № 155 от 26 юни 2006 г. за изменение и допълнение на Тарифата за таксите за социалните услуги, финансирани от републиканския бюджет, утвърдена с Постановление № 91 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2148",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2149",
+      "title": "Постановление № 156 от 26 юни 2006 г. за предоставяне на допълнителни средства от централния бюджет за 2006 г. по бюджета на съдебната власт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2149",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2150",
+      "title": "Постановление № 157 от 26 юни 2006 г. за приемане на Наредба за реда и начина за въвеждане на бандеролите за бутилирани алкохолни напитки",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2150",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2151",
+      "title": "Постановление № 158 от 26 юни 2006 г. за изменение и допълнение на Тарифата за таксите, които се събират от Комисията за защита на конкуренцията по Закона за защита на конкуренцията, одобрена с Постановление № 180 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2152",
+      "title": "Постановление № 159 от 28 юни 2006 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция “Главна инспекция по труда”, приет с Постановление № 92 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2152",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2153",
+      "title": "Постановление № 161 от 29 юни 2006 г. за приемане на Правилник за прилагане на Закона за концесиите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2153",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2154",
+      "title": "Договор за антарктическо сътрудничество между правителството на Република България и правителството на Кралство Испания",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2154",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2155",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Комисията за защита от дискриминация",
+      "issuer": "Комисия за защита от дискриминация",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2155",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2156",
+      "title": "Наредба № 82 от 22 юни 2006 г. за защитените зони в Европейската общност, изложени на особен фитосанитарен риск",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2156",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2157",
+      "title": "Наредба за изменение и допълнение на Наредба № 66 от 2003 г. за одобряване типа на нови моторни превозни средства с дизелови двигатели по отношение на емисиите от отработилите газове",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2157",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2158",
+      "title": "Наредба за изменение и допълнение на Наредба № 69 от 2003 г. за одобряване типа на нови моторни превозни средства и техните ремаркета по отношение на безопасните стъкла и за одобряване типа на безопасни стъкла",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2158",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2159",
+      "title": "Наредба за изменение и допълнение на Наредба № 90 от 2004 г. за одобряване типа на нови моторни превозни средства по отношение закрепването на обезопасителните колани",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2159",
+      "targetLawCodes": []
+    }
+  ]
+}

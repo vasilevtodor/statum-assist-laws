@@ -39,13 +39,17 @@
     },
     {
       "date": "2017-12-01",
-      "path": "versions/2017-12-01.md",
-      "diff_from_prev": "diffs/2017-08-04_to_2017-12-01.diff"
+      "path": "versions/2017-12-01.md"
+    },
+    {
+      "date": "2018-01-03",
+      "path": "versions/2018-01-03.md",
+      "diff_from_prev": "diffs/2017-12-01_to_2018-01-03.diff"
     },
     {
       "date": "2022-03-18",
       "path": "versions/2022-03-18.md",
-      "diff_from_prev": "diffs/2017-12-01_to_2022-03-18.diff"
+      "diff_from_prev": "diffs/2018-01-03_to_2022-03-18.diff"
     },
     {
       "date": "2025-03-30",

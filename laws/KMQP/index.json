@@ -1,0 +1,41 @@
+{
+  "law_code": "KMQP",
+  "law_title": "Кодекс на международното частно право",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2005-05-17",
+      "path": "versions/2005-05-17.md"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2005-05-17_to_2008-03-01.diff"
+    },
+    {
+      "date": "2009-10-01",
+      "path": "versions/2009-10-01.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2009-10-01.diff"
+    },
+    {
+      "date": "2010-12-21",
+      "path": "versions/2010-12-21.md",
+      "diff_from_prev": "diffs/2009-10-01_to_2010-12-21.diff"
+    },
+    {
+      "date": "2023-12-22",
+      "path": "versions/2023-12-22.md",
+      "diff_from_prev": "diffs/2010-12-21_to_2023-12-22.diff"
+    },
+    {
+      "date": "2024-05-01",
+      "path": "versions/2024-05-01.md",
+      "diff_from_prev": "diffs/2023-12-22_to_2024-05-01.diff"
+    },
+    {
+      "date": "2026-10-06",
+      "path": "versions/2026-10-06.md",
+      "diff_from_prev": "diffs/2024-05-01_to_2026-10-06.diff"
+    }
+  ]
+}

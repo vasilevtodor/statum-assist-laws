@@ -29,8 +29,12 @@
     },
     {
       "date": "2022-04-26",
-      "path": "versions/2022-04-26.md",
-      "diff_from_prev": "diffs/2022-02-22_to_2022-04-26.diff"
+      "path": "versions/2022-04-26.md"
+    },
+    {
+      "date": "2022-07-26",
+      "path": "versions/2022-07-26.md",
+      "diff_from_prev": "diffs/2022-04-26_to_2022-07-26.diff"
     },
     {
       "date": "2025-07-29",

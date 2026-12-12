@@ -1,0 +1,115 @@
+{
+  "law_code": "ZOD",
+  "law_title": "Закон за общинския дълг",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2005-06-01",
+      "path": "versions/2005-06-01.md"
+    },
+    {
+      "date": "2006-01-01",
+      "path": "versions/2006-01-01.md",
+      "diff_from_prev": "diffs/2005-06-01_to_2006-01-01.diff"
+    },
+    {
+      "date": "2006-07-01",
+      "path": "versions/2006-07-01.md",
+      "diff_from_prev": "diffs/2006-01-01_to_2006-07-01.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2006-07-01_to_2006-07-11.diff"
+    },
+    {
+      "date": "2007-10-05",
+      "path": "versions/2007-10-05.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2007-10-05.diff"
+    },
+    {
+      "date": "2008-10-28",
+      "path": "versions/2008-10-28.md",
+      "diff_from_prev": "diffs/2007-10-05_to_2008-10-28.diff"
+    },
+    {
+      "date": "2009-01-01",
+      "path": "versions/2009-01-01.md",
+      "diff_from_prev": "diffs/2008-10-28_to_2009-01-01.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2009-01-01_to_2011-01-01.diff"
+    },
+    {
+      "date": "2011-05-03",
+      "path": "versions/2011-05-03.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2011-05-03.diff"
+    },
+    {
+      "date": "2012-01-01",
+      "path": "versions/2012-01-01.md",
+      "diff_from_prev": "diffs/2011-05-03_to_2012-01-01.diff"
+    },
+    {
+      "date": "2012-02-25",
+      "path": "versions/2012-02-25.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2012-02-25.diff"
+    },
+    {
+      "date": "2013-01-01",
+      "path": "versions/2013-01-01.md",
+      "diff_from_prev": "diffs/2012-02-25_to_2013-01-01.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2013-01-01_to_2014-01-01.diff"
+    },
+    {
+      "date": "2015-08-11",
+      "path": "versions/2015-08-11.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2015-08-11.diff"
+    },
+    {
+      "date": "2016-06-07",
+      "path": "versions/2016-06-07.md",
+      "diff_from_prev": "diffs/2015-08-11_to_2016-06-07.diff"
+    },
+    {
+      "date": "2017-01-01",
+      "path": "versions/2017-01-01.md",
+      "diff_from_prev": "diffs/2016-06-07_to_2017-01-01.diff"
+    },
+    {
+      "date": "2017-12-01",
+      "path": "versions/2017-12-01.md"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-12-01_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-01-03",
+      "path": "versions/2018-01-03.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-01-03.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2018-01-03_to_2023-01-01.diff"
+    },
+    {
+      "date": "2025-11-14",
+      "path": "versions/2025-11-14.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2025-11-14.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2025-11-14_to_2026-01-01.diff"
+    }
+  ]
+}

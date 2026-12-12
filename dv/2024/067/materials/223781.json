@@ -2,7 +2,9 @@
   "idMat": "223781",
   "title": "Решение № 14 от 26 юли 2024 г. по конституционно дело № 10 от 2023 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223781",
+  "textSha256": "d4596ea50c86f14f617935e4811c33cce82cbd3748bfa87bcef8ca3ce91ce391",
+  "path": "materials/223781.md",
   "targetLawCodes": []
 }

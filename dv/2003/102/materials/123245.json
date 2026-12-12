@@ -1,0 +1,12 @@
+{
+  "idMat": "123245",
+  "title": "Закон за изменение и допълнение на Закона за храните",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123245",
+  "textSha256": "d286e6f51ba47cfa4836746c88343d82f8014b786e8c66db111e0df14be8b10d",
+  "path": "materials/123245.md",
+  "targetLawCodes": [
+    "ZH2"
+  ]
+}

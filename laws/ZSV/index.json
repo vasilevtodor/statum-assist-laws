@@ -208,9 +208,14 @@
       "diff_from_prev": "diffs/2017-01-01_to_2017-02-07.diff"
     },
     {
+      "date": "2017-02-09",
+      "path": "versions/2017-02-09.md",
+      "diff_from_prev": "diffs/2017-02-07_to_2017-02-09.diff"
+    },
+    {
       "date": "2017-02-13",
       "path": "versions/2017-02-13.md",
-      "diff_from_prev": "diffs/2017-02-07_to_2017-02-13.diff"
+      "diff_from_prev": "diffs/2017-02-09_to_2017-02-13.diff"
     },
     {
       "date": "2017-08-11",
@@ -349,13 +354,17 @@
     },
     {
       "date": "2022-07-22",
-      "path": "versions/2022-07-22.md",
-      "diff_from_prev": "diffs/2022-04-26_to_2022-07-22.diff"
+      "path": "versions/2022-07-22.md"
+    },
+    {
+      "date": "2022-07-26",
+      "path": "versions/2022-07-26.md",
+      "diff_from_prev": "diffs/2022-07-22_to_2022-07-26.diff"
     },
     {
       "date": "2022-08-05",
       "path": "versions/2022-08-05.md",
-      "diff_from_prev": "diffs/2022-07-22_to_2022-08-05.diff"
+      "diff_from_prev": "diffs/2022-07-26_to_2022-08-05.diff"
     },
     {
       "date": "2023-06-02",

@@ -1,0 +1,91 @@
+{
+  "law_code": "ZKKK",
+  "law_title": "Закон за кръвта, кръводаряването и кръвопреливането",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2003-11-21",
+      "path": "versions/2003-11-21.md"
+    },
+    {
+      "date": "2005-01-01",
+      "path": "versions/2005-01-01.md",
+      "diff_from_prev": "diffs/2003-11-21_to_2005-01-01.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2005-01-01_to_2006-07-11.diff"
+    },
+    {
+      "date": "2006-08-11",
+      "path": "versions/2006-08-11.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-08-11.diff"
+    },
+    {
+      "date": "2007-04-13",
+      "path": "versions/2007-04-13.md",
+      "diff_from_prev": "diffs/2006-08-11_to_2007-04-13.diff"
+    },
+    {
+      "date": "2009-06-02",
+      "path": "versions/2009-06-02.md",
+      "diff_from_prev": "diffs/2007-04-13_to_2009-06-02.diff"
+    },
+    {
+      "date": "2009-09-15",
+      "path": "versions/2009-09-15.md",
+      "diff_from_prev": "diffs/2009-06-02_to_2009-09-15.diff"
+    },
+    {
+      "date": "2010-07-31",
+      "path": "versions/2010-07-31.md",
+      "diff_from_prev": "diffs/2009-09-15_to_2010-07-31.diff"
+    },
+    {
+      "date": "2010-12-14",
+      "path": "versions/2010-12-14.md",
+      "diff_from_prev": "diffs/2010-07-31_to_2010-12-14.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2010-12-14_to_2011-01-01.diff"
+    },
+    {
+      "date": "2011-08-05",
+      "path": "versions/2011-08-05.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2011-08-05.diff"
+    },
+    {
+      "date": "2012-07-01",
+      "path": "versions/2012-07-01.md",
+      "diff_from_prev": "diffs/2011-08-05_to_2012-07-01.diff"
+    },
+    {
+      "date": "2012-07-17",
+      "path": "versions/2012-07-17.md",
+      "diff_from_prev": "diffs/2012-07-01_to_2012-07-17.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2012-07-17_to_2013-08-02.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2019-01-01.diff"
+    },
+    {
+      "date": "2020-06-16",
+      "path": "versions/2020-06-16.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2020-06-16.diff"
+    },
+    {
+      "date": "2024-10-08",
+      "path": "versions/2024-10-08.md",
+      "diff_from_prev": "diffs/2020-06-16_to_2024-10-08.diff"
+    }
+  ]
+}

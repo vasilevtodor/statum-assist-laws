@@ -79,8 +79,7 @@
     },
     {
       "date": "2020-11-03",
-      "path": "versions/2020-11-03.md",
-      "diff_from_prev": "diffs/2018-09-01_to_2020-11-03.diff"
+      "path": "versions/2020-11-03.md"
     },
     {
       "date": "2021-03-05",
@@ -93,9 +92,14 @@
       "diff_from_prev": "diffs/2021-03-05_to_2021-03-10.diff"
     },
     {
+      "date": "2022-01-05",
+      "path": "versions/2022-01-05.md",
+      "diff_from_prev": "diffs/2021-03-10_to_2022-01-05.diff"
+    },
+    {
       "date": "2022-02-25",
       "path": "versions/2022-02-25.md",
-      "diff_from_prev": "diffs/2021-03-10_to_2022-02-25.diff"
+      "diff_from_prev": "diffs/2022-01-05_to_2022-02-25.diff"
     },
     {
       "date": "2023-07-01",

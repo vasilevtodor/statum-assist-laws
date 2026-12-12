@@ -1,0 +1,12 @@
+{
+  "idMat": "5001",
+  "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5001",
+  "textSha256": "e4c4faa4c4af489e1da64e4cac3c9306901990407e009d48c4bc04c24def1cf0",
+  "path": "materials/5001.md",
+  "targetLawCodes": [
+    "ZUT"
+  ]
+}

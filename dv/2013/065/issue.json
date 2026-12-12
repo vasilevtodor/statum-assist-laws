@@ -1,0 +1,100 @@
+{
+  "number": 65,
+  "year": 2013,
+  "publishedAt": "2013-07-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "77370",
+      "title": "Закон за ратифициране на Споразумението за изменение и допълнение на Споразумението за предоставяне на безвъзмездна помощ по Програма „Укрепване на националната програма по туберкулоза в България“ между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77474",
+      "title": "Закон за изменение на Закона за Държавна агенция „Национална сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77474",
+      "textSha256": "6c349c89478dc0696001e07d50fe90ea06e6d4ab55d53fc4a0be00dc76600292",
+      "path": "materials/77474.md",
+      "targetLawCodes": [
+        "ZDANS"
+      ]
+    },
+    {
+      "idMat": "77655",
+      "title": "Решение за избиране на председател на Държавна агенция „Национална сигурност“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77655",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77572",
+      "title": "Решение № 6 от 15 юли 2013 г. по конституционно дело № 5 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77572",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77531",
+      "title": "Определение № 4 от 10 юли 2013 г. по конституционно дело № 4 от 2013 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77639",
+      "title": "Постановление № 150 от 18 юли 2013 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77639",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77488",
+      "title": "Устройствен правилник на Тополово стопанство гр. Пазарджик",
+      "issuer": "Изпълнителна агенция по горите към Министерството на земеделието и храните",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77488",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77533",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2004 г. за прегледите на корабите и корабопритежателите",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77533",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77486",
+      "title": "Общи задължителни правила за организацията на работата и финансовия контрол при организиране на хазартни игри в игрално казино и задължителни образци за счетоводна отчетност",
+      "issuer": "Държавна комисия по хазарта към Министерството на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77486",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77487",
+      "title": "Общи задължителни изисквания за игрални казина по отношение на вида на сградата, минималната площ, разпределението на помещенията и необходимото техническо оборудване за контрол",
+      "issuer": "Държавна комисия по хазарта към Министерството на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77487",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "77638",
+      "title": "Решение № 2754-НС от 18 юли 2013 г. за обявяване за избран за народен представител в 26. многомандатен изборен район – Софийски, Александър Христов Методиев от листата на ПП „Движение за права свободи“ на мястото на Емил Кирилов Иванов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77638",
+      "targetLawCodes": []
+    }
+  ]
+}

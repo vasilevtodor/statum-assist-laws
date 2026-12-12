@@ -1,0 +1,25 @@
+{
+  "law_code": "ZLP",
+  "law_title": "Закон за личната помощ",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md"
+    },
+    {
+      "date": "2021-01-01",
+      "path": "versions/2021-01-01.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2021-01-01.diff"
+    },
+    {
+      "date": "2022-01-01",
+      "path": "versions/2022-01-01.md",
+      "diff_from_prev": "diffs/2021-01-01_to_2022-01-01.diff"
+    },
+    {
+      "date": "2022-01-28",
+      "path": "versions/2022-01-28.md"
+    }
+  ]
+}

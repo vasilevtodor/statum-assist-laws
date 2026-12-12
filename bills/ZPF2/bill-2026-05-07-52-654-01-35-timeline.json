@@ -1,0 +1,72 @@
+{
+  "billId": "166992",
+  "lastScraped": "2026-11-20",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-05-07",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-05-11",
+      "subEvents": [
+        {
+          "date": "2026-11-03",
+          "committee": "Комисия по бюджет и финанси"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-11-12",
+      "outcome": "Отхвърлено",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "skipped",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по бюджет и финанси",
+      "leading": true,
+      "id": "3793"
+    },
+    {
+      "name": "Комисия по регионална политика, благоустройство и местно самоуправление",
+      "leading": false,
+      "id": "3796"
+    },
+    {
+      "name": "Комисия за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "leading": false,
+      "id": "3811"
+    }
+  ]
+}

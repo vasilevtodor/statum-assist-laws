@@ -1,0 +1,13 @@
+{
+  "idMat": "99200209102",
+  "title": "Закон за изменение и допълнение на Закона за банките",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZS3",
+    "ZNFOIS"
+  ],
+  "textSha256": "a5805097639ea4cb64800ce44b560c4e25508a2e645651457ca5093bb47da20f",
+  "path": "materials/99200209102.md"
+}

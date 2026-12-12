@@ -1,0 +1,16 @@
+{
+  "idMat": "33215",
+  "title": "Закон за изменение и допълнение на Закона за управление на отпадъците",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33215",
+  "textSha256": "621c0c9163cde57341d9f8a58172f9d99db9b37e9d69b938f68fc0286743a5eb",
+  "path": "materials/33215.md",
+  "targetLawCodes": [
+    "ZUO",
+    "ZUT",
+    "ZAP",
+    "ZQAV",
+    "ZZ2"
+  ]
+}

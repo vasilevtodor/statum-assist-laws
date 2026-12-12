@@ -1,0 +1,148 @@
+{
+  "number": 100,
+  "year": 2005,
+  "publishedAt": "2005-12-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1129",
+      "title": "Закон за акредитацията, извършвана от Българската служба за акредитация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1129",
+      "textSha256": "467c13957dea4b790f10fbc5038c179605c30e6945d584d504953ae33bfde772",
+      "path": "materials/1129.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1130",
+      "title": "Закон за ратифициране на Конвенцията за предотвратяване на замърсяването на морската среда от преднамерено изхвърляне на отпадъци и други материали от 1972 г., както е изменена, и Протокола към нея от 1996 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1131",
+      "title": "Закон за изменение и допълнение на Закона за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1131",
+      "textSha256": "a1fbf18ad58f2f57af46671d773ea8a8237d576db788c28f05f9a7cdbec07eb5",
+      "path": "materials/1131.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1132",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1132",
+      "textSha256": "75b1d5d3108afeba67ae1d0d68c5e85f9d9e285b3faa58c40a7a100d71afb796",
+      "path": "materials/1132.md",
+      "targetLawCodes": [
+        "ZDDS"
+      ]
+    },
+    {
+      "idMat": "1133",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1133",
+      "textSha256": "74552dbe52cea0b63108749db479bd8075931ea5c85c8cbfecc8215e4b99d57c",
+      "path": "materials/1133.md",
+      "targetLawCodes": [
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "1134",
+      "title": "Указ № 372 за награждаване на г-н Фатмир Кумбаро ­ извънреден и пълномощен посланик на Република Албания в Република България, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1135",
+      "title": "Постановление № 254 от 30 ноември 2005 г. за приемане на Наредба за признаване на дипломи, удостоверения и други доказателства за професионална квалификация по медицинска професия и за специализация в областта на здравеопазването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1136",
+      "title": "Постановление № 257 от 2 декември 2005 г. за изменение на Устройствения правилник на Министерството на държавната администрация и административната реформа, приет с Постановление № 215 на Министерския съвет от 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1137",
+      "title": "Постановление № 258 от 2 декември 2005 г. за дейностите и задачите по отбранително-мобилизационна подготовка на органите на изпълнителната власт и юридическите лица с военновременни задачи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1137",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1138",
+      "title": "Постановление № 259 от 2 декември 2005 г. за предоставяне на допълнителни средства по бюджета на Министерството на културата за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1138",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1139",
+      "title": "Постановление № 262 от 6 декември 2005 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1139",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1140",
+      "title": "Постановление № 263 от 6 декември 2005 г. за приемане на Наредба за условията и реда за определяне цените на цигарите от местно производство и от внос на вътрешния пазар и за продажбата им",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1140",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1141",
+      "title": "Постановление № 264 от 6 декември 2005 г. за приемане на Наредба за съществените изисквания и оценяване съответствието на транспортируеми съоръжения под налягане",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1141",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1142",
+      "title": "Решение № 921 от 2 декември 2005 г. за разместване на почивни дни през 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1142",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1143",
+      "title": "Технически протокол между Министерството на отбраната на Република България и Министерството на отбраната на Италианската република относно сътрудничеството в областта на геопространствената информация и обмена на съответни материали и данни",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1143",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1144",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2003 г. за реда за създаване и поддържане на публичен регистър на експертите, извършващи екологична оценка и оценка на въздействието върху околната среда, и реда за кандидатстване на лицата за вписване в регистъра",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1144",
+      "targetLawCodes": []
+    }
+  ]
+}

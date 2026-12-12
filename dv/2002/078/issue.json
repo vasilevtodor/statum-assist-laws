@@ -1,0 +1,18 @@
+{
+  "number": 78,
+  "year": 2002,
+  "publishedAt": "2002-08-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200207801",
+      "title": "Закон за амнистия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "18a9c6d9d069f43984819e69a522eac30fe900f004dfd787652a3e8e980277be",
+      "path": "materials/99200207801.md"
+    }
+  ]
+}

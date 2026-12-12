@@ -1,0 +1,124 @@
+{
+  "number": 60,
+  "year": 2003,
+  "publishedAt": "2003-07-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "109080",
+      "title": "Закон за изменение на Закона за държавния бюджет на Република България за 2003 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109080",
+      "textSha256": "b6f7c732dab749581a0fee8dbd153b37ca8ab2b5548222dc6088e9de40b8103b",
+      "path": "materials/109080.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109081",
+      "title": "Закон за изменение и допълнение на Валутния закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109081",
+      "textSha256": "9230aca6a3d298ecfa30625eb1751d8970bf4d31fe2b7dd255d6fadffbec0abb",
+      "path": "materials/109081.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109082",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Европейската общност и Република България за участието на Република България в програмата на Европейската общност „Фискалис 2003 - 2007\"",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109082",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109083",
+      "title": "Закон за ратифициране на Договора за финансиране и проекти между Кредитанщалт фюр Видерауфбау - Франкфурт на Майн, и Република България и Прокредитбанк за насърчаване на микро-, малки и средни предприятия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109083",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109084",
+      "title": "Закон за ратифициране на финансовия меморандум между правителството на Република България и Европейската комисия „Програма за трансгранично сътрудничество между България и Румъния 2002\"",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109084",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109085",
+      "title": "Закон за ратифициране на финансовия меморандум между правителството на Република България и Европейската комисия „Програма за трансгранично сътрудничество между България и Гърция 2002\"",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109085",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109086",
+      "title": "Решение за разрешаване изпращането на военен кораб от българските Военноморски сили в Република Турция за участие в учението в духа на Партньорство за мир - „Черноморско сътрудничество 2003\"",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109086",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109087",
+      "title": "Решение № 10 от 26 юни 2003 г. по конституционно дело № 12 от 2003 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109087",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109088",
+      "title": "Постановление № 137 от 24 юни 2003 г. за определяне на таксите за кандидатстване и обучение в държавните висши училища за учебната 2003 - 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109088",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109089",
+      "title": "Постановление № 138 от 26 юни 2003 г. за изменение на Наредбата за разрешените енологични практики и обработки и контрола по тяхното извършване, приета с Постановление № 52 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109089",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109090",
+      "title": "Постановление № 139 от 26 юни 2003 г. за изменение и допълнение на Наредбата за условията и реда за засаждане на нови лозя, презасаждане, присаждане и изкореняване на съществуващите лозя, приета с Постановление № 178 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109090",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109091",
+      "title": "Наредба № 26 от 24 юни 2003 г. за изискванията за качество и реда за контрол на качеството на зърното при интервенционно изкупуване",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109091",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109092",
+      "title": "Инструкция № 2 от 23 юни 2003 г. за провеждане на обучението по учебен предмет „Религия\"",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109093",
+      "title": "Инструкция № И-6 от 24 юни 2003 г. за реда на издаване, отчитане, съхранение и унищожаване на служебни карти на служителите - граждански лица от административните структури на Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109093",
+      "targetLawCodes": []
+    }
+  ]
+}

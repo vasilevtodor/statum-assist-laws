@@ -19,8 +19,12 @@
     },
     {
       "date": "2011-03-08",
-      "path": "versions/2011-03-08.md",
-      "diff_from_prev": "diffs/2010-08-10_to_2011-03-08.diff"
+      "path": "versions/2011-03-08.md"
+    },
+    {
+      "date": "2011-04-10",
+      "path": "versions/2011-04-10.md",
+      "diff_from_prev": "diffs/2011-03-08_to_2011-04-10.diff"
     }
   ]
 }

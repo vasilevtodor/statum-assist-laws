@@ -1,0 +1,26 @@
+{
+  "law_code": "ZOMRB",
+  "law_title": "Закон за ордените и медалите на република България",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2003-06-13",
+      "path": "versions/2003-06-13.md"
+    },
+    {
+      "date": "2003-09-30",
+      "path": "versions/2003-09-30.md",
+      "diff_from_prev": "diffs/2003-06-13_to_2003-09-30.diff"
+    },
+    {
+      "date": "2004-05-21",
+      "path": "versions/2004-05-21.md",
+      "diff_from_prev": "diffs/2003-09-30_to_2004-05-21.diff"
+    },
+    {
+      "date": "2011-04-19",
+      "path": "versions/2011-04-19.md",
+      "diff_from_prev": "diffs/2004-05-21_to_2011-04-19.diff"
+    }
+  ]
+}

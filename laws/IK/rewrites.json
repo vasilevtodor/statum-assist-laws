@@ -1,7 +1,7 @@
 [
   {
     "date": "2014-03-05",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2014-03-05",
@@ -9,7 +9,7 @@
   },
   {
     "date": "2014-04-22",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2014-04-22",
@@ -17,7 +17,7 @@
   },
   {
     "date": "2014-06-27",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2014-06-27",
@@ -25,7 +25,7 @@
   },
   {
     "date": "2014-11-28",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2014-11-28",
@@ -33,159 +33,407 @@
   },
   {
     "date": "2015-11-01",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2015-11-01",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
-    "date": "2016-05-26",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "date": "2015-11-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2016-05-26",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2016-05-26",
+    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2016-05-26",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2016-05-26",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-07-22",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2016-07-22",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2016-07-22",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2016-07-22",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-10-28",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2016-10-28",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2016-10-28",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2016-10-28",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2016-12-06",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2016-12-06",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2016-12-06",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
   },
   {
     "date": "2016-12-06",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2017-03-10",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2017-03-10",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2017-10-24",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2017-10-24",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2017-10-24",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2017-10-24",
-    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2017-10-24",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
     "date": "2018-12-11",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2018-12-11",
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
+  },
+  {
+    "date": "2018-12-11",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2018-12-11",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-01-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-01-01",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-01-01",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-01-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-01-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-02-26",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-02-26",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-02-26",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-02-26",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-02-26",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-03-12",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-03-12",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-03-12",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-03-12",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-03-12",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-04-08",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-04-08",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-04-08",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-04-08",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-04-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-04-23",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-04-23",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-04-23",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-04-23",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-04-23",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-07-30",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-07-30",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-07-30",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-07-30",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-07-30",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2019-08-02",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2019-08-02",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2019-08-02",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2019-08-02",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2019-08-02",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-10-13",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2020-10-13",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2020-10-13",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2020-10-13",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-10-13",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2020-12-18",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2020-12-18",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2020-12-18",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2020-12-18",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2020-12-18",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2021-05-01",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2021-05-01",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2021-05-01",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2021-05-01",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-05-01",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2021-05-10",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-05-10",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2021-07-16",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-07-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-02-22",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2022-02-22",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2022-02-22",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2022-02-22",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-02-22",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2022-12-30",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2022-12-30",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2022-12-30",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2022-12-30",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2022-12-30",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2023-12-18",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2023-12-18",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
+    "date": "2024-10-08",
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2024-10-08",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2024-10-08",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
     "date": "2024-10-08",
-    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2024-10-08",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
     "date": "2025-01-01",
@@ -193,323 +441,75 @@
   },
   {
     "date": "2026-02-27",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2026-02-27",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
+    "date": "2026-02-27",
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
+  },
+  {
+    "date": "2026-02-27",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-02-27",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
     "date": "2026-06-16",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2026-06-16",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
+    "date": "2026-06-16",
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
+  },
+  {
+    "date": "2026-06-16",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-06-16",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
+  },
+  {
     "date": "2026-08-07",
-    "reason": "Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette again with the newer reader of acts: more acts dated by their partial entry into force, typography and history notes fixed. Bills are replayed against the rebuilt text."
   },
   {
     "date": "2026-08-07",
     "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
     "date": "2027-08-07",
-    "reason": "Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
-  },
-  {
-    "date": "2017-10-24",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2018-12-11",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-01-01",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-02-26",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-03-12",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-04-08",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-04-23",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-07-30",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2019-08-02",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2020-10-13",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2020-12-18",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2021-05-01",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2022-02-22",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2022-12-30",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2024-10-08",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2026-02-27",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2026-06-16",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
-  },
-  {
-    "date": "2026-08-07",
-    "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
+    "reason": "The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
   },
   {
     "date": "2027-08-07",
     "reason": "The notes now carry the decisions of the Constitutional Court: РКС № 3/2017 (ДВ 20/2017), № 5/2021 (ДВ 37/2021), № 9/2021 (ДВ 58/2021) and № 9/2023 (ДВ 104/2023). The wording is otherwise unchanged."
   },
   {
-    "date": "2015-11-01",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2016-05-26",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2016-07-22",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2016-10-28",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2016-12-06",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2017-03-10",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2017-10-24",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2018-12-11",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-01-01",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-02-26",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-03-12",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-04-08",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-04-23",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-07-30",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2019-08-02",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2020-10-13",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2020-12-18",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2021-05-01",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2021-05-10",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2021-07-16",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2022-02-22",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2022-12-30",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2023-12-18",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2024-10-08",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2026-02-27",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2026-06-16",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2026-08-07",
-    "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
     "date": "2027-08-07",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
-  },
-  {
-    "date": "2016-05-26",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2016-07-22",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2016-10-28",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2016-12-06",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2017-03-10",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2017-10-24",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2018-12-11",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-01-01",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-02-26",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-03-12",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-04-08",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-04-23",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-07-30",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2019-08-02",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2020-10-13",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2020-12-18",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2021-05-01",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2021-05-10",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2021-07-16",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2022-02-22",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2022-12-30",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2023-12-18",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2024-10-08",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2026-02-27",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2026-06-16",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
-  },
-  {
-    "date": "2026-08-07",
-    "reason": "Rebuilt from the State Gazette again with the current reader: the transitional provisions of ДВ 15/2022 (the Electronic Governance Act's amending act) copied into the law are gone, чл. 405а stands in Раздел IV where ДВ 39/2016 § 109 creates it, and notes of earlier acts that were lost are restored. The words of the law are otherwise unchanged."
   },
   {
     "date": "2027-08-07",
