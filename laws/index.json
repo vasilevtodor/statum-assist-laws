@@ -377,6 +377,16 @@
     "versionCount": 3
   },
   {
+    "code": "ZDP3",
+    "bgCode": "ЗДП",
+    "title": "Закон за държавния протокол",
+    "aliases": [
+      "Zakon Za Darzhavniya Protokol"
+    ],
+    "latestDate": "2015-11-01",
+    "versionCount": 4
+  },
+  {
     "code": "ZDPD",
     "bgCode": "ЗДПД",
     "title": "Закон за достъп до пространствени данни",
