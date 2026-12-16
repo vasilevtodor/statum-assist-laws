@@ -1,0 +1,106 @@
+{
+  "law_code": "ZNDFVB",
+  "law_title": "Закон за Националния дарителски фонд \"13 века България\"",
+  "aliases": [
+    "ЗНДФВБ",
+    "Закон за Националния дарителски фонд \"13 века България\""
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11692",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 13 redactions listed by Апис, 13 converted.",
+  "gazette_history": "Обн., ДВ, бр. 12 от 9.02.2001 г., изм. и доп., бр. 32 от 12.04.2005 г., изм., бр. 94 от 25.11.2005 г., в сила от 25.11.2005 г., изм. и доп., бр. 113 от 28.12.2007 г., в сила от 1.01.2008 г., доп., бр. 42 от 5.06.2009 г., изм., бр. 74 от 15.09.2009 г., в сила от 15.09.2009 г., бр. 97 от 10.12.2010 г., в сила от 10.12.2010 г., бр. 68 от 2.08.2013 г., в сила от 2.08.2013 г., бр. 7 от 19.01.2018 г., бр. 100 от 20.12.2019 г., в сила от 1.01.2020 г., бр. 84 от 6.10.2023 г., в сила от 6.10.2023 г., бр. 16 от 10.02.2026 г., бр. 51 от 5.06.2026 г., в сила от 5.06.2026 г.",
+  "history": [
+    {
+      "date": "2001-02-09",
+      "path": "versions/2001-02-09.md",
+      "dv_issue": "бр. 12 от 2001-02-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2005-04-12",
+      "path": "versions/2005-04-12.md",
+      "diff_from_prev": "diffs/2001-02-09_to_2005-04-12.diff",
+      "dv_issue": "бр. 32 от 2005-04-12",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2005-11-25",
+      "path": "versions/2005-11-25.md",
+      "diff_from_prev": "diffs/2005-04-12_to_2005-11-25.diff",
+      "dv_issue": "бр. 94 от 2005-11-25",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2005-11-25_to_2008-01-01.diff",
+      "dv_issue": "бр. 113 от 2007-12-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2009-06-05",
+      "path": "versions/2009-06-05.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2009-06-05.diff",
+      "dv_issue": "бр. 42 от 2009-06-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2009-09-15",
+      "path": "versions/2009-09-15.md",
+      "diff_from_prev": "diffs/2009-06-05_to_2009-09-15.diff",
+      "dv_issue": "бр. 74 от 2009-09-15",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2010-12-10",
+      "path": "versions/2010-12-10.md",
+      "diff_from_prev": "diffs/2009-09-15_to_2010-12-10.diff",
+      "dv_issue": "бр. 97 от 2010-12-10",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2010-12-10_to_2013-08-02.diff",
+      "dv_issue": "бр. 68 от 2013-08-02",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2018-01-19",
+      "path": "versions/2018-01-19.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2018-01-19.diff",
+      "dv_issue": "бр. 7 от 2018-01-19",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2020-01-01",
+      "path": "versions/2020-01-01.md",
+      "diff_from_prev": "diffs/2018-01-19_to_2020-01-01.diff",
+      "dv_issue": "бр. 100 от 2019-12-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2020-01-01_to_2023-10-06.diff",
+      "dv_issue": "бр. 84 от 2023-10-06",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2026-02-10.diff",
+      "dv_issue": "бр. 16 от 2026-02-10",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff",
+      "dv_issue": "бр. 51 от 2026-06-05",
+      "date_basis": "in_force"
+    }
+  ]
+}

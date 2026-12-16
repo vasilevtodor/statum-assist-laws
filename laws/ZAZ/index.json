@@ -1,0 +1,120 @@
+{
+  "law_code": "ZAZ",
+  "law_title": "Закон за арендата в земеделието",
+  "aliases": [
+    "ЗАЗ",
+    "Закон за арендата в земеделието"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11649",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 15 redactions listed by Апис, 15 converted.",
+  "gazette_history": "Обн., ДВ, бр. 82 от 27.09.1996 г., изм. и доп., бр. 35 от 16.04.1999 г., изм., бр. 113 от 28.12.1999 г., бр. 99 от 22.10.2002 г., доп., бр. 13 от 9.02.2007 г., изм., бр. 36 от 4.04.2008 г., бр. 43 от 29.04.2008 г., бр. 14 от 20.02.2015 г., изм. и доп., бр. 61 от 5.08.2016 г., в сила от 5.08.2016 г., изм., бр. 13 от 7.02.2017 г., в сила от 7.02.2017 г., бр. 58 от 18.07.2017 г., в сила от 18.07.2017 г., бр. 42 от 22.05.2018 г., в сила от 22.05.2018 г., изм. и доп., бр. 55 от 3.07.2018 г., изм., бр. 102 от 23.12.2022 г., в сила от 1.01.2023 г., бр. 102 от 8.12.2023 г.",
+  "history": [
+    {
+      "date": "1996-09-27",
+      "path": "versions/1996-09-27.md",
+      "dv_issue": "бр. 82 от 1996-09-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-04-16",
+      "path": "versions/1999-04-16.md",
+      "diff_from_prev": "diffs/1996-09-27_to_1999-04-16.diff",
+      "dv_issue": "бр. 35 от 1999-04-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-12-28",
+      "path": "versions/1999-12-28.md",
+      "diff_from_prev": "diffs/1999-04-16_to_1999-12-28.diff",
+      "dv_issue": "бр. 113 от 1999-12-28",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2002-10-22",
+      "path": "versions/2002-10-22.md",
+      "diff_from_prev": "diffs/1999-12-28_to_2002-10-22.diff",
+      "dv_issue": "бр. 99 от 2002-10-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2007-02-09",
+      "path": "versions/2007-02-09.md",
+      "diff_from_prev": "diffs/2002-10-22_to_2007-02-09.diff",
+      "dv_issue": "бр. 13 от 2007-02-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-04-04",
+      "path": "versions/2008-04-04.md",
+      "diff_from_prev": "diffs/2007-02-09_to_2008-04-04.diff",
+      "dv_issue": "бр. 36 от 2008-04-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-04-29",
+      "path": "versions/2008-04-29.md",
+      "diff_from_prev": "diffs/2008-04-04_to_2008-04-29.diff",
+      "dv_issue": "бр. 43 от 2008-04-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-02-20",
+      "path": "versions/2015-02-20.md",
+      "diff_from_prev": "diffs/2008-04-29_to_2015-02-20.diff",
+      "dv_issue": "бр. 14 от 2015-02-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2016-08-05",
+      "path": "versions/2016-08-05.md",
+      "diff_from_prev": "diffs/2015-02-20_to_2016-08-05.diff",
+      "dv_issue": "бр. 61 от 2016-08-05",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2017-02-07",
+      "path": "versions/2017-02-07.md",
+      "diff_from_prev": "diffs/2016-08-05_to_2017-02-07.diff",
+      "dv_issue": "бр. 13 от 2017-02-07",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2017-02-07_to_2017-07-18.diff",
+      "dv_issue": "бр. 58 от 2017-07-18",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2018-05-22",
+      "path": "versions/2018-05-22.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2018-05-22.diff",
+      "dv_issue": "бр. 42 от 2018-05-22",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2018-07-03",
+      "path": "versions/2018-07-03.md",
+      "diff_from_prev": "diffs/2018-05-22_to_2018-07-03.diff",
+      "dv_issue": "бр. 55 от 2018-07-03",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2018-07-03_to_2023-01-01.diff",
+      "dv_issue": "бр. 102 от 2022-12-23",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2023-12-08",
+      "path": "versions/2023-12-08.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-12-08.diff",
+      "dv_issue": "бр. 102 от 2023-12-08",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

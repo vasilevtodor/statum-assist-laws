@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRUAFE",
+  "law_title": "Закон за ратифициране на Устава на Асоциация \"FOEDUS European Organ Exchange\"",
+  "aliases": [
+    "ЗРУАFEOE",
+    "Закон за ратифициране на Устава на Асоциация \"FOEDUS European Organ Exchange\""
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6480492",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 54 от 4.07.2025 г., в сила от 4.07.2025 г.",
+  "history": [
+    {
+      "date": "2025-07-04",
+      "path": "versions/2025-07-04.md",
+      "dv_issue": "бр. 54 от 2025-07-04",
+      "date_basis": "in_force"
+    }
+  ]
+}

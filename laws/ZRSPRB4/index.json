@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSPRB4",
+  "law_title": "Закон за ратифициране на Споразумението между правителството на Република България и Световната организация по туризъм (СОТ към ООН) за провеждане на 9-ата Глобална конференция за винен туризъм на СОТ",
+  "aliases": [
+    "ЗРСПРБСО",
+    "Закон за ратифициране на Споразумението между правителството на Република България и Световната организация по туризъм (СОТ към ООН) за провеждане на 9-ата Глобална конференция за винен туризъм на СОТ"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6528845",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 63 от 1.08.2025 г.",
+  "history": [
+    {
+      "date": "2025-08-01",
+      "path": "versions/2025-08-01.md",
+      "dv_issue": "бр. 63 от 2025-08-01",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

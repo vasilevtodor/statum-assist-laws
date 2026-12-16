@@ -1,0 +1,29 @@
+{
+  "law_code": "NPTLKI",
+  "law_title": "Наредба-закон за правата на трети лица при конфискация на имущества, постановена от народния съд",
+  "aliases": [
+    "НПТЛКИПН",
+    "Наредба-закон за правата на трети лица при конфискация на имущества, постановена от народния съд"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10634",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 43 от 22.02.1945 г., изм. и доп., бр. 100 от 30.04.1945 г.",
+  "history": [
+    {
+      "date": "1945-02-22",
+      "path": "versions/1945-02-22.md",
+      "dv_issue": "бр. 43 от 1945-02-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1945-04-30",
+      "path": "versions/1945-04-30.md",
+      "diff_from_prev": "diffs/1945-02-22_to_1945-04-30.diff",
+      "dv_issue": "бр. 100 от 1945-04-30",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

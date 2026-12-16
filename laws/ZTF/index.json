@@ -1,0 +1,50 @@
+{
+  "law_code": "ZTF",
+  "law_title": "Закон за творческите фондове",
+  "aliases": [
+    "ЗТФ",
+    "Закон за творческите фондове"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10993",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 5 redactions listed by Апис, 5 converted.",
+  "gazette_history": "Обн., ДВ, бр. 27 от 3.04.1973 г., в сила от 1.05.1973 г., изм., бр. 101 от 27.12.1977 г., бр. 20 от 9.03.1979 г., бр. 153 от 23.12.1998 г., в сила от 1.01.1999 г.",
+  "history": [
+    {
+      "date": "1973-05-01",
+      "path": "versions/1973-05-01.md",
+      "dv_issue": "бр. 27 от 1973-04-03",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1977-12-27",
+      "path": "versions/1977-12-27.md",
+      "diff_from_prev": "diffs/1973-05-01_to_1977-12-27.diff",
+      "dv_issue": "бр. 101 от 1977-12-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1979-03-09",
+      "path": "versions/1979-03-09.md",
+      "diff_from_prev": "diffs/1977-12-27_to_1979-03-09.diff",
+      "dv_issue": "бр. 20 от 1979-03-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1998-12-23",
+      "path": "versions/1998-12-23.md",
+      "diff_from_prev": "diffs/1979-03-09_to_1998-12-23.diff",
+      "dv_issue": "бр. 153 от 1998-12-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-01-01",
+      "path": "versions/1999-01-01.md",
+      "diff_from_prev": "diffs/1998-12-23_to_1999-01-01.diff",
+      "dv_issue": "бр. 153 от 1998-12-23",
+      "date_basis": "in_force"
+    }
+  ]
+}

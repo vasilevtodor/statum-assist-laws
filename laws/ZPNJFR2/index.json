@@ -1,0 +1,36 @@
+{
+  "law_code": "ZPNJFR2",
+  "law_title": "Закон за преброяване на населението и жилищния фонд в Република България през 2011 г.",
+  "aliases": [
+    "ЗПНЖФРБ",
+    "Закон за преброяване на населението и жилищния фонд в Република България през 2011 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "348367",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 3 redactions listed by Апис, 3 converted.",
+  "gazette_history": "Обн., ДВ, бр. 39 от 26.05.2009 г., изм. и доп., бр. 100 от 21.12.2010 г., бр. 9 от 28.01.2011 г.",
+  "history": [
+    {
+      "date": "2009-05-26",
+      "path": "versions/2009-05-26.md",
+      "dv_issue": "бр. 39 от 2009-05-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2010-12-21",
+      "path": "versions/2010-12-21.md",
+      "diff_from_prev": "diffs/2009-05-26_to_2010-12-21.diff",
+      "dv_issue": "бр. 100 от 2010-12-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2011-01-28",
+      "path": "versions/2011-01-28.md",
+      "diff_from_prev": "diffs/2010-12-21_to_2011-01-28.diff",
+      "dv_issue": "бр. 9 от 2011-01-28",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

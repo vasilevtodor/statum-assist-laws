@@ -1,0 +1,106 @@
+{
+  "law_code": "ZZLZVN",
+  "law_title": "Закон за защита на лица, застрашени във връзка с наказателно производство",
+  "aliases": [
+    "ЗЗЛЗВНП",
+    "Закон за защита на лица, застрашени във връзка с наказателно производство"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9779",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 13 redactions listed by Апис, 13 converted.",
+  "gazette_history": "Обн., ДВ, бр. 103 от 23.11.2004 г., в сила от 24.05.2005 г., изм., бр. 82 от 10.10.2006 г., доп., бр. 33 от 28.03.2008 г., изм. и доп., бр. 66 от 25.07.2008 г., в сила от 26.09.2008 г., изм., бр. 82 от 16.10.2009 г., изм. и доп., бр. 21 от 8.03.2014 г., в сила от 9.04.2014 г., изм., бр. 53 от 27.06.2014 г., изм. и доп., бр. 44 от 29.05.2018 г., изм., бр. 17 от 26.02.2019 г., доп., бр. 11 от 7.02.2020 г., изм., бр. 16 от 23.02.2021 г., изм. и доп., бр. 80 от 24.09.2021 г., изм., бр. 66 от 21.07.2026 г.",
+  "history": [
+    {
+      "date": "2005-05-24",
+      "path": "versions/2005-05-24.md",
+      "dv_issue": "бр. 103 от 2004-11-23",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-10-10",
+      "path": "versions/2006-10-10.md",
+      "diff_from_prev": "diffs/2005-05-24_to_2006-10-10.diff",
+      "dv_issue": "бр. 82 от 2006-10-10",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-03-28",
+      "path": "versions/2008-03-28.md",
+      "diff_from_prev": "diffs/2006-10-10_to_2008-03-28.diff",
+      "dv_issue": "бр. 33 от 2008-03-28",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-09-26",
+      "path": "versions/2008-09-26.md",
+      "diff_from_prev": "diffs/2008-03-28_to_2008-09-26.diff",
+      "dv_issue": "бр. 66 от 2008-07-25",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "diff_from_prev": "diffs/2008-09-26_to_2009-10-16.diff",
+      "dv_issue": "бр. 82 от 2009-10-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2014-04-09",
+      "path": "versions/2014-04-09.md",
+      "diff_from_prev": "diffs/2009-10-16_to_2014-04-09.diff",
+      "dv_issue": "бр. 21 от 2014-03-08",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2014-06-27",
+      "path": "versions/2014-06-27.md",
+      "diff_from_prev": "diffs/2014-04-09_to_2014-06-27.diff",
+      "dv_issue": "бр. 53 от 2014-06-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2018-05-29",
+      "path": "versions/2018-05-29.md",
+      "diff_from_prev": "diffs/2014-06-27_to_2018-05-29.diff",
+      "dv_issue": "бр. 44 от 2018-05-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2018-05-29_to_2019-02-26.diff",
+      "dv_issue": "бр. 17 от 2019-02-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2020-02-07",
+      "path": "versions/2020-02-07.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2020-02-07.diff",
+      "dv_issue": "бр. 11 от 2020-02-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-02-23",
+      "path": "versions/2021-02-23.md",
+      "diff_from_prev": "diffs/2020-02-07_to_2021-02-23.diff",
+      "dv_issue": "бр. 16 от 2021-02-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-09-24",
+      "path": "versions/2021-09-24.md",
+      "diff_from_prev": "diffs/2021-02-23_to_2021-09-24.diff",
+      "dv_issue": "бр. 80 от 2021-09-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-07-21",
+      "path": "versions/2026-07-21.md",
+      "diff_from_prev": "diffs/2021-09-24_to_2026-07-21.diff",
+      "dv_issue": "бр. 66 от 2026-07-21",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

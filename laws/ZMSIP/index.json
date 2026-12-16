@@ -1,0 +1,176 @@
+{
+  "law_code": "ZMSIP",
+  "law_title": "Закон за мерките срещу изпирането на пари",
+  "aliases": [
+    "ЗМИП",
+    "Закон за мерките срещу изпирането на пари"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "3464904",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 23 redactions listed by Апис, 23 converted.",
+  "gazette_history": "Обн., ДВ, бр. 27 от 27.03.2018 г., изм., бр. 94 от 13.11.2018 г., в сила от 1.10.2018 г., изм. и доп., бр. 17 от 26.02.2019 г., изм., бр. 34 от 23.04.2019 г., бр. 37 от 7.05.2019 г., изм. и доп., бр. 42 от 28.05.2019 г., в сила от 28.05.2019 г., бр. 94 от 29.11.2019 г., доп., бр. 18 от 28.02.2020 г., в сила от 28.02.2020 г., изм. и доп., бр. 69 от 4.08.2020 г., изм., бр. 7 от 26.01.2021 г., доп., бр. 17 от 26.02.2021 г., изм. и доп., бр. 21 от 12.03.2021 г., бр. 25 от 29.03.2022 г., в сила от 8.07.2022 г., изм., бр. 32 от 26.04.2022 г., в сила от 28.07.2022 г., изм. и доп., бр. 60 от 14.07.2023 г., в сила от 14.07.2023 г., изм., бр. 82 от 29.09.2023 г., изм. и доп., бр. 84 от 6.10.2023 г., изм., бр. 70 от 20.08.2024 г., в сила от 1.01.2026 г., изм. и доп., бр. 49 от 17.06.2025 г., доп., бр. 50 от 20.06.2025 г., в сила от 20.06.2025 г., изм. и доп., бр. 54 от 4.07.2025 г., изм., бр. 16 от 10.02.2026 г., изм. и доп., бр. 51 от 5.06.2026 г., в сила от 5.06.2026 г.",
+  "history": [
+    {
+      "date": "2018-03-27",
+      "path": "versions/2018-03-27.md",
+      "dv_issue": "бр. 27 от 2018-03-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2018-10-01",
+      "path": "versions/2018-10-01.md",
+      "diff_from_prev": "diffs/2018-03-27_to_2018-10-01.diff",
+      "dv_issue": "бр. 94 от 2018-11-13",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2019-02-26",
+      "path": "versions/2019-02-26.md",
+      "diff_from_prev": "diffs/2018-10-01_to_2019-02-26.diff",
+      "dv_issue": "бр. 17 от 2019-02-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-04-23",
+      "path": "versions/2019-04-23.md",
+      "diff_from_prev": "diffs/2019-02-26_to_2019-04-23.diff",
+      "dv_issue": "бр. 34 от 2019-04-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-05-07",
+      "path": "versions/2019-05-07.md",
+      "diff_from_prev": "diffs/2019-04-23_to_2019-05-07.diff",
+      "dv_issue": "бр. 37 от 2019-05-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-05-28",
+      "path": "versions/2019-05-28.md",
+      "diff_from_prev": "diffs/2019-05-07_to_2019-05-28.diff",
+      "dv_issue": "бр. 42 от 2019-05-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2019-11-29",
+      "path": "versions/2019-11-29.md",
+      "diff_from_prev": "diffs/2019-05-28_to_2019-11-29.diff",
+      "dv_issue": "бр. 94 от 2019-11-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2020-02-28",
+      "path": "versions/2020-02-28.md",
+      "diff_from_prev": "diffs/2019-11-29_to_2020-02-28.diff",
+      "dv_issue": "бр. 18 от 2020-02-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2020-08-04",
+      "path": "versions/2020-08-04.md",
+      "diff_from_prev": "diffs/2020-02-28_to_2020-08-04.diff",
+      "dv_issue": "бр. 69 от 2020-08-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-01-26",
+      "path": "versions/2021-01-26.md",
+      "diff_from_prev": "diffs/2020-08-04_to_2021-01-26.diff",
+      "dv_issue": "бр. 7 от 2021-01-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-02-26",
+      "path": "versions/2021-02-26.md",
+      "diff_from_prev": "diffs/2021-01-26_to_2021-02-26.diff",
+      "dv_issue": "бр. 17 от 2021-02-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-03-12",
+      "path": "versions/2021-03-12.md",
+      "diff_from_prev": "diffs/2021-02-26_to_2021-03-12.diff",
+      "dv_issue": "бр. 21 от 2021-03-12",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2022-03-29",
+      "path": "versions/2022-03-29.md",
+      "diff_from_prev": "diffs/2021-03-12_to_2022-03-29.diff",
+      "dv_issue": "бр. 25 от 2022-03-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2022-07-28",
+      "path": "versions/2022-07-28.md",
+      "diff_from_prev": "diffs/2022-03-29_to_2022-07-28.diff",
+      "dv_issue": "бр. 32 от 2022-04-26",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2023-07-14",
+      "path": "versions/2023-07-14.md",
+      "diff_from_prev": "diffs/2022-07-28_to_2023-07-14.diff",
+      "dv_issue": "бр. 60 от 2023-07-14",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2023-09-29",
+      "path": "versions/2023-09-29.md",
+      "diff_from_prev": "diffs/2023-07-14_to_2023-09-29.diff",
+      "dv_issue": "бр. 82 от 2023-09-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-09-29_to_2023-10-06.diff",
+      "dv_issue": "бр. 84 от 2023-10-06",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2024-08-20",
+      "path": "versions/2024-08-20.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2024-08-20.diff",
+      "dv_issue": "бр. 70 от 2024-08-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2025-06-17",
+      "path": "versions/2025-06-17.md",
+      "diff_from_prev": "diffs/2024-08-20_to_2025-06-17.diff",
+      "dv_issue": "бр. 49 от 2025-06-17",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2025-06-20",
+      "path": "versions/2025-06-20.md",
+      "diff_from_prev": "diffs/2025-06-17_to_2025-06-20.diff",
+      "dv_issue": "бр. 50 от 2025-06-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2025-07-04",
+      "path": "versions/2025-07-04.md",
+      "diff_from_prev": "diffs/2025-06-20_to_2025-07-04.diff",
+      "dv_issue": "бр. 54 от 2025-07-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "diff_from_prev": "diffs/2025-07-04_to_2026-02-10.diff",
+      "dv_issue": "бр. 16 от 2026-02-10",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff",
+      "dv_issue": "бр. 51 от 2026-06-05",
+      "date_basis": "in_force"
+    }
+  ]
+}

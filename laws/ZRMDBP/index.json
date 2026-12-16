@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRMDBP",
+  "law_title": "Закон за ратифициране на Международен договор (Letter of Offer and Аcceptance – LOA) BU-P-AAL \"Придобиване на мобилна ракетна (NSM) система за брегова отбрана (CDS) и свързаните с нея оборудване, резервни части, обучение и свързаната с тях поддръжка\" и на Международен договор (Letter of Offer and Acceptance – LOA) BU-P-LBR \"Мултифункционална система за разпространение на информация – Съвместна тактическа радиосистема (MIDS JTRS) и свързаната с нея поддръжка и оборудване\"",
+  "aliases": [
+    "ЗРМДBПМР",
+    "Закон за ратифициране на Международен договор (Letter of Offer and Аcceptance – LOA) BU-P-AAL \"Придобиване на мобилна ракетна (NSM) система за брегова отбрана (CDS) и свързаните с нея оборудване, резервни части, обучение и свързаната с тях поддръжка\" и на Международен договор (Letter of Offer and Acceptance – LOA) BU-P-LBR \"Мултифункционална система за разпространение на информация – Съвместна тактическа радиосистема (MIDS JTRS) и свързаната с нея поддръжка и оборудване\""
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6842227",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 23 от 27.02.2026 г., в сила от 27.02.2026 г.",
+  "history": [
+    {
+      "date": "2026-02-27",
+      "path": "versions/2026-02-27.md",
+      "dv_issue": "бр. 23 от 2026-02-27",
+      "date_basis": "in_force"
+    }
+  ]
+}

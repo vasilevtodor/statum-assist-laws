@@ -1,0 +1,99 @@
+{
+  "law_code": "ZISS",
+  "law_title": "Закон за Икономически и социален съвет",
+  "aliases": [
+    "ЗИСС",
+    "Закон за Икономически и социален съвет"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11728",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 12 redactions listed by Апис, 12 converted.",
+  "gazette_history": "Обн., ДВ, бр. 41 от 24.04.2001 г., изм., бр. 120 от 29.12.2002 г., изм. и доп., бр. 20 от 4.03.2003 г., изм., бр. 17 от 24.02.2006 г., в сила от 1.05.2006 г., изм. и доп., бр. 36 от 4.04.2008 г., изм., бр. 82 от 16.10.2009 г., в сила от 16.10.2009 г., бр. 14 от 20.02.2015 г., доп., бр. 61 от 11.08.2015 г., в сила от 1.11.2015 г., изм., бр. 98 от 9.12.2016 г., бр. 91 от 14.11.2017 г., бр. 41 от 10.05.2024 г., в сила от 10.05.2024 г., бр. 55 от 16.06.2026 г.",
+  "history": [
+    {
+      "date": "2001-04-24",
+      "path": "versions/2001-04-24.md",
+      "dv_issue": "бр. 41 от 2001-04-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2002-12-29",
+      "path": "versions/2002-12-29.md",
+      "diff_from_prev": "diffs/2001-04-24_to_2002-12-29.diff",
+      "dv_issue": "бр. 120 от 2002-12-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2003-03-04",
+      "path": "versions/2003-03-04.md",
+      "diff_from_prev": "diffs/2002-12-29_to_2003-03-04.diff",
+      "dv_issue": "бр. 20 от 2003-03-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2006-05-01",
+      "path": "versions/2006-05-01.md",
+      "diff_from_prev": "diffs/2003-03-04_to_2006-05-01.diff",
+      "dv_issue": "бр. 17 от 2006-02-24",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2008-04-04",
+      "path": "versions/2008-04-04.md",
+      "diff_from_prev": "diffs/2006-05-01_to_2008-04-04.diff",
+      "dv_issue": "бр. 36 от 2008-04-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "diff_from_prev": "diffs/2008-04-04_to_2009-10-16.diff",
+      "dv_issue": "бр. 82 от 2009-10-16",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2015-02-20",
+      "path": "versions/2015-02-20.md",
+      "diff_from_prev": "diffs/2009-10-16_to_2015-02-20.diff",
+      "dv_issue": "бр. 14 от 2015-02-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-11-01",
+      "path": "versions/2015-11-01.md",
+      "diff_from_prev": "diffs/2015-02-20_to_2015-11-01.diff",
+      "dv_issue": "бр. 61 от 2015-08-11",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2016-12-09",
+      "path": "versions/2016-12-09.md",
+      "diff_from_prev": "diffs/2015-11-01_to_2016-12-09.diff",
+      "dv_issue": "бр. 98 от 2016-12-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2017-11-14",
+      "path": "versions/2017-11-14.md",
+      "diff_from_prev": "diffs/2016-12-09_to_2017-11-14.diff",
+      "dv_issue": "бр. 91 от 2017-11-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2017-11-14_to_2024-05-10.diff",
+      "dv_issue": "бр. 41 от 2024-05-10",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-16.diff",
+      "dv_issue": "бр. 55 от 2026-06-16",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

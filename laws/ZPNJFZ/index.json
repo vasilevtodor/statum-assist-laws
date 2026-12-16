@@ -1,0 +1,22 @@
+{
+  "law_code": "ZPNJFZ",
+  "law_title": "Закон за преброяване на населението, жилищния фонд и земеделските стопанства в Република България през 2001 г.",
+  "aliases": [
+    "ЗПНЖФЗСР",
+    "Закон за преброяване на населението, жилищния фонд и земеделските стопанства в Република България през 2001 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "12109",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 16 от 25.02.2000 г.",
+  "history": [
+    {
+      "date": "2000-02-25",
+      "path": "versions/2000-02-25.md",
+      "dv_issue": "бр. 16 от 2000-02-25",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

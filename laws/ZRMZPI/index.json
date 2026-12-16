@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRMZPI",
+  "law_title": "Закон за ратифициране на Международните здравни правила (2005), изменени с резолюция WHA77.17 на Световната здравна асамблея и приети на 1 юни 2024 г.",
+  "aliases": [
+    "ЗРМЗПИРW",
+    "Закон за ратифициране на Международните здравни правила (2005), изменени с резолюция WHA77.17 на Световната здравна асамблея и приети на 1 юни 2024 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6518338",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 61 от 29.07.2025 г.",
+  "history": [
+    {
+      "date": "2025-07-29",
+      "path": "versions/2025-07-29.md",
+      "dv_issue": "бр. 61 от 2025-07-29",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "law_code": "ZDPNZR",
+  "law_title": "Закон за държавния печат и националното знаме на Република България",
+  "aliases": [
+    "ЗДПНЗРБ",
+    "Закон за държавния печат и националното знаме на Република България"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11873",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 7 redactions listed by Апис, 7 converted.",
+  "gazette_history": "Обн., ДВ, бр. 47 от 24.04.1998 г., в сила от 25.05.1998 г., доп., бр. 33 от 9.04.1999 г., изм., бр. 69 от 3.08.1999 г., в сила от 3.08.1999 г., бр. 95 от 29.11.2005 г., в сила от 1.03.2006 г., бр. 24 от 21.03.2006 г., бр. 92 от 22.11.2011 г., доп., бр. 108 от 29.12.2018 г., в сила от 1.01.2019 г.",
+  "history": [
+    {
+      "date": "1998-05-25",
+      "path": "versions/1998-05-25.md",
+      "dv_issue": "бр. 47 от 1998-04-24",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1999-04-09",
+      "path": "versions/1999-04-09.md",
+      "diff_from_prev": "diffs/1998-05-25_to_1999-04-09.diff",
+      "dv_issue": "бр. 33 от 1999-04-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-08-03",
+      "path": "versions/1999-08-03.md",
+      "diff_from_prev": "diffs/1999-04-09_to_1999-08-03.diff",
+      "dv_issue": "бр. 69 от 1999-08-03",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-03-01",
+      "path": "versions/2006-03-01.md",
+      "diff_from_prev": "diffs/1999-08-03_to_2006-03-01.diff",
+      "dv_issue": "бр. 95 от 2005-11-29",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-03-21",
+      "path": "versions/2006-03-21.md",
+      "diff_from_prev": "diffs/2006-03-01_to_2006-03-21.diff",
+      "dv_issue": "бр. 24 от 2006-03-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2011-11-22",
+      "path": "versions/2011-11-22.md",
+      "diff_from_prev": "diffs/2006-03-21_to_2011-11-22.diff",
+      "dv_issue": "бр. 92 от 2011-11-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2011-11-22_to_2019-01-01.diff",
+      "dv_issue": "бр. 108 от 2018-12-29",
+      "date_basis": "in_force"
+    }
+  ]
+}

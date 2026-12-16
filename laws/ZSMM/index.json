@@ -1,0 +1,50 @@
+{
+  "law_code": "ZSMM",
+  "law_title": "Закон за събранията, митингите и манифестациите",
+  "aliases": [
+    "ЗСММ",
+    "Закон за събранията, митингите и манифестациите"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10978",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 5 redactions listed by Апис, 5 converted.",
+  "gazette_history": "Обн., ДВ, бр. 10 от 2.02.1990 г., изм., бр. 11 от 29.01.1998 г., изм. и доп., бр. 24 от 26.03.2010 г., изм., бр. 52 от 2.07.2019 г.",
+  "history": [
+    {
+      "date": "1990-02-02",
+      "path": "versions/1990-02-02.md",
+      "dv_issue": "бр. 10 от 1990-02-02",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1998-01-29",
+      "path": "versions/1998-01-29.md",
+      "diff_from_prev": "diffs/1990-02-02_to_1998-01-29.diff",
+      "dv_issue": "бр. 11 от 1998-01-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-03-05",
+      "path": "versions/1999-03-05.md",
+      "diff_from_prev": "diffs/1998-01-29_to_1999-03-05.diff",
+      "dv_issue": "бр. 20 от 1999-03-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2010-03-26",
+      "path": "versions/2010-03-26.md",
+      "diff_from_prev": "diffs/1999-03-05_to_2010-03-26.diff",
+      "dv_issue": "бр. 24 от 2010-03-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-07-02",
+      "path": "versions/2019-07-02.md",
+      "diff_from_prev": "diffs/2010-03-26_to_2019-07-02.diff",
+      "dv_issue": "бр. 52 от 2019-07-02",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

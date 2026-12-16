@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRPIPS",
+  "law_title": "Закон за ратифициране на Първо изменение и потвърждаване на Споразумението за финансов принос между Европейския съюз и Република България по отношение на Раздел \"Държава членка\" по Програма InvestEU",
+  "aliases": [
+    "ЗРПИПСФП",
+    "Закон за ратифициране на Първо изменение и потвърждаване на Споразумението за финансов принос между Европейския съюз и Република България по отношение на Раздел \"Държава членка\" по Програма InvestEU"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "7034255",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 59 от 30.06.2026 г., в сила от 30.06.2026 г.",
+  "history": [
+    {
+      "date": "2026-06-30",
+      "path": "versions/2026-06-30.md",
+      "dv_issue": "бр. 59 от 2026-06-30",
+      "date_basis": "in_force"
+    }
+  ]
+}

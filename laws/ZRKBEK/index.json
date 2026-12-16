@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRKBEK",
+  "law_title": "Закон за ратифициране на Конвенцията за Бюрото на Европейската конференция за гражданска авиация",
+  "aliases": [
+    "ЗРКБЕКГА",
+    "Закон за ратифициране на Конвенцията за Бюрото на Европейската конференция за гражданска авиация"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "7279791",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 104 от 17.11.2026 г.",
+  "history": [
+    {
+      "date": "2026-11-17",
+      "path": "versions/2026-11-17.md",
+      "dv_issue": "бр. 104 от 2026-11-17",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

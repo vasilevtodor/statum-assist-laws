@@ -1,0 +1,71 @@
+{
+  "law_code": "ZKS2",
+  "law_title": "Закон за Конституционен съд",
+  "aliases": [
+    "ЗКС",
+    "Закон за Конституционен съд"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11276",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 8 redactions listed by Апис, 8 converted.",
+  "gazette_history": "Обн., ДВ, бр. 67 от 16.08.1991 г., доп., бр. 25 от 16.03.2001 г., в сила от 1.09.2000 г., изм. и доп., бр. 45 от 30.04.2002 г., бр. 114 от 30.12.2003 г., в сила от 1.01.2004 г.; изм. с Решение № 1 от 7.03.2006 г. на Конституционния съд на РБ - бр. 23 от 17.03.2006 г.; изм. и доп., бр. 50 от 3.07.2012 г., бр. 19 от 5.03.2014 г., в сила от 5.03.2014 г.",
+  "history": [
+    {
+      "date": "1991-08-16",
+      "path": "versions/1991-08-16.md",
+      "dv_issue": "бр. 67 от 1991-08-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-03-05",
+      "path": "versions/1999-03-05.md",
+      "diff_from_prev": "diffs/1991-08-16_to_1999-03-05.diff",
+      "dv_issue": "бр. 20 от 1999-03-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2000-09-01",
+      "path": "versions/2000-09-01.md",
+      "diff_from_prev": "diffs/1999-03-05_to_2000-09-01.diff",
+      "dv_issue": "бр. 25 от 2001-03-16",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2002-04-30",
+      "path": "versions/2002-04-30.md",
+      "diff_from_prev": "diffs/2000-09-01_to_2002-04-30.diff",
+      "dv_issue": "бр. 45 от 2002-04-30",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2004-01-01",
+      "path": "versions/2004-01-01.md",
+      "diff_from_prev": "diffs/2002-04-30_to_2004-01-01.diff",
+      "dv_issue": "бр. 114 от 2003-12-30",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-03-17",
+      "path": "versions/2006-03-17.md",
+      "diff_from_prev": "diffs/2004-01-01_to_2006-03-17.diff",
+      "dv_issue": "бр. 23 от 2006-03-17",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2012-07-03",
+      "path": "versions/2012-07-03.md",
+      "diff_from_prev": "diffs/2006-03-17_to_2012-07-03.diff",
+      "dv_issue": "бр. 50 от 2012-07-03",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2014-03-05",
+      "path": "versions/2014-03-05.md",
+      "diff_from_prev": "diffs/2012-07-03_to_2014-03-05.diff",
+      "dv_issue": "бр. 19 от 2014-03-05",
+      "date_basis": "in_force"
+    }
+  ]
+}

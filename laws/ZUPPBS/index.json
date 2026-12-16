@@ -1,0 +1,22 @@
+{
+  "law_code": "ZUPPBS",
+  "law_title": "Закон за уреждане правните последици на бракове, сключени в нарушение на чл. 7 от Семейния кодекс",
+  "aliases": [
+    "ЗУППБСНЧ",
+    "Закон за уреждане правните последици на бракове, сключени в нарушение на чл. 7 от Семейния кодекс"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "11685",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 41 от 4.05.1999 г., в сила от 4.05.1999 г.",
+  "history": [
+    {
+      "date": "1999-05-04",
+      "path": "versions/1999-05-04.md",
+      "dv_issue": "бр. 41 от 1999-05-04",
+      "date_basis": "in_force"
+    }
+  ]
+}

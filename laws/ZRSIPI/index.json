@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSIPI",
+  "law_title": "Закон за ратифициране на Споразумение за изпълнение на Програмата (Interreg VI-A) ИПП България – Сърбия 2021 – 2027 (CCI 2021TC16IPCB007)",
+  "aliases": [
+    "ЗРСИПИБС",
+    "Закон за ратифициране на Споразумение за изпълнение на Програмата (Interreg VI-A) ИПП България – Сърбия 2021 – 2027 (CCI 2021TC16IPCB007)"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6439360",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 49 от 17.06.2025 г., в сила от 17.06.2025 г.",
+  "history": [
+    {
+      "date": "2025-06-17",
+      "path": "versions/2025-06-17.md",
+      "dv_issue": "бр. 49 от 2025-06-17",
+      "date_basis": "in_force"
+    }
+  ]
+}

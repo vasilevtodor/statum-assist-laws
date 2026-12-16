@@ -1,0 +1,57 @@
+{
+  "law_code": "ZNA",
+  "law_title": "Закон за нормативните актове",
+  "aliases": [
+    "ЗНА",
+    "Закон за нормативните актове"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9704",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 6 redactions listed by Апис, 6 converted.",
+  "gazette_history": "Обн., ДВ, бр. 27 от 3.04.1973 г., изм. и доп., бр. 65 от 21.07.1995 г., доп., бр. 55 от 17.06.2003 г., в сила от 18.12.2003 г., изм. и доп., бр. 46 от 12.06.2007 г., бр. 34 от 3.05.2016 г., в сила от 4.11.2016 г., бр. 30 от 27.03.2026 г.",
+  "history": [
+    {
+      "date": "1973-04-03",
+      "path": "versions/1973-04-03.md",
+      "dv_issue": "бр. 27 от 1973-04-03",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1995-07-21",
+      "path": "versions/1995-07-21.md",
+      "diff_from_prev": "diffs/1973-04-03_to_1995-07-21.diff",
+      "dv_issue": "бр. 65 от 1995-07-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2003-12-18",
+      "path": "versions/2003-12-18.md",
+      "diff_from_prev": "diffs/1995-07-21_to_2003-12-18.diff",
+      "dv_issue": "бр. 55 от 2003-06-17",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2007-06-12",
+      "path": "versions/2007-06-12.md",
+      "diff_from_prev": "diffs/2003-12-18_to_2007-06-12.diff",
+      "dv_issue": "бр. 46 от 2007-06-12",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2016-11-04",
+      "path": "versions/2016-11-04.md",
+      "diff_from_prev": "diffs/2007-06-12_to_2016-11-04.diff",
+      "dv_issue": "бр. 34 от 2016-05-03",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2026-03-27",
+      "path": "versions/2026-03-27.md",
+      "diff_from_prev": "diffs/2016-11-04_to_2026-03-27.diff",
+      "dv_issue": "бр. 30 от 2026-03-27",
+      "date_basis": "dv_issue"
+    }
+  ]
+}
