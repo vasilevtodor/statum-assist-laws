@@ -1,0 +1,22 @@
+{
+  "law_code": "ZVSKUP",
+  "law_title": "Закон за възстановяване собствеността върху конфискуваните с Указ № 88 на Президиума на НС от 12.03.1953 г. (необнародван) недвижими и движими имоти, принадлежащи на Католическата черква в пределите на Народна република България",
+  "aliases": [
+    "ЗВСКУПНН",
+    "Закон за възстановяване собствеността върху конфискуваните с Указ № 88 на Президиума на НС от 12.03.1953 г. (необнародван) недвижими и движими имоти, принадлежащи на Католическата черква в пределите на Народна република България"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10776",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 104 от 24.12.1992 г.",
+  "history": [
+    {
+      "date": "1992-12-24",
+      "path": "versions/1992-12-24.md",
+      "dv_issue": "бр. 104 от 1992-12-24",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

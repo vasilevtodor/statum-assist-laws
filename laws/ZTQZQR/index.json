@@ -1,0 +1,29 @@
+{
+  "law_code": "ZTQZQR",
+  "law_title": "Закон за тълкуване на чл. 47 от Закона за чужденците в Република България",
+  "aliases": [
+    "ЗТЧЗЧРБ",
+    "Закон за тълкуване на чл. 47 от Закона за чужденците в Република България"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "8752",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 108 от 29.12.2000 г., в сила от 27.12.1998 г.; Решение № 13 на Конституционния съд на РБ от 29.05.2001 г. - бр. 51 от 5.06.2001 г.",
+  "history": [
+    {
+      "date": "1998-12-27",
+      "path": "versions/1998-12-27.md",
+      "dv_issue": "бр. 108 от 2000-12-29",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2001-06-05",
+      "path": "versions/2001-06-05.md",
+      "diff_from_prev": "diffs/1998-12-27_to_2001-06-05.diff",
+      "dv_issue": "бр. 51 от 2001-06-05",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "law_code": "ZUUIUO",
+  "law_title": "Закон от 15.01.1990 г. за утвърждаване на Указ № 2900 за изменението на Указ № 1342 за осигуряване жилища на младите новобрачни семейства",
+  "aliases": [
+    "ЗУУИУОЖМ",
+    "Закон от 15.01.1990 г. за утвърждаване на Указ № 2900 за изменението на Указ № 1342 за осигуряване жилища на младите новобрачни семейства"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "259181",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 6 от 19.01.1990 г.",
+  "history": [
+    {
+      "date": "1990-01-19",
+      "path": "versions/1990-01-19.md",
+      "dv_issue": "бр. 6 от 1990-01-19",
+      "date_basis": "dv_issue"
+    }
+  ]
+}
