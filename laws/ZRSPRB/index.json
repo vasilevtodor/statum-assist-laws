@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSPRB",
+  "law_title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Италианската република за сътрудничество в областта на отбраната относно съвместното изграждане и използване на военни съоръжения на територията на войскови район \"Кабиле\"",
+  "aliases": [
+    "ЗРСПРБПИ",
+    "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Италианската република за сътрудничество в областта на отбраната относно съвместното изграждане и използване на военни съоръжения на територията на войскови район \"Кабиле\""
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6810808",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 16 от 10.02.2026 г.",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "path": "versions/2026-02-10.md",
+      "dv_issue": "бр. 16 от 2026-02-10",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

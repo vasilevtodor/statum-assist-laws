@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSMBI",
+  "law_title": "Закон за ратифициране на Споразумението между Международната банка за икономическо сътрудничество (МБИС) и правителството на Република България за окончателно уреждане на взаимните претенции и задължения във връзка с оттеглянето на Република България от Споразумението за организацията и дейността на МБИС и от членството в МБИС",
+  "aliases": [
+    "ЗРСМБИСП",
+    "Закон за ратифициране на Споразумението между Международната банка за икономическо сътрудничество (МБИС) и правителството на Република България за окончателно уреждане на взаимните претенции и задължения във връзка с оттеглянето на Република България от Споразумението за организацията и дейността на МБИС и от членството в МБИС"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "7231728",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 95 от 16.10.2026 г., в сила от 16.10.2026 г.",
+  "history": [
+    {
+      "date": "2026-10-16",
+      "path": "versions/2026-10-16.md",
+      "dv_issue": "бр. 95 от 2026-10-16",
+      "date_basis": "in_force"
+    }
+  ]
+}

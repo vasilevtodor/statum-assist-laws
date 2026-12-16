@@ -1,0 +1,22 @@
+{
+  "law_code": "ZPUPLP",
+  "law_title": "Закон за признаване учителска правоспособност на лица, придобили права на редовни учители в Съветския съюз",
+  "aliases": [
+    "ЗПУПЛППР",
+    "Закон за признаване учителска правоспособност на лица, придобили права на редовни учители в Съветския съюз"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9379",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 39 от 18.02.1947 г.",
+  "history": [
+    {
+      "date": "1947-02-18",
+      "path": "versions/1947-02-18.md",
+      "dv_issue": "бр. 39 от 1947-02-18",
+      "date_basis": "dv_issue"
+    }
+  ]
+}
