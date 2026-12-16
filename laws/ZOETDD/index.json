@@ -1,0 +1,36 @@
+{
+  "law_code": "ZOETDD",
+  "law_title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
+  "aliases": [
+    "ЗОЕТДДИ",
+    "Закон за образуване на еднолични търговски дружества с държавно имущество"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10205",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 3 redactions listed by Апис, 3 converted.",
+  "gazette_history": "Обн., ДВ, бр. 55 от 12.07.1991 г., в сила от 1.07.1991 г., изм., бр. 38 от 8.05.1992 г., бр. 30 от 2.04.1999 г., в сила от 3.07.1999 г.",
+  "history": [
+    {
+      "date": "1991-07-01",
+      "path": "versions/1991-07-01.md",
+      "dv_issue": "бр. 55 от 1991-07-12",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1992-05-08",
+      "path": "versions/1992-05-08.md",
+      "diff_from_prev": "diffs/1991-07-01_to_1992-05-08.diff",
+      "dv_issue": "бр. 38 от 1992-05-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-07-03",
+      "path": "versions/1999-07-03.md",
+      "diff_from_prev": "diffs/1992-05-08_to_1999-07-03.diff",
+      "dv_issue": "бр. 30 от 1999-04-02",
+      "date_basis": "in_force"
+    }
+  ]
+}
