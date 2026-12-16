@@ -1,0 +1,22 @@
+{
+  "law_code": "ZIZUZ",
+  "law_title": "Закон за изплащане на задълженията, уговорени в злато",
+  "aliases": [
+    "ЗИЗУЗ",
+    "Закон за изплащане на задълженията, уговорени в злато"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9901",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 184 от 14.08.1946 г.",
+  "history": [
+    {
+      "date": "1946-08-14",
+      "path": "versions/1946-08-14.md",
+      "dv_issue": "бр. 184 от 1946-08-14",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

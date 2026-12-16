@@ -1,0 +1,22 @@
+{
+  "law_code": "ZLDTDP",
+  "law_title": "Закон за лихвите върху данъци, такси и други подобни държавни вземания",
+  "aliases": [
+    "ЗЛДТДПДВ",
+    "Закон за лихвите върху данъци, такси и други подобни държавни вземания"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10202",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 7 redactions listed by Апис, 1 converted. History is partial: the earliest redaction available is of 1999-11-30, the act was promulgated in ДВ бр. 91 of 1957-11-12.",
+  "gazette_history": "Обн., Изв., бр. 91 от 12.11.1957 г., в сила от 1.01.1958 г., изм. и доп., ДВ, бр. 52 от 2.07.1965 г., бр. 38 от 19.05.1989 г., бр. 21 от 15.03.1991 г., изм., бр. 51 от 27.06.1997 г., бр. 153 от 23.12.1998 г., в сила от 1.01.1999 г., бр. 103 от 30.11.1999 г., в сила от 1.01.2000 г.",
+  "history": [
+    {
+      "date": "2000-01-01",
+      "path": "versions/2000-01-01.md",
+      "dv_issue": "бр. 103 от 1999-11-30",
+      "date_basis": "in_force"
+    }
+  ]
+}

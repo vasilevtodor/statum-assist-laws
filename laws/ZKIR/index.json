@@ -1,0 +1,260 @@
+{
+  "law_code": "ZKIR",
+  "law_title": "Закон за кадастъра и имотния регистър",
+  "aliases": [
+    "ЗКИР",
+    "Закон за кадастъра и имотния регистър"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "12139",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 35 redactions listed by Апис, 35 converted.",
+  "gazette_history": "Обн., ДВ, бр. 34 от 25.04.2000 г., в сила от 1.01.2001 г., изм., бр. 45 от 30.04.2002 г., бр. 99 от 22.10.2002 г., изм. и доп., бр. 36 от 30.04.2004 г., изм., бр. 39 от 10.05.2005 г., в сила от 10.05.2005 г., бр. 105 от 29.12.2005 г., в сила от 1.01.2006 г., изм. и доп., бр. 29 от 7.04.2006 г., изм., бр. 30 от 11.04.2006 г., в сила от 12.07.2006 г., бр. 57 от 13.07.2007 г., в сила от 13.07.2007 г., бр. 59 от 20.07.2007 г., в сила от 1.03.2008 г., бр. 36 от 4.04.2008 г., изм. и доп., бр. 91 от 21.10.2008 г., изм., бр. 80 от 9.10.2009 г., бр. 19 от 8.03.2011 г., в сила от 9.04.2011 г., бр. 39 от 20.05.2011 г., бр. 38 от 18.05.2012 г., в сила от 1.07.2012 г., бр. 15 от 15.02.2013 г., в сила от 1.01.2014 г., бр. 66 от 26.07.2013 г., в сила от 26.07.2013 г., доп., бр. 109 от 20.12.2013 г., в сила от 1.01.2014 г., изм. и доп., бр. 49 от 13.06.2014 г., изм., бр. 98 от 28.11.2014 г., в сила от 28.11.2014 г., бр. 61 от 11.08.2015 г., бр. 101 от 22.12.2015 г., изм. и доп., бр. 27 от 5.04.2016 г., бр. 57 от 22.07.2016 г., изм., бр. 58 от 18.07.2017 г., в сила от 18.07.2017 г., доп., бр. 103 от 28.12.2017 г., в сила от 1.01.2018 г., изм. и доп., бр. 42 от 22.05.2018 г., в сила от 22.05.2018 г., бр. 41 от 21.05.2019 г., в сила от 22.08.2019 г., бр. 44 от 4.06.2019 г., доп., бр. 16 от 23.02.2021 г., изм., бр. 102 от 23.12.2022 г., в сила от 1.01.2023 г., изм. и доп., бр. 8 от 25.01.2023 г., изм., бр. 102 от 8.12.2023 г., изм. и доп., бр. 95 от 7.11.2025 г., в сила от 9.02.2026 г.",
+  "history": [
+    {
+      "date": "2001-01-01",
+      "path": "versions/2001-01-01.md",
+      "dv_issue": "бр. 34 от 2000-04-25",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2002-04-30",
+      "path": "versions/2002-04-30.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2002-04-30.diff",
+      "dv_issue": "бр. 45 от 2002-04-30",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2002-10-22",
+      "path": "versions/2002-10-22.md",
+      "diff_from_prev": "diffs/2002-04-30_to_2002-10-22.diff",
+      "dv_issue": "бр. 99 от 2002-10-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2004-04-30",
+      "path": "versions/2004-04-30.md",
+      "diff_from_prev": "diffs/2002-10-22_to_2004-04-30.diff",
+      "dv_issue": "бр. 36 от 2004-04-30",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2005-05-10",
+      "path": "versions/2005-05-10.md",
+      "diff_from_prev": "diffs/2004-04-30_to_2005-05-10.diff",
+      "dv_issue": "бр. 39 от 2005-05-10",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-01-01",
+      "path": "versions/2006-01-01.md",
+      "diff_from_prev": "diffs/2005-05-10_to_2006-01-01.diff",
+      "dv_issue": "бр. 105 от 2005-12-29",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-04-07",
+      "path": "versions/2006-04-07.md",
+      "diff_from_prev": "diffs/2006-01-01_to_2006-04-07.diff",
+      "dv_issue": "бр. 29 от 2006-04-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2006-07-12",
+      "path": "versions/2006-07-12.md",
+      "diff_from_prev": "diffs/2006-04-07_to_2006-07-12.diff",
+      "dv_issue": "бр. 30 от 2006-04-11",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2007-07-13",
+      "path": "versions/2007-07-13.md",
+      "diff_from_prev": "diffs/2006-07-12_to_2007-07-13.diff",
+      "dv_issue": "бр. 57 от 2007-07-13",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2007-07-13_to_2008-03-01.diff",
+      "dv_issue": "бр. 59 от 2007-07-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2008-04-04",
+      "path": "versions/2008-04-04.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2008-04-04.diff",
+      "dv_issue": "бр. 36 от 2008-04-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-10-21",
+      "path": "versions/2008-10-21.md",
+      "diff_from_prev": "diffs/2008-04-04_to_2008-10-21.diff",
+      "dv_issue": "бр. 91 от 2008-10-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2009-10-09",
+      "path": "versions/2009-10-09.md",
+      "diff_from_prev": "diffs/2008-10-21_to_2009-10-09.diff",
+      "dv_issue": "бр. 80 от 2009-10-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2011-04-09",
+      "path": "versions/2011-04-09.md",
+      "diff_from_prev": "diffs/2009-10-09_to_2011-04-09.diff",
+      "dv_issue": "бр. 19 от 2011-03-08",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2011-05-20",
+      "path": "versions/2011-05-20.md",
+      "diff_from_prev": "diffs/2011-04-09_to_2011-05-20.diff",
+      "dv_issue": "бр. 39 от 2011-05-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2012-07-01",
+      "path": "versions/2012-07-01.md",
+      "diff_from_prev": "diffs/2011-05-20_to_2012-07-01.diff",
+      "dv_issue": "бр. 38 от 2012-05-18",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2013-02-15",
+      "path": "versions/2013-02-15.md",
+      "diff_from_prev": "diffs/2012-07-01_to_2013-02-15.diff",
+      "dv_issue": "бр. 15 от 2013-02-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2013-07-26",
+      "path": "versions/2013-07-26.md",
+      "diff_from_prev": "diffs/2013-02-15_to_2013-07-26.diff",
+      "dv_issue": "бр. 66 от 2013-07-26",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2013-07-26_to_2014-01-01.diff",
+      "dv_issue": "бр. 109 от 2013-12-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2014-06-13",
+      "path": "versions/2014-06-13.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2014-06-13.diff",
+      "dv_issue": "бр. 49 от 2014-06-13",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2014-11-28",
+      "path": "versions/2014-11-28.md",
+      "diff_from_prev": "diffs/2014-06-13_to_2014-11-28.diff",
+      "dv_issue": "бр. 98 от 2014-11-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2015-08-11",
+      "path": "versions/2015-08-11.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2015-08-11.diff",
+      "dv_issue": "бр. 61 от 2015-08-11",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-12-22",
+      "path": "versions/2015-12-22.md",
+      "diff_from_prev": "diffs/2015-08-11_to_2015-12-22.diff",
+      "dv_issue": "бр. 101 от 2015-12-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2016-04-05",
+      "path": "versions/2016-04-05.md",
+      "diff_from_prev": "diffs/2015-12-22_to_2016-04-05.diff",
+      "dv_issue": "бр. 27 от 2016-04-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2016-07-22",
+      "path": "versions/2016-07-22.md",
+      "diff_from_prev": "diffs/2016-04-05_to_2016-07-22.diff",
+      "dv_issue": "бр. 57 от 2016-07-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2016-07-22_to_2017-07-18.diff",
+      "dv_issue": "бр. 58 от 2017-07-18",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2018-01-01.diff",
+      "dv_issue": "бр. 103 от 2017-12-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2018-05-22",
+      "path": "versions/2018-05-22.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-05-22.diff",
+      "dv_issue": "бр. 42 от 2018-05-22",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2019-05-21",
+      "path": "versions/2019-05-21.md",
+      "diff_from_prev": "diffs/2018-05-22_to_2019-05-21.diff",
+      "dv_issue": "бр. 41 от 2019-05-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-06-04",
+      "path": "versions/2019-06-04.md",
+      "diff_from_prev": "diffs/2019-05-21_to_2019-06-04.diff",
+      "dv_issue": "бр. 44 от 2019-06-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2021-02-23",
+      "path": "versions/2021-02-23.md",
+      "diff_from_prev": "diffs/2019-06-04_to_2021-02-23.diff",
+      "dv_issue": "бр. 16 от 2021-02-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2021-02-23_to_2023-01-01.diff",
+      "dv_issue": "бр. 102 от 2022-12-23",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2023-01-25",
+      "path": "versions/2023-01-25.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-01-25.diff",
+      "dv_issue": "бр. 8 от 2023-01-25",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-12-08",
+      "path": "versions/2023-12-08.md",
+      "diff_from_prev": "diffs/2023-01-25_to_2023-12-08.diff",
+      "dv_issue": "бр. 102 от 2023-12-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-02-09",
+      "path": "versions/2026-02-09.md",
+      "diff_from_prev": "diffs/2023-12-08_to_2026-02-09.diff",
+      "dv_issue": "бр. 95 от 2025-11-07",
+      "date_basis": "in_force"
+    }
+  ]
+}

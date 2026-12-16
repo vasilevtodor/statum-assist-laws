@@ -1,0 +1,29 @@
+{
+  "law_code": "ZIBKPB",
+  "law_title": "Закон за имуществото на Българската комунистическа партия, Българския земеделски народен съюз, Отечествения фронт, Димитровския комунистически младежки съюз, Съюза на активните борци против фашизма и капитализма и Българските професионални съюзи",
+  "aliases": [
+    "ЗИБКПБЗН",
+    "Закон за имуществото на Българската комунистическа партия, Българския земеделски народен съюз, Отечествения фронт, Димитровския комунистически младежки съюз, Съюза на активните борци против фашизма и капитализма и Българските професионални съюзи"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10094",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 105 от 19.12.1991 г., в сила от 19.12.1991 г., изм., бр. 30 от 11.04.2006 г., в сила от 12.07.2006 г.",
+  "history": [
+    {
+      "date": "1991-12-19",
+      "path": "versions/1991-12-19.md",
+      "dv_issue": "бр. 105 от 1991-12-19",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-07-12",
+      "path": "versions/2006-07-12.md",
+      "diff_from_prev": "diffs/1991-12-19_to_2006-07-12.diff",
+      "dv_issue": "бр. 30 от 2006-04-11",
+      "date_basis": "in_force"
+    }
+  ]
+}
