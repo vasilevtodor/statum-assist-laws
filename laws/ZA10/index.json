@@ -1,0 +1,29 @@
+{
+  "law_code": "ZA10",
+  "law_title": "Закон за амнистия от 11.05.1989 г.",
+  "aliases": [
+    "ЗА",
+    "Закон за амнистия от 11.05.1989 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10313",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 37 от 16.05.1989 г., в сила от 16.05.1989 г., изм., бр. 1 от 4.01.1991 г.",
+  "history": [
+    {
+      "date": "1989-05-16",
+      "path": "versions/1989-05-16.md",
+      "dv_issue": "бр. 37 от 1989-05-16",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1991-01-04",
+      "path": "versions/1991-01-04.md",
+      "diff_from_prev": "diffs/1989-05-16_to_1991-01-04.diff",
+      "dv_issue": "бр. 1 от 1991-01-04",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

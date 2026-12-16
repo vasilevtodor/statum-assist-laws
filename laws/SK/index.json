@@ -1,0 +1,134 @@
+{
+  "law_code": "SK",
+  "law_title": "Семеен кодекс",
+  "aliases": [
+    "СК",
+    "Семеен кодекс"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "354848",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 17 redactions listed by Апис, 17 converted.",
+  "gazette_history": "Обн., ДВ, бр. 47 от 23.06.2009 г., в сила от 1.10.2009 г., изм., бр. 74 от 15.09.2009 г., в сила от 1.10.2009 г., бр. 82 от 16.10.2009 г., бр. 98 от 14.12.2010 г., в сила от 1.01.2011 г., изм. и доп., бр. 100 от 21.12.2010 г., в сила от 21.12.2010 г., бр. 82 от 26.10.2012 г., изм., бр. 68 от 2.08.2013 г., в сила от 2.08.2013 г., бр. 74 от 20.09.2016 г., в сила от 1.01.2018 г., доп., бр. 103 от 28.12.2017 г., в сила от 1.01.2018 г., изм. и доп., бр. 24 от 22.03.2019 г., в сила от 1.07.2020 г. - изм., бр. 101 от 27.12.2019 г.; изм. и доп., бр. 103 от 4.12.2020 г., доп., бр. 67 от 4.08.2023 г., изм. и доп., бр. 106 от 22.12.2023 г., в сила от 22.12.2023 г., изм., бр. 26 от 27.03.2025 г., в сила от 1.01.2025 г., бр. 52 от 27.06.2025 г., изм. и доп., бр. 115 от 30.12.2025 г., в сила от 30.12.2025 г.",
+  "history": [
+    {
+      "date": "2009-06-23",
+      "path": "versions/2009-06-23.md",
+      "dv_issue": "бр. 47 от 2009-06-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2009-10-01",
+      "path": "versions/2009-10-01.md",
+      "diff_from_prev": "diffs/2009-06-23_to_2009-10-01.diff",
+      "dv_issue": "бр. 74 от 2009-09-15",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "diff_from_prev": "diffs/2009-10-01_to_2009-10-16.diff",
+      "dv_issue": "бр. 82 от 2009-10-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2010-12-14",
+      "path": "versions/2010-12-14.md",
+      "diff_from_prev": "diffs/2009-10-16_to_2010-12-14.diff",
+      "dv_issue": "бр. 98 от 2010-12-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2010-12-21",
+      "path": "versions/2010-12-21.md",
+      "diff_from_prev": "diffs/2010-12-14_to_2010-12-21.diff",
+      "dv_issue": "бр. 100 от 2010-12-21",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2012-10-26",
+      "path": "versions/2012-10-26.md",
+      "diff_from_prev": "diffs/2010-12-21_to_2012-10-26.diff",
+      "dv_issue": "бр. 82 от 2012-10-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2012-10-26_to_2013-08-02.diff",
+      "dv_issue": "бр. 68 от 2013-08-02",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2016-09-20",
+      "path": "versions/2016-09-20.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2016-09-20.diff",
+      "dv_issue": "бр. 74 от 2016-09-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2016-09-20_to_2018-01-01.diff",
+      "dv_issue": "бр. 103 от 2017-12-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2019-03-22",
+      "path": "versions/2019-03-22.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2019-03-22.diff",
+      "dv_issue": "бр. 24 от 2019-03-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2019-12-27",
+      "path": "versions/2019-12-27.md",
+      "diff_from_prev": "diffs/2019-03-22_to_2019-12-27.diff",
+      "dv_issue": "бр. 101 от 2019-12-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2020-12-04",
+      "path": "versions/2020-12-04.md",
+      "diff_from_prev": "diffs/2019-12-27_to_2020-12-04.diff",
+      "dv_issue": "бр. 103 от 2020-12-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-08-04",
+      "path": "versions/2023-08-04.md",
+      "diff_from_prev": "diffs/2020-12-04_to_2023-08-04.diff",
+      "dv_issue": "бр. 67 от 2023-08-04",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-12-22",
+      "path": "versions/2023-12-22.md",
+      "diff_from_prev": "diffs/2023-08-04_to_2023-12-22.diff",
+      "dv_issue": "бр. 106 от 2023-12-22",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2025-01-01",
+      "path": "versions/2025-01-01.md",
+      "diff_from_prev": "diffs/2023-12-22_to_2025-01-01.diff",
+      "dv_issue": "бр. 26 от 2025-03-27",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2025-06-27",
+      "path": "versions/2025-06-27.md",
+      "diff_from_prev": "diffs/2025-01-01_to_2025-06-27.diff",
+      "dv_issue": "бр. 52 от 2025-06-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2025-12-30",
+      "path": "versions/2025-12-30.md",
+      "diff_from_prev": "diffs/2025-06-27_to_2025-12-30.diff",
+      "dv_issue": "бр. 115 от 2025-12-30",
+      "date_basis": "in_force"
+    }
+  ]
+}
