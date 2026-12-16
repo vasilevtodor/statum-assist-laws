@@ -173,8 +173,16 @@
     "aliases": [
       "Zakon Za Balgarskata Narodna Banka"
     ],
+    "latestDate": "2025-08-08",
+    "versionCount": 40
+  },
+  {
+    "code": "ZBNB2",
+    "bgCode": "ЗБНБ",
+    "title": "Закон за Българската народна банка",
+    "aliases": [],
     "latestDate": "2026-08-07",
-    "versionCount": 45
+    "versionCount": 5
   },
   {
     "code": "ZBNZK",
