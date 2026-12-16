@@ -1,0 +1,134 @@
+{
+  "law_code": "ZVSONI",
+  "law_title": "Закон за възстановяване собствеността върху одържавени недвижими имоти",
+  "aliases": [
+    "ЗВСОНИ",
+    "Закон за възстановяване собствеността върху одържавени недвижими имоти"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10093",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 17 redactions listed by Апис, 17 converted.",
+  "gazette_history": "Обн., ДВ, бр. 15 от 21.02.1992 г., доп., бр. 28 от 3.04.1992 г., изм. и доп., бр. 20 от 24.02.1995 г., в сила от 24.02.1995 г., бр. 40 от 2.05.1995 г.; Решение № 9 на Конституционния съд на РБ от 6.07.1995 г. - бр. 66 от 25.07.1995 г.; изм. и доп., бр. 87 от 29.09.1995 г.; Решение № 20 на Конституционния съд на РБ от 17.10.1995 г. - бр. 94 от 24.10.1995 г.; изм. и доп., бр. 51 от 14.06.1996 г.; Решение № 11 на Конституционния съд на РБ от 9.07.1996 г. - бр. 61 от 19.07.1996 г.; попр. с Решение № 16 на Конституционния съд на РБ от 26.09 1996 г. - бр. 87 от 15.10.1996 г.; изм. и доп., бр. 107 от 18.11.1997 г.; Решение № 4 на Конституционния съд на РБ от 11.03.1998 г. - бр. 30 от 17.03.1998 г.; изм. и доп., бр. 45 от 21.04.1998 г., изм., бр. 9 от 1.02.2000 г., в сила от 1.02.2000 г., бр. 30 от 11.04.2006 г., в сила от 12.07.2006 г., изм. и доп., бр. 53 от 30.06.2006 г., изм., бр. 61 от 11.08.2015 г., доп., бр. 70 от 20.08.2024 г., в сила от 1.01.2026 г.",
+  "history": [
+    {
+      "date": "1992-02-21",
+      "path": "versions/1992-02-21.md",
+      "dv_issue": "бр. 15 от 1992-02-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1992-04-03",
+      "path": "versions/1992-04-03.md",
+      "diff_from_prev": "diffs/1992-02-21_to_1992-04-03.diff",
+      "dv_issue": "бр. 28 от 1992-04-03",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1995-02-24",
+      "path": "versions/1995-02-24.md",
+      "diff_from_prev": "diffs/1992-04-03_to_1995-02-24.diff",
+      "dv_issue": "бр. 20 от 1995-02-24",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1995-05-02",
+      "path": "versions/1995-05-02.md",
+      "diff_from_prev": "diffs/1995-02-24_to_1995-05-02.diff",
+      "dv_issue": "бр. 40 от 1995-05-02",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1995-07-25",
+      "path": "versions/1995-07-25.md",
+      "diff_from_prev": "diffs/1995-05-02_to_1995-07-25.diff",
+      "dv_issue": "бр. 66 от 1995-07-25",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1995-09-29",
+      "path": "versions/1995-09-29.md",
+      "diff_from_prev": "diffs/1995-07-25_to_1995-09-29.diff",
+      "dv_issue": "бр. 87 от 1995-09-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1995-10-24",
+      "path": "versions/1995-10-24.md",
+      "diff_from_prev": "diffs/1995-09-29_to_1995-10-24.diff",
+      "dv_issue": "бр. 94 от 1995-10-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1996-06-14",
+      "path": "versions/1996-06-14.md",
+      "diff_from_prev": "diffs/1995-10-24_to_1996-06-14.diff",
+      "dv_issue": "бр. 51 от 1996-06-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1996-10-15",
+      "path": "versions/1996-10-15.md",
+      "diff_from_prev": "diffs/1996-06-14_to_1996-10-15.diff",
+      "dv_issue": "бр. 87 от 1996-10-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1997-11-18",
+      "path": "versions/1997-11-18.md",
+      "diff_from_prev": "diffs/1996-10-15_to_1997-11-18.diff",
+      "dv_issue": "бр. 107 от 1997-11-18",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1998-03-17",
+      "path": "versions/1998-03-17.md",
+      "diff_from_prev": "diffs/1997-11-18_to_1998-03-17.diff",
+      "dv_issue": "бр. 30 от 1998-03-17",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1998-04-21",
+      "path": "versions/1998-04-21.md",
+      "diff_from_prev": "diffs/1998-03-17_to_1998-04-21.diff",
+      "dv_issue": "бр. 45 от 1998-04-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2000-02-01",
+      "path": "versions/2000-02-01.md",
+      "diff_from_prev": "diffs/1998-04-21_to_2000-02-01.diff",
+      "dv_issue": "бр. 9 от 2000-02-01",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-04-11",
+      "path": "versions/2006-04-11.md",
+      "diff_from_prev": "diffs/2000-02-01_to_2006-04-11.diff",
+      "dv_issue": "бр. 30 от 2006-04-11",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2006-06-30",
+      "path": "versions/2006-06-30.md",
+      "diff_from_prev": "diffs/2006-04-11_to_2006-06-30.diff",
+      "dv_issue": "бр. 53 от 2006-06-30",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-08-11",
+      "path": "versions/2015-08-11.md",
+      "diff_from_prev": "diffs/2006-06-30_to_2015-08-11.diff",
+      "dv_issue": "бр. 61 от 2015-08-11",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2015-08-11_to_2026-01-01.diff",
+      "dv_issue": "бр. 70 от 2024-08-20",
+      "date_basis": "in_force"
+    }
+  ]
+}
