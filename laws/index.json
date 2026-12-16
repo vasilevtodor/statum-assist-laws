@@ -12,17 +12,6 @@
     "versionCount": 35
   },
   {
-    "code": "DOPK",
-    "bgCode": "ДПК",
-    "title": "Данъчно-осигурителен процесуален кодекс",
-    "aliases": [
-      "ДПК",
-      "Данъчно-осигурителен процесуален кодекс"
-    ],
-    "latestDate": "2027-01-01",
-    "versionCount": 109
-  },
-  {
     "code": "GPK",
     "bgCode": "ГПК",
     "title": "ГРАЖДАНСКИ ПРОЦЕСУАЛЕН КОДЕКС",
@@ -44,7 +33,7 @@
       "Izboren Kodeks"
     ],
     "latestDate": "2027-08-07",
-    "versionCount": 32
+    "versionCount": 33
   },
   {
     "code": "KMQP",
@@ -55,6 +44,2296 @@
     ],
     "latestDate": "2026-10-09",
     "versionCount": 7
+  },
+  {
+    "code": "KZ",
+    "bgCode": "КЗ",
+    "title": "Кодекс за застраховането",
+    "aliases": [
+      "Kodeks Za Zastrahovaneto"
+    ],
+    "latestDate": "2026-10-23",
+    "versionCount": 44
+  },
+  {
+    "code": "NK2",
+    "bgCode": "НК",
+    "title": "Наказателно-процесуален кодекс",
+    "aliases": [
+      "Nakazatelno-protsesualen Kodeks"
+    ],
+    "latestDate": "2026-08-01",
+    "versionCount": 81
+  },
+  {
+    "code": "VZ",
+    "bgCode": "ВЗ",
+    "title": "Валутен закон",
+    "aliases": [
+      "ВЗ",
+      "Валутен закон"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 23
+  },
+  {
+    "code": "ZAG11",
+    "bgCode": "ЗАГ",
+    "title": "Закон за амнистия от 2002 г.",
+    "aliases": [
+      "Zakon Za Amnistiya Ot 2002 G."
+    ],
+    "latestDate": "2002-08-13",
+    "versionCount": 1
+  },
+  {
+    "code": "ZARIDS",
+    "bgCode": "ЗАРИДС",
+    "title": "Закон за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
+    "aliases": [
+      "Zakon Za Administrativnoto Regulirane Na Ikonomicheskite Deynosti, Svarzani S Neft I Produkti Ot Neften Proizhod"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 16
+  },
+  {
+    "code": "ZBABH",
+    "bgCode": "ЗБАБХ",
+    "title": "Закон за българската агенция по безопасност на храните",
+    "aliases": [
+      "Zakon Za Balgarskata Agentsiya Po Bezopasnost Na Hranite"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 11
+  },
+  {
+    "code": "ZBBR",
+    "bgCode": "ЗББР",
+    "title": "Закон за българската банка за развитие",
+    "aliases": [
+      "Zakon Za Balgarskata Banka Za Razvitie"
+    ],
+    "latestDate": "2026-07-27",
+    "versionCount": 13
+  },
+  {
+    "code": "ZBDOO",
+    "bgCode": "ЗБДОО",
+    "title": "Закон за бюджета на държавното обществено осигуряване за 2025 г.",
+    "aliases": [
+      "Zakon Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2025 G."
+    ],
+    "latestDate": "2025-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZBDOO2",
+    "bgCode": "ЗБДОО",
+    "title": "Закон за бюджета на държавното обществено осигуряване за 2026 г.",
+    "aliases": [
+      "Zakon Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2026 G."
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZBG",
+    "bgCode": "ЗБГ",
+    "title": "Закон за българското гражданство",
+    "aliases": [
+      "Zakon Za Balgarskoto Grazhdanstvo"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 24
+  },
+  {
+    "code": "ZBJE",
+    "bgCode": "ЗБЖЕ",
+    "title": "Закон за българския жестов език",
+    "aliases": [
+      "Zakon Za Balgarskiya Zhestov Ezik"
+    ],
+    "latestDate": "2023-01-31",
+    "versionCount": 2
+  },
+  {
+    "code": "ZBJRB",
+    "bgCode": "ЗБЖРБ",
+    "title": "Закон за българите, живеещи извън Република България",
+    "aliases": [
+      "Zakon Za Balgarite, Zhiveeshti Izvan Republika Balgariya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 5
+  },
+  {
+    "code": "ZBNB",
+    "bgCode": "ЗБНБ",
+    "title": "Закон за Българската народна банка",
+    "aliases": [
+      "Zakon Za Balgarskata Narodna Banka"
+    ],
+    "latestDate": "2025-08-08",
+    "versionCount": 40
+  },
+  {
+    "code": "ZBNB2",
+    "bgCode": "ЗБНБ",
+    "title": "Закон за Българската народна банка",
+    "aliases": [],
+    "latestDate": "2026-08-07",
+    "versionCount": 5
+  },
+  {
+    "code": "ZBNZK",
+    "bgCode": "ЗБНЗК",
+    "title": "Закон за бюджета на националната здравноосигурителна каса за 2025 г.",
+    "aliases": [
+      "Zakon Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2025 G."
+    ],
+    "latestDate": "2025-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZBNZK2",
+    "bgCode": "ЗБНЗК",
+    "title": "Закон за бюджета на Националната здравноосигурителна каса за 2026 г.",
+    "aliases": [
+      "Zakon Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2026 G."
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZBQK",
+    "bgCode": "ЗБЧК",
+    "title": "Закон за българския червен кръст",
+    "aliases": [
+      "Zakon Za Balgarskiya Cherven Krast"
+    ],
+    "latestDate": "2020-07-07",
+    "versionCount": 9
+  },
+  {
+    "code": "ZBT",
+    "bgCode": "ЗБТ",
+    "title": "Закон за безмитната търговия",
+    "aliases": [
+      "Zakon Za Bezmitnata Targoviya"
+    ],
+    "latestDate": "2021-01-01",
+    "versionCount": 8
+  },
+  {
+    "code": "ZBTA",
+    "bgCode": "ЗБТА",
+    "title": "Закон за българската телеграфна агенция",
+    "aliases": [
+      "Zakon Za Balgarskata Telegrafna Agentsiya"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 13
+  },
+  {
+    "code": "ZBTH",
+    "bgCode": "ЗБТХ",
+    "title": "Закон за борба с трафика на хора",
+    "aliases": [
+      "Zakon Za Borba S Trafika Na Hora"
+    ],
+    "latestDate": "2019-10-18",
+    "versionCount": 9
+  },
+  {
+    "code": "ZCORHV",
+    "bgCode": "ЗЦОРХВ",
+    "title": "Закон за центъра за оценка на риска по хранителната верига",
+    "aliases": [
+      "Zakon Za Tsentara Za Otsenka Na Riska Po Hranitelnata Veriga"
+    ],
+    "latestDate": "2024-03-22",
+    "versionCount": 6
+  },
+  {
+    "code": "ZDA",
+    "bgCode": "ЗДА",
+    "title": "Закон за държавна агенция \"разузнаване\"",
+    "aliases": [
+      "Zakon Za Darzhavna Agentsiya \"razuznavane\""
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 10
+  },
+  {
+    "code": "ZDAS",
+    "bgCode": "ЗДАНС",
+    "title": "Закон за Държавна агенция „Национална сигурност“",
+    "aliases": [
+      "ЗДАНС",
+      "Закон за ДАНС",
+      "Закон за Държавна агенция „Национална сигурност“"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 51
+  },
+  {
+    "code": "ZDBRB",
+    "bgCode": "ЗДБРБ",
+    "title": "Закон за държавния бюджет на република България за 2025 г.",
+    "aliases": [
+      "Zakon Za Darzhavniya Byudzhet Na Republika Balgariya Za 2025 G."
+    ],
+    "latestDate": "2025-10-09",
+    "versionCount": 4
+  },
+  {
+    "code": "ZDBRB2",
+    "bgCode": "ЗДБРБ",
+    "title": "Закон за държавния бюджет на Република България за 2026 г.",
+    "aliases": [
+      "Zakon Za Darzhavniya Byudzhet Na Republika Balgariya Za 2026 G."
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZDD",
+    "bgCode": "ЗДД",
+    "title": "Закон за държавния дълг",
+    "aliases": [
+      "Zakon Za Darzhavniya Dalg"
+    ],
+    "latestDate": "2028-01-07",
+    "versionCount": 20
+  },
+  {
+    "code": "ZDDFL",
+    "bgCode": "ЗДДФЛ",
+    "title": "ЗАКОН ЗА ДАНЪЦИТЕ ВЪРХУ ДОХОДИТЕ НА ФИЗИЧЕСКИТЕ ЛИЦА",
+    "aliases": [
+      "ЗДДФЛ",
+      "Закон за данъците върху доходите на физическите лица",
+      "Personal Income Tax Act"
+    ],
+    "latestDate": "2026-09-15",
+    "versionCount": 64
+  },
+  {
+    "code": "ZDDS",
+    "bgCode": "ЗДДС",
+    "title": "ЗАКОН ЗА ДАНЪК ВЪРХУ ДОБАВЕНАТА СТОЙНОСТ",
+    "aliases": [
+      "ЗДДС",
+      "Закон за данък върху добавената стойност",
+      "VAT Act",
+      "Value Added Tax Act"
+    ],
+    "latestDate": "2026-08-01",
+    "versionCount": 80
+  },
+  {
+    "code": "ZDFGUD",
+    "bgCode": "ЗДФГУД",
+    "title": "Закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система",
+    "aliases": [
+      "Zakon Za Darzhavniya Fond Za Garantirane Ustoychivost Na Darzhavnata Pensionna Sistema"
+    ],
+    "latestDate": "2018-01-01",
+    "versionCount": 6
+  },
+  {
+    "code": "ZDFI",
+    "bgCode": "ЗДФИ",
+    "title": "Закон за държавната финансова инспекция",
+    "aliases": [
+      "Zakon Za Darzhavnata Finansova Inspektsiya"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 16
+  },
+  {
+    "code": "ZDFOPN",
+    "bgCode": "ЗДФОПН",
+    "title": "Закон за договорите за финансово обезпечение и за приключващото нетиране (загл. доп. - дв, бр. 67 от 2025 г.)",
+    "aliases": [
+      "Zakon Za Dogovorite Za Finansovo Obezpechenie I Za Priklyuchvashtoto Netirane (zagl. Dop. - Dv, Br. 67 Ot 2025 G.)"
+    ],
+    "latestDate": "2026-02-17",
+    "versionCount": 12
+  },
+  {
+    "code": "ZDKISD",
+    "bgCode": "ЗДКИСД",
+    "title": "Закон за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
+    "aliases": [
+      "Zakon Za Deynostta Na Kolektivnite Investitsionni Shemi I Na Drugi Predpriyatiya Za Kolektivno Investirane"
+    ],
+    "latestDate": "2027-04-16",
+    "versionCount": 44
+  },
+  {
+    "code": "ZDL",
+    "bgCode": "ЗДЛ",
+    "title": "Закон за деноминация на лева",
+    "aliases": [
+      "Zakon Za Denominatsiya Na Leva"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 3
+  },
+  {
+    "code": "ZDNFK",
+    "bgCode": "ЗДНФК",
+    "title": "Закон за допълнителния надзор върху финансовите конгломерати",
+    "aliases": [
+      "Zakon Za Dopalnitelniya Nadzor Varhu Finansovite Konglomerati"
+    ],
+    "latestDate": "2026-03-13",
+    "versionCount": 13
+  },
+  {
+    "code": "ZDP",
+    "bgCode": "ЗДвП",
+    "title": "ЗАКОН ЗА ДВИЖЕНИЕТО ПО ПЪТИЩАТА",
+    "aliases": [
+      "ЗДвП",
+      "Закон за движението по пътищата",
+      "Road Traffic Act",
+      "Law on Road Traffic"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 126
+  },
+  {
+    "code": "ZDP2",
+    "bgCode": "ЗДП",
+    "title": "Закон за държавните помощи",
+    "aliases": [
+      "Zakon Za Darzhavnite Pomoshti"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 3
+  },
+  {
+    "code": "ZDP3",
+    "bgCode": "ЗДП",
+    "title": "Закон за държавния протокол",
+    "aliases": [
+      "Zakon Za Darzhavniya Protokol"
+    ],
+    "latestDate": "2015-11-01",
+    "versionCount": 4
+  },
+  {
+    "code": "ZDPD",
+    "bgCode": "ЗДПД",
+    "title": "Закон за достъп до пространствени данни",
+    "aliases": [
+      "Zakon Za Dostap Do Prostranstveni Danni"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 8
+  },
+  {
+    "code": "ZDPU",
+    "bgCode": "ЗДПУ",
+    "title": "Закон за дейностите по предоставяне на услуги",
+    "aliases": [
+      "Zakon Za Deynostite Po Predostavyane Na Uslugi"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 13
+  },
+  {
+    "code": "ZDRDOP",
+    "bgCode": "ЗДРДОП",
+    "title": "Закон за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към държавна сигурност и разузнавателните служби на българската народна армия",
+    "aliases": [
+      "Zakon Za Dostap I Razkrivane Na Dokumentite I Za Obyavyavane Na Prinadlezhnost Na Balgarski Grazhdani Kam Darzhavna Sigurnost I Razuznavatelnite Sluzhbi Na Balgarskata Narodna Armiya"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 39
+  },
+  {
+    "code": "ZDRVZ",
+    "bgCode": "ЗДРВЗ",
+    "title": "Закон за държавните резерви и военновременните запаси",
+    "aliases": [
+      "Zakon Za Darzhavnite Rezervi I Voennovremennite Zapasi"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 19
+  },
+  {
+    "code": "ZDS",
+    "bgCode": "ЗДС",
+    "title": "Закон за дипломатическата служба",
+    "aliases": [
+      "Zakon Za Diplomaticheskata Sluzhba"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 15
+  },
+  {
+    "code": "ZDSOMI",
+    "bgCode": "ЗДСОМИ",
+    "title": "Закон за денонсиране на споразумението за основаването на международната инвестиционна банка и на споразумението за организацията и дейността на международната банка за икономическо сътрудничество",
+    "aliases": [
+      "Zakon Za Denonsirane Na Sporazumenieto Za Osnovavaneto Na Mezhdunarodnata Investitsionna Banka I Na Sporazumenieto Za Organizatsiyata I Deynostta Na Mezhdunarodnata Banka Za Ikonomichesko Satrudnichestvo"
+    ],
+    "latestDate": "2023-02-13",
+    "versionCount": 1
+  },
+  {
+    "code": "ZDSSIC",
+    "bgCode": "ЗДССИЦ",
+    "title": "Закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация",
+    "aliases": [
+      "Zakon Za Druzhestvata Sas Spetsialna Investitsionna Tsel I Za Druzhestvata Za Sekyuritizatsiya"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 10
+  },
+  {
+    "code": "ZDZP",
+    "bgCode": "ЗДЗП",
+    "title": "Закон за данък върху застрахователните премии",
+    "aliases": [
+      "Zakon Za Danak Varhu Zastrahovatelnite Premii"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 5
+  },
+  {
+    "code": "ZEDEUU",
+    "bgCode": "ЗЕДЕУУ",
+    "title": "Закон за електронния документ и електронните удостоверителни услуги",
+    "aliases": [
+      "Закон за електронния документ и електронния подпис",
+      "Zakon Za Elektronniya Dokument I Elektronnite Udostoveritelni Uslugi (zagl. Izm. - Dv, Br. 85 Ot 2017 G.)"
+    ],
+    "latestDate": "2020-10-01",
+    "versionCount": 11
+  },
+  {
+    "code": "ZEE",
+    "bgCode": "ЗЕЕ",
+    "title": "Закон за енергийната ефективност",
+    "aliases": [
+      "Zakon Za Energiynata Efektivnost"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 14
+  },
+  {
+    "code": "ZEEZA",
+    "bgCode": "ЗЕЕЗА",
+    "title": "Закон за екстрадицията и европейската заповед за арест",
+    "aliases": [
+      "Zakon Za Ekstraditsiyata I Evropeyskata Zapoved Za Arest"
+    ],
+    "latestDate": "2026-07-03",
+    "versionCount": 13
+  },
+  {
+    "code": "ZEI",
+    "bgCode": "ЗЕИ",
+    "title": "Закон за електронната идентификация",
+    "aliases": [
+      "Zakon Za Elektronnata Identifikatsiya"
+    ],
+    "latestDate": "2026-10-19",
+    "versionCount": 6
+  },
+  {
+    "code": "ZEKPSO",
+    "bgCode": "ЗЕКПСО",
+    "title": "Закон за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
+    "aliases": [
+      "Zakon Za Eksportniya Kontrol Na Produkti, Svarzani S Otbranata, I Na Izdeliya I Tehnologii S Dvoyna Upotreba"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 12
+  },
+  {
+    "code": "ZESMFI",
+    "bgCode": "ЗЕСМФИ",
+    "title": "Закон за електронните съобщителни мрежи и физическа инфраструктура",
+    "aliases": [
+      "Zakon Za Elektronnite Saobshtitelni Mrezhi I Fizicheska Infrastruktura"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 7
+  },
+  {
+    "code": "ZET",
+    "bgCode": "ЗЕТ",
+    "title": "Закон за електронната търговия",
+    "aliases": [
+      "Zakon Za Elektronnata Targoviya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 15
+  },
+  {
+    "code": "ZEVI",
+    "bgCode": "ЗЕВИ",
+    "title": "Закон за енергията от възобновяеми източници",
+    "aliases": [
+      "Закон за енергията от възобновяеми източници",
+      "Закона за енергията от възобновяеми източници",
+      "ЗЕВИ",
+      "Zakon Za Energiyata Ot Vazobnovyaemi Iztochnitsi"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 37
+  },
+  {
+    "code": "ZEZR",
+    "bgCode": "ЗЕЗР",
+    "title": "Закон за европейската заповед за разследване",
+    "aliases": [
+      "Zakon Za Evropeyskata Zapoved Za Razsledvane"
+    ],
+    "latestDate": "2024-04-26",
+    "versionCount": 3
+  },
+  {
+    "code": "ZEZZ",
+    "bgCode": "ЗЕЗЗ",
+    "title": "Закон за европейската заповед за защита",
+    "aliases": [
+      "Zakon Za Evropeyskata Zapoved Za Zashtita"
+    ],
+    "latestDate": "2016-05-26",
+    "versionCount": 2
+  },
+  {
+    "code": "ZFSAKM",
+    "bgCode": "ЗФСАКМ",
+    "title": "Закон за фискален съвет и автоматични корективни механизми",
+    "aliases": [
+      "Zakon Za Fiskalen Savet I Avtomatichni Korektivni Mehanizmi"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 8
+  },
+  {
+    "code": "ZFUKPS",
+    "bgCode": "ЗФУКПС",
+    "title": "Закон за финансовото управление и контрол в публичния сектор",
+    "aliases": [
+      "Zakon Za Finansovoto Upravlenie I Kontrol V Publichniya Sektor"
+    ],
+    "latestDate": "2019-02-15",
+    "versionCount": 8
+  },
+  {
+    "code": "ZFVS",
+    "bgCode": "ЗФВС",
+    "title": "Закон за физическото възпитание и спорта",
+    "aliases": [
+      "Zakon Za Fizicheskoto Vazpitanie I Sporta"
+    ],
+    "latestDate": "2024-09-27",
+    "versionCount": 11
+  },
+  {
+    "code": "ZG",
+    "bgCode": "ЗГ",
+    "title": "Закон за горите",
+    "aliases": [
+      "Zakon Za Gorite"
+    ],
+    "latestDate": "2026-02-07",
+    "versionCount": 45
+  },
+  {
+    "code": "ZGK",
+    "bgCode": "ЗГК",
+    "title": "Закон за геодезията и картографията",
+    "aliases": [
+      "Zakon Za Geodeziyata I Kartografiyata"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 21
+  },
+  {
+    "code": "ZGMO",
+    "bgCode": "ЗГМО",
+    "title": "Закон за генетично модифицирани организми",
+    "aliases": [
+      "Zakon Za Genetichno Modifitsirani Organizmi"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 24
+  },
+  {
+    "code": "ZGRB",
+    "bgCode": "ЗГРБ",
+    "title": "Закон за герб на република България",
+    "aliases": [
+      "Zakon Za Gerb Na Republika Balgariya"
+    ],
+    "latestDate": "1997-08-05",
+    "versionCount": 1
+  },
+  {
+    "code": "ZGVB",
+    "bgCode": "ЗГВБ",
+    "title": "Закон за гарантиране на влоговете в банките",
+    "aliases": [
+      "Zakon Za Garantirane Na Vlogovete V Bankite"
+    ],
+    "latestDate": "2026-07-27",
+    "versionCount": 18
+  },
+  {
+    "code": "ZH",
+    "bgCode": "ЗХ",
+    "title": "Закон за хазарта",
+    "aliases": [
+      "Zakon Za Hazarta"
+    ],
+    "latestDate": "2027-01-01",
+    "versionCount": 30
+  },
+  {
+    "code": "ZH2",
+    "bgCode": "ЗХ",
+    "title": "Закон за храните",
+    "aliases": [
+      "Zakon Za Hranite"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 11
+  },
+  {
+    "code": "ZHU",
+    "bgCode": "ЗХУ",
+    "title": "Закон за хората с увреждания",
+    "aliases": [
+      "Zakon Za Horata S Uvrezhdaniya"
+    ],
+    "latestDate": "2024-05-04",
+    "versionCount": 11
+  },
+  {
+    "code": "ZIDPU",
+    "bgCode": "ЗИДПУ",
+    "title": "Закон за изискванията за достъпност на продукти и услуги",
+    "aliases": [
+      "Zakon Za Iziskvaniyata Za Dostapnost Na Produkti I Uslugi"
+    ],
+    "latestDate": "2025-06-28",
+    "versionCount": 1
+  },
+  {
+    "code": "ZIFODR",
+    "bgCode": "ЗИФОДР",
+    "title": "Закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, контролираните от тях лица и техните действителни собственици (загл. изм. - дв, бр. 48 от 2016 г., в сила от 01.07.2016 г.)",
+    "aliases": [
+      "Zakon Za Ikonomicheskite I Finansovite Otnosheniya S Druzhestvata, Registrirani V Yurisdiktsii S Preferentsialen Danachen Rezhim, Kontroliranite Ot Tyah Litsa I Tehnite Deystvitelni Sobstvenitsi (zagl. Izm. - Dv, Br. 48 Ot 2016 G., V Sila Ot 01.07.2016 G.)"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 12
+  },
+  {
+    "code": "ZIKKBK",
+    "bgCode": "ЗИККБК",
+    "title": "Закон за изпълнение на конвенцията по касетъчните боеприпаси и конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване",
+    "aliases": [
+      "Zakon Za Izpalnenie Na Konventsiyata Po Kasetachnite Boepripasi I Konventsiyata Za Zabranata Na Izpolzvaneto, Skladiraneto, Proizvodstvoto I Transfera Na Protivopehotni Mini I Za Tyahnoto Unishtozhavane"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 8
+  },
+  {
+    "code": "ZIKRSM",
+    "bgCode": "ЗИКРСМ",
+    "title": "Закон за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества",
+    "aliases": [
+      "Zakon Za Informirane I Konsultirane S Rabotnitsite I Sluzhitelite V Mnogonatsionalni Predpriyatiya, Grupi Predpriyatiya I Evropeyski Druzhestva"
+    ],
+    "latestDate": "2017-11-24",
+    "versionCount": 4
+  },
+  {
+    "code": "ZINK",
+    "bgCode": "ЗИНК",
+    "title": "Закон за информация относно необслужвани кредити",
+    "aliases": [
+      "Zakon Za Informatsiya Otnosno Neobsluzhvani Krediti"
+    ],
+    "latestDate": "2006-01-01",
+    "versionCount": 3
+  },
+  {
+    "code": "ZINZPS",
+    "bgCode": "ЗИНЗПС",
+    "title": "Закон за изпълнение на наказанията и задържането под стража",
+    "aliases": [
+      "Zakon Za Izpalnenie Na Nakazaniyata I Zadarzhaneto Pod Strazha"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 29
+  },
+  {
+    "code": "ZIP",
+    "bgCode": "ЗИП",
+    "title": "Закон за индустриалните паркове",
+    "aliases": [
+      "Zakon Za Industrialnite Parkove"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 4
+  },
+  {
+    "code": "ZIRE",
+    "bgCode": "ЗИРЕ",
+    "title": "Закон за изпълнение на регламент (ес) 2019/125 на европейския парламент и на съвета от 16 януари 2019 г. относно търговията с някои стоки, които биха могли да бъдат използвани с цел изпълнение на смъртно наказание, изтезания или други форми на жестоко, нечовешко или унизително отношение или наказание",
+    "aliases": [
+      "Zakon Za Izpalnenie Na Reglament (es) 2019/125 Na Evropeyskiya Parlament I Na Saveta Ot 16 Yanuari 2019 G. Otnosno Targoviyata S Nyakoi Stoki, Koito Biha Mogli Da Badat Izpolzvani S Tsel Izpalnenie Na Smartno Nakazanie, Iztezaniya Ili Drugi Formi Na Zhestoko, Nechoveshko Ili Unizitelno Otnoshenie Ili Nakazanie"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 3
+  },
+  {
+    "code": "ZIT",
+    "bgCode": "ЗИТ",
+    "title": "Закон за инспектиране на труда",
+    "aliases": [
+      "Zakon Za Inspektirane Na Truda"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 14
+  },
+  {
+    "code": "ZK",
+    "bgCode": "ЗК",
+    "title": "Закон за киберсигурност",
+    "aliases": [
+      "Zakon Za Kibersigurnost"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 7
+  },
+  {
+    "code": "ZK2",
+    "bgCode": "ЗК",
+    "title": "Закон за концесиите",
+    "aliases": [
+      "Zakon Za Kontsesiite"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 15
+  },
+  {
+    "code": "ZKAIIP",
+    "bgCode": "ЗКАИИП",
+    "title": "Закон за камарите на архитектите и инженерите в инвестиционното проектиране",
+    "aliases": [
+      "Zakon Za Kamarite Na Arhitektite I Inzhenerite V Investitsionnoto Proektirane"
+    ],
+    "latestDate": "2025-10-20",
+    "versionCount": 16
+  },
+  {
+    "code": "ZKI",
+    "bgCode": "ЗКИ",
+    "title": "Закон за кредитните институции",
+    "aliases": [
+      "Закон за кредитните институции",
+      "Закона за кредитните институции",
+      "Закона за кредитирането",
+      "Закон за кредитирането",
+      "ЗКИ",
+      "Zakon Za Kreditnite Institutsii"
+    ],
+    "latestDate": "2027-01-11",
+    "versionCount": 86
+  },
+  {
+    "code": "ZKKK",
+    "bgCode": "ЗККК",
+    "title": "Закон за кръвта, кръводаряването и кръвопреливането",
+    "aliases": [
+      "Zakon Za Kravta, Kravodaryavaneto I Kravoprelivaneto"
+    ],
+    "latestDate": "2024-10-08",
+    "versionCount": 17
+  },
+  {
+    "code": "ZKN",
+    "bgCode": "ЗКН",
+    "title": "Закон за културното наследство",
+    "aliases": [
+      "Zakon Za Kulturnoto Nasledstvo"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 30
+  },
+  {
+    "code": "ZKNIP",
+    "bgCode": "ЗКНИП",
+    "title": "Закон за кредитите за недвижими имоти на потребители",
+    "aliases": [
+      "Zakon Za Kreditite Za Nedvizhimi Imoti Na Potrebiteli"
+    ],
+    "latestDate": "2026-09-24",
+    "versionCount": 14
+  },
+  {
+    "code": "ZKPOMO",
+    "bgCode": "ЗКПОМО",
+    "title": "Закон за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна",
+    "aliases": [
+      "Zakon Za Kontrol Po Prilagane Na Ogranichitelnite Merki S Ogled Na Deystviyata Na Rusiya, Destabilizirashti Polozhenieto V Ukrayna"
+    ],
+    "latestDate": "2024-03-01",
+    "versionCount": 8
+  },
+  {
+    "code": "ZKRPT",
+    "bgCode": "ЗКРПТ",
+    "title": "Закон за компенсиране на разходите на потребителите за транспорт",
+    "aliases": [
+      "Zakon Za Kompensirane Na Razhodite Na Potrebitelite Za Transport"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 3
+  },
+  {
+    "code": "ZKS",
+    "bgCode": "ЗКС",
+    "title": "Закон за камарата на строителите",
+    "aliases": [
+      "Zakon Za Kamarata Na Stroitelite"
+    ],
+    "latestDate": "2019-03-29",
+    "versionCount": 10
+  },
+  {
+    "code": "ZKSD",
+    "bgCode": "ЗКСД",
+    "title": "Закон за кредитиране на студенти и докторанти",
+    "aliases": [
+      "Zakon Za Kreditirane Na Studenti I Doktoranti"
+    ],
+    "latestDate": "2026-01-26",
+    "versionCount": 8
+  },
+  {
+    "code": "ZKSNS",
+    "bgCode": "ЗКСНС",
+    "title": "Закон за консултативен съвет за национална сигурност",
+    "aliases": [
+      "Zakon Za Konsultativen Savet Za Natsionalna Sigurnost"
+    ],
+    "latestDate": "2015-11-01",
+    "versionCount": 4
+  },
+  {
+    "code": "ZLOKKK",
+    "bgCode": "ЗЛОККК",
+    "title": "Закон за лицата, обслужващи кредити, и купувачите на кредити",
+    "aliases": [
+      "Zakon Za Litsata, Obsluzhvashti Krediti, I Kupuvachite Na Krediti"
+    ],
+    "latestDate": "2026-07-27",
+    "versionCount": 2
+  },
+  {
+    "code": "ZLP",
+    "bgCode": "ЗЛП",
+    "title": "Закон за личната помощ",
+    "aliases": [
+      "Zakon Za Lichnata Pomosht"
+    ],
+    "latestDate": "2022-01-28",
+    "versionCount": 3
+  },
+  {
+    "code": "ZLPHM",
+    "bgCode": "ЗЛПХМ",
+    "title": "Закон за лекарствените продукти в хуманната медицина",
+    "aliases": [
+      "Zakon Za Lekarstvenite Produkti V Humannata Meditsina"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 46
+  },
+  {
+    "code": "ZM",
+    "bgCode": "ЗМ",
+    "title": "Закон за медиацията",
+    "aliases": [
+      "Zakon Za Mediatsiyata"
+    ],
+    "latestDate": "2025-07-11",
+    "versionCount": 9
+  },
+  {
+    "code": "ZM2",
+    "bgCode": "ЗМ",
+    "title": "Закон за меценатството",
+    "aliases": [
+      "Zakon Za Metsenatstvoto"
+    ],
+    "latestDate": "2020-08-07",
+    "versionCount": 12
+  },
+  {
+    "code": "ZM4",
+    "bgCode": "ЗМ",
+    "title": "Закон за младежта",
+    "aliases": [
+      "Zakon Za Mladezhta"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 8
+  },
+  {
+    "code": "ZMDVIP",
+    "bgCode": "ЗМДВИП",
+    "title": "Закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)",
+    "aliases": [
+      "Zakon Za Merkite I Deystviyata Po Vreme Na Izvanrednoto Polozhenie, Obyaveno S Reshenie Na Narodnoto Sabranie Ot 13 Mart 2020 G. I Za Preodolyavane Na Posleditsite (zagl. Dop. - Dv, Br. 44 Ot 2020 G., V Sila Ot 14.05.2020 G.)"
+    ],
+    "latestDate": "2022-07-08",
+    "versionCount": 25
+  },
+  {
+    "code": "ZMGO",
+    "bgCode": "ЗМГО",
+    "title": "Закон за марките и географските означения",
+    "aliases": [
+      "Zakon Za Markite I Geografskite Oznacheniya"
+    ],
+    "latestDate": "2026-03-06",
+    "versionCount": 3
+  },
+  {
+    "code": "ZMI",
+    "bgCode": "ЗМИ",
+    "title": "Закон за медицинските изделия",
+    "aliases": [
+      "Zakon Za Meditsinskite Izdeliya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 21
+  },
+  {
+    "code": "ZMR",
+    "bgCode": "ЗМР",
+    "title": "Закон за маслодайната роза",
+    "aliases": [
+      "Zakon Za Maslodaynata Roza"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 3
+  },
+  {
+    "code": "ZMVR",
+    "bgCode": "ЗМВР",
+    "title": "Закон за министерството на вътрешните работи",
+    "aliases": [
+      "Zakon Za Ministerstvoto Na Vatreshnite Raboti"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 49
+  },
+  {
+    "code": "ZNAF",
+    "bgCode": "ЗНАФ",
+    "title": "Закон за националния архивен фонд",
+    "aliases": [
+      "Zakon Za Natsionalniya Arhiven Fond"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 18
+  },
+  {
+    "code": "ZNAOOS",
+    "bgCode": "ЗНАООС",
+    "title": "Закон за националната акредитация на органи за оценяване на съответствието (загл. изм. - дв, бр. 41 от 2010 г., в сила от 01.06.2010 г.)",
+    "aliases": [
+      "Zakon Za Natsionalnata Akreditatsiya Na Organi Za Otsenyavane Na Saotvetstvieto (zagl. Izm. - Dv, Br. 41 Ot 2010 G., V Sila Ot 01.06.2010 G.)"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 16
+  },
+  {
+    "code": "ZNFL",
+    "bgCode": "ЗНФЛ",
+    "title": "Закон за несъстоятелност на физическите лица",
+    "aliases": [
+      "Zakon Za Nesastoyatelnost Na Fizicheskite Litsa"
+    ],
+    "latestDate": "2025-10-20",
+    "versionCount": 2
+  },
+  {
+    "code": "ZNFOIS",
+    "bgCode": "ЗНФОИС",
+    "title": "Закон за независимия финансов одит и изразяването на сигурност по устойчивостта (загл. доп. - дв, бр. 79 от 2024 г.)",
+    "aliases": [
+      "Zakon Za Nezavisimiya Finansov Odit I Izrazyavaneto Na Sigurnost Po Ustoychivostta (zagl. Dop. - Dv, Br. 79 Ot 2024 G.)"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 12
+  },
+  {
+    "code": "ZNLOZB",
+    "bgCode": "ЗНЛОЗБ",
+    "title": "Закон за награждаване на лица за особени заслуги към българската държава и нацията",
+    "aliases": [
+      "Zakon Za Nagrazhdavane Na Litsa Za Osobeni Zaslugi Kam Balgarskata Darzhava I Natsiyata"
+    ],
+    "latestDate": "2024-02-23",
+    "versionCount": 2
+  },
+  {
+    "code": "ZNNII",
+    "bgCode": "ЗННИИ",
+    "title": "Закон за насърчаване на научните изследвания и иновациите",
+    "aliases": [
+      "Zakon Za Nasarchavane Na Nauchnite Izsledvaniya I Inovatsiite"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 4
+  },
+  {
+    "code": "ZNO",
+    "bgCode": "ЗНО",
+    "title": "Закон за независимите оценители",
+    "aliases": [
+      "Zakon Za Nezavisimite Otseniteli"
+    ],
+    "latestDate": "2011-04-10",
+    "versionCount": 4
+  },
+  {
+    "code": "ZNPLKS",
+    "bgCode": "ЗНПЛКС",
+    "title": "Закон за някои права на лицата, които са били президенти на република България",
+    "aliases": [
+      "Zakon Za Nyakoi Prava Na Litsata, Koito Sa Bili Prezidenti Na Republika Balgariya"
+    ],
+    "latestDate": "2016-06-10",
+    "versionCount": 4
+  },
+  {
+    "code": "ZNS",
+    "bgCode": "ЗНС",
+    "title": "Закон за националната стандартизация",
+    "aliases": [
+      "Zakon Za Natsionalnata Standartizatsiya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 12
+  },
+  {
+    "code": "ZNSO",
+    "bgCode": "ЗНСО",
+    "title": "Закон за националната служба за охрана",
+    "aliases": [
+      "Zakon Za Natsionalnata Sluzhba Za Ohrana"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 12
+  },
+  {
+    "code": "ZNSSPE",
+    "bgCode": "ЗНССПЕ",
+    "title": "Закон за националната система за спешни повиквания с единен европейски номер 112",
+    "aliases": [
+      "Zakon Za Natsionalnata Sistema Za Speshni Povikvaniya S Edinen Evropeyski Nomer 112"
+    ],
+    "latestDate": "2027-06-28",
+    "versionCount": 9
+  },
+  {
+    "code": "ZO",
+    "bgCode": "ЗО",
+    "title": "Закон за омбудсмана",
+    "aliases": [
+      "Zakon Za Ombudsmana"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 14
+  },
+  {
+    "code": "ZOARAK",
+    "bgCode": "ЗОАРАК",
+    "title": "Закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност",
+    "aliases": [
+      "Zakon Za Ogranichavane Na Administrativnoto Regulirane I Administrativniya Kontrol Varhu Stopanskata Deynost"
+    ],
+    "latestDate": "2026-08-01",
+    "versionCount": 45
+  },
+  {
+    "code": "ZOB",
+    "bgCode": "ЗОБ",
+    "title": "Закон за обществените библиотеки",
+    "aliases": [
+      "Zakon Za Obshtestvenite Biblioteki"
+    ],
+    "latestDate": "2026-03-30",
+    "versionCount": 10
+  },
+  {
+    "code": "ZOBVVP",
+    "bgCode": "ЗОБВВП",
+    "title": "Закон за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
+    "aliases": [
+      "Zakon Za Orazhiyata, Boepripasite, Vzrivnite Veshtestva I Pirotehnicheskite Izdeliya"
+    ],
+    "latestDate": "2026-11-02",
+    "versionCount": 40
+  },
+  {
+    "code": "ZOD",
+    "bgCode": "ЗОД",
+    "title": "Закон за общинския дълг",
+    "aliases": [
+      "Zakon Za Obshtinskiya Dalg"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 21
+  },
+  {
+    "code": "ZODMKN",
+    "bgCode": "ЗОДМКН",
+    "title": "Закон за оттегляне на декларации по международната конвенция относно намесата в открито море в случаи на бедствия, водещи до замърсяване на морето с нефт, от 1969 г. и за ратифициране на протокола относно намесата в открито море в случаи на замърсяване с вещества, различни от нефт, от 1973 г. с измененията от 2002 г.",
+    "aliases": [
+      "Zakon Za Otteglyane Na Deklaratsii Po Mezhdunarodnata Konventsiya Otnosno Namesata V Otkrito More V Sluchai Na Bedstviya, Vodeshti Do Zamarsyavane Na Moreto S Neft, Ot 1969 G. I Za Ratifitsirane Na Protokola Otnosno Namesata V Otkrito More V Sluchai Na Zamarsyavane S Veshtestva, Razlichni Ot Neft, Ot 1973 G. S Izmeneniyata Ot 2002 G."
+    ],
+    "latestDate": "2006-10-06",
+    "versionCount": 1
+  },
+  {
+    "code": "ZOETDD",
+    "bgCode": "ЗОЕТДД",
+    "title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
+    "aliases": [
+      "Zakon Za Obrazuvane Na Ednolichni Targovski Druzhestva S Darzhavno Imushtestvo"
+    ],
+    "latestDate": "1999-07-02",
+    "versionCount": 3
+  },
+  {
+    "code": "ZOIBPA",
+    "bgCode": "ЗОИБПА",
+    "title": "Закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност",
+    "aliases": [
+      "Zakon Za Obshtite Iziskvaniya Za Bezopasnost Pri Predostavyane Na Atraktsionni Uslugi, Predstavlyavashti Iztochnik Na Povishena Opasnost"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 2
+  },
+  {
+    "code": "ZOKRBP",
+    "bgCode": "ЗОКРБП",
+    "title": "Закон за обявяване на комунистическия режим в България за престъпен",
+    "aliases": [
+      "Zakon Za Obyavyavane Na Komunisticheskiya Rezhim V Balgariya Za Prestapen"
+    ],
+    "latestDate": "2000-05-08",
+    "versionCount": 1
+  },
+  {
+    "code": "ZOMRB",
+    "bgCode": "ЗОМРБ",
+    "title": "Закон за ордените и медалите на република България",
+    "aliases": [
+      "Zakon Za Ordenite I Medalite Na Republika Balgariya"
+    ],
+    "latestDate": "2011-04-22",
+    "versionCount": 4
+  },
+  {
+    "code": "ZONOPI",
+    "bgCode": "ЗОНОПИ",
+    "title": "Закон за ограничаване носенето на облекло, прикриващо или скриващо лицето",
+    "aliases": [
+      "Zakon Za Ogranichavane Noseneto Na Obleklo, Prikrivashto Ili Skrivashto Litseto"
+    ],
+    "latestDate": "2016-10-14",
+    "versionCount": 1
+  },
+  {
+    "code": "ZONPI",
+    "bgCode": "ЗОНПИ",
+    "title": "Закон за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)",
+    "aliases": [
+      "Zakon Za Otnemane Na Nezakonno Pridobitoto Imushtestvo (zagl. Izm. - Dv, Br. 84 Ot 2023 G., V Sila Ot 06.10.2023 G.)"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 20
+  },
+  {
+    "code": "ZOP",
+    "bgCode": "ЗОП",
+    "title": "ЗАКОН ЗА ОБЩЕСТВЕНИТЕ ПОРЪЧКИ",
+    "aliases": [
+      "ЗОП",
+      "Закон за обществените поръчки",
+      "Public Procurement Act"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 40
+  },
+  {
+    "code": "ZOPB",
+    "bgCode": "ЗОПБ",
+    "title": "Закон за ограничаване на плащанията в брой",
+    "aliases": [
+      "Zakon Za Ogranichavane Na Plashtaniyata V Broy"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 11
+  },
+  {
+    "code": "ZOPOEX",
+    "bgCode": "ЗОПОЕЩ",
+    "title": "Закон за отговорността за предотвратяване и отстраняване на екологични щети",
+    "aliases": [
+      "Zakon Za Otgovornostta Za Predotvratyavane I Otstranyavane Na Ekologichni Shteti"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 14
+  },
+  {
+    "code": "ZOT",
+    "bgCode": "ЗОТ",
+    "title": "Закон за обществения транспорт",
+    "aliases": [
+      "Zakon Za Obshtestveniya Transport"
+    ],
+    "latestDate": "2026-04-15",
+    "versionCount": 1
+  },
+  {
+    "code": "ZP",
+    "bgCode": "ЗП",
+    "title": "Закон за почвите",
+    "aliases": [
+      "Zakon Za Pochvite"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 10
+  },
+  {
+    "code": "ZP2",
+    "bgCode": "ЗП",
+    "title": "Закон за пчеларството",
+    "aliases": [
+      "Zakon Za Pchelarstvoto"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 17
+  },
+  {
+    "code": "ZPCSCU",
+    "bgCode": "ЗПЦСЦУ",
+    "title": "Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки",
+    "aliases": [
+      "Zakon Za Predostavyane Na Tsifrovo Sadarzhanie I Tsifrovi Uslugi I Za Prodazhba Na Stoki"
+    ],
+    "latestDate": "2026-09-24",
+    "versionCount": 5
+  },
+  {
+    "code": "ZPDSK",
+    "bgCode": "ЗПДСК",
+    "title": "Закон за преобразуване на държавната спестовна каса",
+    "aliases": [
+      "Zakon Za Preobrazuvane Na Darzhavnata Spestovna Kasa"
+    ],
+    "latestDate": "2002-09-28",
+    "versionCount": 2
+  },
+  {
+    "code": "ZPF2",
+    "bgCode": "ЗПФ",
+    "title": "Закон за публичните финанси",
+    "aliases": [
+      "Zakon Za Publichnite Finansi"
+    ],
+    "latestDate": "2020-11-17",
+    "versionCount": 5
+  },
+  {
+    "code": "ZPFI",
+    "bgCode": "ЗПФИ",
+    "title": "Закон за пазарите на финансови инструменти",
+    "aliases": [
+      "Zakon Za Pazarite Na Finansovi Instrumenti"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 35
+  },
+  {
+    "code": "ZPFKPP",
+    "bgCode": "ЗПФКПП",
+    "title": "Закон за подпомагане и финансова компенсация на пострадали от престъпления",
+    "aliases": [
+      "Zakon Za Podpomagane I Finansova Kompensatsiya Na Postradali Ot Prestapleniya"
+    ],
+    "latestDate": "2023-10-09",
+    "versionCount": 6
+  },
+  {
+    "code": "ZPFPBK",
+    "bgCode": "ЗПФПБК",
+    "title": "Закон за предоставяне на финансова подкрепа на битови крайни клиенти на електрическа енергия",
+    "aliases": [
+      "Zakon Za Predostavyane Na Finansova Podkrepa Na Bitovi Krayni Klienti Na Elektricheska Energiya"
+    ],
+    "latestDate": "2025-02-21",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPFUR",
+    "bgCode": "ЗПФУР",
+    "title": "Закон за предоставяне на финансови услуги от разстояние",
+    "aliases": [
+      "Zakon Za Predostavyane Na Finansovi Uslugi Ot Razstoyanie"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 10
+  },
+  {
+    "code": "ZPIIAK",
+    "bgCode": "ЗПИИАК",
+    "title": "Закон за признаване, изпълнение и изпращане на актове за конфискация или отнемане и решения за налагане на финансови санкции (загл. изм. - дв, бр. 56 от 2022 г.)",
+    "aliases": [
+      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Aktove Za Konfiskatsiya Ili Otnemane I Resheniya Za Nalagane Na Finansovi Sanktsii (zagl. Izm. - Dv, Br. 56 Ot 2022 G.)"
+    ],
+    "latestDate": "2026-07-03",
+    "versionCount": 5
+  },
+  {
+    "code": "ZPIIAN",
+    "bgCode": "ЗПИИАН",
+    "title": "Закон за признаване, изпълнение и изпращане на актове за налагане на мерки за процесуална принуда, различни от мерките, изискващи задържане",
+    "aliases": [
+      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Aktove Za Nalagane Na Merki Za Protsesualna Prinuda, Razlichni Ot Merkite, Iziskvashti Zadarzhane"
+    ],
+    "latestDate": "2016-05-26",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPIISA",
+    "bgCode": "ЗПИИСА",
+    "title": "Закон за признаване, изпълнение и изпращане на съдебни актове за налагане на наказание лишаване от свобода или на мерки, включващи лишаване от свобода",
+    "aliases": [
+      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Aktove Za Nalagane Na Nakazanie Lishavane Ot Svoboda Ili Na Merki, Vklyuchvashti Lishavane Ot Svoboda"
+    ],
+    "latestDate": "2022-07-22",
+    "versionCount": 2
+  },
+  {
+    "code": "ZPIISR",
+    "bgCode": "ЗПИИСР",
+    "title": "Закон за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции",
+    "aliases": [
+      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Resheniya I Resheniya Za Probatsiya S Ogled Uprazhnyavane Na Nadzor Varhu Probatsionnite Merki I Alternativnite Sanktsii"
+    ],
+    "latestDate": "2012-04-27",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPIPIA",
+    "bgCode": "ЗПИПИА",
+    "title": "Закон за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)",
+    "aliases": [
+      "Zakon Za Priznavane, Izpalnenie, Postanovyavane I Izprashtane Na Aktove Za Obezpechavane Na Imushtestvo (zagl. Izm. - Dv, Br. 16 Ot 2018 G., Izm. - Dv, Br. 56 Ot 2022 G.)"
+    ],
+    "latestDate": "2023-10-06",
+    "versionCount": 4
+  },
+  {
+    "code": "ZPK",
+    "bgCode": "ЗПК",
+    "title": "Закон за пазарите на криптоактиви",
+    "aliases": [
+      "Zakon Za Pazarite Na Kriptoaktivi"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 4
+  },
+  {
+    "code": "ZPK2",
+    "bgCode": "ЗПК",
+    "title": "Закон за потребителския кредит",
+    "aliases": [
+      "Закон за потребителския кредит",
+      "Закона за потребителския кредит",
+      "ЗПК",
+      "Zakon Za Potrebitelskiya Kredit"
+    ],
+    "latestDate": "2026-09-24",
+    "versionCount": 18
+  },
+  {
+    "code": "ZPKSLZ",
+    "bgCode": "ЗПКСЛЗ",
+    "title": "Закон за противодействие на корупцията сред лица, заемащи публични длъжности",
+    "aliases": [
+      "Zakon Za Protivodeystvie Na Koruptsiyata Sred Litsa, Zaemashti Publichni Dlazhnosti"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPMSPZ",
+    "bgCode": "ЗПМСПЗ",
+    "title": "Закон за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти",
+    "aliases": [
+      "Zakon Za Prilagane Na Merkite Sreshtu Pazarnite Zloupotrebi S Finansovi Instrumenti"
+    ],
+    "latestDate": "2026-08-07",
+    "versionCount": 11
+  },
+  {
+    "code": "ZPNJFR",
+    "bgCode": "ЗПНЖФР",
+    "title": "Закон за преброяване на населението и жилищния фонд в република България през 2021 г.",
+    "aliases": [
+      "Zakon Za Prebroyavane Na Naselenieto I Zhilishtniya Fond V Republika Balgariya Prez 2021 G."
+    ],
+    "latestDate": "2020-12-25",
+    "versionCount": 2
+  },
+  {
+    "code": "ZPO",
+    "bgCode": "ЗПО",
+    "title": "Закон за покритите облигации",
+    "aliases": [
+      "Zakon Za Pokritite Obligatsii"
+    ],
+    "latestDate": "2026-03-13",
+    "versionCount": 4
+  },
+  {
+    "code": "ZPP",
+    "bgCode": "ЗПП",
+    "title": "Закон за политическите партии",
+    "aliases": [
+      "Zakon Za Politicheskite Partii"
+    ],
+    "latestDate": "2024-09-20",
+    "versionCount": 27
+  },
+  {
+    "code": "ZPP2",
+    "bgCode": "ЗПП",
+    "title": "Закон за правната помощ",
+    "aliases": [
+      "Zakon Za Pravnata Pomosht"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 29
+  },
+  {
+    "code": "ZPP3",
+    "bgCode": "ЗПП",
+    "title": "Закон за публичните предприятия",
+    "aliases": [
+      "Zakon Za Publichnite Predpriyatiya"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 13
+  },
+  {
+    "code": "ZPPIZ",
+    "bgCode": "ЗППИЗ",
+    "title": "Закон за предоставяне на помощ за изплащане на задължения на \"национална електрическа компания\" - еад",
+    "aliases": [
+      "Zakon Za Predostavyane Na Pomosht Za Izplashtane Na Zadalzheniya Na \"natsionalna Elektricheska Kompaniya\" - Ead"
+    ],
+    "latestDate": "2016-09-30",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPPM",
+    "bgCode": "ЗППМ",
+    "title": "Закон за посевния и посадъчния материал",
+    "aliases": [
+      "Zakon Za Posevniya I Posadachniya Material"
+    ],
+    "latestDate": "2026-02-07",
+    "versionCount": 18
+  },
+  {
+    "code": "ZPPOB",
+    "bgCode": "ЗППОБ",
+    "title": "Закон за предоставяне на помощ за оздравяване на \"холдинг български държавни железници\" - еад",
+    "aliases": [
+      "Zakon Za Predostavyane Na Pomosht Za Ozdravyavane Na \"holding Balgarski Darzhavni Zheleznitsi\" - Ead"
+    ],
+    "latestDate": "2011-04-26",
+    "versionCount": 1
+  },
+  {
+    "code": "ZPPPTR",
+    "bgCode": "ЗПППТР",
+    "title": "Закон за преминаването през и пребиваването на територията на република България на съюзнически и на чужди въоръжени сили",
+    "aliases": [
+      "Zakon Za Preminavaneto Prez I Prebivavaneto Na Teritoriyata Na Republika Balgariya Na Sayuznicheski I Na Chuzhdi Vaorazheni Sili"
+    ],
+    "latestDate": "2019-01-06",
+    "versionCount": 7
+  },
+  {
+    "code": "ZPRZDB",
+    "bgCode": "ЗПРЗДБ",
+    "title": "Закон за прилагане на разпоредби на закона за държавния бюджет на република България за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.",
+    "aliases": [
+      "Zakon Za Prilagane Na Razporedbi Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2021 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2021 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2021 G."
+    ],
+    "latestDate": "2022-03-04",
+    "versionCount": 2
+  },
+  {
+    "code": "ZPRZDB2",
+    "bgCode": "ЗПРЗДБ",
+    "title": "Закон за прилагане на разпоредби на закона за държавния бюджет на република България за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.",
+    "aliases": [
+      "Zakon Za Prilagane Na Razporedbi Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2022 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2022 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2022 G."
+    ],
+    "latestDate": "2023-07-01",
+    "versionCount": 3
+  },
+  {
+    "code": "ZPSSI",
+    "bgCode": "ЗПССИ",
+    "title": "Закон за предприятията на социалната и солидарна икономика",
+    "aliases": [
+      "Zakon Za Predpriyatiyata Na Sotsialnata I Solidarna Ikonomika"
+    ],
+    "latestDate": "2020-02-25",
+    "versionCount": 2
+  },
+  {
+    "code": "ZPT",
+    "bgCode": "ЗПТ",
+    "title": "Закон за противодействие на тероризма",
+    "aliases": [
+      "Zakon Za Protivodeystvie Na Terorizma"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 9
+  },
+  {
+    "code": "ZPUGDV",
+    "bgCode": "ЗПУГДВ",
+    "title": "Закон за пряко участие на гражданите в държавната власт и местното самоуправление",
+    "aliases": [
+      "Zakon Za Pryako Uchastie Na Grazhdanite V Darzhavnata Vlast I Mestnoto Samoupravlenie"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 14
+  },
+  {
+    "code": "ZPUO",
+    "bgCode": "ЗПУО",
+    "title": "Закон за предучилищното и училищното образование",
+    "aliases": [
+      "Zakon Za Preduchilishtnoto I Uchilishtnoto Obrazovanie"
+    ],
+    "latestDate": "2026-09-18",
+    "versionCount": 26
+  },
+  {
+    "code": "ZPZSRB",
+    "bgCode": "ЗПЗСРБ",
+    "title": "Закон за преброяване на земеделските стопанства в република България през 2020 г.",
+    "aliases": [
+      "Zakon Za Prebroyavane Na Zemedelskite Stopanstva V Republika Balgariya Prez 2020 G."
+    ],
+    "latestDate": "2019-03-18",
+    "versionCount": 1
+  },
+  {
+    "code": "ZQOD",
+    "bgCode": "ЗЧОД",
+    "title": "Закон за частната охранителна дейност",
+    "aliases": [
+      "Zakon Za Chastnata Ohranitelna Deynost"
+    ],
+    "latestDate": "2027-04-23",
+    "versionCount": 9
+  },
+  {
+    "code": "ZQSI",
+    "bgCode": "ЗЧСИ",
+    "title": "Закон за частните съдебни изпълнители",
+    "aliases": [
+      "Zakon Za Chastnite Sadebni Izpalniteli"
+    ],
+    "latestDate": "2020-12-21",
+    "versionCount": 14
+  },
+  {
+    "code": "ZRASRB",
+    "bgCode": "ЗРАСРБ",
+    "title": "Закон за развитието на академичния състав в република България",
+    "aliases": [
+      "Zakon Za Razvitieto Na Akademichniya Sastav V Republika Balgariya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 11
+  },
+  {
+    "code": "ZRB",
+    "bgCode": "ЗРБ",
+    "title": "Закон за регистър булстат",
+    "aliases": [
+      "Zakon Za Registar Bulstat"
+    ],
+    "latestDate": "2027-01-01",
+    "versionCount": 24
+  },
+  {
+    "code": "ZRJM",
+    "bgCode": "ЗРЖМ",
+    "title": "Закон за равнопоставеност на жените и мъжете",
+    "aliases": [
+      "Zakon Za Ravnopostavenost Na Zhenite I Mazhete"
+    ],
+    "latestDate": "2026-09-25",
+    "versionCount": 2
+  },
+  {
+    "code": "ZRR",
+    "bgCode": "ЗРР",
+    "title": "Закон за регионалното развитие",
+    "aliases": [
+      "Zakon Za Regionalnoto Razvitie"
+    ],
+    "latestDate": "2022-07-01",
+    "versionCount": 16
+  },
+  {
+    "code": "ZRVKU",
+    "bgCode": "ЗРВКУ",
+    "title": "Закон за регулиране на водоснабдителните и канализационните услуги",
+    "aliases": [
+      "Zakon Za Regulirane Na Vodosnabditelnite I Kanalizatsionnite Uslugi"
+    ],
+    "latestDate": "2026-06-08",
+    "versionCount": 14
+  },
+  {
+    "code": "ZRVSRB",
+    "bgCode": "ЗРВСРБ",
+    "title": "Закон за резерва на въоръжените сили на република България",
+    "aliases": [
+      "Zakon Za Rezerva Na Vaorazhenite Sili Na Republika Balgariya"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 14
+  },
+  {
+    "code": "ZS3",
+    "bgCode": "ЗС",
+    "title": "Закон за счетоводството",
+    "aliases": [
+      "Zakon Za Schetovodstvoto"
+    ],
+    "latestDate": "2027-01-01",
+    "versionCount": 25
+  },
+  {
+    "code": "ZSN",
+    "bgCode": "ЗСН",
+    "title": "Закон за сдружения за напояване",
+    "aliases": [
+      "Zakon Za Sdruzheniya Za Napoyavane"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 11
+  },
+  {
+    "code": "ZSOM",
+    "bgCode": "ЗСОМ",
+    "title": "Закон за съсловната организация на магистър-фармацевтите",
+    "aliases": [
+      "Zakon Za Saslovnata Organizatsiya Na Magistar-farmatsevtite"
+    ],
+    "latestDate": "2020-10-02",
+    "versionCount": 12
+  },
+  {
+    "code": "ZSOVLB",
+    "bgCode": "ЗСОВЛБ",
+    "title": "Закон за съсловната организация на ветеринарните лекари в България",
+    "aliases": [
+      "Zakon Za Saslovnata Organizatsiya Na Veterinarnite Lekari V Balgariya"
+    ],
+    "latestDate": "2024-03-22",
+    "versionCount": 8
+  },
+  {
+    "code": "ZSP",
+    "bgCode": "ЗСП",
+    "title": "Закон за сметната палата",
+    "aliases": [
+      "Zakon Za Smetnata Palata"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 9
+  },
+  {
+    "code": "ZSPIRP",
+    "bgCode": "ЗСПИРП",
+    "title": "Закон за събирането на приходи и извършването на разходи през 2025 г. до приемането на закона за държавния бюджет на република България за 2025 г., закона за бюджета на държавното обществено осигуряване за 2025 г. и закона за бюджета на националната здравноосигурителна каса за 2025 г.",
+    "aliases": [
+      "Zakon Za Sabiraneto Na Prihodi I Izvarshvaneto Na Razhodi Prez 2025 G. Do Priemaneto Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2025 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2025 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2025 G."
+    ],
+    "latestDate": "2025-01-01",
+    "versionCount": 1
+  },
+  {
+    "code": "ZSPIRP2",
+    "bgCode": "ЗСПИРП",
+    "title": "Закон за събирането на приходи и извършването на разходи през 2026 г. до приемането на закона за държавния бюджет на република България за 2026 г., закона за бюджета на държавното обществено осигуряване за 2026 г. и закона за бюджета на националната здравноосигурителна каса за 2026 г.",
+    "aliases": [
+      "Zakon Za Sabiraneto Na Prihodi I Izvarshvaneto Na Razhodi Prez 2026 G. Do Priemaneto Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2026 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2026 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2026 G."
+    ],
+    "latestDate": "2026-06-23",
+    "versionCount": 4
+  },
+  {
+    "code": "ZSRS",
+    "bgCode": "ЗСРС",
+    "title": "Закон за специалните разузнавателни средства",
+    "aliases": [
+      "ЗСРС",
+      "Закон за специалните разузнавателни средства"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 49
+  },
+  {
+    "code": "ZSU",
+    "bgCode": "ЗСУ",
+    "title": "Закон за социалните услуги",
+    "aliases": [
+      "Zakon Za Sotsialnite Uslugi"
+    ],
+    "latestDate": "2026-01-02",
+    "versionCount": 13
+  },
+  {
+    "code": "ZSV",
+    "bgCode": "ЗСВ",
+    "title": "Закон за съдебната власт",
+    "aliases": [
+      "Zakon Za Sadebnata Vlast"
+    ],
+    "latestDate": "2026-11-02",
+    "versionCount": 99
+  },
+  {
+    "code": "ZSVDZN",
+    "bgCode": "ЗСВДЗН",
+    "title": "Закон за съхранение на въглероден диоксид в земните недра",
+    "aliases": [
+      "Zakon Za Sahranenie Na Vagleroden Dioksid V Zemnite Nedra"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 9
+  },
+  {
+    "code": "ZSVTSS",
+    "bgCode": "ЗСВТСС",
+    "title": "Закон за статистиката на вътресъюзната търговия със стоки (загл. изм. - дв, бр. 61 от 2022 г.)",
+    "aliases": [
+      "Zakon Za Statistikata Na Vatresayuznata Targoviya Sas Stoki (zagl. Izm. - Dv, Br. 61 Ot 2022 G.)"
+    ],
+    "latestDate": "2022-08-05",
+    "versionCount": 2
+  },
+  {
+    "code": "ZT",
+    "bgCode": "ЗТ",
+    "title": "Закон за транслитерацията",
+    "aliases": [
+      "Zakon Za Transliteratsiyata"
+    ],
+    "latestDate": "2019-12-16",
+    "versionCount": 5
+  },
+  {
+    "code": "ZT2",
+    "bgCode": "ЗТ",
+    "title": "Закон за туризма",
+    "aliases": [
+      "Zakon Za Turizma"
+    ],
+    "latestDate": "2026-09-24",
+    "versionCount": 37
+  },
+  {
+    "code": "ZTDSOG",
+    "bgCode": "ЗТДСОГ",
+    "title": "Закон за териториалното деление на столичната община и големите градове",
+    "aliases": [
+      "Zakon Za Teritorialnoto Delenie Na Stolichnata Obshtina I Golemite Gradove"
+    ],
+    "latestDate": "2018-04-13",
+    "versionCount": 4
+  },
+  {
+    "code": "ZTIS",
+    "bgCode": "ЗТИС",
+    "title": "Закон за топологията на интегралните схеми",
+    "aliases": [
+      "Zakon Za Topologiyata Na Integralnite Shemi"
+    ],
+    "latestDate": "2026-03-06",
+    "versionCount": 5
+  },
+  {
+    "code": "ZTMTM",
+    "bgCode": "ЗТМТМ",
+    "title": "Закон за трудовата миграция и трудовата мобилност",
+    "aliases": [
+      "Zakon Za Trudovata Migratsiya I Trudovata Mobilnost"
+    ],
+    "latestDate": "2025-06-30",
+    "versionCount": 9
+  },
+  {
+    "code": "ZTOTK",
+    "bgCode": "ЗТОТК",
+    "title": "Закон за трансплантация на органи, тъкани и клетки",
+    "aliases": [
+      "Zakon Za Transplantatsiya Na Organi, Takani I Kletki"
+    ],
+    "latestDate": "2020-06-16",
+    "versionCount": 15
+  },
+  {
+    "code": "ZTRRUL",
+    "bgCode": "ЗТРРЮЛ",
+    "title": "Закон за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)",
+    "aliases": [
+      "Zakon Za Targovskiya Registar I Registara Na Yuridicheskite Litsa S Nestopanska Tsel (zagl. Izm. - Dv, Br. 74 Ot 2016 G., V Sila Ot 01.01.2018 G.)"
+    ],
+    "latestDate": "2026-10-06",
+    "versionCount": 42
+  },
+  {
+    "code": "ZUAV",
+    "bgCode": "ЗУАВ",
+    "title": "Закон за управление на агрохранителната верига",
+    "aliases": [
+      "Zakon Za Upravlenie Na Agrohranitelnata Veriga"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 7
+  },
+  {
+    "code": "ZUB",
+    "bgCode": "ЗУБ",
+    "title": "Закон за убежището и бежанците",
+    "aliases": [
+      "Zakon Za Ubezhishteto I Bezhantsite"
+    ],
+    "latestDate": "2025-06-30",
+    "versionCount": 25
+  },
+  {
+    "code": "ZUES",
+    "bgCode": "ЗУЕС",
+    "title": "Закон за управление на етажната собственост",
+    "aliases": [
+      "Zakon Za Upravlenie Na Etazhnata Sobstvenost"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 17
+  },
+  {
+    "code": "ZUFSZN",
+    "bgCode": "ЗУФСЗН",
+    "title": "Закон за управление и функциониране на системата за защита на националната сигурност",
+    "aliases": [
+      "Zakon Za Upravlenie I Funktsionirane Na Sistemata Za Zashtita Na Natsionalnata Sigurnost"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 7
+  },
+  {
+    "code": "ZULNC",
+    "bgCode": "ЗЮЛНЦ",
+    "title": "Закон за юридическите лица с нестопанска цел",
+    "aliases": [
+      "Zakon Za Yuridicheskite Litsa S Nestopanska Tsel"
+    ],
+    "latestDate": "2025-06-20",
+    "versionCount": 20
+  },
+  {
+    "code": "ZUNTOP",
+    "bgCode": "ЗУНТОП",
+    "title": "Закон за уреждане на някои трудови и осигурителни права на български граждани",
+    "aliases": [
+      "Zakon Za Urezhdane Na Nyakoi Trudovi I Osiguritelni Prava Na Balgarski Grazhdani"
+    ],
+    "latestDate": "2016-06-10",
+    "versionCount": 2
+  },
+  {
+    "code": "ZUO",
+    "bgCode": "ЗУО",
+    "title": "Закон за управление на отпадъците",
+    "aliases": [
+      "Zakon Za Upravlenie Na Otpadatsite"
+    ],
+    "latestDate": "2026-10-30",
+    "versionCount": 24
+  },
+  {
+    "code": "ZUTOSS",
+    "bgCode": "ЗУТОСС",
+    "title": "Закон за установяване на трудов и осигурителен стаж по съдебен ред",
+    "aliases": [
+      "Zakon Za Ustanovyavane Na Trudov I Osiguritelen Stazh Po Sadeben Red"
+    ],
+    "latestDate": "2025-06-01",
+    "versionCount": 3
+  },
+  {
+    "code": "ZUZE",
+    "bgCode": "ЗУЗЕ",
+    "title": "Закон за уреждане на задължения на \"булгаргаз\" - еад, към държавата",
+    "aliases": [
+      "Zakon Za Urezhdane Na Zadalzheniya Na \"bulgargaz\" - Ead, Kam Darzhavata"
+    ],
+    "latestDate": "2002-04-30",
+    "versionCount": 2
+  },
+  {
+    "code": "ZUZSO",
+    "bgCode": "ЗУЗСО",
+    "title": "Закон за устройството и застрояването на столичната община",
+    "aliases": [
+      "Zakon Za Ustroystvoto I Zastroyavaneto Na Stolichnata Obshtina"
+    ],
+    "latestDate": "2018-04-13",
+    "versionCount": 9
+  },
+  {
+    "code": "ZV2",
+    "bgCode": "ЗВ",
+    "title": "Закон за вероизповеданията",
+    "aliases": [
+      "Zakon Za Veroizpovedaniyata"
+    ],
+    "latestDate": "2026-10-01",
+    "versionCount": 17
+  },
+  {
+    "code": "ZVERB",
+    "bgCode": "ЗВЕРБ",
+    "title": "Закон за въвеждане на еврото в република България",
+    "aliases": [
+      "Zakon Za Vavezhdane Na Evroto V Republika Balgariya"
+    ],
+    "latestDate": "2026-10-06",
+    "versionCount": 10
+  },
+  {
+    "code": "ZVNAUA",
+    "bgCode": "ЗВНАУА",
+    "title": "Закон за възстановяване на надвнесен акциз за употребявани автомобили",
+    "aliases": [
+      "Zakon Za Vazstanovyavane Na Nadvnesen Aktsiz Za Upotrebyavani Avtomobili"
+    ],
+    "latestDate": "2019-01-07",
+    "versionCount": 4
+  },
+  {
+    "code": "ZVP",
+    "bgCode": "ЗВП",
+    "title": "Закон за военната полиция",
+    "aliases": [
+      "Zakon Za Voennata Politsiya"
+    ],
+    "latestDate": "2026-07-03",
+    "versionCount": 10
+  },
+  {
+    "code": "ZVP2",
+    "bgCode": "ЗВП",
+    "title": "Закон за военните паметници",
+    "aliases": [
+      "Zakon Za Voennite Pametnitsi"
+    ],
+    "latestDate": "2017-08-04",
+    "versionCount": 4
+  },
+  {
+    "code": "ZVR",
+    "bgCode": "ЗВР",
+    "title": "Закон за военното разузнаване",
+    "aliases": [
+      "Zakon Za Voennoto Razuznavane"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 12
+  },
+  {
+    "code": "ZVSN",
+    "bgCode": "ЗВСН",
+    "title": "Закон за виното и спиртните напитки",
+    "aliases": [
+      "Zakon Za Vinoto I Spirtnite Napitki"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 15
+  },
+  {
+    "code": "ZVV",
+    "bgCode": "ЗВВ",
+    "title": "Закон за военноинвалидите и военнопострадалите",
+    "aliases": [
+      "Zakon Za Voennoinvalidite I Voennopostradalite"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 12
+  },
+  {
+    "code": "ZVVRB",
+    "bgCode": "ЗВВРБ",
+    "title": "Закон за ветераните от войните на Република България",
+    "aliases": [
+      "Закон за ветераните от войните",
+      "Zakon Za Veteranite Ot Voynite Na Republika Balgariya (zagl. Dop. - Dv, Br. 105 Ot 2016 G.)"
+    ],
+    "latestDate": "2017-01-02",
+    "versionCount": 6
+  },
+  {
+    "code": "ZZ2",
+    "bgCode": "ЗЗ",
+    "title": "Закон за здравето",
+    "aliases": [
+      "ЗЗ",
+      "Закон за здравето"
+    ],
+    "latestDate": "2026-11-01",
+    "versionCount": 112
+  },
+  {
+    "code": "ZZAQP",
+    "bgCode": "ЗЗАЧП",
+    "title": "Закон за закриване на агенцията за чуждестранна помощ",
+    "aliases": [
+      "Zakon Za Zakrivane Na Agentsiyata Za Chuzhdestranna Pomosht"
+    ],
+    "latestDate": "2007-05-22",
+    "versionCount": 1
+  },
+  {
+    "code": "ZZB",
+    "bgCode": "ЗЗБ",
+    "title": "Закон за защита при бедствия",
+    "aliases": [
+      "Zakon Za Zashtita Pri Bedstviya"
+    ],
+    "latestDate": "2020-07-10",
+    "versionCount": 24
+  },
+  {
+    "code": "ZZDI",
+    "bgCode": "ЗЗДИ",
+    "title": "Закон за защита от дискриминация (загл. изм. - дв, бр. 68 от 2006 г.)",
+    "aliases": [
+      "Zakon Za Zashtita Ot Diskriminatsiya (zagl. Izm. - Dv, Br. 68 Ot 2006 G.)"
+    ],
+    "latestDate": "2026-09-25",
+    "versionCount": 29
+  },
+  {
+    "code": "ZZDNI",
+    "bgCode": "ЗЗДНИ",
+    "title": "Закон за защита от домашното насилие (загл. изм. - дв, бр. 102 от 2009 г., в сила от 22.12.2009 г.)",
+    "aliases": [
+      "Zakon Za Zashtita Ot Domashnoto Nasilie (zagl. Izm. - Dv, Br. 102 Ot 2009 G., V Sila Ot 22.12.2009 G.)"
+    ],
+    "latestDate": "2024-08-01",
+    "versionCount": 11
+  },
+  {
+    "code": "ZZDPDP",
+    "bgCode": "ЗЗДПДП",
+    "title": "Закон за задължителното депозиране на печатни и други произведения и за обявяване на разпространителите и доставчиците на медийни услуги",
+    "aliases": [
+      "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
+      "Закон за задължителното депозиране на печатни и други произведения",
+      "Zakon Za Zadalzhitelnoto Depozirane Na Pechatni I Drugi Proizvedeniya I Za Obyavyavane Na Razprostranitelite I Dostavchitsite Na Mediyni Uslugi (zagl. Izm. - Dv, Br. 42 Ot 2009 G., V Sila Ot 06.07.2009 G., Dop. - Dv, Br. 94 Ot 2018 G.)"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 17
+  },
+  {
+    "code": "ZZHOKT",
+    "bgCode": "ЗЗХОКТ",
+    "title": "Закон за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
+    "aliases": [
+      "Zakon Za Zabrana Na Himicheskoto Orazhie I Za Kontrol Na Toksichnite Himicheski Veshtestva I Tehnite Prekursori"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 10
+  },
+  {
+    "code": "ZZJ",
+    "bgCode": "ЗЗЖ",
+    "title": "Закон за защита на животните",
+    "aliases": [
+      "Zakon Za Zashtita Na Zhivotnite"
+    ],
+    "latestDate": "2025-07-29",
+    "versionCount": 11
+  },
+  {
+    "code": "ZZK",
+    "bgCode": "ЗЗК",
+    "title": "Закон за защита на конкуренцията",
+    "aliases": [
+      "Zakon Za Zashtita Na Konkurentsiyata"
+    ],
+    "latestDate": "2026-06-26",
+    "versionCount": 21
+  },
+  {
+    "code": "ZZLD",
+    "bgCode": "ЗЗЛД",
+    "title": "Закон за защита на личните данни",
+    "aliases": [
+      "Zakon Za Zashtita Na Lichnite Danni"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 28
+  },
+  {
+    "code": "ZZLPSI",
+    "bgCode": "ЗЗЛПСИ",
+    "title": "Закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",
+    "aliases": [
+      "Zakon Za Zashtita Na Litsata, Podavashti Signali Ili Publichno Opovestyavashti Informatsiya Za Narusheniya"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 7
+  },
+  {
+    "code": "ZZMFOX",
+    "bgCode": "ЗЗМФОЩ",
+    "title": "Закон за задълженията към международния фонд за обезщетение при щети, причинени от замърсяване с нефт",
+    "aliases": [
+      "Zakon Za Zadalzheniyata Kam Mezhdunarodniya Fond Za Obezshtetenie Pri Shteti, Prichineni Ot Zamarsyavane S Neft"
+    ],
+    "latestDate": "2022-08-05",
+    "versionCount": 3
+  },
+  {
+    "code": "ZZNN",
+    "bgCode": "ЗЗНН",
+    "title": "Закон за запасите от нефт и нефтопродукти",
+    "aliases": [
+      "Zakon Za Zapasite Ot Neft I Neftoprodukti"
+    ],
+    "latestDate": "2025-11-07",
+    "versionCount": 15
+  },
+  {
+    "code": "ZZNSRP",
+    "bgCode": "ЗЗНСРП",
+    "title": "Закон за закрила на новите сортове растения и породи животни",
+    "aliases": [
+      "Zakon Za Zakrila Na Novite Sortove Rasteniya I Porodi Zhivotni"
+    ],
+    "latestDate": "2026-03-06",
+    "versionCount": 17
+  },
+  {
+    "code": "ZZO",
+    "bgCode": "ЗЗО",
+    "title": "Закон за здравното осигуряване",
+    "aliases": [
+      "Zakon Za Zdravnoto Osiguryavane"
+    ],
+    "latestDate": "2026-08-01",
+    "versionCount": 138
+  },
+  {
+    "code": "ZZP",
+    "bgCode": "ЗЗП",
+    "title": "Закон за защита на потребителите",
+    "aliases": [
+      "Zakon Za Zashtita Na Potrebitelite"
+    ],
+    "latestDate": "2027-02-03",
+    "versionCount": 58
+  },
+  {
+    "code": "ZZR",
+    "bgCode": "ЗЗР",
+    "title": "Закон за защита на растенията",
+    "aliases": [
+      "Zakon Za Zashtita Na Rasteniyata"
+    ],
+    "latestDate": "2026-02-03",
+    "versionCount": 14
+  },
+  {
+    "code": "ZZTT",
+    "bgCode": "ЗЗТТ",
+    "title": "Закон за защита на търговската тайна",
+    "aliases": [
+      "Zakon Za Zashtita Na Targovskata Tayna"
+    ],
+    "latestDate": "2019-04-08",
+    "versionCount": 1
+  },
+  {
+    "code": "ZZVVHV",
+    "bgCode": "ЗЗВВХВС",
+    "title": "Закон за защита от вредното въздействие на химичните вещества и смеси",
+    "aliases": [
+      "ЗЗВВХВС",
+      "Закон за защита от вредното въздействие на химичните вещества и смеси"
+    ],
+    "latestDate": "2026-02-03",
+    "versionCount": 28
+  },
+  {
+    "code": "ZZWOS",
+    "bgCode": "ЗЗШОС",
+    "title": "Закон за защита от шума в околната среда",
+    "aliases": [
+      "Zakon Za Zashtita Ot Shuma V Okolnata Sreda"
+    ],
+    "latestDate": "2020-11-27",
+    "versionCount": 11
+  },
+  {
+    "code": "DOPK",
+    "bgCode": "ДПК",
+    "title": "Данъчно-осигурителен процесуален кодекс",
+    "aliases": [
+      "ДПК",
+      "Данъчно-осигурителен процесуален кодекс"
+    ],
+    "latestDate": "2027-01-01",
+    "versionCount": 109
   },
   {
     "code": "KRB",
@@ -101,16 +2380,6 @@
     "versionCount": 47
   },
   {
-    "code": "KZ",
-    "bgCode": "КЗ",
-    "title": "Кодекс за застраховането",
-    "aliases": [
-      "Kodeks Za Zastrahovaneto"
-    ],
-    "latestDate": "2026-10-23",
-    "versionCount": 44
-  },
-  {
     "code": "NA",
     "bgCode": "НА",
     "title": "Наредба-закон за амнистия",
@@ -131,16 +2400,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 142
-  },
-  {
-    "code": "NK2",
-    "bgCode": "НК",
-    "title": "Наказателно-процесуален кодекс",
-    "aliases": [
-      "Nakazatelno-protsesualen Kodeks"
-    ],
-    "latestDate": "2026-08-01",
-    "versionCount": 81
   },
   {
     "code": "NPIKPN",
@@ -229,17 +2488,6 @@
     ],
     "latestDate": "2027-04-02",
     "versionCount": 92
-  },
-  {
-    "code": "VZ",
-    "bgCode": "ВЗ",
-    "title": "Валутен закон",
-    "aliases": [
-      "ВЗ",
-      "Валутен закон"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 23
   },
   {
     "code": "ZA",
@@ -407,16 +2655,6 @@
     "versionCount": 86
   },
   {
-    "code": "ZAG11",
-    "bgCode": "ЗАГ",
-    "title": "Закон за амнистия от 2002 г.",
-    "aliases": [
-      "Zakon Za Amnistiya Ot 2002 G."
-    ],
-    "latestDate": "2002-08-13",
-    "versionCount": 1
-  },
-  {
     "code": "ZANN",
     "bgCode": "ЗАНН",
     "title": "Закон за административните нарушения и наказания",
@@ -472,16 +2710,6 @@
     "versionCount": 28
   },
   {
-    "code": "ZARIDS",
-    "bgCode": "ЗАРИДС",
-    "title": "Закон за административното регулиране на икономическите дейности, свързани с нефт и продукти от нефтен произход",
-    "aliases": [
-      "Zakon Za Administrativnoto Regulirane Na Ikonomicheskite Deynosti, Svarzani S Neft I Produkti Ot Neften Proizhod"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 16
-  },
-  {
     "code": "ZARPOD",
     "bgCode": "ЗАРПОДМ",
     "title": "Закон за административното регулиране на производството на оптични дискове и матрици (Загл. изм. – ДВ, бр. 26 от 2020 г.)",
@@ -526,16 +2754,6 @@
     "versionCount": 15
   },
   {
-    "code": "ZBABH",
-    "bgCode": "ЗБАБХ",
-    "title": "Закон за българската агенция по безопасност на храните",
-    "aliases": [
-      "Zakon Za Balgarskata Agentsiya Po Bezopasnost Na Hranite"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 11
-  },
-  {
     "code": "ZBAN",
     "bgCode": "ЗБАН",
     "title": "Закон за Българската академия на науките",
@@ -547,46 +2765,6 @@
     "versionCount": 8
   },
   {
-    "code": "ZBBR",
-    "bgCode": "ЗББР",
-    "title": "Закон за българската банка за развитие",
-    "aliases": [
-      "Zakon Za Balgarskata Banka Za Razvitie"
-    ],
-    "latestDate": "2026-07-27",
-    "versionCount": 13
-  },
-  {
-    "code": "ZBDOO",
-    "bgCode": "ЗБДОО",
-    "title": "Закон за бюджета на държавното обществено осигуряване за 2025 г.",
-    "aliases": [
-      "Zakon Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2025 G."
-    ],
-    "latestDate": "2025-01-01",
-    "versionCount": 1
-  },
-  {
-    "code": "ZBDOO2",
-    "bgCode": "ЗБДОО",
-    "title": "Закон за бюджета на държавното обществено осигуряване за 2026 г.",
-    "aliases": [
-      "Zakon Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2026 G."
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 1
-  },
-  {
-    "code": "ZBG",
-    "bgCode": "ЗБГ",
-    "title": "Закон за българското гражданство",
-    "aliases": [
-      "Zakon Za Balgarskoto Grazhdanstvo"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 24
-  },
-  {
     "code": "ZBIYE",
     "bgCode": "ЗБИЯЕ",
     "title": "Закон за безопасно използване на ядрената енергия",
@@ -596,26 +2774,6 @@
     ],
     "latestDate": "2026-07-31",
     "versionCount": 41
-  },
-  {
-    "code": "ZBJE",
-    "bgCode": "ЗБЖЕ",
-    "title": "Закон за българския жестов език",
-    "aliases": [
-      "Zakon Za Balgarskiya Zhestov Ezik"
-    ],
-    "latestDate": "2023-01-31",
-    "versionCount": 2
-  },
-  {
-    "code": "ZBJRB",
-    "bgCode": "ЗБЖРБ",
-    "title": "Закон за българите, живеещи извън Република България",
-    "aliases": [
-      "Zakon Za Balgarite, Zhiveeshti Izvan Republika Balgariya"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 5
   },
   {
     "code": "ZBLD",
@@ -640,37 +2798,6 @@
     "versionCount": 35
   },
   {
-    "code": "ZBNB",
-    "bgCode": "ЗБНБ",
-    "title": "Закон за Българската народна банка",
-    "aliases": [
-      "ЗБНБ",
-      "Закон за Българската народна банка"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 8
-  },
-  {
-    "code": "ZBNZK",
-    "bgCode": "ЗБНЗК",
-    "title": "Закон за бюджета на националната здравноосигурителна каса за 2025 г.",
-    "aliases": [
-      "Zakon Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2025 G."
-    ],
-    "latestDate": "2025-01-01",
-    "versionCount": 1
-  },
-  {
-    "code": "ZBNZK2",
-    "bgCode": "ЗБНЗК",
-    "title": "Закон за бюджета на Националната здравноосигурителна каса за 2026 г.",
-    "aliases": [
-      "Zakon Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2026 G."
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 1
-  },
-  {
     "code": "ZBPPMN",
     "bgCode": "ЗБППМН",
     "title": "Закон за борба срещу противообществените прояви на малолетните и непълнолетните (Загл. изм. - Изв., бр. 11 от 1961 г.)",
@@ -680,16 +2807,6 @@
     ],
     "latestDate": "2019-12-27",
     "versionCount": 18
-  },
-  {
-    "code": "ZBQK",
-    "bgCode": "ЗБЧК",
-    "title": "Закон за българския червен кръст",
-    "aliases": [
-      "Zakon Za Balgarskiya Cherven Krast"
-    ],
-    "latestDate": "2020-07-07",
-    "versionCount": 9
   },
   {
     "code": "ZBR",
@@ -703,163 +2820,6 @@
     "versionCount": 36
   },
   {
-    "code": "ZBT",
-    "bgCode": "ЗБТ",
-    "title": "Закон за безмитната търговия",
-    "aliases": [
-      "Zakon Za Bezmitnata Targoviya"
-    ],
-    "latestDate": "2021-01-01",
-    "versionCount": 8
-  },
-  {
-    "code": "ZBTA",
-    "bgCode": "ЗБТА",
-    "title": "Закон за българската телеграфна агенция",
-    "aliases": [
-      "Zakon Za Balgarskata Telegrafna Agentsiya"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 13
-  },
-  {
-    "code": "ZBTH",
-    "bgCode": "ЗБТХ",
-    "title": "Закон за борба с трафика на хора",
-    "aliases": [
-      "Zakon Za Borba S Trafika Na Hora"
-    ],
-    "latestDate": "2019-10-18",
-    "versionCount": 9
-  },
-  {
-    "code": "ZCORHV",
-    "bgCode": "ЗЦОРХВ",
-    "title": "Закон за центъра за оценка на риска по хранителната верига",
-    "aliases": [
-      "Zakon Za Tsentara Za Otsenka Na Riska Po Hranitelnata Veriga"
-    ],
-    "latestDate": "2024-03-22",
-    "versionCount": 6
-  },
-  {
-    "code": "ZDA",
-    "bgCode": "ЗДА",
-    "title": "Закон за държавна агенция \"разузнаване\"",
-    "aliases": [
-      "Zakon Za Darzhavna Agentsiya \"razuznavane\""
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 10
-  },
-  {
-    "code": "ZDAS",
-    "bgCode": "ЗДАНС",
-    "title": "Закон за Държавна агенция „Национална сигурност“",
-    "aliases": [
-      "ЗДАНС",
-      "Закон за ДАНС",
-      "Закон за Държавна агенция „Национална сигурност“"
-    ],
-    "latestDate": "2026-07-24",
-    "versionCount": 51
-  },
-  {
-    "code": "ZDBRB",
-    "bgCode": "ЗДБРБ",
-    "title": "Закон за държавния бюджет на република България за 2025 г.",
-    "aliases": [
-      "Zakon Za Darzhavniya Byudzhet Na Republika Balgariya Za 2025 G."
-    ],
-    "latestDate": "2025-10-09",
-    "versionCount": 4
-  },
-  {
-    "code": "ZDBRB2",
-    "bgCode": "ЗДБРБ",
-    "title": "Закон за държавния бюджет на Република България за 2026 г.",
-    "aliases": [
-      "Zakon Za Darzhavniya Byudzhet Na Republika Balgariya Za 2026 G."
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 1
-  },
-  {
-    "code": "ZDD",
-    "bgCode": "ЗДД",
-    "title": "Закон за държавния дълг",
-    "aliases": [
-      "Zakon Za Darzhavniya Dalg"
-    ],
-    "latestDate": "2028-01-07",
-    "versionCount": 20
-  },
-  {
-    "code": "ZDDFL",
-    "bgCode": "ЗДДФЛ",
-    "title": "ЗАКОН ЗА ДАНЪЦИТЕ ВЪРХУ ДОХОДИТЕ НА ФИЗИЧЕСКИТЕ ЛИЦА",
-    "aliases": [
-      "ЗДДФЛ",
-      "Закон за данъците върху доходите на физическите лица",
-      "Personal Income Tax Act"
-    ],
-    "latestDate": "2026-09-15",
-    "versionCount": 64
-  },
-  {
-    "code": "ZDDS",
-    "bgCode": "ЗДДС",
-    "title": "ЗАКОН ЗА ДАНЪК ВЪРХУ ДОБАВЕНАТА СТОЙНОСТ",
-    "aliases": [
-      "ЗДДС",
-      "Закон за данък върху добавената стойност",
-      "VAT Act",
-      "Value Added Tax Act"
-    ],
-    "latestDate": "2026-08-01",
-    "versionCount": 80
-  },
-  {
-    "code": "ZDFGUD",
-    "bgCode": "ЗДФГУД",
-    "title": "Закон за държавния фонд за гарантиране устойчивост на държавната пенсионна система",
-    "aliases": [
-      "Zakon Za Darzhavniya Fond Za Garantirane Ustoychivost Na Darzhavnata Pensionna Sistema"
-    ],
-    "latestDate": "2018-01-01",
-    "versionCount": 6
-  },
-  {
-    "code": "ZDFI",
-    "bgCode": "ЗДФИ",
-    "title": "Закон за държавната финансова инспекция",
-    "aliases": [
-      "Zakon Za Darzhavnata Finansova Inspektsiya"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 16
-  },
-  {
-    "code": "ZDFOPN",
-    "bgCode": "ЗДФОПН",
-    "title": "Закон за договорите за финансово обезпечение и за приключващото нетиране (загл. доп. - дв, бр. 67 от 2025 г.)",
-    "aliases": [
-      "Zakon Za Dogovorite Za Finansovo Obezpechenie I Za Priklyuchvashtoto Netirane (zagl. Dop. - Dv, Br. 67 Ot 2025 G.)"
-    ],
-    "latestDate": "2026-02-17",
-    "versionCount": 12
-  },
-  {
-    "code": "ZDKISD",
-    "bgCode": "ЗДКИСД",
-    "title": "Закон за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране",
-    "aliases": [
-      "Zakon Za Deynostta Na Kolektivnite Investitsionni Shemi I Na Drugi Predpriyatiya Za Kolektivno Investirane"
-    ],
-    "latestDate": "2027-04-16",
-    "versionCount": 44
-  },
-  {
     "code": "ZDKQZP",
     "bgCode": "ЗДКЧЗП",
     "title": "Законъ за държавенъ контролъ върху частните застрахователни предприятия",
@@ -869,26 +2829,6 @@
     ],
     "latestDate": "1931-05-01",
     "versionCount": 1
-  },
-  {
-    "code": "ZDL",
-    "bgCode": "ЗДЛ",
-    "title": "Закон за деноминация на лева",
-    "aliases": [
-      "Zakon Za Denominatsiya Na Leva"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 3
-  },
-  {
-    "code": "ZDNFK",
-    "bgCode": "ЗДНФК",
-    "title": "Закон за допълнителния надзор върху финансовите конгломерати",
-    "aliases": [
-      "Zakon Za Dopalnitelniya Nadzor Varhu Finansovite Konglomerati"
-    ],
-    "latestDate": "2026-03-13",
-    "versionCount": 13
   },
   {
     "code": "ZDOI",
@@ -902,49 +2842,6 @@
     "versionCount": 23
   },
   {
-    "code": "ZDP",
-    "bgCode": "ЗДвП",
-    "title": "ЗАКОН ЗА ДВИЖЕНИЕТО ПО ПЪТИЩАТА",
-    "aliases": [
-      "ЗДвП",
-      "Закон за движението по пътищата",
-      "Road Traffic Act",
-      "Law on Road Traffic"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 126
-  },
-  {
-    "code": "ZDP2",
-    "bgCode": "ЗДП",
-    "title": "Закон за държавните помощи",
-    "aliases": [
-      "Zakon Za Darzhavnite Pomoshti"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 3
-  },
-  {
-    "code": "ZDP3",
-    "bgCode": "ЗДП",
-    "title": "Закон за държавния протокол",
-    "aliases": [
-      "Zakon Za Darzhavniya Protokol"
-    ],
-    "latestDate": "2015-11-01",
-    "versionCount": 4
-  },
-  {
-    "code": "ZDPD",
-    "bgCode": "ЗДПД",
-    "title": "Закон за достъп до пространствени данни",
-    "aliases": [
-      "Zakon Za Dostap Do Prostranstveni Danni"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 8
-  },
-  {
     "code": "ZDPNZR",
     "bgCode": "ЗДПНЗРБ",
     "title": "Закон за държавния печат и националното знаме на Република България",
@@ -954,46 +2851,6 @@
     ],
     "latestDate": "2019-01-01",
     "versionCount": 7
-  },
-  {
-    "code": "ZDPU",
-    "bgCode": "ЗДПУ",
-    "title": "Закон за дейностите по предоставяне на услуги",
-    "aliases": [
-      "Zakon Za Deynostite Po Predostavyane Na Uslugi"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 13
-  },
-  {
-    "code": "ZDRDOP",
-    "bgCode": "ЗДРДОП",
-    "title": "Закон за достъп и разкриване на документите и за обявяване на принадлежност на български граждани към държавна сигурност и разузнавателните служби на българската народна армия",
-    "aliases": [
-      "Zakon Za Dostap I Razkrivane Na Dokumentite I Za Obyavyavane Na Prinadlezhnost Na Balgarski Grazhdani Kam Darzhavna Sigurnost I Razuznavatelnite Sluzhbi Na Balgarskata Narodna Armiya"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 39
-  },
-  {
-    "code": "ZDRVZ",
-    "bgCode": "ЗДРВЗ",
-    "title": "Закон за държавните резерви и военновременните запаси",
-    "aliases": [
-      "Zakon Za Darzhavnite Rezervi I Voennovremennite Zapasi"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 19
-  },
-  {
-    "code": "ZDS",
-    "bgCode": "ЗДС",
-    "title": "Закон за дипломатическата служба",
-    "aliases": [
-      "Zakon Za Diplomaticheskata Sluzhba"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 15
   },
   {
     "code": "ZDS2",
@@ -1018,26 +2875,6 @@
     "versionCount": 66
   },
   {
-    "code": "ZDSOMI",
-    "bgCode": "ЗДСОМИ",
-    "title": "Закон за денонсиране на споразумението за основаването на международната инвестиционна банка и на споразумението за организацията и дейността на международната банка за икономическо сътрудничество",
-    "aliases": [
-      "Zakon Za Denonsirane Na Sporazumenieto Za Osnovavaneto Na Mezhdunarodnata Investitsionna Banka I Na Sporazumenieto Za Organizatsiyata I Deynostta Na Mezhdunarodnata Banka Za Ikonomichesko Satrudnichestvo"
-    ],
-    "latestDate": "2023-02-13",
-    "versionCount": 1
-  },
-  {
-    "code": "ZDSSIC",
-    "bgCode": "ЗДССИЦ",
-    "title": "Закон за дружествата със специална инвестиционна цел и за дружествата за секюритизация",
-    "aliases": [
-      "Zakon Za Druzhestvata Sas Spetsialna Investitsionna Tsel I Za Druzhestvata Za Sekyuritizatsiya"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 10
-  },
-  {
     "code": "ZDT",
     "bgCode": "ЗДТ",
     "title": "Закон за държавните такси",
@@ -1060,16 +2897,6 @@
     "versionCount": 17
   },
   {
-    "code": "ZDZP",
-    "bgCode": "ЗДЗП",
-    "title": "Закон за данък върху застрахователните премии",
-    "aliases": [
-      "Zakon Za Danak Varhu Zastrahovatelnite Premii"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 5
-  },
-  {
     "code": "ZE",
     "bgCode": "ЗЕ",
     "title": "Закон за енергетиката",
@@ -1079,57 +2906,6 @@
     ],
     "latestDate": "2026-11-17",
     "versionCount": 83
-  },
-  {
-    "code": "ZEDEUU",
-    "bgCode": "ЗЕДЕУУ",
-    "title": "Закон за електронния документ и електронните удостоверителни услуги",
-    "aliases": [
-      "Закон за електронния документ и електронния подпис",
-      "Zakon Za Elektronniya Dokument I Elektronnite Udostoveritelni Uslugi (zagl. Izm. - Dv, Br. 85 Ot 2017 G.)"
-    ],
-    "latestDate": "2020-10-01",
-    "versionCount": 11
-  },
-  {
-    "code": "ZEE",
-    "bgCode": "ЗЕЕ",
-    "title": "Закон за енергийната ефективност",
-    "aliases": [
-      "Zakon Za Energiynata Efektivnost"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 14
-  },
-  {
-    "code": "ZEEZA",
-    "bgCode": "ЗЕЕЗА",
-    "title": "Закон за екстрадицията и европейската заповед за арест",
-    "aliases": [
-      "Zakon Za Ekstraditsiyata I Evropeyskata Zapoved Za Arest"
-    ],
-    "latestDate": "2026-07-03",
-    "versionCount": 13
-  },
-  {
-    "code": "ZEI",
-    "bgCode": "ЗЕИ",
-    "title": "Закон за електронната идентификация",
-    "aliases": [
-      "Zakon Za Elektronnata Identifikatsiya"
-    ],
-    "latestDate": "2026-10-19",
-    "versionCount": 6
-  },
-  {
-    "code": "ZEKPSO",
-    "bgCode": "ЗЕКПСО",
-    "title": "Закон за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
-    "aliases": [
-      "Zakon Za Eksportniya Kontrol Na Produkti, Svarzani S Otbranata, I Na Izdeliya I Tehnologii S Dvoyna Upotreba"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 12
   },
   {
     "code": "ZES",
@@ -1143,26 +2919,6 @@
     "versionCount": 79
   },
   {
-    "code": "ZESMFI",
-    "bgCode": "ЗЕСМФИ",
-    "title": "Закон за електронните съобщителни мрежи и физическа инфраструктура",
-    "aliases": [
-      "Zakon Za Elektronnite Saobshtitelni Mrezhi I Fizicheska Infrastruktura"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 7
-  },
-  {
-    "code": "ZET",
-    "bgCode": "ЗЕТ",
-    "title": "Закон за електронната търговия",
-    "aliases": [
-      "Zakon Za Elektronnata Targoviya"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 15
-  },
-  {
     "code": "ZEU",
     "bgCode": "ЗЕУ",
     "title": "Закон за електронното управление",
@@ -1174,19 +2930,6 @@
     "versionCount": 22
   },
   {
-    "code": "ZEVI",
-    "bgCode": "ЗЕВИ",
-    "title": "Закон за енергията от възобновяеми източници",
-    "aliases": [
-      "Закон за енергията от възобновяеми източници",
-      "Закона за енергията от възобновяеми източници",
-      "ЗЕВИ",
-      "Zakon Za Energiyata Ot Vazobnovyaemi Iztochnitsi"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 37
-  },
-  {
     "code": "ZEZ",
     "bgCode": "ЗЕЗ",
     "title": "Закон за експортното застраховане",
@@ -1196,26 +2939,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 14
-  },
-  {
-    "code": "ZEZR",
-    "bgCode": "ЗЕЗР",
-    "title": "Закон за европейската заповед за разследване",
-    "aliases": [
-      "Zakon Za Evropeyskata Zapoved Za Razsledvane"
-    ],
-    "latestDate": "2024-04-26",
-    "versionCount": 3
-  },
-  {
-    "code": "ZEZZ",
-    "bgCode": "ЗЕЗЗ",
-    "title": "Закон за европейската заповед за защита",
-    "aliases": [
-      "Zakon Za Evropeyskata Zapoved Za Zashtita"
-    ],
-    "latestDate": "2016-05-26",
-    "versionCount": 2
   },
   {
     "code": "ZF",
@@ -1240,66 +2963,6 @@
     "versionCount": 25
   },
   {
-    "code": "ZFSAKM",
-    "bgCode": "ЗФСАКМ",
-    "title": "Закон за фискален съвет и автоматични корективни механизми",
-    "aliases": [
-      "Zakon Za Fiskalen Savet I Avtomatichni Korektivni Mehanizmi"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 8
-  },
-  {
-    "code": "ZFUKPS",
-    "bgCode": "ЗФУКПС",
-    "title": "Закон за финансовото управление и контрол в публичния сектор",
-    "aliases": [
-      "Zakon Za Finansovoto Upravlenie I Kontrol V Publichniya Sektor"
-    ],
-    "latestDate": "2019-02-15",
-    "versionCount": 8
-  },
-  {
-    "code": "ZFVS",
-    "bgCode": "ЗФВС",
-    "title": "Закон за физическото възпитание и спорта",
-    "aliases": [
-      "Zakon Za Fizicheskoto Vazpitanie I Sporta"
-    ],
-    "latestDate": "2024-09-27",
-    "versionCount": 11
-  },
-  {
-    "code": "ZG",
-    "bgCode": "ЗГ",
-    "title": "Закон за горите",
-    "aliases": [
-      "Zakon Za Gorite"
-    ],
-    "latestDate": "2026-02-07",
-    "versionCount": 45
-  },
-  {
-    "code": "ZGK",
-    "bgCode": "ЗГК",
-    "title": "Закон за геодезията и картографията",
-    "aliases": [
-      "Zakon Za Geodeziyata I Kartografiyata"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 21
-  },
-  {
-    "code": "ZGMO",
-    "bgCode": "ЗГМО",
-    "title": "Закон за генетично модифицирани организми",
-    "aliases": [
-      "Zakon Za Genetichno Modifitsirani Organizmi"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 24
-  },
-  {
     "code": "ZGR",
     "bgCode": "ЗГР",
     "title": "Закон за гражданската регистрация",
@@ -1309,16 +2972,6 @@
     ],
     "latestDate": "2024-10-08",
     "versionCount": 36
-  },
-  {
-    "code": "ZGRB",
-    "bgCode": "ЗГРБ",
-    "title": "Закон за герб на република България",
-    "aliases": [
-      "Zakon Za Gerb Na Republika Balgariya"
-    ],
-    "latestDate": "1997-08-05",
-    "versionCount": 1
   },
   {
     "code": "ZGV",
@@ -1332,16 +2985,6 @@
     "versionCount": 58
   },
   {
-    "code": "ZGVB",
-    "bgCode": "ЗГВБ",
-    "title": "Закон за гарантиране на влоговете в банките",
-    "aliases": [
-      "Zakon Za Garantirane Na Vlogovete V Bankite"
-    ],
-    "latestDate": "2026-07-27",
-    "versionCount": 18
-  },
-  {
     "code": "ZGVRSN",
     "bgCode": "ЗГВРСНР",
     "title": "Закон за гарантираните вземания на работниците и служителите при несъстоятелност на работодателя",
@@ -1351,36 +2994,6 @@
     ],
     "latestDate": "2026-08-01",
     "versionCount": 18
-  },
-  {
-    "code": "ZH",
-    "bgCode": "ЗХ",
-    "title": "Закон за хазарта",
-    "aliases": [
-      "Zakon Za Hazarta"
-    ],
-    "latestDate": "2027-01-01",
-    "versionCount": 30
-  },
-  {
-    "code": "ZH2",
-    "bgCode": "ЗХ",
-    "title": "Закон за храните",
-    "aliases": [
-      "Zakon Za Hranite"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 11
-  },
-  {
-    "code": "ZHU",
-    "bgCode": "ЗХУ",
-    "title": "Закон за хората с увреждания",
-    "aliases": [
-      "Zakon Za Horata S Uvrezhdaniya"
-    ],
-    "latestDate": "2024-05-04",
-    "versionCount": 11
   },
   {
     "code": "ZI",
@@ -1405,86 +3018,6 @@
     "versionCount": 2
   },
   {
-    "code": "ZIDPU",
-    "bgCode": "ЗИДПУ",
-    "title": "Закон за изискванията за достъпност на продукти и услуги",
-    "aliases": [
-      "Zakon Za Iziskvaniyata Za Dostapnost Na Produkti I Uslugi"
-    ],
-    "latestDate": "2025-06-28",
-    "versionCount": 1
-  },
-  {
-    "code": "ZIFODR",
-    "bgCode": "ЗИФОДР",
-    "title": "Закон за икономическите и финансовите отношения с дружествата, регистрирани в юрисдикции с преференциален данъчен режим, контролираните от тях лица и техните действителни собственици (загл. изм. - дв, бр. 48 от 2016 г., в сила от 01.07.2016 г.)",
-    "aliases": [
-      "Zakon Za Ikonomicheskite I Finansovite Otnosheniya S Druzhestvata, Registrirani V Yurisdiktsii S Preferentsialen Danachen Rezhim, Kontroliranite Ot Tyah Litsa I Tehnite Deystvitelni Sobstvenitsi (zagl. Izm. - Dv, Br. 48 Ot 2016 G., V Sila Ot 01.07.2016 G.)"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 12
-  },
-  {
-    "code": "ZIKKBK",
-    "bgCode": "ЗИККБК",
-    "title": "Закон за изпълнение на конвенцията по касетъчните боеприпаси и конвенцията за забраната на използването, складирането, производството и трансфера на противопехотни мини и за тяхното унищожаване",
-    "aliases": [
-      "Zakon Za Izpalnenie Na Konventsiyata Po Kasetachnite Boepripasi I Konventsiyata Za Zabranata Na Izpolzvaneto, Skladiraneto, Proizvodstvoto I Transfera Na Protivopehotni Mini I Za Tyahnoto Unishtozhavane"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 8
-  },
-  {
-    "code": "ZIKRSM",
-    "bgCode": "ЗИКРСМ",
-    "title": "Закон за информиране и консултиране с работниците и служителите в многонационални предприятия, групи предприятия и европейски дружества",
-    "aliases": [
-      "Zakon Za Informirane I Konsultirane S Rabotnitsite I Sluzhitelite V Mnogonatsionalni Predpriyatiya, Grupi Predpriyatiya I Evropeyski Druzhestva"
-    ],
-    "latestDate": "2017-11-24",
-    "versionCount": 4
-  },
-  {
-    "code": "ZINK",
-    "bgCode": "ЗИНК",
-    "title": "Закон за информация относно необслужвани кредити",
-    "aliases": [
-      "Zakon Za Informatsiya Otnosno Neobsluzhvani Krediti"
-    ],
-    "latestDate": "2006-01-01",
-    "versionCount": 3
-  },
-  {
-    "code": "ZINZPS",
-    "bgCode": "ЗИНЗПС",
-    "title": "Закон за изпълнение на наказанията и задържането под стража",
-    "aliases": [
-      "Zakon Za Izpalnenie Na Nakazaniyata I Zadarzhaneto Pod Strazha"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 29
-  },
-  {
-    "code": "ZIP",
-    "bgCode": "ЗИП",
-    "title": "Закон за индустриалните паркове",
-    "aliases": [
-      "Zakon Za Industrialnite Parkove"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 4
-  },
-  {
-    "code": "ZIRE",
-    "bgCode": "ЗИРЕ",
-    "title": "Закон за изпълнение на регламент (ес) 2019/125 на европейския парламент и на съвета от 16 януари 2019 г. относно търговията с някои стоки, които биха могли да бъдат използвани с цел изпълнение на смъртно наказание, изтезания или други форми на жестоко, нечовешко или унизително отношение или наказание",
-    "aliases": [
-      "Zakon Za Izpalnenie Na Reglament (es) 2019/125 Na Evropeyskiya Parlament I Na Saveta Ot 16 Yanuari 2019 G. Otnosno Targoviyata S Nyakoi Stoki, Koito Biha Mogli Da Badat Izpolzvani S Tsel Izpalnenie Na Smartno Nakazanie, Iztezaniya Ili Drugi Formi Na Zhestoko, Nechoveshko Ili Unizitelno Otnoshenie Ili Nakazanie"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 3
-  },
-  {
     "code": "ZISS",
     "bgCode": "ЗИСС",
     "title": "Закон за Икономически и социален съвет",
@@ -1494,16 +3027,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 12
-  },
-  {
-    "code": "ZIT",
-    "bgCode": "ЗИТ",
-    "title": "Закон за инспектиране на труда",
-    "aliases": [
-      "Zakon Za Inspektirane Na Truda"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 14
   },
   {
     "code": "ZIZUZ",
@@ -1550,26 +3073,6 @@
     "versionCount": 37
   },
   {
-    "code": "ZK",
-    "bgCode": "ЗК",
-    "title": "Закон за киберсигурност",
-    "aliases": [
-      "Zakon Za Kibersigurnost"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 7
-  },
-  {
-    "code": "ZK2",
-    "bgCode": "ЗК",
-    "title": "Закон за концесиите",
-    "aliases": [
-      "Zakon Za Kontsesiite"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 15
-  },
-  {
     "code": "ZK3",
     "bgCode": "ЗК",
     "title": "Закон за кооперациите",
@@ -1578,16 +3081,6 @@
       "Закон за кооперациите"
     ],
     "latestDate": "2018-05-22",
-    "versionCount": 16
-  },
-  {
-    "code": "ZKAIIP",
-    "bgCode": "ЗКАИИП",
-    "title": "Закон за камарите на архитектите и инженерите в инвестиционното проектиране",
-    "aliases": [
-      "Zakon Za Kamarite Na Arhitektite I Inzhenerite V Investitsionnoto Proektirane"
-    ],
-    "latestDate": "2025-10-20",
     "versionCount": 16
   },
   {
@@ -1602,21 +3095,6 @@
     "versionCount": 75
   },
   {
-    "code": "ZKI",
-    "bgCode": "ЗКИ",
-    "title": "Закон за кредитните институции",
-    "aliases": [
-      "Закон за кредитните институции",
-      "Закона за кредитните институции",
-      "Закона за кредитирането",
-      "Закон за кредитирането",
-      "ЗКИ",
-      "Zakon Za Kreditnite Institutsii"
-    ],
-    "latestDate": "2027-01-11",
-    "versionCount": 86
-  },
-  {
     "code": "ZKIR",
     "bgCode": "ЗКИР",
     "title": "Закон за кадастъра и имотния регистър",
@@ -1626,36 +3104,6 @@
     ],
     "latestDate": "2026-02-09",
     "versionCount": 35
-  },
-  {
-    "code": "ZKKK",
-    "bgCode": "ЗККК",
-    "title": "Закон за кръвта, кръводаряването и кръвопреливането",
-    "aliases": [
-      "Zakon Za Kravta, Kravodaryavaneto I Kravoprelivaneto"
-    ],
-    "latestDate": "2024-10-08",
-    "versionCount": 17
-  },
-  {
-    "code": "ZKN",
-    "bgCode": "ЗКН",
-    "title": "Закон за културното наследство",
-    "aliases": [
-      "Zakon Za Kulturnoto Nasledstvo"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 30
-  },
-  {
-    "code": "ZKNIP",
-    "bgCode": "ЗКНИП",
-    "title": "Закон за кредитите за недвижими имоти на потребители",
-    "aliases": [
-      "Zakon Za Kreditite Za Nedvizhimi Imoti Na Potrebiteli"
-    ],
-    "latestDate": "2026-09-24",
-    "versionCount": 14
   },
   {
     "code": "ZKNVP",
@@ -1680,36 +3128,6 @@
     "versionCount": 84
   },
   {
-    "code": "ZKPOMO",
-    "bgCode": "ЗКПОМО",
-    "title": "Закон за контрол по прилагане на ограничителните мерки с оглед на действията на русия, дестабилизиращи положението в украйна",
-    "aliases": [
-      "Zakon Za Kontrol Po Prilagane Na Ogranichitelnite Merki S Ogled Na Deystviyata Na Rusiya, Destabilizirashti Polozhenieto V Ukrayna"
-    ],
-    "latestDate": "2024-03-01",
-    "versionCount": 8
-  },
-  {
-    "code": "ZKRPT",
-    "bgCode": "ЗКРПТ",
-    "title": "Закон за компенсиране на разходите на потребителите за транспорт",
-    "aliases": [
-      "Zakon Za Kompensirane Na Razhodite Na Potrebitelite Za Transport"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 3
-  },
-  {
-    "code": "ZKS",
-    "bgCode": "ЗКС",
-    "title": "Закон за камарата на строителите",
-    "aliases": [
-      "Zakon Za Kamarata Na Stroitelite"
-    ],
-    "latestDate": "2019-03-29",
-    "versionCount": 10
-  },
-  {
     "code": "ZKS2",
     "bgCode": "ЗКС",
     "title": "Закон за Конституционен съд",
@@ -1719,26 +3137,6 @@
     ],
     "latestDate": "2014-03-05",
     "versionCount": 8
-  },
-  {
-    "code": "ZKSD",
-    "bgCode": "ЗКСД",
-    "title": "Закон за кредитиране на студенти и докторанти",
-    "aliases": [
-      "Zakon Za Kreditirane Na Studenti I Doktoranti"
-    ],
-    "latestDate": "2026-01-26",
-    "versionCount": 8
-  },
-  {
-    "code": "ZKSNS",
-    "bgCode": "ЗКСНС",
-    "title": "Закон за консултативен съвет за национална сигурност",
-    "aliases": [
-      "Zakon Za Konsultativen Savet Za Natsionalna Sigurnost"
-    ],
-    "latestDate": "2015-11-01",
-    "versionCount": 4
   },
   {
     "code": "ZLDTDP",
@@ -1761,36 +3159,6 @@
     ],
     "latestDate": "2023-12-08",
     "versionCount": 40
-  },
-  {
-    "code": "ZLOKKK",
-    "bgCode": "ЗЛОККК",
-    "title": "Закон за лицата, обслужващи кредити, и купувачите на кредити",
-    "aliases": [
-      "Zakon Za Litsata, Obsluzhvashti Krediti, I Kupuvachite Na Krediti"
-    ],
-    "latestDate": "2026-07-27",
-    "versionCount": 2
-  },
-  {
-    "code": "ZLP",
-    "bgCode": "ЗЛП",
-    "title": "Закон за личната помощ",
-    "aliases": [
-      "Zakon Za Lichnata Pomosht"
-    ],
-    "latestDate": "2022-01-28",
-    "versionCount": 3
-  },
-  {
-    "code": "ZLPHM",
-    "bgCode": "ЗЛПХМ",
-    "title": "Закон за лекарствените продукти в хуманната медицина",
-    "aliases": [
-      "Zakon Za Lekarstvenite Produkti V Humannata Meditsina"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 46
   },
   {
     "code": "ZLR",
@@ -1826,26 +3194,6 @@
     "versionCount": 74
   },
   {
-    "code": "ZM",
-    "bgCode": "ЗМ",
-    "title": "Закон за медиацията",
-    "aliases": [
-      "Zakon Za Mediatsiyata"
-    ],
-    "latestDate": "2025-07-11",
-    "versionCount": 9
-  },
-  {
-    "code": "ZM2",
-    "bgCode": "ЗМ",
-    "title": "Закон за меценатството",
-    "aliases": [
-      "Zakon Za Metsenatstvoto"
-    ],
-    "latestDate": "2020-08-07",
-    "versionCount": 12
-  },
-  {
     "code": "ZM3",
     "bgCode": "ЗМ",
     "title": "Закон за митниците",
@@ -1855,16 +3203,6 @@
     ],
     "latestDate": "2026-06-30",
     "versionCount": 65
-  },
-  {
-    "code": "ZM4",
-    "bgCode": "ЗМ",
-    "title": "Закон за младежта",
-    "aliases": [
-      "Zakon Za Mladezhta"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 8
   },
   {
     "code": "ZMDRB",
@@ -1889,16 +3227,6 @@
     "versionCount": 94
   },
   {
-    "code": "ZMDVIP",
-    "bgCode": "ЗМДВИП",
-    "title": "Закон за мерките и действията по време на извънредното положение, обявено с решение на народното събрание от 13 март 2020 г. и за преодоляване на последиците (загл. доп. - дв, бр. 44 от 2020 г., в сила от 14.05.2020 г.)",
-    "aliases": [
-      "Zakon Za Merkite I Deystviyata Po Vreme Na Izvanrednoto Polozhenie, Obyaveno S Reshenie Na Narodnoto Sabranie Ot 13 Mart 2020 G. I Za Preodolyavane Na Posleditsite (zagl. Dop. - Dv, Br. 44 Ot 2020 G., V Sila Ot 14.05.2020 G.)"
-    ],
-    "latestDate": "2022-07-08",
-    "versionCount": 25
-  },
-  {
     "code": "ZMFTRO",
     "bgCode": "ЗМФТРОМУ",
     "title": "Закон за мерките срещу финансирането на тероризма и на разпространението на оръжия за масово унищожение (Загл. изм. – ДВ, бр. 49 от 2025 г.)",
@@ -1910,26 +3238,6 @@
     "versionCount": 26
   },
   {
-    "code": "ZMGO",
-    "bgCode": "ЗМГО",
-    "title": "Закон за марките и географските означения",
-    "aliases": [
-      "Zakon Za Markite I Geografskite Oznacheniya"
-    ],
-    "latestDate": "2026-03-06",
-    "versionCount": 3
-  },
-  {
-    "code": "ZMI",
-    "bgCode": "ЗМИ",
-    "title": "Закон за медицинските изделия",
-    "aliases": [
-      "Zakon Za Meditsinskite Izdeliya"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 21
-  },
-  {
     "code": "ZMPVVP",
     "bgCode": "ЗМПВВППР",
     "title": "Закон за морските пространства, вътрешните водни пътища и пристанищата на Република България",
@@ -1939,16 +3247,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 53
-  },
-  {
-    "code": "ZMR",
-    "bgCode": "ЗМР",
-    "title": "Закон за маслодайната роза",
-    "aliases": [
-      "Zakon Za Maslodaynata Roza"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 3
   },
   {
     "code": "ZMSIP",
@@ -1984,16 +3282,6 @@
     "versionCount": 19
   },
   {
-    "code": "ZMVR",
-    "bgCode": "ЗМВР",
-    "title": "Закон за министерството на вътрешните работи",
-    "aliases": [
-      "Zakon Za Ministerstvoto Na Vatreshnite Raboti"
-    ],
-    "latestDate": "2026-07-24",
-    "versionCount": 49
-  },
-  {
     "code": "ZN",
     "bgCode": "ЗН",
     "title": "Закон за наследството",
@@ -2014,26 +3302,6 @@
     ],
     "latestDate": "2026-03-27",
     "versionCount": 6
-  },
-  {
-    "code": "ZNAF",
-    "bgCode": "ЗНАФ",
-    "title": "Закон за националния архивен фонд",
-    "aliases": [
-      "Zakon Za Natsionalniya Arhiven Fond"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 18
-  },
-  {
-    "code": "ZNAOOS",
-    "bgCode": "ЗНАООС",
-    "title": "Закон за националната акредитация на органи за оценяване на съответствието (загл. изм. - дв, бр. 41 от 2010 г., в сила от 01.06.2010 г.)",
-    "aliases": [
-      "Zakon Za Natsionalnata Akreditatsiya Na Organi Za Otsenyavane Na Saotvetstvieto (zagl. Izm. - Dv, Br. 41 Ot 2010 G., V Sila Ot 01.06.2010 G.)"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 16
   },
   {
     "code": "ZNAP",
@@ -2058,26 +3326,6 @@
     "versionCount": 13
   },
   {
-    "code": "ZNFL",
-    "bgCode": "ЗНФЛ",
-    "title": "Закон за несъстоятелност на физическите лица",
-    "aliases": [
-      "Zakon Za Nesastoyatelnost Na Fizicheskite Litsa"
-    ],
-    "latestDate": "2025-10-20",
-    "versionCount": 2
-  },
-  {
-    "code": "ZNFOIS",
-    "bgCode": "ЗНФОИС",
-    "title": "Закон за независимия финансов одит и изразяването на сигурност по устойчивостта (загл. доп. - дв, бр. 79 от 2024 г.)",
-    "aliases": [
-      "Zakon Za Nezavisimiya Finansov Odit I Izrazyavaneto Na Sigurnost Po Ustoychivostta (zagl. Dop. - Dv, Br. 79 Ot 2024 G.)"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 12
-  },
-  {
     "code": "ZNI",
     "bgCode": "ЗНИ",
     "title": "Закон за насърчаване на инвестициите (Загл. изм. - ДВ, бр. 37 от 2004 г.)",
@@ -2087,16 +3335,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 45
-  },
-  {
-    "code": "ZNLOZB",
-    "bgCode": "ЗНЛОЗБ",
-    "title": "Закон за награждаване на лица за особени заслуги към българската държава и нацията",
-    "aliases": [
-      "Zakon Za Nagrazhdavane Na Litsa Za Osobeni Zaslugi Kam Balgarskata Darzhava I Natsiyata"
-    ],
-    "latestDate": "2024-02-23",
-    "versionCount": 2
   },
   {
     "code": "ZNND",
@@ -2110,36 +3348,6 @@
     "versionCount": 35
   },
   {
-    "code": "ZNNII",
-    "bgCode": "ЗННИИ",
-    "title": "Закон за насърчаване на научните изследвания и иновациите",
-    "aliases": [
-      "Zakon Za Nasarchavane Na Nauchnite Izsledvaniya I Inovatsiite"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 4
-  },
-  {
-    "code": "ZNO",
-    "bgCode": "ЗНО",
-    "title": "Закон за независимите оценители",
-    "aliases": [
-      "Zakon Za Nezavisimite Otseniteli"
-    ],
-    "latestDate": "2011-04-10",
-    "versionCount": 4
-  },
-  {
-    "code": "ZNPLKS",
-    "bgCode": "ЗНПЛКС",
-    "title": "Закон за някои права на лицата, които са били президенти на република България",
-    "aliases": [
-      "Zakon Za Nyakoi Prava Na Litsata, Koito Sa Bili Prezidenti Na Republika Balgariya"
-    ],
-    "latestDate": "2016-06-10",
-    "versionCount": 4
-  },
-  {
     "code": "ZNQ",
     "bgCode": "ЗНЧ",
     "title": "Закон за народните читалища",
@@ -2149,36 +3357,6 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 19
-  },
-  {
-    "code": "ZNS",
-    "bgCode": "ЗНС",
-    "title": "Закон за националната стандартизация",
-    "aliases": [
-      "Zakon Za Natsionalnata Standartizatsiya"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 12
-  },
-  {
-    "code": "ZNSO",
-    "bgCode": "ЗНСО",
-    "title": "Закон за националната служба за охрана",
-    "aliases": [
-      "Zakon Za Natsionalnata Sluzhba Za Ohrana"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 12
-  },
-  {
-    "code": "ZNSSPE",
-    "bgCode": "ЗНССПЕ",
-    "title": "Закон за националната система за спешни повиквания с единен европейски номер 112",
-    "aliases": [
-      "Zakon Za Natsionalnata Sistema Za Speshni Povikvaniya S Edinen Evropeyski Nomer 112"
-    ],
-    "latestDate": "2027-06-28",
-    "versionCount": 9
   },
   {
     "code": "ZNZ",
@@ -2192,66 +3370,6 @@
     "versionCount": 54
   },
   {
-    "code": "ZO",
-    "bgCode": "ЗО",
-    "title": "Закон за омбудсмана",
-    "aliases": [
-      "Zakon Za Ombudsmana"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 14
-  },
-  {
-    "code": "ZOARAK",
-    "bgCode": "ЗОАРАК",
-    "title": "Закон за ограничаване на административното регулиране и административния контрол върху стопанската дейност",
-    "aliases": [
-      "Zakon Za Ogranichavane Na Administrativnoto Regulirane I Administrativniya Kontrol Varhu Stopanskata Deynost"
-    ],
-    "latestDate": "2026-08-01",
-    "versionCount": 45
-  },
-  {
-    "code": "ZOB",
-    "bgCode": "ЗОБ",
-    "title": "Закон за обществените библиотеки",
-    "aliases": [
-      "Zakon Za Obshtestvenite Biblioteki"
-    ],
-    "latestDate": "2026-03-30",
-    "versionCount": 10
-  },
-  {
-    "code": "ZOBVVP",
-    "bgCode": "ЗОБВВП",
-    "title": "Закон за оръжията, боеприпасите, взривните вещества и пиротехническите изделия",
-    "aliases": [
-      "Zakon Za Orazhiyata, Boepripasite, Vzrivnite Veshtestva I Pirotehnicheskite Izdeliya"
-    ],
-    "latestDate": "2026-11-02",
-    "versionCount": 40
-  },
-  {
-    "code": "ZOD",
-    "bgCode": "ЗОД",
-    "title": "Закон за общинския дълг",
-    "aliases": [
-      "Zakon Za Obshtinskiya Dalg"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 21
-  },
-  {
-    "code": "ZODMKN",
-    "bgCode": "ЗОДМКН",
-    "title": "Закон за оттегляне на декларации по международната конвенция относно намесата в открито море в случаи на бедствия, водещи до замърсяване на морето с нефт, от 1969 г. и за ратифициране на протокола относно намесата в открито море в случаи на замърсяване с вещества, различни от нефт, от 1973 г. с измененията от 2002 г.",
-    "aliases": [
-      "Zakon Za Otteglyane Na Deklaratsii Po Mezhdunarodnata Konventsiya Otnosno Namesata V Otkrito More V Sluchai Na Bedstviya, Vodeshti Do Zamarsyavane Na Moreto S Neft, Ot 1969 G. I Za Ratifitsirane Na Protokola Otnosno Namesata V Otkrito More V Sluchai Na Zamarsyavane S Veshtestva, Razlichni Ot Neft, Ot 1973 G. S Izmeneniyata Ot 2002 G."
-    ],
-    "latestDate": "2006-10-06",
-    "versionCount": 1
-  },
-  {
     "code": "ZODOV",
     "bgCode": "ЗОДОВ",
     "title": "Закон за отговорността на държавата и общините за вреди (Загл. изм. - ДВ, бр. 30 от 2006 г.)",
@@ -2263,27 +3381,6 @@
     "versionCount": 21
   },
   {
-    "code": "ZOETDD",
-    "bgCode": "ЗОЕТДДИ",
-    "title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
-    "aliases": [
-      "ЗОЕТДДИ",
-      "Закон за образуване на еднолични търговски дружества с държавно имущество"
-    ],
-    "latestDate": "1999-07-03",
-    "versionCount": 3
-  },
-  {
-    "code": "ZOIBPA",
-    "bgCode": "ЗОИБПА",
-    "title": "Закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност",
-    "aliases": [
-      "Zakon Za Obshtite Iziskvaniya Za Bezopasnost Pri Predostavyane Na Atraktsionni Uslugi, Predstavlyavashti Iztochnik Na Povishena Opasnost"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 2
-  },
-  {
     "code": "ZOIK",
     "bgCode": "ЗОИК",
     "title": "Закон за ограничаване изменението на климата",
@@ -2293,46 +3390,6 @@
     ],
     "latestDate": "2026-11-17",
     "versionCount": 27
-  },
-  {
-    "code": "ZOKRBP",
-    "bgCode": "ЗОКРБП",
-    "title": "Закон за обявяване на комунистическия режим в България за престъпен",
-    "aliases": [
-      "Zakon Za Obyavyavane Na Komunisticheskiya Rezhim V Balgariya Za Prestapen"
-    ],
-    "latestDate": "2000-05-08",
-    "versionCount": 1
-  },
-  {
-    "code": "ZOMRB",
-    "bgCode": "ЗОМРБ",
-    "title": "Закон за ордените и медалите на република България",
-    "aliases": [
-      "Zakon Za Ordenite I Medalite Na Republika Balgariya"
-    ],
-    "latestDate": "2011-04-22",
-    "versionCount": 4
-  },
-  {
-    "code": "ZONOPI",
-    "bgCode": "ЗОНОПИ",
-    "title": "Закон за ограничаване носенето на облекло, прикриващо или скриващо лицето",
-    "aliases": [
-      "Zakon Za Ogranichavane Noseneto Na Obleklo, Prikrivashto Ili Skrivashto Litseto"
-    ],
-    "latestDate": "2016-10-14",
-    "versionCount": 1
-  },
-  {
-    "code": "ZONPI",
-    "bgCode": "ЗОНПИ",
-    "title": "Закон за отнемане на незаконно придобитото имущество (загл. изм. - дв, бр. 84 от 2023 г., в сила от 06.10.2023 г.)",
-    "aliases": [
-      "Zakon Za Otnemane Na Nezakonno Pridobitoto Imushtestvo (zagl. Izm. - Dv, Br. 84 Ot 2023 G., V Sila Ot 06.10.2023 G.)"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 20
   },
   {
     "code": "ZOORPS",
@@ -2355,38 +3412,6 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 75
-  },
-  {
-    "code": "ZOP",
-    "bgCode": "ЗОП",
-    "title": "ЗАКОН ЗА ОБЩЕСТВЕНИТЕ ПОРЪЧКИ",
-    "aliases": [
-      "ЗОП",
-      "Закон за обществените поръчки",
-      "Public Procurement Act"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 38
-  },
-  {
-    "code": "ZOPB",
-    "bgCode": "ЗОПБ",
-    "title": "Закон за ограничаване на плащанията в брой",
-    "aliases": [
-      "Zakon Za Ogranichavane Na Plashtaniyata V Broy"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 11
-  },
-  {
-    "code": "ZOPOEX",
-    "bgCode": "ЗОПОЕЩ",
-    "title": "Закон за отговорността за предотвратяване и отстраняване на екологични щети",
-    "aliases": [
-      "Zakon Za Otgovornostta Za Predotvratyavane I Otstranyavane Na Ekologichni Shteti"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 14
   },
   {
     "code": "ZORNRB",
@@ -2441,16 +3466,6 @@
       "Закон за обявяване на села и селища за градове и селища от градски тип"
     ],
     "latestDate": "1964-09-15",
-    "versionCount": 1
-  },
-  {
-    "code": "ZOT",
-    "bgCode": "ЗОТ",
-    "title": "Закон за обществения транспорт",
-    "aliases": [
-      "Zakon Za Obshtestveniya Transport"
-    ],
-    "latestDate": "2026-04-15",
     "versionCount": 1
   },
   {
@@ -2564,26 +3579,6 @@
     "versionCount": 44
   },
   {
-    "code": "ZP",
-    "bgCode": "ЗП",
-    "title": "Закон за почвите",
-    "aliases": [
-      "Zakon Za Pochvite"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 10
-  },
-  {
-    "code": "ZP2",
-    "bgCode": "ЗП",
-    "title": "Закон за пчеларството",
-    "aliases": [
-      "Zakon Za Pchelarstvoto"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 17
-  },
-  {
     "code": "ZP3",
     "bgCode": "ЗП",
     "title": "Закон за пътищата",
@@ -2604,16 +3599,6 @@
     ],
     "latestDate": "2026-10-30",
     "versionCount": 35
-  },
-  {
-    "code": "ZPCSCU",
-    "bgCode": "ЗПЦСЦУ",
-    "title": "Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки",
-    "aliases": [
-      "Zakon Za Predostavyane Na Tsifrovo Sadarzhanie I Tsifrovi Uslugi I Za Prodazhba Na Stoki"
-    ],
-    "latestDate": "2026-09-24",
-    "versionCount": 5
   },
   {
     "code": "ZPD",
@@ -2638,16 +3623,6 @@
     "versionCount": 1
   },
   {
-    "code": "ZPDSK",
-    "bgCode": "ЗПДСК",
-    "title": "Закон за преобразуване на държавната спестовна каса",
-    "aliases": [
-      "Zakon Za Preobrazuvane Na Darzhavnata Spestovna Kasa"
-    ],
-    "latestDate": "2002-09-28",
-    "versionCount": 2
-  },
-  {
     "code": "ZPF",
     "bgCode": "ЗПФ",
     "title": "Закон за приватизационните фондове",
@@ -2657,56 +3632,6 @@
     ],
     "latestDate": "2008-07-29",
     "versionCount": 11
-  },
-  {
-    "code": "ZPF2",
-    "bgCode": "ЗПФ",
-    "title": "Закон за публичните финанси",
-    "aliases": [
-      "Zakon Za Publichnite Finansi"
-    ],
-    "latestDate": "2020-11-17",
-    "versionCount": 5
-  },
-  {
-    "code": "ZPFI",
-    "bgCode": "ЗПФИ",
-    "title": "Закон за пазарите на финансови инструменти",
-    "aliases": [
-      "Zakon Za Pazarite Na Finansovi Instrumenti"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 35
-  },
-  {
-    "code": "ZPFKPP",
-    "bgCode": "ЗПФКПП",
-    "title": "Закон за подпомагане и финансова компенсация на пострадали от престъпления",
-    "aliases": [
-      "Zakon Za Podpomagane I Finansova Kompensatsiya Na Postradali Ot Prestapleniya"
-    ],
-    "latestDate": "2023-10-09",
-    "versionCount": 6
-  },
-  {
-    "code": "ZPFPBK",
-    "bgCode": "ЗПФПБК",
-    "title": "Закон за предоставяне на финансова подкрепа на битови крайни клиенти на електрическа енергия",
-    "aliases": [
-      "Zakon Za Predostavyane Na Finansova Podkrepa Na Bitovi Krayni Klienti Na Elektricheska Energiya"
-    ],
-    "latestDate": "2025-02-21",
-    "versionCount": 1
-  },
-  {
-    "code": "ZPFUR",
-    "bgCode": "ЗПФУР",
-    "title": "Закон за предоставяне на финансови услуги от разстояние",
-    "aliases": [
-      "Zakon Za Predostavyane Na Finansovi Uslugi Ot Razstoyanie"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 10
   },
   {
     "code": "ZPGRRL",
@@ -2720,89 +3645,6 @@
     "versionCount": 12
   },
   {
-    "code": "ZPIIAK",
-    "bgCode": "ЗПИИАК",
-    "title": "Закон за признаване, изпълнение и изпращане на актове за конфискация или отнемане и решения за налагане на финансови санкции (загл. изм. - дв, бр. 56 от 2022 г.)",
-    "aliases": [
-      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Aktove Za Konfiskatsiya Ili Otnemane I Resheniya Za Nalagane Na Finansovi Sanktsii (zagl. Izm. - Dv, Br. 56 Ot 2022 G.)"
-    ],
-    "latestDate": "2026-07-03",
-    "versionCount": 5
-  },
-  {
-    "code": "ZPIIAN",
-    "bgCode": "ЗПИИАН",
-    "title": "Закон за признаване, изпълнение и изпращане на актове за налагане на мерки за процесуална принуда, различни от мерките, изискващи задържане",
-    "aliases": [
-      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Aktove Za Nalagane Na Merki Za Protsesualna Prinuda, Razlichni Ot Merkite, Iziskvashti Zadarzhane"
-    ],
-    "latestDate": "2016-05-26",
-    "versionCount": 1
-  },
-  {
-    "code": "ZPIISA",
-    "bgCode": "ЗПИИСА",
-    "title": "Закон за признаване, изпълнение и изпращане на съдебни актове за налагане на наказание лишаване от свобода или на мерки, включващи лишаване от свобода",
-    "aliases": [
-      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Aktove Za Nalagane Na Nakazanie Lishavane Ot Svoboda Ili Na Merki, Vklyuchvashti Lishavane Ot Svoboda"
-    ],
-    "latestDate": "2022-07-22",
-    "versionCount": 2
-  },
-  {
-    "code": "ZPIISR",
-    "bgCode": "ЗПИИСР",
-    "title": "Закон за признаване, изпълнение и изпращане на съдебни решения и решения за пробация с оглед упражняване на надзор върху пробационните мерки и алтернативните санкции",
-    "aliases": [
-      "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Resheniya I Resheniya Za Probatsiya S Ogled Uprazhnyavane Na Nadzor Varhu Probatsionnite Merki I Alternativnite Sanktsii"
-    ],
-    "latestDate": "2012-04-27",
-    "versionCount": 1
-  },
-  {
-    "code": "ZPIPIA",
-    "bgCode": "ЗПИПИА",
-    "title": "Закон за признаване, изпълнение, постановяване и изпращане на актове за обезпечаване на имущество (загл. изм. - дв, бр. 16 от 2018 г., изм. - дв, бр. 56 от 2022 г.)",
-    "aliases": [
-      "Zakon Za Priznavane, Izpalnenie, Postanovyavane I Izprashtane Na Aktove Za Obezpechavane Na Imushtestvo (zagl. Izm. - Dv, Br. 16 Ot 2018 G., Izm. - Dv, Br. 56 Ot 2022 G.)"
-    ],
-    "latestDate": "2023-10-06",
-    "versionCount": 4
-  },
-  {
-    "code": "ZPK",
-    "bgCode": "ЗПК",
-    "title": "Закон за пазарите на криптоактиви",
-    "aliases": [
-      "Zakon Za Pazarite Na Kriptoaktivi"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 4
-  },
-  {
-    "code": "ZPK2",
-    "bgCode": "ЗПК",
-    "title": "Закон за потребителския кредит",
-    "aliases": [
-      "Закон за потребителския кредит",
-      "Закона за потребителския кредит",
-      "ЗПК",
-      "Zakon Za Potrebitelskiya Kredit"
-    ],
-    "latestDate": "2026-09-24",
-    "versionCount": 18
-  },
-  {
-    "code": "ZPKSLZ",
-    "bgCode": "ЗПКСЛЗ",
-    "title": "Закон за противодействие на корупцията сред лица, заемащи публични длъжности",
-    "aliases": [
-      "Zakon Za Protivodeystvie Na Koruptsiyata Sred Litsa, Zaemashti Publichni Dlazhnosti"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 1
-  },
-  {
     "code": "ZPMOOR",
     "bgCode": "ЗПМООРНС",
     "title": "Закон за преустановяване мандата на окръжните, общинските и районните народни съвети и на кметствата",
@@ -2812,26 +3654,6 @@
     ],
     "latestDate": "1987-11-15",
     "versionCount": 1
-  },
-  {
-    "code": "ZPMSPZ",
-    "bgCode": "ЗПМСПЗ",
-    "title": "Закон за прилагане на мерките срещу пазарните злоупотреби с финансови инструменти",
-    "aliases": [
-      "Zakon Za Prilagane Na Merkite Sreshtu Pazarnite Zloupotrebi S Finansovi Instrumenti"
-    ],
-    "latestDate": "2026-08-07",
-    "versionCount": 11
-  },
-  {
-    "code": "ZPNJFR",
-    "bgCode": "ЗПНЖФР",
-    "title": "Закон за преброяване на населението и жилищния фонд в република България през 2021 г.",
-    "aliases": [
-      "Zakon Za Prebroyavane Na Naselenieto I Zhilishtniya Fond V Republika Balgariya Prez 2021 G."
-    ],
-    "latestDate": "2020-12-25",
-    "versionCount": 2
   },
   {
     "code": "ZPNJFR2",
@@ -2856,16 +3678,6 @@
     "versionCount": 1
   },
   {
-    "code": "ZPO",
-    "bgCode": "ЗПО",
-    "title": "Закон за покритите облигации",
-    "aliases": [
-      "Zakon Za Pokritite Obligatsii"
-    ],
-    "latestDate": "2026-03-13",
-    "versionCount": 4
-  },
-  {
     "code": "ZPOO",
     "bgCode": "ЗПОО",
     "title": "Закон за професионалното образование и обучение",
@@ -2886,36 +3698,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 24
-  },
-  {
-    "code": "ZPP",
-    "bgCode": "ЗПП",
-    "title": "Закон за политическите партии",
-    "aliases": [
-      "Zakon Za Politicheskite Partii"
-    ],
-    "latestDate": "2024-09-20",
-    "versionCount": 27
-  },
-  {
-    "code": "ZPP2",
-    "bgCode": "ЗПП",
-    "title": "Закон за правната помощ",
-    "aliases": [
-      "Zakon Za Pravnata Pomosht"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 29
-  },
-  {
-    "code": "ZPP3",
-    "bgCode": "ЗПП",
-    "title": "Закон за публичните предприятия",
-    "aliases": [
-      "Zakon Za Publichnite Predpriyatiya"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 13
   },
   {
     "code": "ZPPCK",
@@ -2940,16 +3722,6 @@
     "versionCount": 2
   },
   {
-    "code": "ZPPIZ",
-    "bgCode": "ЗППИЗ",
-    "title": "Закон за предоставяне на помощ за изплащане на задължения на \"национална електрическа компания\" - еад",
-    "aliases": [
-      "Zakon Za Predostavyane Na Pomosht Za Izplashtane Na Zadalzheniya Na \"natsionalna Elektricheska Kompaniya\" - Ead"
-    ],
-    "latestDate": "2016-09-30",
-    "versionCount": 1
-  },
-  {
     "code": "ZPPK",
     "bgCode": "ЗППК",
     "title": "Закон за признаване на професионални квалификации",
@@ -2959,36 +3731,6 @@
     ],
     "latestDate": "2026-06-16",
     "versionCount": 22
-  },
-  {
-    "code": "ZPPM",
-    "bgCode": "ЗППМ",
-    "title": "Закон за посевния и посадъчния материал",
-    "aliases": [
-      "Zakon Za Posevniya I Posadachniya Material"
-    ],
-    "latestDate": "2026-02-07",
-    "versionCount": 18
-  },
-  {
-    "code": "ZPPOB",
-    "bgCode": "ЗППОБ",
-    "title": "Закон за предоставяне на помощ за оздравяване на \"холдинг български държавни железници\" - еад",
-    "aliases": [
-      "Zakon Za Predostavyane Na Pomosht Za Ozdravyavane Na \"holding Balgarski Darzhavni Zheleznitsi\" - Ead"
-    ],
-    "latestDate": "2011-04-26",
-    "versionCount": 1
-  },
-  {
-    "code": "ZPPPTR",
-    "bgCode": "ЗПППТР",
-    "title": "Закон за преминаването през и пребиваването на територията на република България на съюзнически и на чужди въоръжени сили",
-    "aliases": [
-      "Zakon Za Preminavaneto Prez I Prebivavaneto Na Teritoriyata Na Republika Balgariya Na Sayuznicheski I Na Chuzhdi Vaorazheni Sili"
-    ],
-    "latestDate": "2019-01-06",
-    "versionCount": 7
   },
   {
     "code": "ZPRPM",
@@ -3002,26 +3744,6 @@
     "versionCount": 12
   },
   {
-    "code": "ZPRZDB",
-    "bgCode": "ЗПРЗДБ",
-    "title": "Закон за прилагане на разпоредби на закона за държавния бюджет на република България за 2021 г., закона за бюджета на държавното обществено осигуряване за 2021 г. и закона за бюджета на националната здравноосигурителна каса за 2021 г.",
-    "aliases": [
-      "Zakon Za Prilagane Na Razporedbi Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2021 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2021 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2021 G."
-    ],
-    "latestDate": "2022-03-04",
-    "versionCount": 2
-  },
-  {
-    "code": "ZPRZDB2",
-    "bgCode": "ЗПРЗДБ",
-    "title": "Закон за прилагане на разпоредби на закона за държавния бюджет на република България за 2022 г., закона за бюджета на държавното обществено осигуряване за 2022 г. и закона за бюджета на националната здравноосигурителна каса за 2022 г.",
-    "aliases": [
-      "Zakon Za Prilagane Na Razporedbi Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2022 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2022 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2022 G."
-    ],
-    "latestDate": "2023-07-01",
-    "versionCount": 3
-  },
-  {
     "code": "ZPSK",
     "bgCode": "ЗПСК",
     "title": "Закон за приватизация и следприватизационен контрол",
@@ -3033,26 +3755,6 @@
     "versionCount": 69
   },
   {
-    "code": "ZPSSI",
-    "bgCode": "ЗПССИ",
-    "title": "Закон за предприятията на социалната и солидарна икономика",
-    "aliases": [
-      "Zakon Za Predpriyatiyata Na Sotsialnata I Solidarna Ikonomika"
-    ],
-    "latestDate": "2020-02-25",
-    "versionCount": 2
-  },
-  {
-    "code": "ZPT",
-    "bgCode": "ЗПТ",
-    "title": "Закон за противодействие на тероризма",
-    "aliases": [
-      "Zakon Za Protivodeystvie Na Terorizma"
-    ],
-    "latestDate": "2026-07-24",
-    "versionCount": 9
-  },
-  {
     "code": "ZPU",
     "bgCode": "ЗПУ",
     "title": "Закон за пощенските услуги",
@@ -3062,26 +3764,6 @@
     ],
     "latestDate": "2025-10-03",
     "versionCount": 36
-  },
-  {
-    "code": "ZPUGDV",
-    "bgCode": "ЗПУГДВ",
-    "title": "Закон за пряко участие на гражданите в държавната власт и местното самоуправление",
-    "aliases": [
-      "Zakon Za Pryako Uchastie Na Grazhdanite V Darzhavnata Vlast I Mestnoto Samoupravlenie"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 14
-  },
-  {
-    "code": "ZPUO",
-    "bgCode": "ЗПУО",
-    "title": "Закон за предучилищното и училищното образование",
-    "aliases": [
-      "Zakon Za Preduchilishtnoto I Uchilishtnoto Obrazovanie"
-    ],
-    "latestDate": "2026-09-18",
-    "versionCount": 26
   },
   {
     "code": "ZPUPLP",
@@ -3117,16 +3799,6 @@
     "versionCount": 71
   },
   {
-    "code": "ZPZSRB",
-    "bgCode": "ЗПЗСРБ",
-    "title": "Закон за преброяване на земеделските стопанства в република България през 2020 г.",
-    "aliases": [
-      "Zakon Za Prebroyavane Na Zemedelskite Stopanstva V Republika Balgariya Prez 2020 G."
-    ],
-    "latestDate": "2019-03-18",
-    "versionCount": 1
-  },
-  {
     "code": "ZPZSRB2",
     "bgCode": "ЗПЗСРБ",
     "title": "Закон за преброяване на земеделските стопанства в Република България през 2003 г.",
@@ -3160,16 +3832,6 @@
     "versionCount": 47
   },
   {
-    "code": "ZQOD",
-    "bgCode": "ЗЧОД",
-    "title": "Закон за частната охранителна дейност",
-    "aliases": [
-      "Zakon Za Chastnata Ohranitelna Deynost"
-    ],
-    "latestDate": "2027-04-23",
-    "versionCount": 9
-  },
-  {
     "code": "ZQRB",
     "bgCode": "ЗЧРБ",
     "title": "Закон за чужденците в Република България",
@@ -3181,16 +3843,6 @@
     "versionCount": 77
   },
   {
-    "code": "ZQSI",
-    "bgCode": "ЗЧСИ",
-    "title": "Закон за частните съдебни изпълнители",
-    "aliases": [
-      "Zakon Za Chastnite Sadebni Izpalniteli"
-    ],
-    "latestDate": "2020-12-21",
-    "versionCount": 14
-  },
-  {
     "code": "ZRA",
     "bgCode": "ЗРА",
     "title": "Закон за рибарството и аквакултурите",
@@ -3200,36 +3852,6 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 50
-  },
-  {
-    "code": "ZRASRB",
-    "bgCode": "ЗРАСРБ",
-    "title": "Закон за развитието на академичния състав в република България",
-    "aliases": [
-      "Zakon Za Razvitieto Na Akademichniya Sastav V Republika Balgariya"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 11
-  },
-  {
-    "code": "ZRB",
-    "bgCode": "ЗРБ",
-    "title": "Закон за регистър булстат",
-    "aliases": [
-      "Zakon Za Registar Bulstat"
-    ],
-    "latestDate": "2027-01-01",
-    "versionCount": 24
-  },
-  {
-    "code": "ZRJM",
-    "bgCode": "ЗРЖМ",
-    "title": "Закон за равнопоставеност на жените и мъжете",
-    "aliases": [
-      "Zakon Za Ravnopostavenost Na Zhenite I Mazhete"
-    ],
-    "latestDate": "2026-09-25",
-    "versionCount": 2
   },
   {
     "code": "ZRKBEK",
@@ -3296,16 +3918,6 @@
     ],
     "latestDate": "2026-06-30",
     "versionCount": 1
-  },
-  {
-    "code": "ZRR",
-    "bgCode": "ЗРР",
-    "title": "Закон за регионалното развитие",
-    "aliases": [
-      "Zakon Za Regionalnoto Razvitie"
-    ],
-    "latestDate": "2022-07-01",
-    "versionCount": 16
   },
   {
     "code": "ZRSIDR",
@@ -3495,26 +4107,6 @@
     "versionCount": 1
   },
   {
-    "code": "ZRVKU",
-    "bgCode": "ЗРВКУ",
-    "title": "Закон за регулиране на водоснабдителните и канализационните услуги",
-    "aliases": [
-      "Zakon Za Regulirane Na Vodosnabditelnite I Kanalizatsionnite Uslugi"
-    ],
-    "latestDate": "2026-06-08",
-    "versionCount": 14
-  },
-  {
-    "code": "ZRVSRB",
-    "bgCode": "ЗРВСРБ",
-    "title": "Закон за резерва на въоръжените сили на република България",
-    "aliases": [
-      "Zakon Za Rezerva Na Vaorazhenite Sili Na Republika Balgariya"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 14
-  },
-  {
     "code": "ZS",
     "bgCode": "ЗС",
     "title": "Закон за собствеността",
@@ -3535,16 +4127,6 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 22
-  },
-  {
-    "code": "ZS3",
-    "bgCode": "ЗС",
-    "title": "Закон за счетоводството",
-    "aliases": [
-      "Zakon Za Schetovodstvoto"
-    ],
-    "latestDate": "2027-01-01",
-    "versionCount": 25
   },
   {
     "code": "ZSA",
@@ -3591,16 +4173,6 @@
     "versionCount": 5
   },
   {
-    "code": "ZSN",
-    "bgCode": "ЗСН",
-    "title": "Закон за сдружения за напояване",
-    "aliases": [
-      "Zakon Za Sdruzheniya Za Napoyavane"
-    ],
-    "latestDate": "2023-12-11",
-    "versionCount": 11
-  },
-  {
     "code": "ZSOLLD",
     "bgCode": "ЗСОЛЛДМ",
     "title": "Закон за съсловните организации на лекарите и на лекарите по дентална медицина (Загл. изм. - ДВ, бр. 76 от 2005 г.)",
@@ -3612,16 +4184,6 @@
     "versionCount": 17
   },
   {
-    "code": "ZSOM",
-    "bgCode": "ЗСОМ",
-    "title": "Закон за съсловната организация на магистър-фармацевтите",
-    "aliases": [
-      "Zakon Za Saslovnata Organizatsiya Na Magistar-farmatsevtite"
-    ],
-    "latestDate": "2020-10-02",
-    "versionCount": 12
-  },
-  {
     "code": "ZSOMSA",
     "bgCode": "ЗСОМСААМ",
     "title": "Закон за съсловните организации на медицинските сестри, акушерките и асоциираните медицински специалисти, на лекарските асистенти, на зъботехниците и на помощник-фармацевтите (Загл. изм. - ДВ, бр. 91 от 2018 г., бр. 39 от 2024 г., в сила от 1.05.2024 г.)",
@@ -3631,26 +4193,6 @@
     ],
     "latestDate": "2024-05-01",
     "versionCount": 16
-  },
-  {
-    "code": "ZSOVLB",
-    "bgCode": "ЗСОВЛБ",
-    "title": "Закон за съсловната организация на ветеринарните лекари в България",
-    "aliases": [
-      "Zakon Za Saslovnata Organizatsiya Na Veterinarnite Lekari V Balgariya"
-    ],
-    "latestDate": "2024-03-22",
-    "versionCount": 8
-  },
-  {
-    "code": "ZSP",
-    "bgCode": "ЗСП",
-    "title": "Закон за сметната палата",
-    "aliases": [
-      "Zakon Za Smetnata Palata"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 9
   },
   {
     "code": "ZSP2",
@@ -3675,26 +4217,6 @@
     "versionCount": 37
   },
   {
-    "code": "ZSPIRP",
-    "bgCode": "ЗСПИРП",
-    "title": "Закон за събирането на приходи и извършването на разходи през 2025 г. до приемането на закона за държавния бюджет на република България за 2025 г., закона за бюджета на държавното обществено осигуряване за 2025 г. и закона за бюджета на националната здравноосигурителна каса за 2025 г.",
-    "aliases": [
-      "Zakon Za Sabiraneto Na Prihodi I Izvarshvaneto Na Razhodi Prez 2025 G. Do Priemaneto Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2025 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2025 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2025 G."
-    ],
-    "latestDate": "2025-01-01",
-    "versionCount": 1
-  },
-  {
-    "code": "ZSPIRP2",
-    "bgCode": "ЗСПИРП",
-    "title": "Закон за събирането на приходи и извършването на разходи през 2026 г. до приемането на закона за държавния бюджет на република България за 2026 г., закона за бюджета на държавното обществено осигуряване за 2026 г. и закона за бюджета на националната здравноосигурителна каса за 2026 г.",
-    "aliases": [
-      "Zakon Za Sabiraneto Na Prihodi I Izvarshvaneto Na Razhodi Prez 2026 G. Do Priemaneto Na Zakona Za Darzhavniya Byudzhet Na Republika Balgariya Za 2026 G., Zakona Za Byudzheta Na Darzhavnoto Obshtestveno Osiguryavane Za 2026 G. I Zakona Za Byudzheta Na Natsionalnata Zdravnoosiguritelna Kasa Za 2026 G."
-    ],
-    "latestDate": "2026-06-23",
-    "versionCount": 4
-  },
-  {
     "code": "ZSPZZ",
     "bgCode": "ЗСПЗЗ",
     "title": "Закон за собствеността и ползването на земеделските земи (Загл. изм. – ДВ, бр. 14 от 2015 г.)",
@@ -3704,87 +4226,6 @@
     ],
     "latestDate": "2026-09-25",
     "versionCount": 81
-  },
-  {
-    "code": "ZSRS",
-    "bgCode": "ЗСРС",
-    "title": "Закон за специалните разузнавателни средства",
-    "aliases": [
-      "ЗСРС",
-      "Закон за специалните разузнавателни средства"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 49
-  },
-  {
-    "code": "ZSU",
-    "bgCode": "ЗСУ",
-    "title": "Закон за социалните услуги",
-    "aliases": [
-      "Zakon Za Sotsialnite Uslugi"
-    ],
-    "latestDate": "2026-01-02",
-    "versionCount": 13
-  },
-  {
-    "code": "ZSV",
-    "bgCode": "ЗСВ",
-    "title": "Закон за съдебната власт",
-    "aliases": [
-      "Zakon Za Sadebnata Vlast"
-    ],
-    "latestDate": "2026-11-02",
-    "versionCount": 99
-  },
-  {
-    "code": "ZSVDZN",
-    "bgCode": "ЗСВДЗН",
-    "title": "Закон за съхранение на въглероден диоксид в земните недра",
-    "aliases": [
-      "Zakon Za Sahranenie Na Vagleroden Dioksid V Zemnite Nedra"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 9
-  },
-  {
-    "code": "ZSVTSS",
-    "bgCode": "ЗСВТСС",
-    "title": "Закон за статистиката на вътресъюзната търговия със стоки (загл. изм. - дв, бр. 61 от 2022 г.)",
-    "aliases": [
-      "Zakon Za Statistikata Na Vatresayuznata Targoviya Sas Stoki (zagl. Izm. - Dv, Br. 61 Ot 2022 G.)"
-    ],
-    "latestDate": "2022-08-05",
-    "versionCount": 2
-  },
-  {
-    "code": "ZT",
-    "bgCode": "ЗТ",
-    "title": "Закон за транслитерацията",
-    "aliases": [
-      "Zakon Za Transliteratsiyata"
-    ],
-    "latestDate": "2019-12-16",
-    "versionCount": 5
-  },
-  {
-    "code": "ZT2",
-    "bgCode": "ЗТ",
-    "title": "Закон за туризма",
-    "aliases": [
-      "Zakon Za Turizma"
-    ],
-    "latestDate": "2026-09-24",
-    "versionCount": 37
-  },
-  {
-    "code": "ZTDSOG",
-    "bgCode": "ЗТДСОГ",
-    "title": "Закон за териториалното деление на столичната община и големите градове",
-    "aliases": [
-      "Zakon Za Teritorialnoto Delenie Na Stolichnata Obshtina I Golemite Gradove"
-    ],
-    "latestDate": "2018-04-13",
-    "versionCount": 4
   },
   {
     "code": "ZTF",
@@ -3809,36 +4250,6 @@
     "versionCount": 35
   },
   {
-    "code": "ZTIS",
-    "bgCode": "ЗТИС",
-    "title": "Закон за топологията на интегралните схеми",
-    "aliases": [
-      "Zakon Za Topologiyata Na Integralnite Shemi"
-    ],
-    "latestDate": "2026-03-06",
-    "versionCount": 5
-  },
-  {
-    "code": "ZTMTM",
-    "bgCode": "ЗТМТМ",
-    "title": "Закон за трудовата миграция и трудовата мобилност",
-    "aliases": [
-      "Zakon Za Trudovata Migratsiya I Trudovata Mobilnost"
-    ],
-    "latestDate": "2025-06-30",
-    "versionCount": 9
-  },
-  {
-    "code": "ZTOTK",
-    "bgCode": "ЗТОТК",
-    "title": "Закон за трансплантация на органи, тъкани и клетки",
-    "aliases": [
-      "Zakon Za Transplantatsiya Na Organi, Takani I Kletki"
-    ],
-    "latestDate": "2020-06-16",
-    "versionCount": 15
-  },
-  {
     "code": "ZTQZQR",
     "bgCode": "ЗТЧЗЧРБ",
     "title": "Закон за тълкуване на чл. 47 от Закона за чужденците в Република България",
@@ -3848,16 +4259,6 @@
     ],
     "latestDate": "2001-06-05",
     "versionCount": 2
-  },
-  {
-    "code": "ZTRRUL",
-    "bgCode": "ЗТРРЮЛ",
-    "title": "Закон за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)",
-    "aliases": [
-      "Zakon Za Targovskiya Registar I Registara Na Yuridicheskite Litsa S Nestopanska Tsel (zagl. Izm. - Dv, Br. 74 Ot 2016 G., V Sila Ot 01.01.2018 G.)"
-    ],
-    "latestDate": "2026-10-06",
-    "versionCount": 42
   },
   {
     "code": "ZTTSTI",
@@ -3871,46 +4272,6 @@
     "versionCount": 59
   },
   {
-    "code": "ZUAV",
-    "bgCode": "ЗУАВ",
-    "title": "Закон за управление на агрохранителната верига",
-    "aliases": [
-      "Zakon Za Upravlenie Na Agrohranitelnata Veriga"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 7
-  },
-  {
-    "code": "ZUB",
-    "bgCode": "ЗУБ",
-    "title": "Закон за убежището и бежанците",
-    "aliases": [
-      "Zakon Za Ubezhishteto I Bezhantsite"
-    ],
-    "latestDate": "2025-06-30",
-    "versionCount": 25
-  },
-  {
-    "code": "ZUES",
-    "bgCode": "ЗУЕС",
-    "title": "Закон за управление на етажната собственост",
-    "aliases": [
-      "Zakon Za Upravlenie Na Etazhnata Sobstvenost"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 17
-  },
-  {
-    "code": "ZUFSZN",
-    "bgCode": "ЗУФСЗН",
-    "title": "Закон за управление и функциониране на системата за защита на националната сигурност",
-    "aliases": [
-      "Zakon Za Upravlenie I Funktsionirane Na Sistemata Za Zashtita Na Natsionalnata Sigurnost"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 7
-  },
-  {
     "code": "ZUKTS",
     "bgCode": "ЗУКТС",
     "title": "Закон за уреждане на колективните трудови спорове",
@@ -3922,16 +4283,6 @@
     "versionCount": 8
   },
   {
-    "code": "ZULNC",
-    "bgCode": "ЗЮЛНЦ",
-    "title": "Закон за юридическите лица с нестопанска цел",
-    "aliases": [
-      "Zakon Za Yuridicheskite Litsa S Nestopanska Tsel"
-    ],
-    "latestDate": "2025-06-20",
-    "versionCount": 20
-  },
-  {
     "code": "ZUNKDD",
     "bgCode": "ЗУНКДД",
     "title": "Закон за уреждане на необслужваните кредити, договорени до 31 декември 1990 г.",
@@ -3941,26 +4292,6 @@
     ],
     "latestDate": "2019-10-08",
     "versionCount": 18
-  },
-  {
-    "code": "ZUNTOP",
-    "bgCode": "ЗУНТОП",
-    "title": "Закон за уреждане на някои трудови и осигурителни права на български граждани",
-    "aliases": [
-      "Zakon Za Urezhdane Na Nyakoi Trudovi I Osiguritelni Prava Na Balgarski Grazhdani"
-    ],
-    "latestDate": "2016-06-10",
-    "versionCount": 2
-  },
-  {
-    "code": "ZUO",
-    "bgCode": "ЗУО",
-    "title": "Закон за управление на отпадъците",
-    "aliases": [
-      "Zakon Za Upravlenie Na Otpadatsite"
-    ],
-    "latestDate": "2026-10-30",
-    "versionCount": 24
   },
   {
     "code": "ZUPGMJ",
@@ -4051,16 +4382,6 @@
     "versionCount": 111
   },
   {
-    "code": "ZUTOSS",
-    "bgCode": "ЗУТОСС",
-    "title": "Закон за установяване на трудов и осигурителен стаж по съдебен ред",
-    "aliases": [
-      "Zakon Za Ustanovyavane Na Trudov I Osiguritelen Stazh Po Sadeben Red"
-    ],
-    "latestDate": "2025-06-01",
-    "versionCount": 3
-  },
-  {
     "code": "ZUUIUO",
     "bgCode": "ЗУУИУОЖМ",
     "title": "Закон от 15.01.1990 г. за утвърждаване на Указ № 2900 за изменението на Указ № 1342 за осигуряване жилища на младите новобрачни семейства",
@@ -4070,36 +4391,6 @@
     ],
     "latestDate": "1990-01-19",
     "versionCount": 1
-  },
-  {
-    "code": "ZUZE",
-    "bgCode": "ЗУЗЕ",
-    "title": "Закон за уреждане на задължения на \"булгаргаз\" - еад, към държавата",
-    "aliases": [
-      "Zakon Za Urezhdane Na Zadalzheniya Na \"bulgargaz\" - Ead, Kam Darzhavata"
-    ],
-    "latestDate": "2002-04-30",
-    "versionCount": 2
-  },
-  {
-    "code": "ZUZSO",
-    "bgCode": "ЗУЗСО",
-    "title": "Закон за устройството и застрояването на столичната община",
-    "aliases": [
-      "Zakon Za Ustroystvoto I Zastroyavaneto Na Stolichnata Obshtina"
-    ],
-    "latestDate": "2018-04-13",
-    "versionCount": 9
-  },
-  {
-    "code": "ZV2",
-    "bgCode": "ЗВ",
-    "title": "Закон за вероизповеданията",
-    "aliases": [
-      "Zakon Za Veroizpovedaniyata"
-    ],
-    "latestDate": "2026-10-01",
-    "versionCount": 17
   },
   {
     "code": "ZV3",
@@ -4124,26 +4415,6 @@
     "versionCount": 50
   },
   {
-    "code": "ZVERB",
-    "bgCode": "ЗВЕРБ",
-    "title": "Закон за въвеждане на еврото в република България",
-    "aliases": [
-      "Zakon Za Vavezhdane Na Evroto V Republika Balgariya"
-    ],
-    "latestDate": "2026-10-06",
-    "versionCount": 10
-  },
-  {
-    "code": "ZVNAUA",
-    "bgCode": "ЗВНАУА",
-    "title": "Закон за възстановяване на надвнесен акциз за употребявани автомобили",
-    "aliases": [
-      "Zakon Za Vazstanovyavane Na Nadvnesen Aktsiz Za Upotrebyavani Avtomobili"
-    ],
-    "latestDate": "2019-01-07",
-    "versionCount": 4
-  },
-  {
     "code": "ZVO",
     "bgCode": "ЗВО",
     "title": "Закон за висшето образование",
@@ -4164,26 +4435,6 @@
     ],
     "latestDate": "2024-09-17",
     "versionCount": 27
-  },
-  {
-    "code": "ZVP",
-    "bgCode": "ЗВП",
-    "title": "Закон за военната полиция",
-    "aliases": [
-      "Zakon Za Voennata Politsiya"
-    ],
-    "latestDate": "2026-07-03",
-    "versionCount": 10
-  },
-  {
-    "code": "ZVP2",
-    "bgCode": "ЗВП",
-    "title": "Закон за военните паметници",
-    "aliases": [
-      "Zakon Za Voennite Pametnitsi"
-    ],
-    "latestDate": "2017-08-04",
-    "versionCount": 4
   },
   {
     "code": "ZVPKII",
@@ -4208,16 +4459,6 @@
     "versionCount": 21
   },
   {
-    "code": "ZVR",
-    "bgCode": "ЗВР",
-    "title": "Закон за военното разузнаване",
-    "aliases": [
-      "Zakon Za Voennoto Razuznavane"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 12
-  },
-  {
     "code": "ZVSGZG",
     "bgCode": "ЗВСГЗГФ",
     "title": "Закон за възстановяване на собствеността върху горите и земите от горския фонд",
@@ -4238,16 +4479,6 @@
     ],
     "latestDate": "1992-12-24",
     "versionCount": 1
-  },
-  {
-    "code": "ZVSN",
-    "bgCode": "ЗВСН",
-    "title": "Закон за виното и спиртните напитки",
-    "aliases": [
-      "Zakon Za Vinoto I Spirtnite Napitki"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 15
   },
   {
     "code": "ZVSNIB",
@@ -4305,27 +4536,6 @@
     "versionCount": 1
   },
   {
-    "code": "ZVV",
-    "bgCode": "ЗВВ",
-    "title": "Закон за военноинвалидите и военнопострадалите",
-    "aliases": [
-      "Zakon Za Voennoinvalidite I Voennopostradalite"
-    ],
-    "latestDate": "2026-01-01",
-    "versionCount": 12
-  },
-  {
-    "code": "ZVVRB",
-    "bgCode": "ЗВВРБ",
-    "title": "Закон за ветераните от войните на Република България",
-    "aliases": [
-      "Закон за ветераните от войните",
-      "Zakon Za Veteranite Ot Voynite Na Republika Balgariya (zagl. Dop. - Dv, Br. 105 Ot 2016 G.)"
-    ],
-    "latestDate": "2017-01-02",
-    "versionCount": 6
-  },
-  {
     "code": "ZZ",
     "bgCode": "ЗЗ",
     "title": "Закон за занаятите",
@@ -4335,37 +4545,6 @@
     ],
     "latestDate": "2025-08-01",
     "versionCount": 19
-  },
-  {
-    "code": "ZZ2",
-    "bgCode": "ЗЗ",
-    "title": "Закон за здравето",
-    "aliases": [
-      "ЗЗ",
-      "Закон за здравето"
-    ],
-    "latestDate": "2026-11-01",
-    "versionCount": 112
-  },
-  {
-    "code": "ZZAQP",
-    "bgCode": "ЗЗАЧП",
-    "title": "Закон за закриване на агенцията за чуждестранна помощ",
-    "aliases": [
-      "Zakon Za Zakrivane Na Agentsiyata Za Chuzhdestranna Pomosht"
-    ],
-    "latestDate": "2007-05-22",
-    "versionCount": 1
-  },
-  {
-    "code": "ZZB",
-    "bgCode": "ЗЗБ",
-    "title": "Закон за защита при бедствия",
-    "aliases": [
-      "Zakon Za Zashtita Pri Bedstviya"
-    ],
-    "latestDate": "2020-07-10",
-    "versionCount": 24
   },
   {
     "code": "ZZBUT",
@@ -4401,68 +4580,6 @@
     "versionCount": 49
   },
   {
-    "code": "ZZDI",
-    "bgCode": "ЗЗДИ",
-    "title": "Закон за защита от дискриминация (загл. изм. - дв, бр. 68 от 2006 г.)",
-    "aliases": [
-      "Zakon Za Zashtita Ot Diskriminatsiya (zagl. Izm. - Dv, Br. 68 Ot 2006 G.)"
-    ],
-    "latestDate": "2026-09-25",
-    "versionCount": 29
-  },
-  {
-    "code": "ZZDNI",
-    "bgCode": "ЗЗДНИ",
-    "title": "Закон за защита от домашното насилие (загл. изм. - дв, бр. 102 от 2009 г., в сила от 22.12.2009 г.)",
-    "aliases": [
-      "Zakon Za Zashtita Ot Domashnoto Nasilie (zagl. Izm. - Dv, Br. 102 Ot 2009 G., V Sila Ot 22.12.2009 G.)"
-    ],
-    "latestDate": "2024-08-01",
-    "versionCount": 11
-  },
-  {
-    "code": "ZZDPDP",
-    "bgCode": "ЗЗДПДП",
-    "title": "Закон за задължителното депозиране на печатни и други произведения и за обявяване на разпространителите и доставчиците на медийни услуги",
-    "aliases": [
-      "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
-      "Закон за задължителното депозиране на печатни и други произведения",
-      "Zakon Za Zadalzhitelnoto Depozirane Na Pechatni I Drugi Proizvedeniya I Za Obyavyavane Na Razprostranitelite I Dostavchitsite Na Mediyni Uslugi (zagl. Izm. - Dv, Br. 42 Ot 2009 G., V Sila Ot 06.07.2009 G., Dop. - Dv, Br. 94 Ot 2018 G.)"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 17
-  },
-  {
-    "code": "ZZHOKT",
-    "bgCode": "ЗЗХОКТ",
-    "title": "Закон за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
-    "aliases": [
-      "Zakon Za Zabrana Na Himicheskoto Orazhie I Za Kontrol Na Toksichnite Himicheski Veshtestva I Tehnite Prekursori"
-    ],
-    "latestDate": "2026-06-19",
-    "versionCount": 10
-  },
-  {
-    "code": "ZZJ",
-    "bgCode": "ЗЗЖ",
-    "title": "Закон за защита на животните",
-    "aliases": [
-      "Zakon Za Zashtita Na Zhivotnite"
-    ],
-    "latestDate": "2025-07-29",
-    "versionCount": 11
-  },
-  {
-    "code": "ZZK",
-    "bgCode": "ЗЗК",
-    "title": "Закон за защита на конкуренцията",
-    "aliases": [
-      "Zakon Za Zashtita Na Konkurentsiyata"
-    ],
-    "latestDate": "2026-06-26",
-    "versionCount": 21
-  },
-  {
     "code": "ZZKI",
     "bgCode": "ЗЗКИ",
     "title": "Закон за защита на класифицираната информация",
@@ -4472,26 +4589,6 @@
     ],
     "latestDate": "2026-07-31",
     "versionCount": 57
-  },
-  {
-    "code": "ZZLD",
-    "bgCode": "ЗЗЛД",
-    "title": "Закон за защита на личните данни",
-    "aliases": [
-      "Zakon Za Zashtita Na Lichnite Danni"
-    ],
-    "latestDate": "2026-07-31",
-    "versionCount": 28
-  },
-  {
-    "code": "ZZLPSI",
-    "bgCode": "ЗЗЛПСИ",
-    "title": "Закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",
-    "aliases": [
-      "Zakon Za Zashtita Na Litsata, Podavashti Signali Ili Publichno Opovestyavashti Informatsiya Za Narusheniya"
-    ],
-    "latestDate": "2026-06-05",
-    "versionCount": 7
   },
   {
     "code": "ZZLZVN",
@@ -4516,36 +4613,6 @@
     "versionCount": 1
   },
   {
-    "code": "ZZMFOX",
-    "bgCode": "ЗЗМФОЩ",
-    "title": "Закон за задълженията към международния фонд за обезщетение при щети, причинени от замърсяване с нефт",
-    "aliases": [
-      "Zakon Za Zadalzheniyata Kam Mezhdunarodniya Fond Za Obezshtetenie Pri Shteti, Prichineni Ot Zamarsyavane S Neft"
-    ],
-    "latestDate": "2022-08-05",
-    "versionCount": 3
-  },
-  {
-    "code": "ZZNN",
-    "bgCode": "ЗЗНН",
-    "title": "Закон за запасите от нефт и нефтопродукти",
-    "aliases": [
-      "Zakon Za Zapasite Ot Neft I Neftoprodukti"
-    ],
-    "latestDate": "2025-11-07",
-    "versionCount": 15
-  },
-  {
-    "code": "ZZNSRP",
-    "bgCode": "ЗЗНСРП",
-    "title": "Закон за закрила на новите сортове растения и породи животни",
-    "aliases": [
-      "Zakon Za Zakrila Na Novite Sortove Rasteniya I Porodi Zhivotni"
-    ],
-    "latestDate": "2026-03-06",
-    "versionCount": 17
-  },
-  {
     "code": "ZZNSZ",
     "bgCode": "ЗЗНСЗ",
     "title": "Закон за закриване на Националната служба по зърното",
@@ -4555,36 +4622,6 @@
     ],
     "latestDate": "2015-07-28",
     "versionCount": 1
-  },
-  {
-    "code": "ZZO",
-    "bgCode": "ЗЗО",
-    "title": "Закон за здравното осигуряване",
-    "aliases": [
-      "Zakon Za Zdravnoto Osiguryavane"
-    ],
-    "latestDate": "2026-08-01",
-    "versionCount": 138
-  },
-  {
-    "code": "ZZP",
-    "bgCode": "ЗЗП",
-    "title": "Закон за защита на потребителите",
-    "aliases": [
-      "Zakon Za Zashtita Na Potrebitelite"
-    ],
-    "latestDate": "2027-02-03",
-    "versionCount": 58
-  },
-  {
-    "code": "ZZR",
-    "bgCode": "ЗЗР",
-    "title": "Закон за защита на растенията",
-    "aliases": [
-      "Zakon Za Zashtita Na Rasteniyata"
-    ],
-    "latestDate": "2026-02-03",
-    "versionCount": 14
   },
   {
     "code": "ZZRK",
@@ -4607,36 +4644,5 @@
     ],
     "latestDate": "2010-03-19",
     "versionCount": 1
-  },
-  {
-    "code": "ZZTT",
-    "bgCode": "ЗЗТТ",
-    "title": "Закон за защита на търговската тайна",
-    "aliases": [
-      "Zakon Za Zashtita Na Targovskata Tayna"
-    ],
-    "latestDate": "2019-04-08",
-    "versionCount": 1
-  },
-  {
-    "code": "ZZVVHV",
-    "bgCode": "ЗЗВВХВС",
-    "title": "Закон за защита от вредното въздействие на химичните вещества и смеси",
-    "aliases": [
-      "ЗЗВВХВС",
-      "Закон за защита от вредното въздействие на химичните вещества и смеси"
-    ],
-    "latestDate": "2026-02-03",
-    "versionCount": 28
-  },
-  {
-    "code": "ZZWOS",
-    "bgCode": "ЗЗШОС",
-    "title": "Закон за защита от шума в околната среда",
-    "aliases": [
-      "Zakon Za Zashtita Ot Shuma V Okolnata Sreda"
-    ],
-    "latestDate": "2020-11-27",
-    "versionCount": 11
   }
 ]
