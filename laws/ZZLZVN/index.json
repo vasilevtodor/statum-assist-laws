@@ -1,0 +1,123 @@
+{
+  "law_code": "ZZLZVN",
+  "law_title": "Закон за защита на лица, застрашени във връзка с наказателно производство",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2005-05-23",
+      "path": "versions/2005-05-23.md",
+      "published": "2004-11-23",
+      "issues": [
+        "103/2004"
+      ]
+    },
+    {
+      "date": "2006-10-13",
+      "path": "versions/2006-10-13.md",
+      "published": "2006-10-10",
+      "issues": [
+        "82/2006"
+      ],
+      "diff_from_prev": "diffs/2005-05-23_to_2006-10-13.diff"
+    },
+    {
+      "date": "2008-03-31",
+      "path": "versions/2008-03-31.md",
+      "published": "2008-03-28",
+      "issues": [
+        "33/2008"
+      ],
+      "diff_from_prev": "diffs/2006-10-13_to_2008-03-31.diff"
+    },
+    {
+      "date": "2008-07-28",
+      "path": "versions/2008-07-28.md",
+      "published": "2008-07-25",
+      "issues": [
+        "66/2008"
+      ],
+      "diff_from_prev": "diffs/2008-03-31_to_2008-07-28.diff"
+    },
+    {
+      "date": "2009-10-19",
+      "path": "versions/2009-10-19.md",
+      "published": "2009-10-16",
+      "issues": [
+        "82/2009"
+      ],
+      "diff_from_prev": "diffs/2008-07-28_to_2009-10-19.diff"
+    },
+    {
+      "date": "2014-04-08",
+      "path": "versions/2014-04-08.md",
+      "published": "2014-03-08",
+      "issues": [
+        "21/2014"
+      ],
+      "diff_from_prev": "diffs/2009-10-19_to_2014-04-08.diff"
+    },
+    {
+      "date": "2014-06-30",
+      "path": "versions/2014-06-30.md",
+      "published": "2014-06-27",
+      "issues": [
+        "53/2014"
+      ],
+      "diff_from_prev": "diffs/2014-04-08_to_2014-06-30.diff"
+    },
+    {
+      "date": "2018-06-01",
+      "path": "versions/2018-06-01.md",
+      "published": "2018-05-29",
+      "issues": [
+        "44/2018"
+      ],
+      "diff_from_prev": "diffs/2014-06-30_to_2018-06-01.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "published": "2019-02-26",
+      "issues": [
+        "17/2019"
+      ],
+      "diff_from_prev": "diffs/2018-06-01_to_2019-03-01.diff"
+    },
+    {
+      "date": "2020-02-10",
+      "path": "versions/2020-02-10.md",
+      "published": "2020-02-07",
+      "issues": [
+        "11/2020"
+      ],
+      "diff_from_prev": "diffs/2019-03-01_to_2020-02-10.diff"
+    },
+    {
+      "date": "2021-02-26",
+      "path": "versions/2021-02-26.md",
+      "published": "2021-02-23",
+      "issues": [
+        "16/2021"
+      ],
+      "diff_from_prev": "diffs/2020-02-10_to_2021-02-26.diff"
+    },
+    {
+      "date": "2021-09-27",
+      "path": "versions/2021-09-27.md",
+      "published": "2021-09-24",
+      "issues": [
+        "80/2021"
+      ],
+      "diff_from_prev": "diffs/2021-02-26_to_2021-09-27.diff"
+    },
+    {
+      "date": "2026-07-24",
+      "path": "versions/2026-07-24.md",
+      "published": "2026-07-21",
+      "issues": [
+        "66/2026"
+      ],
+      "diff_from_prev": "diffs/2021-09-27_to_2026-07-24.diff"
+    }
+  ]
+}
