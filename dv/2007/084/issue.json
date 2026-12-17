@@ -23,6 +23,7 @@
       "textSha256": "fa69ce2612d80a613963c4a6f3ebe34a285d163632d6bf512d52cd087d87e0c4",
       "path": "materials/4305.md",
       "targetLawCodes": [
+        "ZARPOD",
         "ZZRK"
       ]
     },
@@ -34,7 +35,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4306",
       "textSha256": "1eb26eac9af85723ee72d3bdb8f978588165a788b20990ee09e08897a118eb83",
       "path": "materials/4306.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZSVTSS"
+      ]
     },
     {
       "idMat": "4307",
