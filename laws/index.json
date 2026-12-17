@@ -121,6 +121,16 @@
     "versionCount": 14
   },
   {
+    "code": "ZAZ",
+    "bgCode": "ЗАЗ",
+    "title": "Закон за арендата в земеделието",
+    "aliases": [
+      "Zakon Za Arendata V Zemedelieto"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 15
+  },
+  {
     "code": "ZBABH",
     "bgCode": "ЗБАБХ",
     "title": "Закон за българската агенция по безопасност на храните",
@@ -171,6 +181,16 @@
     "versionCount": 24
   },
   {
+    "code": "ZBIYE",
+    "bgCode": "ЗБИЯЕ",
+    "title": "Закон за безопасно използване на ядрената енергия",
+    "aliases": [
+      "Zakon Za Bezopasno Izpolzvane Na Yadrenata Energiya"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 39
+  },
+  {
     "code": "ZBJE",
     "bgCode": "ЗБЖЕ",
     "title": "Закон за българския жестов език",
@@ -189,6 +209,16 @@
     ],
     "latestDate": "2026-06-19",
     "versionCount": 5
+  },
+  {
+    "code": "ZBN",
+    "bgCode": "ЗБН",
+    "title": "Закон за банковата несъстоятелност",
+    "aliases": [
+      "Zakon Za Bankovata Nesastoyatelnost"
+    ],
+    "latestDate": "2026-07-27",
+    "versionCount": 35
   },
   {
     "code": "ZBNB",
@@ -633,6 +663,16 @@
     "versionCount": 2
   },
   {
+    "code": "ZF",
+    "bgCode": "ЗФ",
+    "title": "Закон за фуражите",
+    "aliases": [
+      "Zakon Za Furazhite"
+    ],
+    "latestDate": "2024-03-15",
+    "versionCount": 19
+  },
+  {
     "code": "ZFSAKM",
     "bgCode": "ЗФСАКМ",
     "title": "Закон за фискален съвет и автоматични корективни механизми",
@@ -833,6 +873,16 @@
     "versionCount": 14
   },
   {
+    "code": "ZJ",
+    "bgCode": "ЗЖ",
+    "title": "Закон за животновъдството",
+    "aliases": [
+      "Zakon Za Zhivotnovadstvoto"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 26
+  },
+  {
     "code": "ZK",
     "bgCode": "ЗК",
     "title": "Закон за киберсигурност",
@@ -986,6 +1036,16 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 46
+  },
+  {
+    "code": "ZLR",
+    "bgCode": "ЗЛР",
+    "title": "Закон за лечебните растения",
+    "aliases": [
+      "Zakon Za Lechebnite Rasteniya"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 19
   },
   {
     "code": "ZM",
@@ -1783,6 +1843,37 @@
     "versionCount": 25
   },
   {
+    "code": "ZSAI",
+    "bgCode": "ЗСА",
+    "title": "Закон за Селскостопанската академия",
+    "aliases": [
+      "Закон за Националния център за аграрни науки",
+      "Zakon Za Selskostopanskata Akademiya (zagl. Izm. - Dv, Br. 43 Ot 2008 G.)"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 15
+  },
+  {
+    "code": "ZSBT",
+    "bgCode": "ЗСБТ",
+    "title": "Закон за стоковите борси и тържищата",
+    "aliases": [
+      "Zakon Za Stokovite Borsi I Tarzhishtata"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 29
+  },
+  {
+    "code": "ZSKI",
+    "bgCode": "ЗСКИ",
+    "title": "Закон за сделките с компенсаторни инструменти",
+    "aliases": [
+      "Zakon Za Sdelkite S Kompensatorni Instrumenti"
+    ],
+    "latestDate": "2019-10-11",
+    "versionCount": 6
+  },
+  {
     "code": "ZSN",
     "bgCode": "ЗСН",
     "title": "Закон за сдружения за напояване",
@@ -2186,6 +2277,16 @@
     "versionCount": 24
   },
   {
+    "code": "ZZBUT",
+    "bgCode": "ЗЗБУТ",
+    "title": "Закон за здравословни и безопасни условия на труд",
+    "aliases": [
+      "Zakon Za Zdravoslovni I Bezopasni Usloviya Na Trud"
+    ],
+    "latestDate": "2024-04-01",
+    "versionCount": 29
+  },
+  {
     "code": "ZZDI",
     "bgCode": "ЗЗДИ",
     "title": "Закон за защита от дискриминация (загл. изм. - дв, бр. 68 от 2006 г.)",
@@ -2266,6 +2367,16 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 7
+  },
+  {
+    "code": "ZZLZVN",
+    "bgCode": "ЗЗЛЗВН",
+    "title": "Закон за защита на лица, застрашени във връзка с наказателно производство",
+    "aliases": [
+      "Zakon Za Zashtita Na Litsa, Zastrasheni Vav Vrazka S Nakazatelno Proizvodstvo"
+    ],
+    "latestDate": "2026-07-24",
+    "versionCount": 13
   },
   {
     "code": "ZZMFOX",
