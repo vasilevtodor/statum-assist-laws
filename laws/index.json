@@ -663,6 +663,16 @@
     "versionCount": 37
   },
   {
+    "code": "ZEZ",
+    "bgCode": "ЗЕЗ",
+    "title": "Закон за експортното застраховане",
+    "aliases": [
+      "Zakon Za Eksportnoto Zastrahovane"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 14
+  },
+  {
     "code": "ZEZR",
     "bgCode": "ЗЕЗР",
     "title": "Закон за европейската заповед за разследване",
@@ -691,6 +701,16 @@
     ],
     "latestDate": "2024-03-15",
     "versionCount": 19
+  },
+  {
+    "code": "ZFI",
+    "bgCode": "ЗФИ",
+    "title": "Закон за филмовата индустрия",
+    "aliases": [
+      "Zakon Za Filmovata Industriya"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 22
   },
   {
     "code": "ZFSAKM",
@@ -966,6 +986,16 @@
     ],
     "latestDate": "2027-01-11",
     "versionCount": 85
+  },
+  {
+    "code": "ZKIR",
+    "bgCode": "ЗКИР",
+    "title": "Закон за кадастъра и имотния регистър",
+    "aliases": [
+      "Zakon Za Kadastara I Imotniya Registar"
+    ],
+    "latestDate": "2026-02-07",
+    "versionCount": 36
   },
   {
     "code": "ZKKK",
@@ -1498,6 +1528,16 @@
     ],
     "latestDate": "2026-07-07",
     "versionCount": 31
+  },
+  {
+    "code": "ZOZZ",
+    "bgCode": "ЗОЗЗ",
+    "title": "Закон за опазване на земеделските земи",
+    "aliases": [
+      "Zakon Za Opazvane Na Zemedelskite Zemi"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 44
   },
   {
     "code": "ZP",
@@ -2372,6 +2412,16 @@
     ],
     "latestDate": "2017-01-02",
     "versionCount": 6
+  },
+  {
+    "code": "ZZ",
+    "bgCode": "ЗЗан",
+    "title": "Закон за занаятите",
+    "aliases": [
+      "Zakon Za Zanayatite"
+    ],
+    "latestDate": "2025-08-01",
+    "versionCount": 18
   },
   {
     "code": "ZZ2",

@@ -1,0 +1,45 @@
+{
+  "number": 28,
+  "year": 2001,
+  "publishedAt": "2001-03-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200102801",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZMVR",
+        "KT"
+      ],
+      "textSha256": "d61c5d7e5e46ded3e7bbf385c745a465ea1ce4948afd3b7d385a432ff05d756b",
+      "path": "materials/99200102801.md"
+    },
+    {
+      "idMat": "99200102802",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация (ДВ, бр. 67 от 1999 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZGR"
+      ],
+      "textSha256": "9152e239948fa43d84ec56088f2c115591c64a9fbaafece66f3db814ac08c706",
+      "path": "materials/99200102802.md"
+    },
+    {
+      "idMat": "99200102803",
+      "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOZZ"
+      ],
+      "textSha256": "92a6923a22104c69ba8ace79a15da982c0cb6893005e74eb9e505883f5da2752",
+      "path": "materials/99200102803.md"
+    }
+  ]
+}

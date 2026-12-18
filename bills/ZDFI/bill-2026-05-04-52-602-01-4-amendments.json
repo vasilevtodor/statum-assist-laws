@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-16T22:48:30.626Z",
+    "validatedAt": "2026-12-18T17:19:35.429Z",
     "totalOperations": 12,
     "appliedOperations": 12,
     "skippedOperations": []
@@ -48,8 +48,8 @@
       "quotes": [
         "Чл. 25. Вреда, причинена във валута, се възстановява в същата валута или в евро по референтния обменен курс на Европейската централна банка към деня на нейното причиняване или откриване."
       ],
-      "beforeHash": "9a2a5a89e395fdad66bc1c846ef5ea682b179ff4da836ef4090986bf48bfc8b4",
-      "afterHash": "0a8381b29fc4407d8468ea1589e97164ce7851f69a4eabd53c4a96557a7e9114",
+      "beforeHash": "d6bcb004dad77c333b820910c23473f403d80b9fa93712002061cd908e93a7fb",
+      "afterHash": "ecfee0d0ec3b31c5725ff2f438b424fd6aeb8ddbc526c96b75f571d0886cc1d7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -83,8 +83,8 @@
       "quotes": [
         "от 255,65 до 1533,88 евро"
       ],
-      "beforeHash": "0a8381b29fc4407d8468ea1589e97164ce7851f69a4eabd53c4a96557a7e9114",
-      "afterHash": "95ae1f2bfa75a0a1e2e6cc7f143ddbe220045f7c6d2a69d9e1e92e53093afadd",
+      "beforeHash": "ecfee0d0ec3b31c5725ff2f438b424fd6aeb8ddbc526c96b75f571d0886cc1d7",
+      "afterHash": "7db5dcc94198c20f0d64f0a31c8f82e4820185b06664bc677b9c84a67bfb0018",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -128,8 +128,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "95ae1f2bfa75a0a1e2e6cc7f143ddbe220045f7c6d2a69d9e1e92e53093afadd",
-      "afterHash": "5b654fdbeaa06f55f67cc61970c044775dcd18bca4547eea22ad4c2dc2d1d461",
+      "beforeHash": "7db5dcc94198c20f0d64f0a31c8f82e4820185b06664bc677b9c84a67bfb0018",
+      "afterHash": "f8a4d557a0e8ae4a5ad74d34e476325bbffbd6d6af4f668062b0ddba02fe8af6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -175,8 +175,8 @@
       "quotes": [
         "от 255,65 до 306,78 евро"
       ],
-      "beforeHash": "5b654fdbeaa06f55f67cc61970c044775dcd18bca4547eea22ad4c2dc2d1d461",
-      "afterHash": "4a688f8bc14712bdd0eb2e49ee0c27f91271a95aae484f88024462ca643a4146",
+      "beforeHash": "f8a4d557a0e8ae4a5ad74d34e476325bbffbd6d6af4f668062b0ddba02fe8af6",
+      "afterHash": "98159692293038fecaa454589b296e9366cf4f6d012699fda4cffcdc80f11f02",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -223,8 +223,8 @@
       "quotes": [
         "от 255,65 до 409,03 евро"
       ],
-      "beforeHash": "4a688f8bc14712bdd0eb2e49ee0c27f91271a95aae484f88024462ca643a4146",
-      "afterHash": "ba4e1b33f4cddc907323e0a645cb57736f62161cc72216a90fa430c695f5477b",
+      "beforeHash": "98159692293038fecaa454589b296e9366cf4f6d012699fda4cffcdc80f11f02",
+      "afterHash": "23fdda41ddf05e8234f95c30471947f6003a5f35c792206f2caa9ef7744b71dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -271,8 +271,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "ba4e1b33f4cddc907323e0a645cb57736f62161cc72216a90fa430c695f5477b",
-      "afterHash": "25d4593c8de93e9426e17a93f81c05ad49ec2473f3b32d918144148115ee89e6",
+      "beforeHash": "23fdda41ddf05e8234f95c30471947f6003a5f35c792206f2caa9ef7744b71dd",
+      "afterHash": "f0a0b39c70195349e17419ecad759fcdee9d308140f681ad03f5c77870d39202",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -318,8 +318,8 @@
       "quotes": [
         "от 255,65 до 1022,58 евро"
       ],
-      "beforeHash": "25d4593c8de93e9426e17a93f81c05ad49ec2473f3b32d918144148115ee89e6",
-      "afterHash": "3ed964bdbbe9d534c6b1add247fcbc61a73657cd6db8942bff0e7b8f60c240cd",
+      "beforeHash": "f0a0b39c70195349e17419ecad759fcdee9d308140f681ad03f5c77870d39202",
+      "afterHash": "948e1d5c66aabf7ca59be704dcb61987c2f2a2391b67037644b76d39c058bcea",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -366,8 +366,8 @@
       "quotes": [
         "от 127,82 до 511,29 евро"
       ],
-      "beforeHash": "3ed964bdbbe9d534c6b1add247fcbc61a73657cd6db8942bff0e7b8f60c240cd",
-      "afterHash": "e9d89f2c58f1dc2351d8a4a959c4d6aa60e88e318451cfad609e67bbadac3f3f",
+      "beforeHash": "948e1d5c66aabf7ca59be704dcb61987c2f2a2391b67037644b76d39c058bcea",
+      "afterHash": "5116b9cbc0bdd0a498f3805badeb489de46b52d9b125dcc982fa69b84dc8bb0b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -412,8 +412,8 @@
       "quotes": [
         "от 511,29 до 2045,17 евро"
       ],
-      "beforeHash": "e9d89f2c58f1dc2351d8a4a959c4d6aa60e88e318451cfad609e67bbadac3f3f",
-      "afterHash": "16102969fda5aa0de55351932a994007597efdec5b45ba2a187e0c624df6f0d0",
+      "beforeHash": "5116b9cbc0bdd0a498f3805badeb489de46b52d9b125dcc982fa69b84dc8bb0b",
+      "afterHash": "fa087ae89aeec6d3345f667de7bcd3b35f8aba2b6f78129e0c0b2381603985a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -454,8 +454,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "16102969fda5aa0de55351932a994007597efdec5b45ba2a187e0c624df6f0d0",
-      "afterHash": "efd3de20cc6cee6d549f805947a5bccc013b006a75262079f04ff71a39daff36",
+      "beforeHash": "fa087ae89aeec6d3345f667de7bcd3b35f8aba2b6f78129e0c0b2381603985a7",
+      "afterHash": "5871e144033ccc91f7497bfcf1e0e279c5016107b95c17e5fc4ed90c7733b31d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -487,8 +487,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "efd3de20cc6cee6d549f805947a5bccc013b006a75262079f04ff71a39daff36",
-      "afterHash": "82035331a39aa5b7f8b4e1272a373d9242cee5bddf776b1a5d03a9d52c0e96c5",
+      "beforeHash": "5871e144033ccc91f7497bfcf1e0e279c5016107b95c17e5fc4ed90c7733b31d",
+      "afterHash": "644e1ecf6da44275e89339512e07d724d2d1c77fb0ae13bf6c593cd9e9ef69b6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -520,8 +520,8 @@
       "quotes": [
         "от 102,26 до 511,29 евро"
       ],
-      "beforeHash": "82035331a39aa5b7f8b4e1272a373d9242cee5bddf776b1a5d03a9d52c0e96c5",
-      "afterHash": "c4114d76403f68fb5927e97f5996a1ca0ff35816ee4b25a3f66db833fb67b706",
+      "beforeHash": "644e1ecf6da44275e89339512e07d724d2d1c77fb0ae13bf6c593cd9e9ef69b6",
+      "afterHash": "56bf5169587f642607e16ba43c7b27c964f81197a92f9d6e2f7648cd23388783",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2036,7 +2036,7 @@
       "",
       "## § 32.",
       "",
-      "(Доп. - ДВ, бр. 11 от 2024 г.) Изпълнението на закона се възлага на Министерския съвет.",
+      "Изпълнението на закона се възлага на Министерския съвет.",
       "",
       "Законът е приет от 40-то Народно събрание на 6 април 2006 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
@@ -2048,11 +2048,11 @@
       "",
       "## § 7.",
       "",
-      "(Изм. - ДВ, бр. 11 от 2024 г.) Започналите и незавършили до влизането в сила на закона производства се довършват по досегашния ред.",
+      "Започналите и незавършили до влизането в сила на закона производства се довършват по досегашния ред.",
       "",
       "## § 8.",
       "",
-      "(Изм. - ДВ, бр. 11 от 2024 г.) В срок до 5 години след влизането в сила на този закон директорът на Агенцията за държавна финансова инспекция извършва последваща оценка на въздействието на закона при условията и по реда, предвидени в Закона за нормативните актове.",
+      "В срок до 5 години след влизането в сила на този закон директорът на Агенцията за държавна финансова инспекция извършва последваща оценка на въздействието на закона при условията и по реда, предвидени в Закона за нормативните актове.",
       ""
     ],
     "modifiedLines": [
@@ -2894,7 +2894,7 @@
       "",
       "## § 32.",
       "",
-      "(Доп. - ДВ, бр. 11 от 2024 г.) Изпълнението на закона се възлага на Министерския съвет.",
+      "Изпълнението на закона се възлага на Министерския съвет.",
       "",
       "Законът е приет от 40-то Народно събрание на 6 април 2006 г. и е подпечатан с официалния печат на Народното събрание.",
       "",
@@ -2906,11 +2906,11 @@
       "",
       "## § 7.",
       "",
-      "(Изм. - ДВ, бр. 11 от 2024 г.) Започналите и незавършили до влизането в сила на закона производства се довършват по досегашния ред.",
+      "Започналите и незавършили до влизането в сила на закона производства се довършват по досегашния ред.",
       "",
       "## § 8.",
       "",
-      "(Изм. - ДВ, бр. 11 от 2024 г.) В срок до 5 години след влизането в сила на този закон директорът на Агенцията за държавна финансова инспекция извършва последваща оценка на въздействието на закона при условията и по реда, предвидени в Закона за нормативните актове.",
+      "В срок до 5 години след влизането в сила на този закон директорът на Агенцията за държавна финансова инспекция извършва последваща оценка на въздействието на закона при условията и по реда, предвидени в Закона за нормативните актове.",
       ""
     ]
   }
