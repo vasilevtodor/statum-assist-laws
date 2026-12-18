@@ -21,8 +21,20 @@
       "targetLawCodes": [
         "ZS"
       ],
-      "textSha256": "1d906a8d0f8072107d5819b6300e7452505258dc1cedd8f4501331a467fcd375",
+      "textSha256": "d43465add82f3aab2e731922ce1d41b41b12f34df9d7e1800acc313a3ff47b26",
       "path": "materials/99199808802.md"
+    },
+    {
+      "idMat": "99199808803",
+      "title": "Закон за изменение и допълнение на Закона за обезщетяване на собственици на одържавени имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOSOI"
+      ],
+      "textSha256": "5687f95ef3b5a91c5bd6b204416b9a4b45afe2c7eecf826f05b528eaf6fc9f9f",
+      "path": "materials/99199808803.md"
     }
   ]
 }

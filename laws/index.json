@@ -1510,6 +1510,16 @@
     "versionCount": 14
   },
   {
+    "code": "ZOSOI",
+    "bgCode": "ЗОСОИ",
+    "title": "Закон за обезщетяване на собственици на одържавени имоти",
+    "aliases": [
+      "Zakon Za Obezshtetyavane Na Sobstvenitsi Na Odarzhaveni Imoti"
+    ],
+    "latestDate": "2026-01-01",
+    "versionCount": 21
+  },
+  {
     "code": "ZOT",
     "bgCode": "ЗОТ",
     "title": "Закон за обществения транспорт",
@@ -2615,6 +2625,16 @@
     ],
     "latestDate": "2026-02-03",
     "versionCount": 14
+  },
+  {
+    "code": "ZZT",
+    "bgCode": "ЗЗТ",
+    "title": "Закон за защитените територии",
+    "aliases": [
+      "Zakon Za Zashtitenite Teritorii"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 33
   },
   {
     "code": "ZZTT",

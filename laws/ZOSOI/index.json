@@ -1,0 +1,195 @@
+{
+  "law_code": "ZOSOI",
+  "law_title": "Закон за обезщетяване на собственици на одържавени имоти",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1997-11-21",
+      "path": "versions/1997-11-21.md",
+      "published": "1997-11-18",
+      "issues": [
+        "107/1997"
+      ]
+    },
+    {
+      "date": "1998-04-24",
+      "path": "versions/1998-04-24.md",
+      "published": "1998-04-21",
+      "issues": [
+        "45/1998"
+      ],
+      "diff_from_prev": "diffs/1997-11-21_to_1998-04-24.diff"
+    },
+    {
+      "date": "1998-07-31",
+      "path": "versions/1998-07-31.md",
+      "published": "1998-07-31",
+      "issues": [
+        "88/1998"
+      ],
+      "diff_from_prev": "diffs/1998-04-24_to_1998-07-31.diff"
+    },
+    {
+      "date": "1998-11-17",
+      "path": "versions/1998-11-17.md",
+      "published": "1998-11-17",
+      "issues": [
+        "135/1998"
+      ],
+      "diff_from_prev": "diffs/1998-07-31_to_1998-11-17.diff"
+    },
+    {
+      "date": "1999-02-12",
+      "path": "versions/1999-02-12.md",
+      "published": "1999-02-12",
+      "issues": [
+        "12/1999"
+      ],
+      "diff_from_prev": "diffs/1998-11-17_to_1999-02-12.diff"
+    },
+    {
+      "date": "1999-02-15",
+      "path": "versions/1999-02-15.md",
+      "published": "1999-02-12",
+      "issues": [
+        "12/1999"
+      ],
+      "diff_from_prev": "diffs/1999-02-12_to_1999-02-15.diff"
+    },
+    {
+      "date": "1999-07-05",
+      "path": "versions/1999-07-05.md",
+      "published": "1999-03-05",
+      "issues": [
+        "20/1999"
+      ],
+      "diff_from_prev": "diffs/1999-02-15_to_1999-07-05.diff"
+    },
+    {
+      "date": "2000-02-01",
+      "path": "versions/2000-02-01.md",
+      "published": "2000-02-01",
+      "issues": [
+        "9/2000"
+      ],
+      "diff_from_prev": "diffs/1999-07-05_to_2000-02-01.diff"
+    },
+    {
+      "date": "2000-12-05",
+      "path": "versions/2000-12-05.md",
+      "published": "2000-12-05",
+      "issues": [
+        "99/2000"
+      ],
+      "diff_from_prev": "diffs/2000-02-01_to_2000-12-05.diff"
+    },
+    {
+      "date": "2001-03-19",
+      "path": "versions/2001-03-19.md",
+      "published": "2001-03-16",
+      "issues": [
+        "25/2001"
+      ],
+      "diff_from_prev": "diffs/2000-12-05_to_2001-03-19.diff"
+    },
+    {
+      "date": "2002-03-22",
+      "path": "versions/2002-03-22.md",
+      "published": "2002-03-19",
+      "issues": [
+        "28/2002"
+      ],
+      "diff_from_prev": "diffs/2001-03-19_to_2002-03-22.diff"
+    },
+    {
+      "date": "2002-04-30",
+      "path": "versions/2002-04-30.md",
+      "published": "2002-04-30",
+      "issues": [
+        "45/2002"
+      ],
+      "diff_from_prev": "diffs/2002-03-22_to_2002-04-30.diff"
+    },
+    {
+      "date": "2002-06-10",
+      "path": "versions/2002-06-10.md",
+      "published": "2002-05-10",
+      "issues": [
+        "47/2002"
+      ],
+      "diff_from_prev": "diffs/2002-04-30_to_2002-06-10.diff"
+    },
+    {
+      "date": "2004-01-01",
+      "path": "versions/2004-01-01.md",
+      "published": "2003-12-23",
+      "issues": [
+        "112/2003"
+      ],
+      "diff_from_prev": "diffs/2002-06-10_to_2004-01-01.diff"
+    },
+    {
+      "date": "2004-11-19",
+      "path": "versions/2004-11-19.md",
+      "published": "2004-11-16",
+      "issues": [
+        "101/2004"
+      ],
+      "diff_from_prev": "diffs/2004-01-01_to_2004-11-19.diff"
+    },
+    {
+      "date": "2006-03-24",
+      "path": "versions/2006-03-24.md",
+      "published": "2006-03-21",
+      "issues": [
+        "24/2006"
+      ],
+      "diff_from_prev": "diffs/2004-11-19_to_2006-03-24.diff"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "published": "2007-07-20",
+      "issues": [
+        "59/2007"
+      ],
+      "diff_from_prev": "diffs/2006-03-24_to_2008-03-01.diff"
+    },
+    {
+      "date": "2010-10-04",
+      "path": "versions/2010-10-04.md",
+      "published": "2010-10-01",
+      "issues": [
+        "77/2010"
+      ],
+      "diff_from_prev": "diffs/2008-03-01_to_2010-10-04.diff"
+    },
+    {
+      "date": "2015-08-14",
+      "path": "versions/2015-08-14.md",
+      "published": "2015-08-11",
+      "issues": [
+        "61/2015"
+      ],
+      "diff_from_prev": "diffs/2010-10-04_to_2015-08-14.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "published": "2018-09-18",
+      "issues": [
+        "77/2018"
+      ],
+      "diff_from_prev": "diffs/2015-08-14_to_2019-01-01.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "published": "2024-08-20",
+      "issues": [
+        "70/2024"
+      ],
+      "diff_from_prev": "diffs/2019-01-01_to_2026-01-01.diff"
+    }
+  ]
+}
