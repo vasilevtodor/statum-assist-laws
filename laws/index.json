@@ -87,6 +87,16 @@
     "versionCount": 22
   },
   {
+    "code": "ZA",
+    "bgCode": "ЗА",
+    "title": "Закон за адвокатурата",
+    "aliases": [
+      "Zakon Za Advokaturata"
+    ],
+    "latestDate": "2026-10-09",
+    "versionCount": 17
+  },
+  {
     "code": "ZAG11",
     "bgCode": "ЗАГ",
     "title": "Закон за амнистия от 2002 г.",
@@ -446,6 +456,16 @@
     "versionCount": 13
   },
   {
+    "code": "ZDOI",
+    "bgCode": "ЗДОИ",
+    "title": "Закон за достъп до обществена информация",
+    "aliases": [
+      "Zakon Za Dostap Do Obshtestvena Informatsiya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 26
+  },
+  {
     "code": "ZDP",
     "bgCode": "ЗДвП",
     "title": "ЗАКОН ЗА ДВИЖЕНИЕТО ПО ПЪТИЩАТА",
@@ -753,6 +773,16 @@
     "versionCount": 18
   },
   {
+    "code": "ZGVRSN",
+    "bgCode": "ЗГВРСН",
+    "title": "Закон за гарантираните вземания на работниците и служителите при несъстоятелност на работодателя",
+    "aliases": [
+      "Zakon Za Garantiranite Vzemaniya Na Rabotnitsite I Sluzhitelite Pri Nesastoyatelnost Na Rabotodatelya"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 16
+  },
+  {
     "code": "ZH",
     "bgCode": "ЗХ",
     "title": "Закон за хазарта",
@@ -901,6 +931,16 @@
     ],
     "latestDate": "2026-06-19",
     "versionCount": 15
+  },
+  {
+    "code": "ZK3",
+    "bgCode": "ЗКооп",
+    "title": "Закон за кооперациите",
+    "aliases": [
+      "Zakon Za Kooperatsiite"
+    ],
+    "latestDate": "2018-05-22",
+    "versionCount": 14
   },
   {
     "code": "ZKAIIP",
@@ -1118,6 +1158,16 @@
     "versionCount": 3
   },
   {
+    "code": "ZMSP",
+    "bgCode": "ЗМСП",
+    "title": "Закон за малките и средните предприятия",
+    "aliases": [
+      "Zakon Za Malkite I Srednite Predpriyatiya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 17
+  },
+  {
     "code": "ZMVR",
     "bgCode": "ЗМВР",
     "title": "Закон за министерството на вътрешните работи",
@@ -1146,6 +1196,16 @@
     ],
     "latestDate": "2026-06-19",
     "versionCount": 16
+  },
+  {
+    "code": "ZNAP",
+    "bgCode": "ЗНАП",
+    "title": "Закон за Националната агенция за приходите",
+    "aliases": [
+      "Zakon Za Natsionalnata Agentsiya Za Prihodite"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 38
   },
   {
     "code": "ZNFL",
@@ -1238,6 +1298,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZNZ",
+    "bgCode": "ЗНЗ",
+    "title": "Закон за насърчаване на заетостта",
+    "aliases": [
+      "Zakon Za Nasarchavane Na Zaetostta"
+    ],
+    "latestDate": "2025-03-27",
+    "versionCount": 57
+  },
+  {
     "code": "ZO",
     "bgCode": "ЗО",
     "title": "Закон за омбудсмана",
@@ -1316,6 +1386,16 @@
     ],
     "latestDate": "2026-06-19",
     "versionCount": 2
+  },
+  {
+    "code": "ZOIK",
+    "bgCode": "ЗОИК",
+    "title": "Закон за ограничаване изменението на климата",
+    "aliases": [
+      "Zakon Za Ogranichavane Izmenenieto Na Klimata"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 29
   },
   {
     "code": "ZOKRBP",
@@ -1408,6 +1488,16 @@
     ],
     "latestDate": "2026-04-15",
     "versionCount": 1
+  },
+  {
+    "code": "ZOZ",
+    "bgCode": "ЗОЗ",
+    "title": "Закон за особените залози",
+    "aliases": [
+      "Zakon Za Osobenite Zalozi"
+    ],
+    "latestDate": "2026-07-07",
+    "versionCount": 31
   },
   {
     "code": "ZP",
@@ -1914,6 +2004,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZSP2",
+    "bgCode": "ЗСПод",
+    "title": "Закон за социално подпомагане",
+    "aliases": [
+      "Zakon Za Sotsialno Podpomagane"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 38
+  },
+  {
     "code": "ZSPIRP",
     "bgCode": "ЗСПИРП",
     "title": "Закон за събирането на приходи и извършването на разходи през 2025 г. до приемането на закона за държавния бюджет на република България за 2025 г., закона за бюджета на държавното обществено осигуряване за 2025 г. и закона за бюджета на националната здравноосигурителна каса за 2025 г.",
@@ -2125,6 +2225,16 @@
     "versionCount": 24
   },
   {
+    "code": "ZUSEFS",
+    "bgCode": "ЗУСЕФСУ",
+    "title": "Закон за управление на средствата от Европейските фондове при споделено управление",
+    "aliases": [
+      "Zakon Za Upravlenie Na Sredstvata Ot Evropeyskite Fondove Pri Spodeleno Upravlenie (zagl. Izm. - Dv, Br. 51 Ot 2022 G., V Sila Ot 01.07.2022 G.)"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 18
+  },
+  {
     "code": "ZUT",
     "bgCode": "ЗУТ",
     "title": "Закон за устройство на територията",
@@ -2221,6 +2331,16 @@
     ],
     "latestDate": "2026-06-05",
     "versionCount": 12
+  },
+  {
+    "code": "ZVSGZG",
+    "bgCode": "ЗВСГЗГ",
+    "title": "Закон за възстановяване на собствеността върху горите и земите от горския фонд",
+    "aliases": [
+      "Zakon Za Vazstanovyavane Na Sobstvenostta Varhu Gorite I Zemite Ot Gorskiya Fond"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 27
   },
   {
     "code": "ZVSN",
