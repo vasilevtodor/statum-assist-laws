@@ -1,0 +1,132 @@
+{
+  "law_code": "ZEZ",
+  "law_title": "Закон за експортното застраховане",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1998-06-01",
+      "path": "versions/1998-06-01.md",
+      "published": "1998-05-29",
+      "issues": [
+        "61/1998"
+      ]
+    },
+    {
+      "date": "2002-01-01",
+      "path": "versions/2002-01-01.md",
+      "published": "2001-12-29",
+      "issues": [
+        "112/2001"
+      ],
+      "diff_from_prev": "diffs/1998-06-01_to_2002-01-01.diff"
+    },
+    {
+      "date": "2004-10-18",
+      "path": "versions/2004-10-18.md",
+      "published": "2004-10-15",
+      "issues": [
+        "92/2004"
+      ],
+      "diff_from_prev": "diffs/2002-01-01_to_2004-10-18.diff"
+    },
+    {
+      "date": "2006-01-01",
+      "path": "versions/2006-01-01.md",
+      "published": "2005-12-23",
+      "issues": [
+        "103/2005"
+      ],
+      "diff_from_prev": "diffs/2004-10-18_to_2006-01-01.diff"
+    },
+    {
+      "date": "2007-05-25",
+      "path": "versions/2007-05-25.md",
+      "published": "2007-05-22",
+      "issues": [
+        "41/2007"
+      ],
+      "diff_from_prev": "diffs/2006-01-01_to_2007-05-25.diff"
+    },
+    {
+      "date": "2008-04-07",
+      "path": "versions/2008-04-07.md",
+      "published": "2008-04-04",
+      "issues": [
+        "36/2008"
+      ],
+      "diff_from_prev": "diffs/2007-05-25_to_2008-04-07.diff"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "published": "2009-10-16",
+      "issues": [
+        "82/2009"
+      ],
+      "diff_from_prev": "diffs/2008-04-07_to_2009-10-16.diff"
+    },
+    {
+      "date": "2012-10-29",
+      "path": "versions/2012-10-29.md",
+      "published": "2012-10-26",
+      "issues": [
+        "82/2012"
+      ],
+      "diff_from_prev": "diffs/2009-10-16_to_2012-10-29.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ],
+      "diff_from_prev": "diffs/2012-10-29_to_2014-01-01.diff"
+    },
+    {
+      "date": "2015-02-23",
+      "path": "versions/2015-02-23.md",
+      "published": "2015-02-20",
+      "issues": [
+        "14/2015"
+      ],
+      "diff_from_prev": "diffs/2014-01-01_to_2015-02-23.diff"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "published": "2017-07-18",
+      "issues": [
+        "58/2017"
+      ],
+      "diff_from_prev": "diffs/2015-02-23_to_2017-07-18.diff"
+    },
+    {
+      "date": "2018-12-04",
+      "path": "versions/2018-12-04.md",
+      "published": "2018-12-04",
+      "issues": [
+        "100/2018"
+      ],
+      "diff_from_prev": "diffs/2017-07-18_to_2018-12-04.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "published": "2024-05-10",
+      "issues": [
+        "41/2024"
+      ],
+      "diff_from_prev": "diffs/2018-12-04_to_2024-05-10.diff"
+    },
+    {
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ],
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff"
+    }
+  ]
+}

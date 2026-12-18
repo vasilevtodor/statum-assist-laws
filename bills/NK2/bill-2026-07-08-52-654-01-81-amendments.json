@@ -109,7 +109,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-17T14:49:09.872Z",
+    "validatedAt": "2026-12-18T17:19:50.023Z",
     "totalOperations": 27,
     "appliedOperations": 25,
     "skippedOperations": [],
@@ -759,8 +759,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "c5079207e3d58d7f88b61d67ec47a7f01203235f9ee13e8e61a480b3e9ecacdd",
-      "afterHash": "a79106fc7ecced9584bf232c715a82271a3966f3b885f7ea115a47f4ad05373a",
+      "beforeHash": "16d320788d34ea75db22c101c7b2455a85d523fc9ba830f90a2f4a5001573396",
+      "afterHash": "bcb18a141036ec73ab8bfb7f01649422397102965bf5eadf57f4fc08cbd8a854",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -793,8 +793,8 @@
       "quotes": [
         "(2) Шест месеца след изпращането на доклада по ал. 1 в прокуратурата, директорът на\nАгенцията за държавна финансова инспекция изпълнява задължението по чл. 17, ал. 6 в\nслучаите, когато инспекцията е осъществена спрямо лица по чл. 4, т.1 и т.2, като не се\nприлагат ограниченията по чл. 198 от Наказателно-процесуалния кодекс. Срокът по\nпредходното изречение може да бъде удължен еднократно с три месеца по искане на\nпрокурор."
       ],
-      "beforeHash": "a79106fc7ecced9584bf232c715a82271a3966f3b885f7ea115a47f4ad05373a",
-      "afterHash": "152426a05a16b7c6fe3828af6b15811537585824311d34850e338577ee666abf",
+      "beforeHash": "bcb18a141036ec73ab8bfb7f01649422397102965bf5eadf57f4fc08cbd8a854",
+      "afterHash": "da962cda10cd8b1c5e8af781afb9f8ca76e35014c33189802804acc2eba9833a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
