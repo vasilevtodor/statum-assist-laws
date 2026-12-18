@@ -1,8 +1,10 @@
 {
   "idMat": "99200104115",
-  "title": "Закон за ратифициране на Изменението на Споразумението за опазване на прилепите в Европа",
+  "title": "Закон за рибарството и аквакултурите",
   "issuer": "Народно събрание",
   "kind": "law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": []
+  "targetLawCodes": [],
+  "textSha256": "720d2931a826bec958ae28d3c520b3acdddcd6ef4bfcdb0b62ee0c5bce97f9aa",
+  "path": "materials/99200104115.md"
 }
