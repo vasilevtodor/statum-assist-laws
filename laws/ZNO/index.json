@@ -14,29 +14,29 @@
     {
       "date": "2010-07-02",
       "path": "versions/2010-07-02.md",
-      "diff_from_prev": "diffs/2008-12-14_to_2010-07-02.diff",
       "published": "2010-06-29",
       "issues": [
         "49/2010"
-      ]
+      ],
+      "diff_from_prev": "diffs/2008-12-14_to_2010-07-02.diff"
     },
     {
       "date": "2010-08-13",
       "path": "versions/2010-08-13.md",
-      "diff_from_prev": "diffs/2010-07-02_to_2010-08-13.diff",
       "published": "2010-08-10",
       "issues": [
         "62/2010"
-      ]
+      ],
+      "diff_from_prev": "diffs/2010-07-02_to_2010-08-13.diff"
     },
     {
       "date": "2011-04-10",
       "path": "versions/2011-04-10.md",
-      "diff_from_prev": "diffs/2010-08-13_to_2011-04-10.diff",
       "published": "2011-03-08",
       "issues": [
         "19/2011"
-      ]
+      ],
+      "diff_from_prev": "diffs/2010-08-13_to_2011-04-10.diff"
     }
   ]
 }

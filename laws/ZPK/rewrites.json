@@ -46,5 +46,13 @@
   {
     "date": "2026-08-07",
     "reason": "Rebuilt: the letter „й“ the act prints in a list of the points of a regulation („букви „в“ – „ж“, „и“, „й“, „о“ и „п““) is read as „й“, not „и“."
+  },
+  {
+    "date": "2026-03-13",
+    "reason": "Rebuilt: a unit an act writes anew is noted as the act says: „изм.“ for „… се изменя така“, „изм. и доп.“ for „… се изменя и допълва така“, not by the words it added or took out."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Rebuilt: a unit an act writes anew is noted as the act says: „изм.“ for „… се изменя така“, „изм. и доп.“ for „… се изменя и допълва така“, not by the words it added or took out."
   }
 ]

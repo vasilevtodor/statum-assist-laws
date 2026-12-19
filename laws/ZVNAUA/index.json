@@ -14,29 +14,29 @@
     {
       "date": "2011-03-08",
       "path": "versions/2011-03-08.md",
-      "diff_from_prev": "diffs/2011-01-01_to_2011-03-08.diff",
       "published": "2011-03-08",
       "issues": [
         "19/2011"
-      ]
+      ],
+      "diff_from_prev": "diffs/2011-01-01_to_2011-03-08.diff"
     },
     {
       "date": "2019-01-01",
       "path": "versions/2019-01-01.md",
-      "diff_from_prev": "diffs/2011-03-08_to_2019-01-01.diff",
       "published": "2018-11-27",
       "issues": [
         "98/2018"
-      ]
+      ],
+      "diff_from_prev": "diffs/2011-03-08_to_2019-01-01.diff"
     },
     {
       "date": "2019-01-07",
       "path": "versions/2019-01-07.md",
-      "diff_from_prev": "diffs/2019-01-01_to_2019-01-07.diff",
       "published": "2018-11-27",
       "issues": [
         "98/2018"
-      ]
+      ],
+      "diff_from_prev": "diffs/2019-01-01_to_2019-01-07.diff"
     }
   ]
 }
