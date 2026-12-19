@@ -88,7 +88,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-17T14:49:06.544Z",
+    "validatedAt": "2026-12-19T06:33:43.302Z",
     "totalOperations": 140,
     "appliedOperations": 140,
     "skippedOperations": [],
@@ -5120,8 +5120,8 @@
       "quotes": [
         "Искането за използване на специални разузнавателни средства за престъпления, осъществени от главния прокурор или негов заместник, включително в случаите по ал. 4, се подава от прокурора за разследване на престъпления, извършени от главния прокурор."
       ],
-      "beforeHash": "4c1432efaa72994126d8b7fa972ac23b8f2789599f1b8ba14d57c3ae364f4454",
-      "afterHash": "6d9976762bea2099b10fb6995926612fb25cc1941947509f7518c6fe55d6f7e8",
+      "beforeHash": "7d66da38e0f0c8af177e8dc3b8555b456c5100796a8b0d645d827495b6b122bd",
+      "afterHash": "2988cefd279340fcade323bc8e7b43db60daf6d5165d0a6d76cca2715b1c0a9f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5165,8 +5165,8 @@
       "lastOccurrence": true,
       "commaJoin": true,
       "quotes": [],
-      "beforeHash": "6d9976762bea2099b10fb6995926612fb25cc1941947509f7518c6fe55d6f7e8",
-      "afterHash": "23a92409fe271d26918e3eb2924309cd29298120a6bde105e5f9cea5945ce4bd",
+      "beforeHash": "2988cefd279340fcade323bc8e7b43db60daf6d5165d0a6d76cca2715b1c0a9f",
+      "afterHash": "4563ebd6ab1ada18cd1bf17e4c4a5fed10330afcf2d703708d4991914986df93",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5211,8 +5211,8 @@
       "quotes": [
         "главния прокурор или негов заместник"
       ],
-      "beforeHash": "23a92409fe271d26918e3eb2924309cd29298120a6bde105e5f9cea5945ce4bd",
-      "afterHash": "8ca5d315267b1ee6de9814e456c221641e3cdf38e4063b99ded787b6bf4f1133",
+      "beforeHash": "4563ebd6ab1ada18cd1bf17e4c4a5fed10330afcf2d703708d4991914986df93",
+      "afterHash": "2d8495616e12d9d5ae37ab4ad2c70d8d5a145f54e138fe180fbe3c9ccf4d2009",
       "matchCount": 1,
       "display": {
         "contextBefore": [

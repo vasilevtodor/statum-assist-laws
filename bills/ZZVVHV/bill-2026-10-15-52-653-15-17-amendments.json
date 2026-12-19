@@ -40,7 +40,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-17T09:59:03.721Z",
+    "validatedAt": "2026-12-19T06:34:10.103Z",
     "totalOperations": 137,
     "appliedOperations": 137,
     "skippedOperations": []
@@ -72,8 +72,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "3ab5b8126c8019242cc9606d18dd7f27e6207f0576507c5b6a71e09348f1be0b",
-      "afterHash": "66a50c253bd38086981b5db3ddf9ca67ba32bf914eb16e6bed5fb5d42c54b02f",
+      "beforeHash": "6855c6ffd81fe45933f752ecb94061d85f4322b7b1f0d67729865ac4cf60c873",
+      "afterHash": "1d5fe7fc6be3fb6765a255029bf969318b2f518b98e7be3209ff67ee8d4149f6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -116,8 +116,8 @@
       "quotes": [
         "11"
       ],
-      "beforeHash": "66a50c253bd38086981b5db3ddf9ca67ba32bf914eb16e6bed5fb5d42c54b02f",
-      "afterHash": "d70c0a5710570aef56847a615d05add502a8336dcc5f9ab7e19d2234ae46ea39",
+      "beforeHash": "1d5fe7fc6be3fb6765a255029bf969318b2f518b98e7be3209ff67ee8d4149f6",
+      "afterHash": "087a89275b387d7327cdf6f0494b944632dd91d12aa8ff0188b43c246824384a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -162,8 +162,8 @@
       "quotes": [
         "д) Регламент (ЕС) № 2019/1021 на Европейския парламент и на Съвета от 20 юни 2019 година относно устойчивите органични замърсители (ОВ, L 169/45 от 25 юни 2019 г.), наричан по-нататък „Регламент (ЕС) № 2019/1021;“."
       ],
-      "beforeHash": "d70c0a5710570aef56847a615d05add502a8336dcc5f9ab7e19d2234ae46ea39",
-      "afterHash": "f61e9f83240fe134c84e5bf882bf8e89058b6f1a8aca4afd608296aa01aeb981",
+      "beforeHash": "087a89275b387d7327cdf6f0494b944632dd91d12aa8ff0188b43c246824384a",
+      "afterHash": "98a1900cd002dded2ac5ed1e3aeb94ca4b8c089c0f071c8b8572ac5787b6ad0c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -202,8 +202,8 @@
       "quotes": [
         "и) Регламент (ЕС) № 2019/1148 на Европейския парламент и на Съвета от 20 юни 2019 година за предлагането на пазара и употребата на прекурсори на взривни вещества, за изменение на Регламент (ЕО) № 1907/2006 и за отмяна на Регламент (ЕС) № 98/2013 (ОВ, L 186/1 от 11 юли 2019 г.), наричан по-нататък „Регламент (ЕС) № 2019/1148“;"
       ],
-      "beforeHash": "f61e9f83240fe134c84e5bf882bf8e89058b6f1a8aca4afd608296aa01aeb981",
-      "afterHash": "920d468e6b5a54abbea85343c9980bbb46072524c7d56acc6ed84c510e6dbc1c",
+      "beforeHash": "98a1900cd002dded2ac5ed1e3aeb94ca4b8c089c0f071c8b8572ac5787b6ad0c",
+      "afterHash": "ca19aa41f048254ab2b5c93a6710c618765bc2c994383de1c955156a9dab5929",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -242,8 +242,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "920d468e6b5a54abbea85343c9980bbb46072524c7d56acc6ed84c510e6dbc1c",
-      "afterHash": "e73fb56856a1b24cc8876f99f74d4c89334de5e4e967532136a6534d1bf8b5cc",
+      "beforeHash": "ca19aa41f048254ab2b5c93a6710c618765bc2c994383de1c955156a9dab5929",
+      "afterHash": "d13e1532cad2f850aa422fee4bd17a3ddafa7dfe9d49162dd5c98e8118ce8a7e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -289,8 +289,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "e73fb56856a1b24cc8876f99f74d4c89334de5e4e967532136a6534d1bf8b5cc",
-      "afterHash": "fa658b4ed5698efe4ba1cf1cab8ee559b2df6551ee4c87cba02c7cbca91bb4f0",
+      "beforeHash": "d13e1532cad2f850aa422fee4bd17a3ddafa7dfe9d49162dd5c98e8118ce8a7e",
+      "afterHash": "a19f9a2e60879d1f7e2409086ebcbde205681d780d303fe55c8f900a7ba5eef5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -333,8 +333,8 @@
       "quotes": [
         "чл. 1, 3 – 5, чл. 7 – 9 и чл. 10 (7)"
       ],
-      "beforeHash": "fa658b4ed5698efe4ba1cf1cab8ee559b2df6551ee4c87cba02c7cbca91bb4f0",
-      "afterHash": "31e51d4ee2c75b604f78a6b9d3d8b3749473e96d8908c6b02fa6d32555702524",
+      "beforeHash": "a19f9a2e60879d1f7e2409086ebcbde205681d780d303fe55c8f900a7ba5eef5",
+      "afterHash": "298a503851a408503c98d1ea6c44bae69dc552f7d8e34bd1b67109c3576d7261",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -375,8 +375,8 @@
       "quotes": [
         "чл. 10 (1) до (6) от същия регламент относно употребата на денталната амалгама"
       ],
-      "beforeHash": "31e51d4ee2c75b604f78a6b9d3d8b3749473e96d8908c6b02fa6d32555702524",
-      "afterHash": "e173fdc4aac38abac181a0a765985c6c41be8e4fdaae1b3fc2d784d9269f3be2",
+      "beforeHash": "298a503851a408503c98d1ea6c44bae69dc552f7d8e34bd1b67109c3576d7261",
+      "afterHash": "9fde0a6d35f3a1bc5223a0da24661c965c327b925b92cbac1bd958f3a91c3386",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -417,8 +417,8 @@
       "quotes": [
         "с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "e173fdc4aac38abac181a0a765985c6c41be8e4fdaae1b3fc2d784d9269f3be2",
-      "afterHash": "a18f69017a7e7237abe15a434be432ddbdd138f70b1d79278327add1c55dbd98",
+      "beforeHash": "9fde0a6d35f3a1bc5223a0da24661c965c327b925b92cbac1bd958f3a91c3386",
+      "afterHash": "a7d9244b4b5f58aed9da027dfd0dc7f1cc3388432fb4b5a2325c3a7376920a42",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -444,8 +444,8 @@
       "quotes": [
         "мерките относно"
       ],
-      "beforeHash": "a18f69017a7e7237abe15a434be432ddbdd138f70b1d79278327add1c55dbd98",
-      "afterHash": "1bc20975ccc3584429da95069cb0052a2d2625d88245a637ec4ecd5e5af3c7de",
+      "beforeHash": "a7d9244b4b5f58aed9da027dfd0dc7f1cc3388432fb4b5a2325c3a7376920a42",
+      "afterHash": "c306e16913c32a0a19203404d527d10d2f06ad6ce4df43559f979377b619b49d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -477,8 +477,8 @@
       "quotes": [
         "Чл. 6а. Вносителите и производителите на дентална амалгама докладват на\nИзпълнителната агенция по лекарствата до 31 май на всяка календарна година\nколичеството дентална амалгама, внесено или произведено през предходната календарна\nгодина, в съответствие с чл. 10 (7) на Регламент (ЕС) 2017/852."
       ],
-      "beforeHash": "1bc20975ccc3584429da95069cb0052a2d2625d88245a637ec4ecd5e5af3c7de",
-      "afterHash": "b3c7f62a5d56475d92bf99db208836965409b1d36956c0da91be9ad23c2e5b70",
+      "beforeHash": "c306e16913c32a0a19203404d527d10d2f06ad6ce4df43559f979377b619b49d",
+      "afterHash": "f428a8d00a6e21ffc7c90eed68a3be2f198b187d9af43cb33dadefac986d9bfe",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -502,8 +502,8 @@
       "newText": "",
       "description": "Отменя чл. 7в",
       "quotes": [],
-      "beforeHash": "b3c7f62a5d56475d92bf99db208836965409b1d36956c0da91be9ad23c2e5b70",
-      "afterHash": "55f2de2c9e23218b7a6a86934165a062fc62baf0dbf25a395b2288c2a0f5f82c",
+      "beforeHash": "f428a8d00a6e21ffc7c90eed68a3be2f198b187d9af43cb33dadefac986d9bfe",
+      "afterHash": "4b8083bfbd329e2368ce58374d9380400ad294f006adb2a8d24a2553468c8473",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -534,8 +534,8 @@
       "quotes": [
         "Чл. 7е. Министърът на здравеопазването предоставя на министъра на околната среда\nи водите или на оправомощено от него длъжностно лице информация за целите на\nдокладването по чл. 18 от Регламент (ЕС) 2017/852, в т.ч. обобщена информация относно\nздравните аспекти, свързани с употребата на живак и живачни съединения."
       ],
-      "beforeHash": "55f2de2c9e23218b7a6a86934165a062fc62baf0dbf25a395b2288c2a0f5f82c",
-      "afterHash": "e76303ef4995ca5ecd6a30aa3953e94e6966f513d7e809d4e3611986cb6de067",
+      "beforeHash": "4b8083bfbd329e2368ce58374d9380400ad294f006adb2a8d24a2553468c8473",
+      "afterHash": "c00e7f04d58c22554dbacf8f00793418ba6069644719cbf49f7d649faad65502",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -572,8 +572,8 @@
       "quotes": [
         "чл. 55 (2)"
       ],
-      "beforeHash": "e76303ef4995ca5ecd6a30aa3953e94e6966f513d7e809d4e3611986cb6de067",
-      "afterHash": "40f2749afe98bdcff45f2d94d0a8bbf15284745901dd2d22beda584dd389e2b3",
+      "beforeHash": "c00e7f04d58c22554dbacf8f00793418ba6069644719cbf49f7d649faad65502",
+      "afterHash": "ded440e65ea7aa24da909cc70d2286f47fe6782bf2ca4d304b67d6e6f8fdd64f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -622,8 +622,8 @@
       "quotes": [
         "за отказ или"
       ],
-      "beforeHash": "40f2749afe98bdcff45f2d94d0a8bbf15284745901dd2d22beda584dd389e2b3",
-      "afterHash": "13c60a8e324253e69d4506cfe3086a7c9a5bae6fa05b74a4f14284e39f9ca22e",
+      "beforeHash": "ded440e65ea7aa24da909cc70d2286f47fe6782bf2ca4d304b67d6e6f8fdd64f",
+      "afterHash": "25018e5555ee020ebedecbbf87cddc76941fb70c3d505baf8a90a2b28b1d8688",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -668,8 +668,8 @@
       "quotes": [
         "19. издаване на временно разрешение или за отказ по чл. 18к, ал. 7 или за\nпрекратяване на процедурата по чл. 18к, ал. 6."
       ],
-      "beforeHash": "13c60a8e324253e69d4506cfe3086a7c9a5bae6fa05b74a4f14284e39f9ca22e",
-      "afterHash": "2aac9436c00148ec77ca990fe3f257f97b8d9a745e21ec0ecd87a016929290cd",
+      "beforeHash": "25018e5555ee020ebedecbbf87cddc76941fb70c3d505baf8a90a2b28b1d8688",
+      "afterHash": "21caed826196ec7fb24351e6f8aa5c70cc7daa6ab573f7347d900b4941dbd1c9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -714,8 +714,8 @@
       "quotes": [
         "Закона за търговския\nрегистър и регистъра на юридическите лица с нестопанска цел"
       ],
-      "beforeHash": "2aac9436c00148ec77ca990fe3f257f97b8d9a745e21ec0ecd87a016929290cd",
-      "afterHash": "9a1379f000ceb519d4322cb790dd1f628fa65c1c327c073d88a6f22746cb5b76",
+      "beforeHash": "21caed826196ec7fb24351e6f8aa5c70cc7daa6ab573f7347d900b4941dbd1c9",
+      "afterHash": "95b7e80144c8edc7e5fb1fa5b6320ec2452bb8c895f18f405b74171c1c65193b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -758,8 +758,8 @@
       "quotes": [
         "5. писмо за достъп до данните, когато заявителят не е производител на\nбиоцида/групата биоциди;"
       ],
-      "beforeHash": "9a1379f000ceb519d4322cb790dd1f628fa65c1c327c073d88a6f22746cb5b76",
-      "afterHash": "5ba7deb029e395aec05bd2a1d5e53305ee695d2abcada8239c519fce8e2d7b2f",
+      "beforeHash": "95b7e80144c8edc7e5fb1fa5b6320ec2452bb8c895f18f405b74171c1c65193b",
+      "afterHash": "f13ce130a891de3bd7c6496f8f72b9e1dcec00f258646af82a8c83ebfed06976",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -799,8 +799,8 @@
       "quotes": [
         "или прави мотивиран отказ"
       ],
-      "beforeHash": "5ba7deb029e395aec05bd2a1d5e53305ee695d2abcada8239c519fce8e2d7b2f",
-      "afterHash": "54d7c7218d27a3a1a2aa130241a997934aa71ebb5ef66d09247fd0a94c5525c8",
+      "beforeHash": "f13ce130a891de3bd7c6496f8f72b9e1dcec00f258646af82a8c83ebfed06976",
+      "afterHash": "65183faa5696cce3592dbc59c83c033e38d4121ae4bf4b88742e99976c8e8113",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -838,8 +838,8 @@
       "quotes": [
         "5. промяна на срока на годност на биоцида/групата биоциди."
       ],
-      "beforeHash": "54d7c7218d27a3a1a2aa130241a997934aa71ebb5ef66d09247fd0a94c5525c8",
-      "afterHash": "0c71f4a37bbcbe238054a9b4b5799bc6818a457616f32b562e3d50d757c10fd2",
+      "beforeHash": "65183faa5696cce3592dbc59c83c033e38d4121ae4bf4b88742e99976c8e8113",
+      "afterHash": "127d598f29b2e3ecf715cd32a1437149de1ab4cb19d792edf706fa644bac4318",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -878,8 +878,8 @@
       "quotes": [
         "(5) При промяна на обстоятелствата по ал. 1, т. 1, 3, 4 или 5 лицата, които\nпредоставят на пазара биоцида, подават заявление за промяна в срок до 30 дни след\nнастъпване на промяната."
       ],
-      "beforeHash": "0c71f4a37bbcbe238054a9b4b5799bc6818a457616f32b562e3d50d757c10fd2",
-      "afterHash": "2fdafbf3d0711319c1b9137d7aa1dd6b28e56ccc9d992781b85373ef19665ad9",
+      "beforeHash": "127d598f29b2e3ecf715cd32a1437149de1ab4cb19d792edf706fa644bac4318",
+      "afterHash": "0a97915dd5d127e10915004375d7bcdb280d8efc2d70d2fa6a1730032cd31c75",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -906,8 +906,8 @@
       "newText": "",
       "description": "Отменя чл. 18д, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "2fdafbf3d0711319c1b9137d7aa1dd6b28e56ccc9d992781b85373ef19665ad9",
-      "afterHash": "89c493c0d2d92f04ee8b57e15adf124c83360b4292601f70064aa5f39131b89b",
+      "beforeHash": "0a97915dd5d127e10915004375d7bcdb280d8efc2d70d2fa6a1730032cd31c75",
+      "afterHash": "e0dbae6ea30978fa85065c33745f8570f9da4db8e9276aa1bed9ed180fe7aa1d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -945,8 +945,8 @@
       "quotes": [
         "т. 1"
       ],
-      "beforeHash": "89c493c0d2d92f04ee8b57e15adf124c83360b4292601f70064aa5f39131b89b",
-      "afterHash": "1535925ef31351fc4b9afcf3beecc95f6c8ccd8877cc230d78a12cd138613fdb",
+      "beforeHash": "e0dbae6ea30978fa85065c33745f8570f9da4db8e9276aa1bed9ed180fe7aa1d",
+      "afterHash": "74d829d892826a870031b6276168dd12883ae7b9d4bbb8b99e40806ab694a77e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -986,8 +986,8 @@
       "quotes": [
         "от министъра на\nздравеопазването биоциди по глава четвърта"
       ],
-      "beforeHash": "1535925ef31351fc4b9afcf3beecc95f6c8ccd8877cc230d78a12cd138613fdb",
-      "afterHash": "7a36d7621de36aaf8a849cf7b128725b8406cc8fc3323b6cdd081d631ed6b3b7",
+      "beforeHash": "74d829d892826a870031b6276168dd12883ae7b9d4bbb8b99e40806ab694a77e",
+      "afterHash": "728add48ed5e72deaecddd5d453f91566eb889f181121fd6220f2148d63b14c1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1032,8 +1032,8 @@
       "quotes": [
         "и информация за разрешение на Съюза по чл. 44 (5) от\nРегламент (ЕС) № 528/2012, в случай че такова е предоставено"
       ],
-      "beforeHash": "7a36d7621de36aaf8a849cf7b128725b8406cc8fc3323b6cdd081d631ed6b3b7",
-      "afterHash": "db8d7f911f6fd41701d3674c71e54960513592d744e18798a058451a3687e728",
+      "beforeHash": "728add48ed5e72deaecddd5d453f91566eb889f181121fd6220f2148d63b14c1",
+      "afterHash": "2dd7dc74d88d763c6a1b71ae085e0b873c6e3a978eb8c71f5633311639e28b88",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1075,8 +1075,8 @@
       "quotes": [
         "9. разрешени опаковки;"
       ],
-      "beforeHash": "db8d7f911f6fd41701d3674c71e54960513592d744e18798a058451a3687e728",
-      "afterHash": "2a8e6fd6f9bbea4475782840585aef744b5995bc8c8ba9f28dbc94339a285812",
+      "beforeHash": "2dd7dc74d88d763c6a1b71ae085e0b873c6e3a978eb8c71f5633311639e28b88",
+      "afterHash": "9c2dcd2a4616b61ecf3a7cce033421e261258c34064c09673de8212e7ca829d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1118,8 +1118,8 @@
       "quotes": [
         "10. основание за издаване на разрешението – по реда на Регламент (ЕС) № 528/2012, по чл. 18в, ал. 5 или по чл. 18к, ал. 1, т. 1 или 2;"
       ],
-      "beforeHash": "2a8e6fd6f9bbea4475782840585aef744b5995bc8c8ba9f28dbc94339a285812",
-      "afterHash": "73c9cae55988df07ac29c6c1bc0a3af6b2f630a25a5a301af75e2bfcb8e2d05a",
+      "beforeHash": "9c2dcd2a4616b61ecf3a7cce033421e261258c34064c09673de8212e7ca829d8",
+      "afterHash": "1b2fd1d1930c1c28ce7f80e792adaae0585695d7b9e18124f0f135f00ee051c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1161,8 +1161,8 @@
       "quotes": [
         "т. 1 – 7 и т. 9"
       ],
-      "beforeHash": "73c9cae55988df07ac29c6c1bc0a3af6b2f630a25a5a301af75e2bfcb8e2d05a",
-      "afterHash": "e348113fc015881ac4c2ca7e1ec7030d348f93a80aadc1501e01f318754de093",
+      "beforeHash": "1b2fd1d1930c1c28ce7f80e792adaae0585695d7b9e18124f0f135f00ee051c6",
+      "afterHash": "7f232f12b71e15858e15db5f488189ca5f1eac6455277b34c412e0ca9af0cf1b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1204,8 +1204,8 @@
       "quotes": [
         "Чл. 18к. (1) При възникване на непосредствена опасност за човека и/или околната среда, която не може да бъде ограничена по друг начин, министърът на здравеопазването по изключение може да разреши предоставяне на пазара на биоцид, който не отговаря на изискванията на глава четвърта, за ограничена и контролирана употреба за срок, не по-дълъг от 180 дни:\n1. по чл. 55 (2) от Регламент (ЕС) № 528/2012;\n2. по чл. 18.\n(2) За издаване на разрешение по ал. 1 лицето, което пуска на пазара биоцида, или негов представител подава в Министерството на здравеопазването заявление на български език, съдържащо данни за единния идентификационен код по чл. 23 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел или документ за еквивалентна регистрация по смисъла на законодателството на държава-членка на Европейския съюз, или по законодателството на друга държава-страна по Споразумението за Европейското икономическо пространство, към което прилага:\n1. проект на етикет на биоцида на български език, изготвен съгласно изискванията на чл. 69 от Регламент (ЕС) № 528/2012;\n2. информационен лист за безопасност на биоцида на български език съгласно изискванията на Приложение II на Регламент (ЕО) № 1907/2006 (REACH);\n3. данни за пълен количествен и качествен състав на биоцида;\n4. данни за произхода на активното вещество;\n5. информационни листове за безопасност на всички вещества, включени в състава на биоцида;\n6. копия на протоколи от изпитвания, съдържащи данни за ефективност и резистентност, и/или литературни данни;\n7. подробни данни за начина на употреба на биоцида и за областта на приложение;\n8. данни за вид, вместимост и материал на опаковките;\n9. документ за платена държавна такса по чл. 19, ал. 1, т. 20.\n(3) Документите по ал. 2 се подават в един екземпляр на хартия и три отделни електронни копия.\n(4) В 10-дневен срок от датата на постъпване на документите по ал. 2 се проверява пълнотата на данните в тях.\n(5) При констатиране на непълноти в представените документи министърът на здравеопазването уведомява заявителя и определя срок за отстраняването им.\n(6) Когато заявителят не отстрани всички констатирани непълноти в документите в срока по ал. 5, процедурата по издаване на разрешение се прекратява.\n(7) Министърът на здравеопазването издава разрешение за предоставяне на пазара на биоцид или прави мотивиран отказ в 20-дневен срок от датата на подаване на документите по ал. 2, съответно от датата на получаване на информацията по ал. 5.\n(8) Министърът на здравеопазването отказва издаването на разрешение при наличие на алтернативни биоциди, за които има издадени разрешения по реда на чл. 18 или по реда на Регламент (ЕС) № 528/2012."
       ],
-      "beforeHash": "e348113fc015881ac4c2ca7e1ec7030d348f93a80aadc1501e01f318754de093",
-      "afterHash": "547ab3d959971903d6bc9f43784f55a376944ae073e29b643ca085bf0ebba905",
+      "beforeHash": "7f232f12b71e15858e15db5f488189ca5f1eac6455277b34c412e0ca9af0cf1b",
+      "afterHash": "9d6f95ac2bbf40c5fc045df3f017fd621bfaa34fa1de0eff7aaacb99c0c74b09",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1234,8 +1234,8 @@
       "quotes": [
         "20. издаване на разрешение за предоставяне на пазара на биоцид по чл. 18к."
       ],
-      "beforeHash": "547ab3d959971903d6bc9f43784f55a376944ae073e29b643ca085bf0ebba905",
-      "afterHash": "a83cf15d087d367d8b1413293d8f8af9b0171f76b939855fc3917f28c74b5046",
+      "beforeHash": "9d6f95ac2bbf40c5fc045df3f017fd621bfaa34fa1de0eff7aaacb99c0c74b09",
+      "afterHash": "ffa93b0d44d4a4bcc2d0690acc0ab8d54a97c6d712262ae31b45c56b992320de",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1277,8 +1277,8 @@
       "quotes": [
         "Изпълнителна агенция „Главна инспекция по труда“, думата „екземпляр"
       ],
-      "beforeHash": "a83cf15d087d367d8b1413293d8f8af9b0171f76b939855fc3917f28c74b5046",
-      "afterHash": "796089b4f45eab3be25af887cd4de7fdf5d1ec1f42277a67973ca9c6cb97106c",
+      "beforeHash": "ffa93b0d44d4a4bcc2d0690acc0ab8d54a97c6d712262ae31b45c56b992320de",
+      "afterHash": "6e34caa5f79a3ec0f1190f7e0f25fcbcf90e8f32aca0cdfa2bf9b56e5b67f54d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1320,8 +1320,8 @@
         "копие"
       ],
       "everywhere": true,
-      "beforeHash": "796089b4f45eab3be25af887cd4de7fdf5d1ec1f42277a67973ca9c6cb97106c",
-      "afterHash": "aadf557a5058273c6ba40f95a59d21209df23307f421e8efd0f64699ef57e7b8",
+      "beforeHash": "6e34caa5f79a3ec0f1190f7e0f25fcbcf90e8f32aca0cdfa2bf9b56e5b67f54d",
+      "afterHash": "c278b9b1ee1a6c1a2837126d4e31aac7adb9de63cb88bad188361761c2f77ec8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1365,8 +1365,8 @@
       "quotes": [
         "по електронен път"
       ],
-      "beforeHash": "aadf557a5058273c6ba40f95a59d21209df23307f421e8efd0f64699ef57e7b8",
-      "afterHash": "ec0fa4c2f2133c7c8598eb2ebc494671c4155c4e439d79d5ce7893b9e09b8315",
+      "beforeHash": "c278b9b1ee1a6c1a2837126d4e31aac7adb9de63cb88bad188361761c2f77ec8",
+      "afterHash": "f0f6d28cb1fe739fa95e393d53368d17eb2ff937ce6fd94cc8f63768fedfc1d7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1408,8 +1408,8 @@
       "quotes": [
         "в т.ч. на вещества"
       ],
-      "beforeHash": "ec0fa4c2f2133c7c8598eb2ebc494671c4155c4e439d79d5ce7893b9e09b8315",
-      "afterHash": "02fa534763025275ee07eb2f1379e8bfc57b6adbcd444f1abf06ba47041c7326",
+      "beforeHash": "f0f6d28cb1fe739fa95e393d53368d17eb2ff937ce6fd94cc8f63768fedfc1d7",
+      "afterHash": "36233c4a4bf3049c593df73a87dffa8a1d2bcef5a4b90189cc4907485d0ebb51",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1447,8 +1447,8 @@
       "quotes": [
         "(2) В експертния съвет по ал. 1 участват представители на Министерството на околната среда и водите, на Министерството на здравеопазването и на Изпълнителната агенция по околна среда."
       ],
-      "beforeHash": "02fa534763025275ee07eb2f1379e8bfc57b6adbcd444f1abf06ba47041c7326",
-      "afterHash": "8394196b9986913d856a138a5e24119667fbe973a8b9eb9fbf728f7cdd82838c",
+      "beforeHash": "36233c4a4bf3049c593df73a87dffa8a1d2bcef5a4b90189cc4907485d0ebb51",
+      "afterHash": "e9b37b771f4027d7d8741ad7a422e2cda6da86b4388ead363bd89d3211ece095",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1490,8 +1490,8 @@
       "quotes": [
         "(5) Министърът на околната среда и водите възлага със заповед на експертния съвет по ал. 1 извършването на оценка на химични вещества и/или групи вещества, в самостоятелен вид, в смеси или в изделия, в т. ч. на вещества в случаите по чл. 45 (4) от Регламент (ЕО) № 1907/2006 (REACH), включени в Подробния план за действие на Общността (CoRAP), по чл. 44 (2) от Регламент (ЕО) № 1907/2006 (REACH)."
       ],
-      "beforeHash": "8394196b9986913d856a138a5e24119667fbe973a8b9eb9fbf728f7cdd82838c",
-      "afterHash": "80f26fe2dcb5936535ba0a48135eb47e753258acd175ae1f80fc8dfb69b93498",
+      "beforeHash": "e9b37b771f4027d7d8741ad7a422e2cda6da86b4388ead363bd89d3211ece095",
+      "afterHash": "0f636d5a674cba6dfe63f812841076ae37aa96f3d0da97ac80b450c6c02390db",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1537,8 +1537,8 @@
       "quotes": [
         "(7) Освен дейността по ал. 6, експертният съвет по ал. 1 може да:\n1. да извършва скрининг на потенциално опасни вещества и/или групи вещества;\n2. да идентифицира приоритетни вещества съгласно чл. 45 (5) от Регламент (ЕО) № 1907/2006 (REACH) с цел включването им в Подробния план за действие на Общността въз основа на данни от регистрация, мониторинг, епидемиологични изследвания, надзор на пазара и др.;\n3. да извършва анализи за избор на най-подходящи регулаторни мерки за управление на риска за човешкото здраве и/или околната среда от определени опасни вещества или групи вещества;\n4. да изготвя предложение за хармонизирано класифициране и етикетиране или за преразглеждане на хармонизирана класификация и етикетиране на вещества съгласно чл. 37 (1) от Регламент (ЕО) № 1272/2008 (CLP);\n5. да изготвя предложение за идентифициране на вещества съгласно чл. 59 (3) от Регламент (ЕО) № 1907/2006 (REACH);\n6. да изготвя предложение за ограничаване на вещества съгласно чл. 69 (4) от Регламент (ЕО) № 1907/2006 (REACH);\n7. да изготвя предложение за ограничаване на употребата на вещества или групи от вещества в ЕЕО;\n8. да извършва оценка на информацията по чл. 8 (3) от Регламент (ЕС) 2017/852 относно живака с цел изготвяне на становището по чл. 7а, ал. 5 относно изпълнението на критериите по чл. 8 (6) от Регламент (ЕС) 2017/852;\n9. да изготвя становища относно оценката на риска за околната среда и мерките, които притежателят на разрешение за освобождаване съгласно чл. 20а, ал. 1 следва да прилага за предотвратяване или ограничаване на вредното въздействие върху околната среда на вещества и/или групи вещества;\n10. да изготвя становища, коментари или позиции по документи за или от работни срещи на компетентните органи на държавите членки, работните органи на Европейската агенция по химикали и Европейската комисия."
       ],
-      "beforeHash": "80f26fe2dcb5936535ba0a48135eb47e753258acd175ae1f80fc8dfb69b93498",
-      "afterHash": "61ba6bafb870f2f754d547119656efd48a7cf3bc0bcddcff407064199a24209d",
+      "beforeHash": "0f636d5a674cba6dfe63f812841076ae37aa96f3d0da97ac80b450c6c02390db",
+      "afterHash": "5d4c9adf579981e88d43bc2194744dd21e5b8c0c98b90abfcb065d84e11ff25f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1584,8 +1584,8 @@
       "quotes": [
         "2. подава до Европейската агенция по химикали резултати от скрининга по ал. 7, т. 1 и идентифицирането на приоритетни опасни вещества по ал. 7, т. 2, анализа по ал. 7, т. 3 и досиета по предложенията съгласно ал. 7, т. 4 – 6;"
       ],
-      "beforeHash": "61ba6bafb870f2f754d547119656efd48a7cf3bc0bcddcff407064199a24209d",
-      "afterHash": "7ce85b9fc88df5d49a582442c7cfa2edf125d6a700fe206c64361919761834fb",
+      "beforeHash": "5d4c9adf579981e88d43bc2194744dd21e5b8c0c98b90abfcb065d84e11ff25f",
+      "afterHash": "068dc7b46249ec002439e04bfd36554aaef2d1655d894e67f3ae63ee1728b8a4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1632,8 +1632,8 @@
       "quotes": [
         "3. подава до Европейската комисия досие по предложението съгласно ал. 7, т. 7 в съответствие с чл. 21и;"
       ],
-      "beforeHash": "7ce85b9fc88df5d49a582442c7cfa2edf125d6a700fe206c64361919761834fb",
-      "afterHash": "2067150937af887115e915928a4b137917c4382a602a3532f2e0eeb6d9443bda",
+      "beforeHash": "068dc7b46249ec002439e04bfd36554aaef2d1655d894e67f3ae63ee1728b8a4",
+      "afterHash": "eddcca93ce9fbccaa1d5c7c2275640cfe7e6b2b287bd791f32fe105120ccb587",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1680,8 +1680,8 @@
       "quotes": [
         "4. изпраща на Междуведомствения съвет по отбранителна индустрия и сигурност на доставките становищата по ал. 7, т. 9."
       ],
-      "beforeHash": "2067150937af887115e915928a4b137917c4382a602a3532f2e0eeb6d9443bda",
-      "afterHash": "5182a8f2d9fdb03d7434db45c88c36748832b1e337ec726ce43c391533513193",
+      "beforeHash": "eddcca93ce9fbccaa1d5c7c2275640cfe7e6b2b287bd791f32fe105120ccb587",
+      "afterHash": "aec5698bfe2b0db6aa4a013d7a2fe076bbf4c9242af0035a3ac563c0e36aa601",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1726,8 +1726,8 @@
       "quotes": [
         "2. при извършване на дейностите по ал. 7 и 9 – със средства от бюджета на Министерството на околната среда и водите."
       ],
-      "beforeHash": "5182a8f2d9fdb03d7434db45c88c36748832b1e337ec726ce43c391533513193",
-      "afterHash": "1e1f10865f9dda0dfb80a9ed464ea05c836f01ce6fcb5a33375f1e994f5b05c5",
+      "beforeHash": "aec5698bfe2b0db6aa4a013d7a2fe076bbf4c9242af0035a3ac563c0e36aa601",
+      "afterHash": "8b40f6f77bf33f5eaba8efac3a2e28096afec7fba456a1d038fd03e898f46c60",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1768,8 +1768,8 @@
       "newText": "",
       "description": "Изменя чл. 21б, ал. 2",
       "quotes": [],
-      "beforeHash": "1e1f10865f9dda0dfb80a9ed464ea05c836f01ce6fcb5a33375f1e994f5b05c5",
-      "afterHash": "7da2db8aeb9e00865ab504d000dd10f64263fd772a5d2a0774cd44102889a0e6",
+      "beforeHash": "8b40f6f77bf33f5eaba8efac3a2e28096afec7fba456a1d038fd03e898f46c60",
+      "afterHash": "8f6d10911ca772e856988f4a555d072ba3bce81635a592c8afc5597152fe7136",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1802,8 +1802,8 @@
       "newText": "",
       "description": "Отменя чл. 21г",
       "quotes": [],
-      "beforeHash": "7da2db8aeb9e00865ab504d000dd10f64263fd772a5d2a0774cd44102889a0e6",
-      "afterHash": "7ecfa26fd7e2a0bb68f30fdb7b5640d4451a4f90e030c5262955f2d77976d7be",
+      "beforeHash": "8f6d10911ca772e856988f4a555d072ba3bce81635a592c8afc5597152fe7136",
+      "afterHash": "13c42b9026cb979c8571c9730a964062f4a6d70a9c7198eba29ac0278315a893",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1834,8 +1834,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "7ecfa26fd7e2a0bb68f30fdb7b5640d4451a4f90e030c5262955f2d77976d7be",
-      "afterHash": "08a58ffcb75ea9cea8aaaa3e0e826453080548604c46f21e73c530a978c81b51",
+      "beforeHash": "13c42b9026cb979c8571c9730a964062f4a6d70a9c7198eba29ac0278315a893",
+      "afterHash": "d6331b23369a36ced216c93c7d408f0be59ffd2092533a2470b850540214063f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1867,8 +1867,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "08a58ffcb75ea9cea8aaaa3e0e826453080548604c46f21e73c530a978c81b51",
-      "afterHash": "ef2ab1f41fe1b3226128a07c9c381769596f183deadb68fe2e055f3084d7ccf9",
+      "beforeHash": "d6331b23369a36ced216c93c7d408f0be59ffd2092533a2470b850540214063f",
+      "afterHash": "ed51d546b9a15c5381f1d2d935bcc154ef888558f3a75c1f697a24643caf3406",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1897,8 +1897,8 @@
       "quotes": [
         "чл. 19 от Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "ef2ab1f41fe1b3226128a07c9c381769596f183deadb68fe2e055f3084d7ccf9",
-      "afterHash": "72d3c5f8a4b490ca14db8f3dc1a4df22bb524d392669bd5fbac68be0c5cd07dd",
+      "beforeHash": "ed51d546b9a15c5381f1d2d935bcc154ef888558f3a75c1f697a24643caf3406",
+      "afterHash": "d6739c4f5d88f0b5171bfe817a63896c0c23f4bc17d0f11934646310a19f192c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1929,8 +1929,8 @@
       "quotes": [
         "Чл. 22е. (1) Министърът на околната среда и водите съгласувано с министъра на здравеопазването и с министъра на земеделието и храните изготвя и/или актуализира Национален план за действие за управление на устойчивите органични замърсители в съответствие с чл. 9 от Регламент (ЕС) № 2019/1021.\n(2) Планът по ал. 1 се утвърждава със заповед на министъра на околната среда и водите като компетентен орган по смисъла на чл. 19 от Регламент (ЕС) № 2019/1021.\n(3) Планът по ал. 1 се изпълнява от министъра на околната среда и водите съвместно с министъра на здравеопазването и с министъра на земеделието и храните."
       ],
-      "beforeHash": "72d3c5f8a4b490ca14db8f3dc1a4df22bb524d392669bd5fbac68be0c5cd07dd",
-      "afterHash": "9293b0fb672bf4cb2ed3dcb7f29ef63b598c6e4af798d4a98e31b1b5513087c4",
+      "beforeHash": "d6739c4f5d88f0b5171bfe817a63896c0c23f4bc17d0f11934646310a19f192c",
+      "afterHash": "d992d1ff97dfcafd4fdae7769945592baed07885575b139358594b230ddbf576",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1964,8 +1964,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "9293b0fb672bf4cb2ed3dcb7f29ef63b598c6e4af798d4a98e31b1b5513087c4",
-      "afterHash": "20be4f35a68ce5ed2bf5076a317ac128d41a47ff2ca5a138ba98ee1f891dc047",
+      "beforeHash": "d992d1ff97dfcafd4fdae7769945592baed07885575b139358594b230ddbf576",
+      "afterHash": "01ea47280fe51e6c48e3b5b6ba1fac01126cee05d72a8a06570f783e4141985d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2002,8 +2002,8 @@
       "quotes": [
         "чл. 13 от Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "20be4f35a68ce5ed2bf5076a317ac128d41a47ff2ca5a138ba98ee1f891dc047",
-      "afterHash": "a1499b0cc0a41b259e70566afca712d1f1a470fd8b56ca9753832c07072fffb5",
+      "beforeHash": "01ea47280fe51e6c48e3b5b6ba1fac01126cee05d72a8a06570f783e4141985d",
+      "afterHash": "377bd6636f9f477f025a4bb5b3d2d2b896e856db047fd7ec9e02073a95c2f817",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2041,8 +2041,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "a1499b0cc0a41b259e70566afca712d1f1a470fd8b56ca9753832c07072fffb5",
-      "afterHash": "47675671ef2f0db5e7a08d93411d903c8d91ecdebe95f9fad357461f3c428fa0",
+      "beforeHash": "377bd6636f9f477f025a4bb5b3d2d2b896e856db047fd7ec9e02073a95c2f817",
+      "afterHash": "2594f44f2a819aab15ff88e2e0242795122cffb17030b71141750d3f1cf1d9e1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2077,8 +2077,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "47675671ef2f0db5e7a08d93411d903c8d91ecdebe95f9fad357461f3c428fa0",
-      "afterHash": "78daabba8925dbd34405ee47734f22c0a80f8f69cc6dcdf3665ad48ce4beea81",
+      "beforeHash": "2594f44f2a819aab15ff88e2e0242795122cffb17030b71141750d3f1cf1d9e1",
+      "afterHash": "89a7a1bcdaf9528bc3c053a0b268cf5cd76fa256ff8ebef72613c42f7264ac81",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2107,8 +2107,8 @@
       "quotes": [
         "чл. 3, т. 12 от Регламент (ЕС) № 2019/1148 и смеси, съдържащи хлорати или перхлорати, изброени в Приложение I от Регламент (ЕС) № 2019/1148, когато общата концентрация на тези вещества в сместа\n\nнадвишава пределно допустимата стойност на което и да е от тези вещества, определена в колона 2 от таблицата в Приложение I от Регламент (ЕС) № 2019/1148, не се предоставят на масовия потребител и не се въвеждат, притежават или употребяват от масовия потребител"
       ],
-      "beforeHash": "78daabba8925dbd34405ee47734f22c0a80f8f69cc6dcdf3665ad48ce4beea81",
-      "afterHash": "09c944aa60a444a748f5c5992408d287dc30b504ebacd732f942eb04802bb49a",
+      "beforeHash": "89a7a1bcdaf9528bc3c053a0b268cf5cd76fa256ff8ebef72613c42f7264ac81",
+      "afterHash": "e00b0628ef78edac7bd05549118a4a2000affbd16d85b6507ee66fa0bd6cebc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2139,8 +2139,8 @@
       "quotes": [
         "Чл. 24. (1) Икономически оператор предоставя на друг икономически оператор прекурсор на взривни вещества под ограничение или регулиран прекурсор на взривни вещества при спазване на изискванията на чл. 7 (1) от Регламент (ЕС) № 2019/1148.\n(2) Икономически оператор предоставя регулирани прекурсори на взривни вещества на професионален потребител при спазване на изискванията на чл. 7 (2) от Регламент (ЕС) № 2019/1148, като е длъжен да документира изпълнението на тези изисквания.\n(3) Икономическият оператор, който предоставя на професионален потребител или на друг икономически оператор прекурсор на взривни вещества под ограничение, извършва проверка за всяка трансакция дали потенциалният клиент е професионален потребител или друг икономически оператор, като изисква информацията по чл. 8 (2), буква „а“ - „в“ от Регламент (ЕС) № 2019/1148, изисква декларация по Приложение IV на Регламент (ЕС) № 2019/1148 относно конкретната употреба или употреби на прекурсор на взривни вещества под ограничение, освен когато на потенциалния клиент е извършена проверка в срок една година преди датата на трансакцията и трансакцията не се отклонява съществено от предходните трансакции, и извършва проверка по чл. 8 (3) от Регламент (ЕС) № 2019/1148.\n(4) Информацията по ал. 3 се съхранява за срок 18 месеца считано от датата на трансакцията и се предоставя от икономическите оператори в съответствие с чл. 8 (4) от Регламент (ЕС) № 2019/1148.\n(5) Всяко онлайн място за търговия, което предоставя регулирани прекурсори на взривни вещества или прекурсори на взривни вещества под ограничение, взема мерки в съответствие с чл. 7 (3) и чл. 8 (5) от Регламент (ЕС) № 2019/1148.\n(6) Икономическите оператори и онлайн местата за търговия са длъжни да въведат процедури, съответстващи на чл. 9 (2) от Регламент (ЕС) № 2019/1148."
       ],
-      "beforeHash": "09c944aa60a444a748f5c5992408d287dc30b504ebacd732f942eb04802bb49a",
-      "afterHash": "9b41ef8025ca17a741f6210990f182e942ebe1453d54160a3358af8b50903369",
+      "beforeHash": "e00b0628ef78edac7bd05549118a4a2000affbd16d85b6507ee66fa0bd6cebc6",
+      "afterHash": "25ded1e65a2ce6ef54274c6e399ac560e7dc441ee02b191209beb07d07340be8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2173,8 +2173,8 @@
       "quotes": [
         "чл. 9 (3) от Регламент (ЕС) № 2019/1148 и изготвя и представя доклад за изпълнението на Регламент (ЕС) № 2019/1148 до Европейската комисия по реда на чл. 19 от същия регламент"
       ],
-      "beforeHash": "9b41ef8025ca17a741f6210990f182e942ebe1453d54160a3358af8b50903369",
-      "afterHash": "13b5591e9d486777a3a3e3ae89b8ba170c633417d36eeca0aab2163a7becb84f",
+      "beforeHash": "25ded1e65a2ce6ef54274c6e399ac560e7dc441ee02b191209beb07d07340be8",
+      "afterHash": "0d416e2d719d046c854861116fbaeeec457539fc3604aab3f4d7dbe337e97eae",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2211,8 +2211,8 @@
       "quotes": [
         "(2) Икономическите оператори, онлайн местата за търговия и професионалните потребители докладват на националното звено за контакт по ал. 1 всички подозрителни трансакции или опити за такива и значителни липси и кражби на веществата, посочени в Приложение I и Приложение II на Регламент (ЕС) № 2019/1148, в съответствие с разпоредбите на чл. 9 (4) и (5) от същия регламент."
       ],
-      "beforeHash": "13b5591e9d486777a3a3e3ae89b8ba170c633417d36eeca0aab2163a7becb84f",
-      "afterHash": "83ac85de7c6cbbf405b3c997688e19b676910f6bf9e0f3578e01463968d8bad8",
+      "beforeHash": "0d416e2d719d046c854861116fbaeeec457539fc3604aab3f4d7dbe337e97eae",
+      "afterHash": "f47ad6be21918de3d464abcf5c694856adacd58c4bbccdc4700a626619f913ca",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2249,8 +2249,8 @@
       "quotes": [
         "(4) Докладът по ал. 1 се изготвя въз основа на информацията от докладването по ал. 2, информацията за извършения контрол и за дейностите за повишаване на осведомеността, организирани от органите по чл. 27, ал. 13."
       ],
-      "beforeHash": "83ac85de7c6cbbf405b3c997688e19b676910f6bf9e0f3578e01463968d8bad8",
-      "afterHash": "1bb0c8eac8addfffd3794394e01997b4615b416a38e32f6905265926c6afdbeb",
+      "beforeHash": "f47ad6be21918de3d464abcf5c694856adacd58c4bbccdc4700a626619f913ca",
+      "afterHash": "87332365664e3d71b9c07bd74610e2bf2599cce1408104279e8b90c01358ac3e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2276,8 +2276,8 @@
       "quotes": [
         "чл. 12 (2) от Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "1bb0c8eac8addfffd3794394e01997b4615b416a38e32f6905265926c6afdbeb",
-      "afterHash": "f0d17c27c34524f045bb1906ba9e533fcb8950e47d5c9e238b5ed5ac213c4d65",
+      "beforeHash": "87332365664e3d71b9c07bd74610e2bf2599cce1408104279e8b90c01358ac3e",
+      "afterHash": "2a9243a98c606bba1a367f8268fe1115df4311d50790c1a09c7a234a17055603",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2309,8 +2309,8 @@
       "quotes": [
         "органите по чл. 27, ал. 13"
       ],
-      "beforeHash": "f0d17c27c34524f045bb1906ba9e533fcb8950e47d5c9e238b5ed5ac213c4d65",
-      "afterHash": "c2dd195e12629a848ff71622f52ac75a5ec60ac7dbb656084a2d0586332adc03",
+      "beforeHash": "2a9243a98c606bba1a367f8268fe1115df4311d50790c1a09c7a234a17055603",
+      "afterHash": "45e87a57a15e8ad39a73b3152f92726eae0af7a32819bd3234b67fc86d385528",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2343,8 +2343,8 @@
       "quotes": [
         "Чл. 2461. (1) Органите по чл. 27, ал. 13 осигуряват обучение на длъжностните лица, на които е възложен контрол, в изпълнение на чл. 10 от Регламент (ЕС) № 2019/1148.\n\n(2) Органите по чл. 27, ал. 7 организират поне веднъж годишно дейности за повишаване на осведомеността, съобразени с особеностите на всеки от различните сектори, осъществяващи дейности с регулирани прекурсори на взривни вещества."
       ],
-      "beforeHash": "c2dd195e12629a848ff71622f52ac75a5ec60ac7dbb656084a2d0586332adc03",
-      "afterHash": "aa9ba4bcb4346caa7e0361ba56471db222c1ceacef1d6886ba901e93673172a9",
+      "beforeHash": "45e87a57a15e8ad39a73b3152f92726eae0af7a32819bd3234b67fc86d385528",
+      "afterHash": "d5d8090f6da30793e73f59d8286631b57b77d41a47e422be0f5ab53adc51d2d1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2373,8 +2373,8 @@
       "quotes": [
         "2а. спазване на забраната по чл. 23;"
       ],
-      "beforeHash": "aa9ba4bcb4346caa7e0361ba56471db222c1ceacef1d6886ba901e93673172a9",
-      "afterHash": "34cee284278c4affd2981ac38a790908ff327cefa532efc0b10c4546320177b5",
+      "beforeHash": "d5d8090f6da30793e73f59d8286631b57b77d41a47e422be0f5ab53adc51d2d1",
+      "afterHash": "fde0039ec517b71e527a906d785eca7b7773f7bf92ff074435efa816228018aa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2415,8 +2415,8 @@
       "quotes": [
         "2б. предоставяне на информация в съответствие с чл. 24, ал. 1 и 2;"
       ],
-      "beforeHash": "34cee284278c4affd2981ac38a790908ff327cefa532efc0b10c4546320177b5",
-      "afterHash": "59fbc07615ce1d936ba6d75ac56c40fd02a8de0aca266acb98b0b585fb9be892",
+      "beforeHash": "fde0039ec517b71e527a906d785eca7b7773f7bf92ff074435efa816228018aa",
+      "afterHash": "88d46b89dc28346f8240927238c034d6c7fba4ed60eec8d305d2c92c4c412934",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2455,8 +2455,8 @@
       "quotes": [
         "2в. предприемане на мерки от онлайн местата за търговия в съответствие с чл. 24, ал. 5;"
       ],
-      "beforeHash": "59fbc07615ce1d936ba6d75ac56c40fd02a8de0aca266acb98b0b585fb9be892",
-      "afterHash": "b1c1febcc95ec3e3727d6320ba33e0e955c491287ae77e16a59867463325585e",
+      "beforeHash": "88d46b89dc28346f8240927238c034d6c7fba4ed60eec8d305d2c92c4c412934",
+      "afterHash": "488e7a1d49c6e22745e980cb47a15c274f04abd09bd08848807999c8b4abf062",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2495,8 +2495,8 @@
       "quotes": [
         "2г. извършване на проверките по чл. 24, ал. 3 и съхраняване на информацията по чл. 24, ал. 4;"
       ],
-      "beforeHash": "b1c1febcc95ec3e3727d6320ba33e0e955c491287ae77e16a59867463325585e",
-      "afterHash": "b78fd96c64cb761a56817fe0a25b5cea594fee958199e5f68ce5aa42bca41d7b",
+      "beforeHash": "488e7a1d49c6e22745e980cb47a15c274f04abd09bd08848807999c8b4abf062",
+      "afterHash": "c0b2d489344dc2129893dd04bfad16ce147a3d470f7a9ab2aaf2bc39a720a764",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2535,8 +2535,8 @@
       "quotes": [
         "2д. въвеждане на процедури по чл. 24, ал. 6;"
       ],
-      "beforeHash": "b78fd96c64cb761a56817fe0a25b5cea594fee958199e5f68ce5aa42bca41d7b",
-      "afterHash": "489716c2a6f3a6a032087a738540fa52eaf99bd0c5d3e43d1035a889a33067a5",
+      "beforeHash": "c0b2d489344dc2129893dd04bfad16ce147a3d470f7a9ab2aaf2bc39a720a764",
+      "afterHash": "7f1be653906fac0024f7faecd6bcf5690794db4015479b269bf340305ffa1b7b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2576,8 +2576,8 @@
       "quotes": [
         "и чл. 10 (7)"
       ],
-      "beforeHash": "489716c2a6f3a6a032087a738540fa52eaf99bd0c5d3e43d1035a889a33067a5",
-      "afterHash": "b195710acbeaf619fa48c07152aeeb52638ed0cb541f80f7e52891e2b7055fa9",
+      "beforeHash": "7f1be653906fac0024f7faecd6bcf5690794db4015479b269bf340305ffa1b7b",
+      "afterHash": "c0f1d33fed7dd69a184d5822f12d3a7f2800d56994dc67e7a97648563d3a7b24",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2616,8 +2616,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "b195710acbeaf619fa48c07152aeeb52638ed0cb541f80f7e52891e2b7055fa9",
-      "afterHash": "65ccf4bfd18f75ad045a4a175a162f2a33d0e3f49202c3fc028b3d02a711725f",
+      "beforeHash": "c0f1d33fed7dd69a184d5822f12d3a7f2800d56994dc67e7a97648563d3a7b24",
+      "afterHash": "31c65267b8fd11059baf510e8fed4dfde2c1cf4010baa465d89563cf2c962d58",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2664,8 +2664,8 @@
       "newText": "",
       "description": "Отменя чл. 25, ал. 1, т. 14а",
       "quotes": [],
-      "beforeHash": "65ccf4bfd18f75ad045a4a175a162f2a33d0e3f49202c3fc028b3d02a711725f",
-      "afterHash": "eed1aac0de646fa5d56c9282656ab1e1dbb15f9a6e1dd3931093a28ffca740cc",
+      "beforeHash": "31c65267b8fd11059baf510e8fed4dfde2c1cf4010baa465d89563cf2c962d58",
+      "afterHash": "530a8ed1cf6d36202c034c5910fa1b331b3501385d8d6597574ec374cdc016ec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2703,8 +2703,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1021"
       ],
-      "beforeHash": "eed1aac0de646fa5d56c9282656ab1e1dbb15f9a6e1dd3931093a28ffca740cc",
-      "afterHash": "95b9dfcf1c6b7d31b81460aac0c8a17e921063c28cc861e90cce2369fa9ccba8",
+      "beforeHash": "530a8ed1cf6d36202c034c5910fa1b331b3501385d8d6597574ec374cdc016ec",
+      "afterHash": "efd737ffd34e2a6e58f46dddc31255a1e5f1d0e0d929857c3bf236be8fa34003",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2753,8 +2753,8 @@
       "quotes": [
         "20в. подаване на заявление при промяна на обстоятелствата по чл. 18г, ал. 1, т. 1, 3, 4 или 5;"
       ],
-      "beforeHash": "95b9dfcf1c6b7d31b81460aac0c8a17e921063c28cc861e90cce2369fa9ccba8",
-      "afterHash": "adcb0f9cf1990891202e75489fa7c6c785b525a629585c39b1012f252608a070",
+      "beforeHash": "efd737ffd34e2a6e58f46dddc31255a1e5f1d0e0d929857c3bf236be8fa34003",
+      "afterHash": "78d3614d38ccfbf27c5cc79ab2e360de6c4e1d98224091125ea9b85c929389c2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2793,8 +2793,8 @@
       "quotes": [
         "пускането на пазара на продукти с добавен живак по т. 2 – 6а от приложение II към Регламент (ЕС) 2017/852"
       ],
-      "beforeHash": "adcb0f9cf1990891202e75489fa7c6c785b525a629585c39b1012f252608a070",
-      "afterHash": "e7f1bc333cd68ac7b106482e6d619eb96460e24101f2dfd30b9df9bcc4ec1f14",
+      "beforeHash": "78d3614d38ccfbf27c5cc79ab2e360de6c4e1d98224091125ea9b85c929389c2",
+      "afterHash": "902d1f4f26254acb91e552259141c72adaddbb8561f4d7ab99b024d65bf4a613",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2843,8 +2843,8 @@
       "quotes": [
         "забраната за производство"
       ],
-      "beforeHash": "e7f1bc333cd68ac7b106482e6d619eb96460e24101f2dfd30b9df9bcc4ec1f14",
-      "afterHash": "a7cacd2a5c55165797c4877fb29e2ba4dabbef0096563f27d3a809d7a19351f6",
+      "beforeHash": "902d1f4f26254acb91e552259141c72adaddbb8561f4d7ab99b024d65bf4a613",
+      "afterHash": "cbc5642f343589a5af5075858d0e997c2f19f7ef6935acafe03289689bb233cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2894,8 +2894,8 @@
       "quotes": [
         "и забраната за производство на дентална амалгама съгласно чл. 10 (7) на Регламент (ЕС) 2017/852"
       ],
-      "beforeHash": "a7cacd2a5c55165797c4877fb29e2ba4dabbef0096563f27d3a809d7a19351f6",
-      "afterHash": "3f63005c2f0ab8768ae5c6a49f576989879f15145c3f131ef23f7d807fc8b146",
+      "beforeHash": "cbc5642f343589a5af5075858d0e997c2f19f7ef6935acafe03289689bb233cd",
+      "afterHash": "8239bbde91f1ffe4a248e207ddb9b0196ff563aca63cf379ac4768efbccf13ff",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2934,8 +2934,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "3f63005c2f0ab8768ae5c6a49f576989879f15145c3f131ef23f7d807fc8b146",
-      "afterHash": "958758ee57146dd3e40039c2947bfddd5eb05d2d5e95a0c82747b2f832ed2f8b",
+      "beforeHash": "8239bbde91f1ffe4a248e207ddb9b0196ff563aca63cf379ac4768efbccf13ff",
+      "afterHash": "6a7d02720646c1f0e6a491c80030e1d32b8b59db3f4b15e06f0e657f8e4086b9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2981,8 +2981,8 @@
       "quotes": [
         "забраната за пускане на пазара и употреба на продукти по т. 9"
       ],
-      "beforeHash": "958758ee57146dd3e40039c2947bfddd5eb05d2d5e95a0c82747b2f832ed2f8b",
-      "afterHash": "f32aea7055ecf5ea734ce2fbc006ebca9bd2e6802e0d44734a70c674d3724372",
+      "beforeHash": "6a7d02720646c1f0e6a491c80030e1d32b8b59db3f4b15e06f0e657f8e4086b9",
+      "afterHash": "9afe3f194c6e247ed429a84ce5356f9a42b230740891b92e9c36bf8c70515e7a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3031,8 +3031,8 @@
       "quotes": [
         "т. 1 – 6а и 9 - 11"
       ],
-      "beforeHash": "f32aea7055ecf5ea734ce2fbc006ebca9bd2e6802e0d44734a70c674d3724372",
-      "afterHash": "bfd118947678a49a4a1495b63d060929a9563e91cf573cecfc4b6e57e343ddfb",
+      "beforeHash": "9afe3f194c6e247ed429a84ce5356f9a42b230740891b92e9c36bf8c70515e7a",
+      "afterHash": "2de4707a92440899ea5d8575ada0c9a59cf9f78f54ebffb350da2493a4651908",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3073,8 +3073,8 @@
       "quotes": [
         "37. докладване по чл. 6а."
       ],
-      "beforeHash": "bfd118947678a49a4a1495b63d060929a9563e91cf573cecfc4b6e57e343ddfb",
-      "afterHash": "5f9496dff664cc37cd996c03951c1502fbcd72eb546667450c13f29425e56444",
+      "beforeHash": "2de4707a92440899ea5d8575ada0c9a59cf9f78f54ebffb350da2493a4651908",
+      "afterHash": "055cb2894b7b73d220122fe3fa0cc27d4175d39bd2459863897b1ae730aed62a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3112,8 +3112,8 @@
       "quotes": [
         "чл. 27, ал. 1, 2, 4 и 13"
       ],
-      "beforeHash": "5f9496dff664cc37cd996c03951c1502fbcd72eb546667450c13f29425e56444",
-      "afterHash": "7dda1aa8e7700da75e8940cc803e771715a16953f2558fa6a1f8ddd2e78d8f73",
+      "beforeHash": "055cb2894b7b73d220122fe3fa0cc27d4175d39bd2459863897b1ae730aed62a",
+      "afterHash": "b472bf73e4aacecd2c4cb6b9603879f047a0f61905db3fd9575924924bf3a839",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3161,8 +3161,8 @@
       "quotes": [
         "с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "7dda1aa8e7700da75e8940cc803e771715a16953f2558fa6a1f8ddd2e78d8f73",
-      "afterHash": "f0433f9fd72bfbb29fca854491465cf53966ec16da8616c1c4b59f052d6644d6",
+      "beforeHash": "b472bf73e4aacecd2c4cb6b9603879f047a0f61905db3fd9575924924bf3a839",
+      "afterHash": "19901db03c6da07a2bf0fe922a33e6cbe254ef4c18d6f6625e7bb7582dee5f38",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3203,8 +3203,8 @@
       "quotes": [
         "чл. 25, ал. 1, т. 2, 3, 5 – 11 и ал. 2"
       ],
-      "beforeHash": "f0433f9fd72bfbb29fca854491465cf53966ec16da8616c1c4b59f052d6644d6",
-      "afterHash": "76ddf819186cefb604fe4a87eb2231cf2a9c594c70e57642724da3d4922dd120",
+      "beforeHash": "19901db03c6da07a2bf0fe922a33e6cbe254ef4c18d6f6625e7bb7582dee5f38",
+      "afterHash": "77b2a2a3f87af4199d1aa338bc2e36a91002f343e468140e85c888841bc1a4bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3245,8 +3245,8 @@
       "quotes": [
         "(11) Министерският съвет по предложение на министъра на вътрешните работи, министъра на здравеопазването, министъра на земеделието и храните, министъра на околната среда и водите и министъра на икономиката, инвестициите и индустрията с наредба определя механизма на взаимодействие между държавните органи при осъществяване на контрол по изпълнението на глава шеста „а“."
       ],
-      "beforeHash": "76ddf819186cefb604fe4a87eb2231cf2a9c594c70e57642724da3d4922dd120",
-      "afterHash": "613ba2830bfd605c9827ed5f487b2ae98f2fd9ead8e342edcc9e27eb41f49d11",
+      "beforeHash": "77b2a2a3f87af4199d1aa338bc2e36a91002f343e468140e85c888841bc1a4bb",
+      "afterHash": "c6007da7459f3471c65c0748c6b927a51ba15947d72a02202a786dbf15ce8eaf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3274,8 +3274,8 @@
       "quotes": [
         "Регионалните здравни инспекции"
       ],
-      "beforeHash": "613ba2830bfd605c9827ed5f487b2ae98f2fd9ead8e342edcc9e27eb41f49d11",
-      "afterHash": "a7d46bd1c6b7828de6839a8c0342be335f3382911c5bf3deaedda9cab0579fa8",
+      "beforeHash": "c6007da7459f3471c65c0748c6b927a51ba15947d72a02202a786dbf15ce8eaf",
+      "afterHash": "c44d508362562366518068d8d2e33af6556046056c339b2fd19f64b9723db73c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3313,8 +3313,8 @@
       "newText": "",
       "description": "Изменя чл. 27, ал. 2",
       "quotes": [],
-      "beforeHash": "a7d46bd1c6b7828de6839a8c0342be335f3382911c5bf3deaedda9cab0579fa8",
-      "afterHash": "62cc95ecc125b24115ac0bc2dee94955c20a5f6c95c9e7734fb90334be636265",
+      "beforeHash": "c44d508362562366518068d8d2e33af6556046056c339b2fd19f64b9723db73c",
+      "afterHash": "1bd6ea85f55cc8af31734d678c98dab81bea2981b72fffe6162abec7cb73ebc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3352,8 +3352,8 @@
       "newText": "",
       "description": "Изменя чл. 27, ал. 2",
       "quotes": [],
-      "beforeHash": "62cc95ecc125b24115ac0bc2dee94955c20a5f6c95c9e7734fb90334be636265",
-      "afterHash": "688a0180c1f568594660989f7c7d56652451c11e63003a19f45449608f4c9d9b",
+      "beforeHash": "1bd6ea85f55cc8af31734d678c98dab81bea2981b72fffe6162abec7cb73ebc6",
+      "afterHash": "08e68d733b59c471e5e3d18fabedc578adaaf77fccc230596eabe4148af88800",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3394,8 +3394,8 @@
       "quotes": [
         "и ал. 2"
       ],
-      "beforeHash": "688a0180c1f568594660989f7c7d56652451c11e63003a19f45449608f4c9d9b",
-      "afterHash": "254faa644afab8ac8ea8461417dc8404c50ce6ba6deac4b0f754002a0965ef49",
+      "beforeHash": "08e68d733b59c471e5e3d18fabedc578adaaf77fccc230596eabe4148af88800",
+      "afterHash": "e4253bc700cd28703ca7f5bdb7dd4dd360482fbc24839780db12d652ea315b7f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3440,8 +3440,8 @@
       "quotes": [
         "а в случаите по чл. 25, ал. 1, т. 37 упражняват контрол върху докладването по чл. 6а"
       ],
-      "beforeHash": "254faa644afab8ac8ea8461417dc8404c50ce6ba6deac4b0f754002a0965ef49",
-      "afterHash": "8d594dcee12ccebacd203335ad4a13cb12f00f79443734af7112199f262d2333",
+      "beforeHash": "e4253bc700cd28703ca7f5bdb7dd4dd360482fbc24839780db12d652ea315b7f",
+      "afterHash": "7c1479a095bae1c9402c87218eb0d02d925aabd60fdc4171516a2c4eb358e73a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3484,8 +3484,8 @@
       "quotes": [
         "(12) Директориите на регионалните инспекции по околната среда и водите и директорите на регионалните здравни инспекции или оправомощени от тях длъжностни лица упражняват съвместен контрол по спазване на изискванията, определени с наредбата по чл. 20а, ал. 3, и на мерките за предотвратяване или ограничаване на вредното въздействие върху човешкото здраве и околната среда, посочени в разрешенията по чл. 20а, ал. 5."
       ],
-      "beforeHash": "8d594dcee12ccebacd203335ad4a13cb12f00f79443734af7112199f262d2333",
-      "afterHash": "711abf88b5afa0a048c5fa164123cf9ece1a05f12d4ca71c4aaea33fa7029dce",
+      "beforeHash": "7c1479a095bae1c9402c87218eb0d02d925aabd60fdc4171516a2c4eb358e73a",
+      "afterHash": "f13537b5f246a3636bf30e45470e9d8d0710e61381834ac037ad32ca905f03d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3513,8 +3513,8 @@
       "quotes": [
         "(13) В зависимост от сектора, който се проверява, контролът по чл. 25, ал. 1, т. 2а, 2б, 2г и 2д се осъществява по компетентност от министъра на вътрешните работи или от оправомощени от него длъжностни лица, от директорите на регионалните здравни инспекции или от оправомощени от тях длъжностни лица, от директорите на областните дирекции по безопасност на храните или от оправомощени от тях длъжностни лица, от директорите на регионалните инспекции по околната среда и водите или от оправомощени от тях длъжностни лица, от председателя на Държавната агенция за метрологичен и технически надзор или от оправомощени от него длъжностни лица и от председателя на Комисията за защита на потребителите или от оправомощени от него длъжностни лица."
       ],
-      "beforeHash": "711abf88b5afa0a048c5fa164123cf9ece1a05f12d4ca71c4aaea33fa7029dce",
-      "afterHash": "cfbe6f266eb28a39cdd898e55d728b9291d30bdb2c46e0b948be7ef8d27cf7a5",
+      "beforeHash": "f13537b5f246a3636bf30e45470e9d8d0710e61381834ac037ad32ca905f03d9",
+      "afterHash": "d26a4f5d6ba553fc8053784b00057c07e1e3aa34552a162bea88b6d0022bfbc2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3542,8 +3542,8 @@
       "quotes": [
         "(14) При осъществяване на дейността по ал. 13 съответните контролни органи обменят информация."
       ],
-      "beforeHash": "cfbe6f266eb28a39cdd898e55d728b9291d30bdb2c46e0b948be7ef8d27cf7a5",
-      "afterHash": "1246773adf2e94bbda1c52d9dc03630ea664f4b8e5196d9bfbae36ea68832175",
+      "beforeHash": "d26a4f5d6ba553fc8053784b00057c07e1e3aa34552a162bea88b6d0022bfbc2",
+      "afterHash": "373e11ad82d0c27fa08fe33d38a2a9b22ef43bbc712e14ff7b02504fd94f95cf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3571,8 +3571,8 @@
       "quotes": [
         "(15) При констатиране на нарушение на забраната по чл. 23 или при неизпълнение на задължение по чл. 24 органите по ал. 13 незабавно уведомяват органите на Министерството на вътрешните работи."
       ],
-      "beforeHash": "1246773adf2e94bbda1c52d9dc03630ea664f4b8e5196d9bfbae36ea68832175",
-      "afterHash": "a8131ca84f253c0184a2e89b6397c9f405ccd4632539211b74ac0de436cd726d",
+      "beforeHash": "373e11ad82d0c27fa08fe33d38a2a9b22ef43bbc712e14ff7b02504fd94f95cf",
+      "afterHash": "fefb8217bdeb9657026fc2a3c8a4b5c75e9ca5a8f7b4a80e78a331bc7611b5a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3600,8 +3600,8 @@
       "quotes": [
         "(16) Съвместни проверки на органите по ал. 13 се извършват въз основа на заповед на органа, иницииращ проверката или на оправомощено от него длъжностно лице, в която се определят компетентните контролни органи, които да вземат участие, както и обектите, обхватът и периодът за извършване на проверката. За резултатите от съвместната проверка се изготвя доклад, който съдържа констатации, дадените предписания и предприетите мерки за търсене на административнонаказателна отговорност."
       ],
-      "beforeHash": "a8131ca84f253c0184a2e89b6397c9f405ccd4632539211b74ac0de436cd726d",
-      "afterHash": "00c50ebb3f2b4801d6ef0c71389e9789da2a4ce56c240f16646c0c970575f21a",
+      "beforeHash": "fefb8217bdeb9657026fc2a3c8a4b5c75e9ca5a8f7b4a80e78a331bc7611b5a7",
+      "afterHash": "a5172b7e8e107e649d27d8a1cf104cd1f05aad54aee2fbc9129455069f47117a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3630,8 +3630,8 @@
       "quotes": [
         "чл. 27, ал. 1, 2 и 13"
       ],
-      "beforeHash": "00c50ebb3f2b4801d6ef0c71389e9789da2a4ce56c240f16646c0c970575f21a",
-      "afterHash": "b0f33e014511a0021113d75e2ac1d0266e2963930b7531917f6154f01996f887",
+      "beforeHash": "a5172b7e8e107e649d27d8a1cf104cd1f05aad54aee2fbc9129455069f47117a",
+      "afterHash": "76d0ae4f8689771b7102fbc9a77c8d02afadf701424c5298136595e2657a9dfa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3673,8 +3673,8 @@
       "quotes": [
         "с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "b0f33e014511a0021113d75e2ac1d0266e2963930b7531917f6154f01996f887",
-      "afterHash": "2c96f7d33afb1980c67866d2dd1b5e6bfd42ed5cb005788f55c3ad987cf60c96",
+      "beforeHash": "76d0ae4f8689771b7102fbc9a77c8d02afadf701424c5298136595e2657a9dfa",
+      "afterHash": "5834e98811e65ff39c42bf99481ac48260cb35019ae2cf32f0b85bbc27ef4f7b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3717,8 +3717,8 @@
       "quotes": [
         "с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "2c96f7d33afb1980c67866d2dd1b5e6bfd42ed5cb005788f55c3ad987cf60c96",
-      "afterHash": "ff7ca6f0d5c406b900cc3bc7c686e702e367365a345be70197daf6f13200f1fd",
+      "beforeHash": "5834e98811e65ff39c42bf99481ac48260cb35019ae2cf32f0b85bbc27ef4f7b",
+      "afterHash": "eb32f7ba46800d84b1a03390c7e64b79543ed6ea189284984e49c71c068c1c88",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3759,8 +3759,8 @@
       "quotes": [
         "с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "ff7ca6f0d5c406b900cc3bc7c686e702e367365a345be70197daf6f13200f1fd",
-      "afterHash": "f298de711622272c6ae5806b62101b50df66972e9f21092c699130a7fca8fbb3",
+      "beforeHash": "eb32f7ba46800d84b1a03390c7e64b79543ed6ea189284984e49c71c068c1c88",
+      "afterHash": "e34fbb80a4a1f3ff205f2316e401698f21d1032660b5471d5cf4bded0b8cee4f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3796,8 +3796,8 @@
       "newText": "",
       "description": "Отменя чл. 30, ал. 5",
       "quotes": [],
-      "beforeHash": "f298de711622272c6ae5806b62101b50df66972e9f21092c699130a7fca8fbb3",
-      "afterHash": "30bdb9adcea56349ba1179634f65a816cf708d96a6ad1fc699e7931a5c73957b",
+      "beforeHash": "e34fbb80a4a1f3ff205f2316e401698f21d1032660b5471d5cf4bded0b8cee4f",
+      "afterHash": "a3d60a58cd6575079d113446ed61559eb8762a8fa2e6283b43b39eef9ec768d3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3837,8 +3837,8 @@
       "newText": "",
       "description": "Отменя чл. 30, ал. 6",
       "quotes": [],
-      "beforeHash": "30bdb9adcea56349ba1179634f65a816cf708d96a6ad1fc699e7931a5c73957b",
-      "afterHash": "d9231f6b84762a2c8930eed4020a73dea0b5fe3f004441ce2d02fb8a44defe75",
+      "beforeHash": "a3d60a58cd6575079d113446ed61559eb8762a8fa2e6283b43b39eef9ec768d3",
+      "afterHash": "2817c3658c1d828639f99e92148d02b38bf4ba5c265820e7a54b0ee51934a2c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3879,8 +3879,8 @@
       "newText": "",
       "description": "Отменя чл. 30, ал. 8",
       "quotes": [],
-      "beforeHash": "d9231f6b84762a2c8930eed4020a73dea0b5fe3f004441ce2d02fb8a44defe75",
-      "afterHash": "01173069d3a973a12645d61d5203bdd1daff870dfd0b27f9c71648520c4df443",
+      "beforeHash": "2817c3658c1d828639f99e92148d02b38bf4ba5c265820e7a54b0ee51934a2c6",
+      "afterHash": "cdc66c6077d9e06c1acf4a5c5f4629c0bc06fcdd0e90d1816141b978511d676d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3921,8 +3921,8 @@
       "quotes": [
         "(1) Органите по чл. 27, ал. 13 по предложение на министъра на вътрешните работи могат временно да забранят или да ограничат предоставянето, притежаването и използването на вещества, които не са включени в Приложение I и Приложение II на Регламент (ЕС) № 2019/1148 в съответствие с чл. 14 (1) от същия регламент."
       ],
-      "beforeHash": "01173069d3a973a12645d61d5203bdd1daff870dfd0b27f9c71648520c4df443",
-      "afterHash": "dc21be32cc61ac317b209049a148b7952017550fc4403c8fd9405bd9a9a07185",
+      "beforeHash": "cdc66c6077d9e06c1acf4a5c5f4629c0bc06fcdd0e90d1816141b978511d676d",
+      "afterHash": "3c5e4d9211e84e8909b5903731dea964fe6a90b800d509e17d8f9253b470e96f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3961,8 +3961,8 @@
       "quotes": [
         "(2) Органите по чл. 27, ал. 13 по предложение на министъра на вътрешните работи\nмогат допълнително да ограничат или да забранят предоставянето, притежаването и\nупотребата на вещества от Приложение I и Приложение II на Регламент (ЕС) № 2019/1148\nв съответствие с чл. 14 (2) и (3) от същия регламент."
       ],
-      "beforeHash": "dc21be32cc61ac317b209049a148b7952017550fc4403c8fd9405bd9a9a07185",
-      "afterHash": "3d8dafaee8dde74d727f6b4ec6349ca1b9051559331eadcae17b74ec9c8d20ae",
+      "beforeHash": "3c5e4d9211e84e8909b5903731dea964fe6a90b800d509e17d8f9253b470e96f",
+      "afterHash": "e8b9407e567ea999d9ad11cf7bc7019a21629363d65bdea58bfe6b81c3f30a07",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4001,8 +4001,8 @@
       "quotes": [
         "вътрешните работи"
       ],
-      "beforeHash": "3d8dafaee8dde74d727f6b4ec6349ca1b9051559331eadcae17b74ec9c8d20ae",
-      "afterHash": "666377481b9d1d80a524bb8c63aea5523f59eec44cfe7b706210062dfde3fc2b",
+      "beforeHash": "e8b9407e567ea999d9ad11cf7bc7019a21629363d65bdea58bfe6b81c3f30a07",
+      "afterHash": "4e7096455a5c94c26086d73e1216324675557d316be5a3b945a74ec3acb22c00",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4040,8 +4040,8 @@
       "quotes": [
         "(4) Процедурата за временна забрана или ограничаване на предоставянето,\nпритежаването или използването на вещества, които са включени в Приложения I и II на\nРегламент (ЕС) № 2019/1148, както и за допълнително ограничаване или забрана на\nпредоставянето, притежаването или употребата на вещества от Приложения I и II на\nРегламент (ЕС) № 2019/1148 се определя с наредбата по чл. 26, ал. 11."
       ],
-      "beforeHash": "666377481b9d1d80a524bb8c63aea5523f59eec44cfe7b706210062dfde3fc2b",
-      "afterHash": "2c1ab486431221b4104480519f453289097b585c5accf301a4769aabbb3be7cd",
+      "beforeHash": "4e7096455a5c94c26086d73e1216324675557d316be5a3b945a74ec3acb22c00",
+      "afterHash": "e349ee4ba5b070533b2b735c2ae2a672bfe588c64e48f9adba8f35e9f1879e95",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4070,8 +4070,8 @@
       "quotes": [
         "чл. 17 - 29, чл. 30 - 33, чл.\n34а, 34б и чл. 48а"
       ],
-      "beforeHash": "2c1ab486431221b4104480519f453289097b585c5accf301a4769aabbb3be7cd",
-      "afterHash": "5a6fc6a850676a1c26f7d21692db28c80b0941ea9ffb2a09c1578c31d14476a0",
+      "beforeHash": "e349ee4ba5b070533b2b735c2ae2a672bfe588c64e48f9adba8f35e9f1879e95",
+      "afterHash": "bb80cde19666144d59c4111d39b838f9db4403ac62d344f84469ffbc0f8a9138",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4121,8 +4121,8 @@
       "quotes": [
         "Регламент (ЕС) №\n2019/1021"
       ],
-      "beforeHash": "5a6fc6a850676a1c26f7d21692db28c80b0941ea9ffb2a09c1578c31d14476a0",
-      "afterHash": "73e41e3f8b5a439491aa0459476ee97c210950c0685dec13f77ddc96cc6fc558",
+      "beforeHash": "bb80cde19666144d59c4111d39b838f9db4403ac62d344f84469ffbc0f8a9138",
+      "afterHash": "c199655b67a199b1ac6e2f504dfd86b50dbb69763b59e4fe8a08f16a9993ae59",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4171,8 +4171,8 @@
       "quotes": [
         "21а. не изпълни задълженията за изменение на разрешение за предоставяне на\nпазара на биоцид или на група биоциди при промяна на обстоятелствата по чл. 18г, ал. 1, т.\n1, 3, 4 или 5;"
       ],
-      "beforeHash": "73e41e3f8b5a439491aa0459476ee97c210950c0685dec13f77ddc96cc6fc558",
-      "afterHash": "8b7eb1297e8fe4e6f5a6d1f1bc952d368124c2608df117ce43a1b63c37604b0b",
+      "beforeHash": "c199655b67a199b1ac6e2f504dfd86b50dbb69763b59e4fe8a08f16a9993ae59",
+      "afterHash": "346f17c891437aede674b2a0db24ba6ce031ea05462842c5f05c2847f7791723",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4211,8 +4211,8 @@
       "quotes": [
         "чл. 13 (1) и (3), чл. 17, чл. 18, чл. 19 (1) и (2), чл. 22 (1), (2) и (4) и чл. 24 (2) от Регламент\n(ЕО) № 1907/2006 (REACH) и чл. 4 (2) от Регламент за изпълнение (ЕС) 2019/1692 на\nКомисията от 9 октомври 2019 г. за прилагането на някои разпоредби за регистрация и\nобмен на данни, заложени в Регламент (ЕО) № 1907/2006 на Европейския парламент и на\nСъвета, след изтичане на крайния срок за регистрацията на въведени вещества (ОВ, L\n259/12 от 10 октомври 2019 г.), наричан по-нататък „Регламент за изпълнение (ЕС) №\n2019/1692"
       ],
-      "beforeHash": "8b7eb1297e8fe4e6f5a6d1f1bc952d368124c2608df117ce43a1b63c37604b0b",
-      "afterHash": "86fb5e75e30326db8b2e9746a03b46f7a29f11d9893da1e2bb8de5920aa71b33",
+      "beforeHash": "346f17c891437aede674b2a0db24ba6ce031ea05462842c5f05c2847f7791723",
+      "afterHash": "06b14c2bff8e83651bd23d71129e860c92c943fa93c6b1d703756954e34345a3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4263,8 +4263,8 @@
       "quotes": [
         "чл. 25 (1) и (2) и чл. 26 (1) и\n(3) от Регламент (ЕО) № 1907/2006 (REACH) и чл. 4 (1) от Регламент за изпълнение (ЕС) №\n2019/1692"
       ],
-      "beforeHash": "86fb5e75e30326db8b2e9746a03b46f7a29f11d9893da1e2bb8de5920aa71b33",
-      "afterHash": "9e16cdb3d550bd6768b0efad2fed81b1a0953fd045eac4d1712eb9c44a0cae03",
+      "beforeHash": "06b14c2bff8e83651bd23d71129e860c92c943fa93c6b1d703756954e34345a3",
+      "afterHash": "18e922ad0f358b4aaba606710a6ed72e8dcbda163b50923bbae51df4e30624fc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4314,8 +4314,8 @@
       "quotes": [
         "40. наруши забраната по чл. 23;"
       ],
-      "beforeHash": "9e16cdb3d550bd6768b0efad2fed81b1a0953fd045eac4d1712eb9c44a0cae03",
-      "afterHash": "0ad6779e9e64998b69a4133134dc8cc14543ae8cd440802790c714ae70405cec",
+      "beforeHash": "18e922ad0f358b4aaba606710a6ed72e8dcbda163b50923bbae51df4e30624fc",
+      "afterHash": "ca9e2e2943e531131fdb774cdbfaefc5792ab3f3e5bafaf34e7336ca3426f6e2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4355,8 +4355,8 @@
       "quotes": [
         "41. не изпълни задължението за предоставяне на информация за прекурсори на\nвзривни вещества по чл. 24, ал. 1 или 2;"
       ],
-      "beforeHash": "0ad6779e9e64998b69a4133134dc8cc14543ae8cd440802790c714ae70405cec",
-      "afterHash": "1fcbbd23c1decbffcd1436069fa5b37c556f7f0f816c1faca452a97bc7e124e0",
+      "beforeHash": "ca9e2e2943e531131fdb774cdbfaefc5792ab3f3e5bafaf34e7336ca3426f6e2",
+      "afterHash": "54b9cf35ec3b852c6399c00ea0387d9f5eaed00de52e2434b08e9e2ff5130b65",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4396,8 +4396,8 @@
       "quotes": [
         "41а. не изпълни задължението за проверките по чл. 24, ал. 3 и съхраняване на\nинформацията по чл. 24, ал. 4;"
       ],
-      "beforeHash": "1fcbbd23c1decbffcd1436069fa5b37c556f7f0f816c1faca452a97bc7e124e0",
-      "afterHash": "3d1f73a2f97f6307617818522cc4b00bb3530821a6665a1f2b2953051dd13705",
+      "beforeHash": "54b9cf35ec3b852c6399c00ea0387d9f5eaed00de52e2434b08e9e2ff5130b65",
+      "afterHash": "b85887356de6258d5a1429c32e6eef8c10b08eb7cc583515a509e433d21097c5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4435,8 +4435,8 @@
       "quotes": [
         "41б. не изпълни задължението за предприемане на мерки по\nчл. 24, ал. 5;"
       ],
-      "beforeHash": "3d1f73a2f97f6307617818522cc4b00bb3530821a6665a1f2b2953051dd13705",
-      "afterHash": "549be3e097be9a888518a294a10960724e7e11efeb463c9465a4bf3c0cce79b8",
+      "beforeHash": "b85887356de6258d5a1429c32e6eef8c10b08eb7cc583515a509e433d21097c5",
+      "afterHash": "8caa7d56951afddc966b12eb2f13e79666abd1708b23d47f1a7009f401fea289",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4475,8 +4475,8 @@
       "quotes": [
         "въвеждане на процедури за\nоткриване и за"
       ],
-      "beforeHash": "549be3e097be9a888518a294a10960724e7e11efeb463c9465a4bf3c0cce79b8",
-      "afterHash": "7b8a07b17b403f51232c7272319976c76a8ac59d86c057cf7d9067e52d5ea06d",
+      "beforeHash": "8caa7d56951afddc966b12eb2f13e79666abd1708b23d47f1a7009f401fea289",
+      "afterHash": "6797c3c8922515a362b94bb656fde3862addf045bbb804eed7bf130991cf1df8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4514,8 +4514,8 @@
       "quotes": [
         "Регламент (ЕС) №\n2019/1148"
       ],
-      "beforeHash": "7b8a07b17b403f51232c7272319976c76a8ac59d86c057cf7d9067e52d5ea06d",
-      "afterHash": "8119e37fead9d6ea00c27857eeaed345c47f0a1524e2f68b48e1336d81ef6d5b",
+      "beforeHash": "6797c3c8922515a362b94bb656fde3862addf045bbb804eed7bf130991cf1df8",
+      "afterHash": "1bb0f9be9acbae04ef07515eff03d887c358a4c8f40cace462caa9973ae73db0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4565,8 +4565,8 @@
       "quotes": [
         "53. наруши забраната за производство и пускане на пазара на дентална\nамалгама по чл. 10 (7) и не изпълни задълженията по чл. 18 (1а) от Регламент (ЕС)\n2017/852;"
       ],
-      "beforeHash": "8119e37fead9d6ea00c27857eeaed345c47f0a1524e2f68b48e1336d81ef6d5b",
-      "afterHash": "5c1e28cc448e507705a76b6a8ca1a91aceb726712ebd5592e5862e1a5fdc7e0f",
+      "beforeHash": "1bb0f9be9acbae04ef07515eff03d887c358a4c8f40cace462caa9973ae73db0",
+      "afterHash": "5614174ddba3f8c51fa93ca59bf4d8c96c9a192e808711ca70ed663c2b6fa1f2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4604,8 +4604,8 @@
       "quotes": [
         "и 44 – 48, 53"
       ],
-      "beforeHash": "5c1e28cc448e507705a76b6a8ca1a91aceb726712ebd5592e5862e1a5fdc7e0f",
-      "afterHash": "a5b4b7cb4faf334e631f7cec05bbe5836d2d1e05a0f03589b224a9559496950d",
+      "beforeHash": "5614174ddba3f8c51fa93ca59bf4d8c96c9a192e808711ca70ed663c2b6fa1f2",
+      "afterHash": "fe1568ad95d30c5ae204f2609c52f459f5f28bcc1c2bab999308d5d3592a8260",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4655,8 +4655,8 @@
       "quotes": [
         "21а"
       ],
-      "beforeHash": "a5b4b7cb4faf334e631f7cec05bbe5836d2d1e05a0f03589b224a9559496950d",
-      "afterHash": "9c4e6ccd0f8ddc6bf6bd0985bf975311b4316507659039220a192085c732fe27",
+      "beforeHash": "fe1568ad95d30c5ae204f2609c52f459f5f28bcc1c2bab999308d5d3592a8260",
+      "afterHash": "b1b8bab204777a8ec0eb637fe60a0287e9a8f026f35e8be30c6889b05cdae609",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4704,8 +4704,8 @@
       "quotes": [
         "41а, 41б"
       ],
-      "beforeHash": "9c4e6ccd0f8ddc6bf6bd0985bf975311b4316507659039220a192085c732fe27",
-      "afterHash": "4dd94440253d38a3cd9b6b6940cde5e9805557c1bebe0cb3269c211cb15e5fc4",
+      "beforeHash": "b1b8bab204777a8ec0eb637fe60a0287e9a8f026f35e8be30c6889b05cdae609",
+      "afterHash": "13921e93a89fc0bfbd5efb120f4ae3293224e9c024b14936219bb6a05781f310",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4749,8 +4749,8 @@
       "newText": "",
       "description": "Изменя чл. 36, ал. 1",
       "quotes": [],
-      "beforeHash": "4dd94440253d38a3cd9b6b6940cde5e9805557c1bebe0cb3269c211cb15e5fc4",
-      "afterHash": "4a61296ef0b413503bb56772dace6de5ad422a4e44fa5057c15e9cb8300acd8c",
+      "beforeHash": "13921e93a89fc0bfbd5efb120f4ae3293224e9c024b14936219bb6a05781f310",
+      "afterHash": "6513bfca546ce4b13446b54950f08c07d2b3163e53cb3f42a48e90e8b9fd9dfd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4788,8 +4788,8 @@
       "quotes": [
         "определени от директорите на регионалните здравни инспекции"
       ],
-      "beforeHash": "4a61296ef0b413503bb56772dace6de5ad422a4e44fa5057c15e9cb8300acd8c",
-      "afterHash": "2e24f9da6e711d42eda74c702b1843b7dad66c98b5a488c79b72d33a934ba856",
+      "beforeHash": "6513bfca546ce4b13446b54950f08c07d2b3163e53cb3f42a48e90e8b9fd9dfd",
+      "afterHash": "b81a458adea9797bbb5858983f5d7efb28eff5c63d0f86d5171d1f01a0d39d13",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4824,8 +4824,8 @@
       "quotes": [
         "48 - 53"
       ],
-      "beforeHash": "2e24f9da6e711d42eda74c702b1843b7dad66c98b5a488c79b72d33a934ba856",
-      "afterHash": "4efb5ba028a389749ab95ae8595dff8ff2a02774278b4d9cd537012ae5c856c6",
+      "beforeHash": "b81a458adea9797bbb5858983f5d7efb28eff5c63d0f86d5171d1f01a0d39d13",
+      "afterHash": "b7f53bde7be561648121445354cdc143dc45258c40dc36a3ad5e8d6a8e1d6e5b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4863,8 +4863,8 @@
       "quotes": [
         "(5) Нарушенията по чл. 35, ал. 1, т. 40, 41, 41а и 41б се установяват с актове, съставени от длъжностни лица, определени от министъра на вътрешните работи, от директорите на регионалните здравни инспекции, от директорите на областните дирекции по безопасност на храните, от директорите на регионалните инспекции по околната среда и водите, от председателя на Държавната агенция за метрологичен и технически надзор и от председателя на Комисията за защита на потребителите, а наказателните постановления се издават от министъра на вътрешните работи, от директорите на регионалните здравни инспекции, от директорите на областните дирекции по безопасност на храните, от директорите на регионалните инспекции по околната среда и водите, от председателя на Държавната агенция за метрологичен и технически надзор и от председателя на Комисията за защита на потребителите или от оправомощени от тях длъжностни лица."
       ],
-      "beforeHash": "4efb5ba028a389749ab95ae8595dff8ff2a02774278b4d9cd537012ae5c856c6",
-      "afterHash": "39beb8fa0ca709e14cffcde158b7f4b60b5f274ab85a9c72f2a70e4e19b0d92a",
+      "beforeHash": "b7f53bde7be561648121445354cdc143dc45258c40dc36a3ad5e8d6a8e1d6e5b",
+      "afterHash": "96a200e555dba60e105c9cbe2c92cb6c489a24236b1245ee7dacb8c3c9b62d65",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4892,8 +4892,8 @@
       "quotes": [
         "66. „Приоритетно вещество“ е вещество, попадащо в обхвата на този закон, което може да представлява риск за човешкото здраве и/или околната среда и за което са приложими и/или необходими допълнителни регулаторни мерки с цел управление на риска."
       ],
-      "beforeHash": "39beb8fa0ca709e14cffcde158b7f4b60b5f274ab85a9c72f2a70e4e19b0d92a",
-      "afterHash": "daeb1e13182bb3a04b7a34a38fc23afe1f510bcb00353b394d5e69386f4f655d",
+      "beforeHash": "96a200e555dba60e105c9cbe2c92cb6c489a24236b1245ee7dacb8c3c9b62d65",
+      "afterHash": "271afa8e45c3e1b21f7e1123d860a3ae18ab3efb916fb2487c7d970a8b4551a8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4921,8 +4921,8 @@
       "quotes": [
         "Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "daeb1e13182bb3a04b7a34a38fc23afe1f510bcb00353b394d5e69386f4f655d",
-      "afterHash": "5fd230889aeee499ff1fbb336992a6ae62844bba00c3bc6722fd9845b3166a23",
+      "beforeHash": "271afa8e45c3e1b21f7e1123d860a3ae18ab3efb916fb2487c7d970a8b4551a8",
+      "afterHash": "6bf396c9e7eb6f3311b46fec7dd17b33aeda9fa1b8229dd017906092916de4b3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4962,8 +4962,8 @@
       "quotes": [
         "(5) За целите на глава пета, шеста, седма и осма се прилагат определенията по Регламент (ЕО) № 1907/2006 (REACH) и Регламент (ЕО) № 1272/2008 (CLP)."
       ],
-      "beforeHash": "5fd230889aeee499ff1fbb336992a6ae62844bba00c3bc6722fd9845b3166a23",
-      "afterHash": "3e84d6be2cb64c8f12101feadd735f849ca5ed0eae25bbd8f78495bdf3c86a6e",
+      "beforeHash": "6bf396c9e7eb6f3311b46fec7dd17b33aeda9fa1b8229dd017906092916de4b3",
+      "afterHash": "7ace3a015bc2b3214832686d232a00a30e724cb3ae89f3eae2e6222d98c3ee1d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4992,8 +4992,8 @@
       "quotes": [
         "(6) За целите на глава трета, седма и осма се прилагат определенията по Регламент (ЕО) № 648/2004."
       ],
-      "beforeHash": "3e84d6be2cb64c8f12101feadd735f849ca5ed0eae25bbd8f78495bdf3c86a6e",
-      "afterHash": "3dc5b51f3ab5e538a4f175f0de5293ae95c5437cdea51c578cfa0228d6775e94",
+      "beforeHash": "7ace3a015bc2b3214832686d232a00a30e724cb3ae89f3eae2e6222d98c3ee1d",
+      "afterHash": "702ed40ef671d0b6e2724e6e5b46fe9d97a514dd6edc18acdb540cfa6d81e103",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5019,8 +5019,8 @@
       "quotes": [
         "регламентите по чл. 1, т. 3, с изключение на Регламент (ЕС) № 2019/1148"
       ],
-      "beforeHash": "3dc5b51f3ab5e538a4f175f0de5293ae95c5437cdea51c578cfa0228d6775e94",
-      "afterHash": "0877d2daeefebd6a0e832f1d48267c0424e4b28b02927e1024e12dbd52a2f0dc",
+      "beforeHash": "702ed40ef671d0b6e2724e6e5b46fe9d97a514dd6edc18acdb540cfa6d81e103",
+      "afterHash": "718f1f136634d195caf60f456ffe4405c39f0860fc63d85b6b952f71de0d1708",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5057,8 +5057,8 @@
       "quotes": [
         "В едногодишен срок от влизането в сила на този закон Министерството на здравеопазването привежда регистъра по чл. 18и в съответствие с този закон."
       ],
-      "beforeHash": "0877d2daeefebd6a0e832f1d48267c0424e4b28b02927e1024e12dbd52a2f0dc",
-      "afterHash": "dfb39696ef860dfb56a9a17a677f4bb9b8e6a3526a8939d0ed5566931b9b490d",
+      "beforeHash": "718f1f136634d195caf60f456ffe4405c39f0860fc63d85b6b952f71de0d1708",
+      "afterHash": "3e07a3e28100ba3c67eb712321096b046db5c700b3fbc964e839e2bae9762ebd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5084,8 +5084,8 @@
       "quotes": [
         "В двумесечен срок от влизането в сила на този закон Клиниката по токсикология на „Университетска многопрофилна болница за активно лечение и спешна медицина „Н. И.\n\nПирогов“ ЕАД предоставя на Националния център по обществено здраве и анализи събраната до влизането на този закон информация по чл. 21в, ал. 1."
       ],
-      "beforeHash": "dfb39696ef860dfb56a9a17a677f4bb9b8e6a3526a8939d0ed5566931b9b490d",
-      "afterHash": "66135e23245d986202687aa51108746114a91638c12e20a1c9ec1b6d9472a558",
+      "beforeHash": "3e07a3e28100ba3c67eb712321096b046db5c700b3fbc964e839e2bae9762ebd",
+      "afterHash": "1081ce4904f155697a235664d713c46dabd8ab4f33865a5abd9df7b727201e1a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5111,8 +5111,8 @@
       "quotes": [
         "В едногодишен срок от влизането на този закон лицата, които са пуснали на пазара химични вещества и смеси, класифицирани като опасни, привеждат информационните им листове за безопасност в съответствие с изискването по чл. 21в, ал. 3."
       ],
-      "beforeHash": "66135e23245d986202687aa51108746114a91638c12e20a1c9ec1b6d9472a558",
-      "afterHash": "b231ffed04eec5f68cc5f238556dc7831133b92ebfe2b6fdf2d4f5ffeee18521",
+      "beforeHash": "1081ce4904f155697a235664d713c46dabd8ab4f33865a5abd9df7b727201e1a",
+      "afterHash": "03b35b12506bb7cfe2378026121980dbe1eb7fc6155a7800fd33a0f2788d4efa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5138,8 +5138,8 @@
       "quotes": [
         "Лицата, които са пуснали на пазара смеси, класифицирани като опасни, и вече са подали хармонизирана информация, свързана със спешни действия от здравен характер, през електронната платформа на Европейската агенция по химикали, не е необходимо да подават информацията отново по реда на чл. 21в, ал. 4."
       ],
-      "beforeHash": "b231ffed04eec5f68cc5f238556dc7831133b92ebfe2b6fdf2d4f5ffeee18521",
-      "afterHash": "08480ce13ab3bad4ae724e9cce2c2ce72a1c7201da1e3f9259e97d42340c65f7",
+      "beforeHash": "03b35b12506bb7cfe2378026121980dbe1eb7fc6155a7800fd33a0f2788d4efa",
+      "afterHash": "66477c945b195359ec78524d21a518668029ce80e0477c0f34d7982312972ff4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5165,8 +5165,8 @@
       "quotes": [
         "Изискванията относно веществата и смеси, които са класифицирани, етикетирани и опаковани, според случая в съответствие с чл. 5, чл. 6 (3) и (4), чл. 9 (3) и (4), чл. 10, чл. 25 (3), чл. 29 и раздел 1.5.1.2 от приложение I, раздел 1.5.2.4.1 от приложение I на Регламент (ЕО) № 1272/2008 (CLP), се прилагат в съответствие със сроковете, предвидени в чл. 61 (7) от същия регламент."
       ],
-      "beforeHash": "08480ce13ab3bad4ae724e9cce2c2ce72a1c7201da1e3f9259e97d42340c65f7",
-      "afterHash": "4f913f5a9c1a66b73b9f8b97ef9c97629ceb868e67a0ceca6730197fd99e8b08",
+      "beforeHash": "66477c945b195359ec78524d21a518668029ce80e0477c0f34d7982312972ff4",
+      "afterHash": "0d6b8e5bf533d97ad7ca461d9beec5e71827614e44adac14a67229af9048f400",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5192,8 +5192,8 @@
       "quotes": [
         "Изискванията относно веществата и смеси, които са класифицирани, етикетирани и опаковани, според случая в съответствие с чл. 18 (3), чл. 31 (3) и раздел 1.2.1 от приложение I на Регламент (ЕО) № 1272/2008 (CLP), се прилагат в съответствие със сроковете, предвидени в чл. 61 (8) от същия регламент."
       ],
-      "beforeHash": "4f913f5a9c1a66b73b9f8b97ef9c97629ceb868e67a0ceca6730197fd99e8b08",
-      "afterHash": "0dc4e2c84e735cc2bc68ae4bf4a18e642e255a3f6e81dd82b5f9055e798a1dcc",
+      "beforeHash": "0d6b8e5bf533d97ad7ca461d9beec5e71827614e44adac14a67229af9048f400",
+      "afterHash": "f00e04141799e3a43e0e4afbf28c437c05897ff6e8c00c02360bff629cd14cc0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5219,8 +5219,8 @@
       "quotes": [
         "Министерският съвет приема наредбата по чл. 26, ал. 11 в шестмесечен срок от влизането на този закон."
       ],
-      "beforeHash": "0dc4e2c84e735cc2bc68ae4bf4a18e642e255a3f6e81dd82b5f9055e798a1dcc",
-      "afterHash": "7fcb16ba3f77da12c90c85335fd239847f21481ce137b67deff5a64b5a2d731b",
+      "beforeHash": "f00e04141799e3a43e0e4afbf28c437c05897ff6e8c00c02360bff629cd14cc0",
+      "afterHash": "4b8fc14fe0e2d2df8857046614a75aa739c787ab334bccfef76fc15b064f732d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5246,8 +5246,8 @@
       "quotes": [
         "Законът влиза в сила от деня на обнародването му в „Държавен вестник“ с изключение на:\n1. Параграф 19, т. 1 (Вариант 1) относно чл. 45 (1б) и (1в) на Регламент (ЕО) № 1272/2008 (CLP), който влиза в сила от 1 януари 2027 г.\n2. Параграф 33, т. 4, който влиза в сила 6 месеца от обнародването на този закон в „Държавен вестник“.\n3. Параграф 38, т. 1, буква „а“:\nа) относно чл. 25 (3), 29, 31 (1), (1а) и (1б), 34а, 34б на Регламент (ЕО) № 1272/2008 (CLP), които влизат в сила от 1 юли 2026 г.;\nб) относно чл. 18 (3), буква „б“, който влиза в сила от 1 януари 2027 г.;\nв) относно чл. 30, 31 (3), 48а на Регламент (ЕО) № 1272/2008 (CLP), които влизат в сила от 1 януари 2028 г.\n4. Параграф 38, т. 1 буква „и“ относно чл. 10 (7), изречение второ на Регламент (ЕС) 2017/852, който влиза в сила от 1 юли 2026 г.\n\nЗАМЕСТНИК - ПРЕДСЕДАТЕЛ НА\nКОМИСИЯ ПО ЗДРАВЕОПАЗВАНЕТО:\n\nДОЦ. Д-Р ГЕОРГИ ИЛИЕВ, Д.М."
       ],
-      "beforeHash": "7fcb16ba3f77da12c90c85335fd239847f21481ce137b67deff5a64b5a2d731b",
-      "afterHash": "22a48a8cc02f27c9aee1b44c348d86784fe762e7d708543e89bf4b52a043fc39",
+      "beforeHash": "4b8fc14fe0e2d2df8857046614a75aa739c787ab334bccfef76fc15b064f732d",
+      "afterHash": "ef62c07ffbb501d4a50f15f8ed267246bbd8057e8c1a18ce69dfe71105013690",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5274,8 +5274,8 @@
       "quotes": [
         "Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел"
       ],
-      "beforeHash": "22a48a8cc02f27c9aee1b44c348d86784fe762e7d708543e89bf4b52a043fc39",
-      "afterHash": "8de580e276a1d77ccbca40f15c8916609470e16908a31c279cea424597812b77",
+      "beforeHash": "ef62c07ffbb501d4a50f15f8ed267246bbd8057e8c1a18ce69dfe71105013690",
+      "afterHash": "1ecb9116e9653dc6cf57b42d472ca7b39212fb39bc12879b4f440ecff67082c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10524,7 +10524,7 @@
         "",
         "**(1)** Този закон влиза в сила един месец след обнародването му в \"Държавен вестник\", с изключение на разпоредбите на глава четвърта, раздел I \"Условия и ред за пускане на пазара на активни вещества и биоцидни препарати\", които влизат в сила от 1 януари 2007 г.",
         "",
-        "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцид-ни препарати\" се прилагат до 1 януари 2007 г.",
+        "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцидни препарати\" се прилагат до 1 януари 2007 г.",
         "",
         "Преходна разпоредба към Закона за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
         "",
@@ -10811,7 +10811,7 @@
         "",
         "**(1)** Този закон влиза в сила един месец след обнародването му в \"Държавен вестник\", с изключение на разпоредбите на глава четвърта, раздел I \"Условия и ред за пускане на пазара на активни вещества и биоцидни препарати\", които влизат в сила от 1 януари 2007 г.",
         "",
-        "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцид-ни препарати\" се прилагат до 1 януари 2007 г.",
+        "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцидни препарати\" се прилагат до 1 януари 2007 г.",
         "",
         "Преходна разпоредба към Закона за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
         "",
@@ -17440,7 +17440,7 @@
       "",
       "**(1)** Този закон влиза в сила един месец след обнародването му в \"Държавен вестник\", с изключение на разпоредбите на глава четвърта, раздел I \"Условия и ред за пускане на пазара на активни вещества и биоцидни препарати\", които влизат в сила от 1 януари 2007 г.",
       "",
-      "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцид-ни препарати\" се прилагат до 1 януари 2007 г.",
+      "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцидни препарати\" се прилагат до 1 януари 2007 г.",
       "",
       "Преходна разпоредба към Закона за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
       "",
@@ -19768,7 +19768,7 @@
       "",
       "**(1)** Този закон влиза в сила един месец след обнародването му в \"Държавен вестник\", с изключение на разпоредбите на глава четвърта, раздел I \"Условия и ред за пускане на пазара на активни вещества и биоцидни препарати\", които влизат в сила от 1 януари 2007 г.",
       "",
-      "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцид-ни препарати\" се прилагат до 1 януари 2007 г.",
+      "**(2)** Разпоредбите на глава четвърта, раздел II \"Условия и ред за пускане на пазара на биоцидни препарати\" се прилагат до 1 януари 2007 г.",
       "",
       "Преходна разпоредба към Закона за изменение и допълнение на Закона за защита от вредното въздействие на химичните вещества и препарати",
       "",
@@ -20090,8 +20090,8 @@
               "oldNumbering": true,
               "quotes": [],
               "matchCount": 1,
-              "beforeHash": "3ab5b8126c8019242cc9606d18dd7f27e6207f0576507c5b6a71e09348f1be0b",
-              "afterHash": "2acfedf0e3aea972b039406874651e5abb1ec4341ca8d6494158f3a81af3552c",
+              "beforeHash": "6855c6ffd81fe45933f752ecb94061d85f4322b7b1f0d67729865ac4cf60c873",
+              "afterHash": "d40b3a3fad463e7c3ddfcdbbadfefdf4daa714a74ddc70f2095f86eccb0335ad",
               "display": {
                 "contextBefore": [
                   "**(5)** (Изм. - ДВ, бр. 98 от 2010 г.) Лечебните заведения изпращат до органа по ал. 2 и до регионалните здравни инспекции информация за случаите на отравяне или съмнение за отравяне със смеси, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти."
@@ -20129,8 +20129,8 @@
                 "6"
               ],
               "matchCount": 1,
-              "beforeHash": "2acfedf0e3aea972b039406874651e5abb1ec4341ca8d6494158f3a81af3552c",
-              "afterHash": "44dd77585d205d6835eba37514f121f0c3e972d12e07fd7b92768336f309ae82",
+              "beforeHash": "d40b3a3fad463e7c3ddfcdbbadfefdf4daa714a74ddc70f2095f86eccb0335ad",
+              "afterHash": "826518e30a9e2dc94ba8b07ca2928cf4602a6128e05183704e3e940bf6085687",
               "display": {
                 "contextBefore": [
                   "**(4)** Формата за подаване на информацията по ал. 1 се установява в съответствие с чл. 45 (4) от Регламент (ЕО) № 1272/2008 (CLP)."
@@ -20173,8 +20173,8 @@
                 "5"
               ],
               "matchCount": 1,
-              "beforeHash": "44dd77585d205d6835eba37514f121f0c3e972d12e07fd7b92768336f309ae82",
-              "afterHash": "468bbb4f593717e6f00c38e0174c8f48f7b8af63cf1524bd61b11955a6f6f339",
+              "beforeHash": "826518e30a9e2dc94ba8b07ca2928cf4602a6128e05183704e3e940bf6085687",
+              "afterHash": "c9f1966512058e57257e9bc018753516f1ad881901eeddc5c4a9e61e35ff75d1",
               "display": {
                 "contextBefore": [
                   "**(3)** (Изм. - ДВ, бр. 102 от 2015 г.) Информацията по ал. 1 се представя преди първото пускане на пазара на химичните смеси от всички вносители или потребители надолу по веригата."
@@ -20218,8 +20218,8 @@
                 "4"
               ],
               "matchCount": 1,
-              "beforeHash": "468bbb4f593717e6f00c38e0174c8f48f7b8af63cf1524bd61b11955a6f6f339",
-              "afterHash": "d8755744d04d78afb6a880fe38f496c04a05c76fe88f803ef0c966d2d845a487",
+              "beforeHash": "c9f1966512058e57257e9bc018753516f1ad881901eeddc5c4a9e61e35ff75d1",
+              "afterHash": "a28c05c8c0f6dca414df0977c36d05fcc9f1e648ef75cf8391962515abec051c",
               "display": {
                 "contextBefore": [],
                 "contextAfter": [
@@ -20261,8 +20261,8 @@
                 "(1) Вносителите, потребителите надолу по веригата и дистрибуторите, посочени в член 45 (1б) и (1в) на Регламент (ЕО) № 1272/2008 (CLP), които пускат на пазара смеси, в т.ч. биоциди, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти съгласно Регламент (ЕО) № 1272/2008 (CLP), предоставят информация относно химичния състав на тези смеси, включително химичната идентичност на тези вещества в смесите, за които е разрешено използване на алтернативно химично наименование по реда на чл. 24 от Регламент (ЕО) № 1272/2008 (CLP)."
               ],
               "matchCount": 1,
-              "beforeHash": "d8755744d04d78afb6a880fe38f496c04a05c76fe88f803ef0c966d2d845a487",
-              "afterHash": "17749d494c106e3036a79b5d4cffbdd06095604aa6d830d201058456dea86ed7",
+              "beforeHash": "a28c05c8c0f6dca414df0977c36d05fcc9f1e648ef75cf8391962515abec051c",
+              "afterHash": "ad2fbdbfd88d560a0641906740e7d95623185768e7b8d2a56a467b9e0d4c9b46",
               "display": {
                 "contextBefore": [
                   "(Нов - ДВ, бр. 63 от 2010 г., в сила от 01.06.2015 г.)"
@@ -20304,8 +20304,8 @@
                 "Националният център по обществено здраве и анализи е органът, отговорен за получаването на информация, свързана със спешни действия от здравен характер"
               ],
               "matchCount": 1,
-              "beforeHash": "17749d494c106e3036a79b5d4cffbdd06095604aa6d830d201058456dea86ed7",
-              "afterHash": "2a5c96c69460f11cf0886f14810c0ce2b3ca9859b259fdb5f9b982e86a042f5e",
+              "beforeHash": "ad2fbdbfd88d560a0641906740e7d95623185768e7b8d2a56a467b9e0d4c9b46",
+              "afterHash": "0599307f16fe5997c928c1540925000e9f1f6dfa4924459e8767f67c86734e3d",
               "display": {
                 "contextBefore": [
                   "**(1)** (Доп. - ДВ, бр. 102 от 2015 г., изм. - ДВ, бр. 98 от 2018 г., в сила от 27.11.2018 г.) Вносителите и потребителите надолу по веригата, които пускат на пазара смеси, в т. ч. биоциди, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти съгласно Регламент (ЕО) № 1272/2008 (CLP), предоставят в Клиниката по токсикология на Многопрофилна болница за активно лечение и спешна медицина \"Н. И. Пирогов\" информация относно химичния състав на тези смеси, включително химичната идентичност на тези вещества в смесите, за които е разрешено използване на алтернативно химично наименование по реда на чл. 24 от Регламент (ЕО) № 1272/2008 (CLP)."
@@ -20347,8 +20347,8 @@
                 "(3) В т. 1.4 „Телефонен номер при спешни случаи“ от раздел 1 „Идентификация на веществото/сместа и на дружеството/предприятието“ към част А на информационния лист за безопасност по Приложение II към Регламент (ЕО) № 1907/2006 (REACH) се посочва единният европейски номер за спешни повиквания 112."
               ],
               "matchCount": 1,
-              "beforeHash": "2a5c96c69460f11cf0886f14810c0ce2b3ca9859b259fdb5f9b982e86a042f5e",
-              "afterHash": "e51597176be303fd370df83e706f576b0ad1d49c8d740da4f76fcc6449089fab",
+              "beforeHash": "0599307f16fe5997c928c1540925000e9f1f6dfa4924459e8767f67c86734e3d",
+              "afterHash": "eb708adc9841aa30229a26bbe6cc35197b7210f2fc769b114e5c2799ac0ed749",
               "display": {
                 "contextBefore": [],
                 "contextAfter": [
@@ -20388,8 +20388,8 @@
                 "(4) Информацията по ал. 1 се предоставя от задължените лица преди първото пускане на пазара на химичните смеси през електронната платформа на Европейската агенция по химикали, до която Националният център по обществено здраве и анализи осъществява достъп по служебен ред."
               ],
               "matchCount": 1,
-              "beforeHash": "e51597176be303fd370df83e706f576b0ad1d49c8d740da4f76fcc6449089fab",
-              "afterHash": "bc5ed5a4049994a4fc95af8491dab7c659ddea56bfcf80cc5fc71aabdd23ff18",
+              "beforeHash": "eb708adc9841aa30229a26bbe6cc35197b7210f2fc769b114e5c2799ac0ed749",
+              "afterHash": "cc3a8465309674bd7644af71a08eaa4533b6ccb63aa82b07180b224d0837e798",
               "display": {
                 "contextBefore": [
                   "**(3)** (Изм. - ДВ, бр. 102 от 2015 г.) Информацията по ал. 1 се представя преди първото пускане на пазара на химичните смеси от всички вносители или потребители надолу по веригата."
@@ -20432,8 +20432,8 @@
                 "(6) Информацията по ал. 1 се използва само за медицински цели с оглед на формулиране на превантивни и лечебни мерки, особено за спешни случаи, както и при поискване от държава членка, за изготвяне на статистически анализи и идентифициране къде е необходимо подобрение на мерките за управление на риска. Информацията се предоставя от органа по ал. 2 само в работното му време на лечебни заведения и компетентни органи на държавите членки при спазване на изискванията за сигурност на информацията на Европейската агенция по химикали."
               ],
               "matchCount": 1,
-              "beforeHash": "bc5ed5a4049994a4fc95af8491dab7c659ddea56bfcf80cc5fc71aabdd23ff18",
-              "afterHash": "07f171b51d35b6ede4b42246864f2bb19432dc249211a6fb24a107b25b1aba69",
+              "beforeHash": "cc3a8465309674bd7644af71a08eaa4533b6ccb63aa82b07180b224d0837e798",
+              "afterHash": "25b49180d4fdc38ba107f6fdbd7fbe7a035f8a52c7df0d915300cdd2d4e17beb",
               "display": {
                 "contextBefore": [
                   "**(5)** (Изм. - ДВ, бр. 98 от 2010 г.) Лечебните заведения изпращат до органа по ал. 2 и до регионалните здравни инспекции информация за случаите на отравяне или съмнение за отравяне със смеси, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти."
@@ -20598,8 +20598,8 @@
               "oldNumbering": true,
               "quotes": [],
               "matchCount": 1,
-              "beforeHash": "3ab5b8126c8019242cc9606d18dd7f27e6207f0576507c5b6a71e09348f1be0b",
-              "afterHash": "2acfedf0e3aea972b039406874651e5abb1ec4341ca8d6494158f3a81af3552c",
+              "beforeHash": "6855c6ffd81fe45933f752ecb94061d85f4322b7b1f0d67729865ac4cf60c873",
+              "afterHash": "d40b3a3fad463e7c3ddfcdbbadfefdf4daa714a74ddc70f2095f86eccb0335ad",
               "display": {
                 "contextBefore": [
                   "**(5)** (Изм. - ДВ, бр. 98 от 2010 г.) Лечебните заведения изпращат до органа по ал. 2 и до регионалните здравни инспекции информация за случаите на отравяне или съмнение за отравяне със смеси, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти."
@@ -20637,8 +20637,8 @@
                 "6"
               ],
               "matchCount": 1,
-              "beforeHash": "2acfedf0e3aea972b039406874651e5abb1ec4341ca8d6494158f3a81af3552c",
-              "afterHash": "44dd77585d205d6835eba37514f121f0c3e972d12e07fd7b92768336f309ae82",
+              "beforeHash": "d40b3a3fad463e7c3ddfcdbbadfefdf4daa714a74ddc70f2095f86eccb0335ad",
+              "afterHash": "826518e30a9e2dc94ba8b07ca2928cf4602a6128e05183704e3e940bf6085687",
               "display": {
                 "contextBefore": [
                   "**(4)** Формата за подаване на информацията по ал. 1 се установява в съответствие с чл. 45 (4) от Регламент (ЕО) № 1272/2008 (CLP)."
@@ -20681,8 +20681,8 @@
                 "5"
               ],
               "matchCount": 1,
-              "beforeHash": "44dd77585d205d6835eba37514f121f0c3e972d12e07fd7b92768336f309ae82",
-              "afterHash": "468bbb4f593717e6f00c38e0174c8f48f7b8af63cf1524bd61b11955a6f6f339",
+              "beforeHash": "826518e30a9e2dc94ba8b07ca2928cf4602a6128e05183704e3e940bf6085687",
+              "afterHash": "c9f1966512058e57257e9bc018753516f1ad881901eeddc5c4a9e61e35ff75d1",
               "display": {
                 "contextBefore": [
                   "**(3)** (Изм. - ДВ, бр. 102 от 2015 г.) Информацията по ал. 1 се представя преди първото пускане на пазара на химичните смеси от всички вносители или потребители надолу по веригата."
@@ -20726,8 +20726,8 @@
                 "4"
               ],
               "matchCount": 1,
-              "beforeHash": "468bbb4f593717e6f00c38e0174c8f48f7b8af63cf1524bd61b11955a6f6f339",
-              "afterHash": "d8755744d04d78afb6a880fe38f496c04a05c76fe88f803ef0c966d2d845a487",
+              "beforeHash": "c9f1966512058e57257e9bc018753516f1ad881901eeddc5c4a9e61e35ff75d1",
+              "afterHash": "a28c05c8c0f6dca414df0977c36d05fcc9f1e648ef75cf8391962515abec051c",
               "display": {
                 "contextBefore": [],
                 "contextAfter": [
@@ -20769,8 +20769,8 @@
                 "чрез електронната платформа на Европейската агенция по химикали в Националния център по обществено здраве и анализи"
               ],
               "matchCount": 1,
-              "beforeHash": "d8755744d04d78afb6a880fe38f496c04a05c76fe88f803ef0c966d2d845a487",
-              "afterHash": "d62531718979f801141791e7c3bfa68c494b91b89beeb8c46be7e65d7a833427",
+              "beforeHash": "a28c05c8c0f6dca414df0977c36d05fcc9f1e648ef75cf8391962515abec051c",
+              "afterHash": "573cb331096b122411132b8335eec6ecd15cafdc2f37971d2222bf6e1d157d68",
               "display": {
                 "contextBefore": [
                   "(Нов - ДВ, бр. 63 от 2010 г., в сила от 01.06.2015 г.)"
@@ -20812,8 +20812,8 @@
                 "Националният център по обществено здраве и анализи е органът, отговорен за получаването на информация, свързана със спешни действия от здравен характер"
               ],
               "matchCount": 1,
-              "beforeHash": "d62531718979f801141791e7c3bfa68c494b91b89beeb8c46be7e65d7a833427",
-              "afterHash": "070b550f964383708e27c206a29a9ee545b87b64d5ec50fbbd1f5afae0364bf5",
+              "beforeHash": "573cb331096b122411132b8335eec6ecd15cafdc2f37971d2222bf6e1d157d68",
+              "afterHash": "f1244f00d63420dfae022e04d705a54e02d01a7a19d2bc11d8f9521d1c7ed140",
               "display": {
                 "contextBefore": [
                   "**(1)** (Доп. - ДВ, бр. 102 от 2015 г., изм. - ДВ, бр. 98 от 2018 г., в сила от 27.11.2018 г.) Вносителите и потребителите надолу по веригата, които пускат на пазара смеси, в т. ч. биоциди, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти съгласно Регламент (ЕО) № 1272/2008 (CLP), предоставят в Клиниката по токсикология на Многопрофилна болница за активно лечение и спешна медицина \"Н. И. Пирогов\" информация относно химичния състав на тези смеси, включително химичната идентичност на тези вещества в смесите, за които е разрешено използване на алтернативно химично наименование по реда на чл. 24 от Регламент (ЕО) № 1272/2008 (CLP)."
@@ -20855,8 +20855,8 @@
                 "(3) В т. 1.4 „Телефонен номер при спешни случаи“ от раздел 1 „Идентификация на веществото/сместа и на дружеството/предприятието“ към част А на информационния лист за безопасност по Приложение II към Регламент (ЕО) № 1907/2006 (REACH) се посочва единният европейски номер за спешни повиквания 112."
               ],
               "matchCount": 1,
-              "beforeHash": "070b550f964383708e27c206a29a9ee545b87b64d5ec50fbbd1f5afae0364bf5",
-              "afterHash": "ed568da7f78e4572ad7f6ed13f23f4751ce635a8c7c1150892e9aa094f3d34d3",
+              "beforeHash": "f1244f00d63420dfae022e04d705a54e02d01a7a19d2bc11d8f9521d1c7ed140",
+              "afterHash": "406b4f65e1ca3b270160fd4e71d5aaa4d80332a4f573c6d4d9cd120d49ade86d",
               "display": {
                 "contextBefore": [],
                 "contextAfter": [
@@ -20896,8 +20896,8 @@
                 "(6) Информацията по ал. 1 се използва само за медицински цели с оглед на формулиране на превантивни и лечебни мерки, особено за спешни случаи, както и при поискване от държава членка за изготвяне на статистически анализи и идентифициране къде е необходимо подобрение на мерките за управление на риска. Информацията се предоставя от органа по ал. 2 само в работното време на лечебни заведения и на компетентни органи на държавите членки при спазване на изискванията за сигурност на информацията на Европейската агенция по химикали."
               ],
               "matchCount": 1,
-              "beforeHash": "ed568da7f78e4572ad7f6ed13f23f4751ce635a8c7c1150892e9aa094f3d34d3",
-              "afterHash": "d4ca4bee1fb697177ee4b2b510025585deb78847b5a629b0ed2b7b94aa577efe",
+              "beforeHash": "406b4f65e1ca3b270160fd4e71d5aaa4d80332a4f573c6d4d9cd120d49ade86d",
+              "afterHash": "ddc663fb7bce9d566e29b860926bfa1d4c2f5b461d12a9bfa0e0dc3001e15999",
               "display": {
                 "contextBefore": [
                   "**(5)** (Изм. - ДВ, бр. 98 от 2010 г.) Лечебните заведения изпращат до органа по ал. 2 и до регионалните здравни инспекции информация за случаите на отравяне или съмнение за отравяне със смеси, класифицирани като опасни въз основа на техните ефекти върху здравето или физичните ефекти."
