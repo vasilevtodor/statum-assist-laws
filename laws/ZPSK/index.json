@@ -12,13 +12,22 @@
       ]
     },
     {
+      "date": "2002-08-16",
+      "path": "versions/2002-08-16.md",
+      "published": "2002-08-13",
+      "issues": [
+        "78/2002"
+      ],
+      "diff_from_prev": "diffs/2002-03-22_to_2002-08-16.diff"
+    },
+    {
       "date": "2003-03-07",
       "path": "versions/2003-03-07.md",
       "published": "2003-03-04",
       "issues": [
         "20/2003"
       ],
-      "diff_from_prev": "diffs/2002-03-22_to_2003-03-07.diff"
+      "diff_from_prev": "diffs/2002-08-16_to_2003-03-07.diff"
     },
     {
       "date": "2003-04-04",
@@ -48,13 +57,22 @@
       "diff_from_prev": "diffs/2003-04-28_to_2003-05-23.diff"
     },
     {
+      "date": "2003-09-23",
+      "path": "versions/2003-09-23.md",
+      "published": "2003-09-23",
+      "issues": [
+        "84/2003"
+      ],
+      "diff_from_prev": "diffs/2003-05-23_to_2003-09-23.diff"
+    },
+    {
       "date": "2004-06-28",
       "path": "versions/2004-06-28.md",
       "published": "2004-06-25",
       "issues": [
         "55/2004"
       ],
-      "diff_from_prev": "diffs/2003-05-23_to_2004-06-28.diff"
+      "diff_from_prev": "diffs/2003-09-23_to_2004-06-28.diff"
     },
     {
       "date": "2005-01-01",
@@ -337,16 +355,49 @@
       "diff_from_prev": "diffs/2012-07-20_to_2012-08-10.diff"
     },
     {
-      "date": "2014-01-01",
-      "path": "versions/2014-01-01.md",
+      "date": "2013-02-15",
+      "path": "versions/2013-02-15.md",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ],
+      "diff_from_prev": "diffs/2012-08-10_to_2013-02-15.diff"
+    },
+    {
+      "date": "2013-03-08",
+      "path": "versions/2013-03-08.md",
+      "published": "2013-03-08",
+      "issues": [
+        "23/2013"
+      ],
+      "diff_from_prev": "diffs/2013-02-15_to_2013-03-08.diff"
+    },
+    {
+      "date": "2013-07-26",
+      "path": "versions/2013-07-26.md",
+      "published": "2013-07-26",
+      "issues": [
+        "66/2013"
+      ],
+      "diff_from_prev": "diffs/2013-03-08_to_2013-07-26.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
       "published": "2013-08-02",
       "issues": [
-        "15/2013",
-        "23/2013",
-        "66/2013",
         "68/2013"
       ],
-      "diff_from_prev": "diffs/2012-08-10_to_2014-01-01.diff"
+      "diff_from_prev": "diffs/2013-07-26_to_2013-08-02.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ],
+      "diff_from_prev": "diffs/2013-08-02_to_2014-01-01.diff"
     },
     {
       "date": "2014-11-28",
