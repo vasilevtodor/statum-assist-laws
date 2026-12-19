@@ -13,6 +13,18 @@
       "targetLawCodes": [],
       "textSha256": "18a9c6d9d069f43984819e69a522eac30fe900f004dfd787652a3e8e980277be",
       "path": "materials/99200207801.md"
+    },
+    {
+      "idMat": "99200207803",
+      "title": "Закон за допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPSK"
+      ],
+      "textSha256": "0ad651ec47ab8d1a9f9701c8ec53a7edbb37ef81350971255c363205e8aede6a",
+      "path": "materials/99200207803.md"
     }
   ]
 }
