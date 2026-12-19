@@ -14,11 +14,11 @@
     {
       "date": "2002-09-28",
       "path": "versions/2002-09-28.md",
-      "diff_from_prev": "diffs/1998-05-01_to_2002-09-28.diff",
       "published": "2002-09-25",
       "issues": [
         "91/2002"
-      ]
+      ],
+      "diff_from_prev": "diffs/1998-05-01_to_2002-09-28.diff"
     }
   ]
 }

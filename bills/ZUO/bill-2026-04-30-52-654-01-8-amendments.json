@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-14T22:09:51.127Z",
+    "validatedAt": "2026-12-19T06:34:05.635Z",
     "totalOperations": 47,
     "appliedOperations": 46,
     "skippedOperations": [
@@ -57,8 +57,8 @@
       "quotes": [
         "(2) Организацията по оползотворяване се учредява и поддържа при условие, че най-малко\n51 на сто от капитала ѝ се притежават от лица по чл. 14, ал. 1."
       ],
-      "beforeHash": "20bfc3677b8562a0407193d0b29285c1738f5a3b04b955c1a11bfc0c2be8aa79",
-      "afterHash": "3367a47b4867ab027cbdb7eb0fcf6770e501d8b1bc1114dc53a1b3a8e411a971",
+      "beforeHash": "a769155eab7fb699ae4b8d71572c4c654b741a4e2780b02bc789d1026c2eb9cb",
+      "afterHash": "7c43b2f7c4f8531f2eb3bb7abfc2fffd6f631b8506aec13c6370c4e8548ec732",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -86,8 +86,8 @@
       "quotes": [
         "(9) Таксата по ал. 1 се определя на база на методика за определяне на разходоориентиран\nразмер на таксите, приета от министъра на околната среда и водите. Методиката отчита\nхарактеристиките на продуктите и допуска различна такса на продукти в рамките на една\nи съща категория съгласно Директива 2012/19/ЕС на Европейския парламент и на Съвета\nот 4 юли 2012 година относно отпадъци от електрическо и електронно оборудване (ОЕЕО)"
       ],
-      "beforeHash": "3367a47b4867ab027cbdb7eb0fcf6770e501d8b1bc1114dc53a1b3a8e411a971",
-      "afterHash": "d9ce1ff4320204ab44c4415ed25411ed00e660b444087595ec75837046d4a6b9",
+      "beforeHash": "7c43b2f7c4f8531f2eb3bb7abfc2fffd6f631b8506aec13c6370c4e8548ec732",
+      "afterHash": "2bb90cf5a9c3dd7acd8549b3059f368369a02e9f7234eb6e744c2d16d29ca5ca",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -115,8 +115,8 @@
       "quotes": [
         "(10) Продуктова такса не се заплаща за моторни превозни средства, подлежащи на\nрегистрация по Закона за движение по пътищата"
       ],
-      "beforeHash": "d9ce1ff4320204ab44c4415ed25411ed00e660b444087595ec75837046d4a6b9",
-      "afterHash": "3f25710aa93906dc92ff7748699fd9f8e271ebcc441b50ae6320cfc3562b06a7",
+      "beforeHash": "2bb90cf5a9c3dd7acd8549b3059f368369a02e9f7234eb6e744c2d16d29ca5ca",
+      "afterHash": "162665d50fb6f7850bca03ad72de18285247e3e9ba5c4f5ada21c5c95fb5822c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -142,8 +142,8 @@
       "quotes": [
         "регистрация"
       ],
-      "beforeHash": "3f25710aa93906dc92ff7748699fd9f8e271ebcc441b50ae6320cfc3562b06a7",
-      "afterHash": "12b3b5ee8b6d0217c4d8bb259bb6b2c15776e27849bb470e2aab0b9b133d3af8",
+      "beforeHash": "162665d50fb6f7850bca03ad72de18285247e3e9ba5c4f5ada21c5c95fb5822c",
+      "afterHash": "ae049cef14abe3dd2976e74711bb08eec0e902f586e83f1f6f4eb9a95be5dcc9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -174,8 +174,8 @@
       "quotes": [
         "се извършва"
       ],
-      "beforeHash": "12b3b5ee8b6d0217c4d8bb259bb6b2c15776e27849bb470e2aab0b9b133d3af8",
-      "afterHash": "2184fed83265b7ecadc831fb5be0f7d31ebaef618bd53b96ea45c5c962d9f596",
+      "beforeHash": "ae049cef14abe3dd2976e74711bb08eec0e902f586e83f1f6f4eb9a95be5dcc9",
+      "afterHash": "f5150cd19035d6991fe92429cbbe55208e595a8519c5122fe30e45c1735e42d1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -216,8 +216,8 @@
       "quotes": [
         "за регистрация"
       ],
-      "beforeHash": "2184fed83265b7ecadc831fb5be0f7d31ebaef618bd53b96ea45c5c962d9f596",
-      "afterHash": "6b5db4cb4c57412415f0a7e26f09fe59c5c2eedb0cb8e81e95fe897cb93c13db",
+      "beforeHash": "f5150cd19035d6991fe92429cbbe55208e595a8519c5122fe30e45c1735e42d1",
+      "afterHash": "57884d95c51fa86b50fbfda6fe94f44d12f78f08bf92cacf60010afa08591394",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -261,8 +261,8 @@
       "quotes": [
         "шест месеца"
       ],
-      "beforeHash": "6b5db4cb4c57412415f0a7e26f09fe59c5c2eedb0cb8e81e95fe897cb93c13db",
-      "afterHash": "f3e9870524c3f627b1e3b87430a664c3f60b210bcdda678da84d0c597c26042f",
+      "beforeHash": "57884d95c51fa86b50fbfda6fe94f44d12f78f08bf92cacf60010afa08591394",
+      "afterHash": "5661e2781acfcd93ebfda70e1d1f1aeb5f38811cea7140719ff929dfcf9dbded",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -311,8 +311,8 @@
       "quotes": [
         "носител или като\nелектронен документ"
       ],
-      "beforeHash": "f3e9870524c3f627b1e3b87430a664c3f60b210bcdda678da84d0c597c26042f",
-      "afterHash": "fa69dc43594097306ba258de605792b8fc668a2645c7d4d7df7ea2202386baad",
+      "beforeHash": "5661e2781acfcd93ebfda70e1d1f1aeb5f38811cea7140719ff929dfcf9dbded",
+      "afterHash": "510a29cd10f0205b0e5fcc55ad0fd02ae25968591a05408c2496ec8684360683",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -358,8 +358,8 @@
       "quotes": [
         "250 000 евро"
       ],
-      "beforeHash": "fa69dc43594097306ba258de605792b8fc668a2645c7d4d7df7ea2202386baad",
-      "afterHash": "4d68704d6973503a029cc7087455da91601579ea9992956177b493bbaf7ad7ea",
+      "beforeHash": "510a29cd10f0205b0e5fcc55ad0fd02ae25968591a05408c2496ec8684360683",
+      "afterHash": "d11425698e409949ba9d63a86cf5f447625e9b76f5e3d45daa8d0e3679ade409",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -402,8 +402,8 @@
       "quotes": [
         "125 000 евро"
       ],
-      "beforeHash": "4d68704d6973503a029cc7087455da91601579ea9992956177b493bbaf7ad7ea",
-      "afterHash": "482fc7c2c7201b82b4bb785499241f50f4995f089870992451ca5d9c21c1806d",
+      "beforeHash": "d11425698e409949ba9d63a86cf5f447625e9b76f5e3d45daa8d0e3679ade409",
+      "afterHash": "04cf184ca4babeec1d9925b647f8b4f5d5bcd08d3f99086c32eae140687b85a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -448,8 +448,8 @@
       "quotes": [
         "25 000 евро"
       ],
-      "beforeHash": "482fc7c2c7201b82b4bb785499241f50f4995f089870992451ca5d9c21c1806d",
-      "afterHash": "461961d703d4b6b2aefbdcc2589948947805d51ce77f82ad107c2e019fc7cc0e",
+      "beforeHash": "04cf184ca4babeec1d9925b647f8b4f5d5bcd08d3f99086c32eae140687b85a6",
+      "afterHash": "9799408194de0ba395b26706d0f6cb87fac49116e8bd738e5f166f158000eec0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -495,8 +495,8 @@
       "quotes": [
         "50 000 евро"
       ],
-      "beforeHash": "461961d703d4b6b2aefbdcc2589948947805d51ce77f82ad107c2e019fc7cc0e",
-      "afterHash": "14a5f2aa46cf256dc6f7dec824a57f4643fb4acb0e7d305f9822815ee6724960",
+      "beforeHash": "9799408194de0ba395b26706d0f6cb87fac49116e8bd738e5f166f158000eec0",
+      "afterHash": "65a83ed14f109a735d9632464e7bc2ef8fa47cfaa13f90be9ed57c80ef77b528",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -542,8 +542,8 @@
       "quotes": [
         "1. при заличаване на регистрацията поради виновно неизпълнение на законовите задължения - в пълен размер"
       ],
-      "beforeHash": "14a5f2aa46cf256dc6f7dec824a57f4643fb4acb0e7d305f9822815ee6724960",
-      "afterHash": "68dea8873c8ea29f5874063dd18174c59d9e7d77eb3e0668eabc40d5f97eab11",
+      "beforeHash": "65a83ed14f109a735d9632464e7bc2ef8fa47cfaa13f90be9ed57c80ef77b528",
+      "afterHash": "87b26f38c1369632ed63d81750044448055a2135e02f5472a99255158c6bfdc1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -588,8 +588,8 @@
       "quotes": [
         "по регистрацията"
       ],
-      "beforeHash": "68dea8873c8ea29f5874063dd18174c59d9e7d77eb3e0668eabc40d5f97eab11",
-      "afterHash": "bf9bf9409e754eed09a2a55d7a248246eeb7acf61a616b9d46dc70c96326f967",
+      "beforeHash": "87b26f38c1369632ed63d81750044448055a2135e02f5472a99255158c6bfdc1",
+      "afterHash": "5121de408dde91923a6787619695bb6f6e6fd8a99571f6828a51b1240a393f7d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -622,8 +622,8 @@
       "quotes": [
         "не по-малко от 5"
       ],
-      "beforeHash": "bf9bf9409e754eed09a2a55d7a248246eeb7acf61a616b9d46dc70c96326f967",
-      "afterHash": "56e7b4fb0e7919ef2f6eeed1710675519db64acffa568f3cf05b86f75a0673cc",
+      "beforeHash": "5121de408dde91923a6787619695bb6f6e6fd8a99571f6828a51b1240a393f7d",
+      "afterHash": "da81d5cd77d991dedf68dd60da2bd78325be6befb1f0260dd6765cc97efb4afc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -661,8 +661,8 @@
       "quotes": [
         "250 000"
       ],
-      "beforeHash": "56e7b4fb0e7919ef2f6eeed1710675519db64acffa568f3cf05b86f75a0673cc",
-      "afterHash": "69068c983b84a590de465c216e75c6baf2386c6816809f9bf8953b53aba0b350",
+      "beforeHash": "da81d5cd77d991dedf68dd60da2bd78325be6befb1f0260dd6765cc97efb4afc",
+      "afterHash": "d4b9d20a518ab3a9ce335b49338a96743ff66e761897ddc21d39173cd2aa9cd3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -699,8 +699,8 @@
       "quotes": [
         "не по-малко от 5"
       ],
-      "beforeHash": "69068c983b84a590de465c216e75c6baf2386c6816809f9bf8953b53aba0b350",
-      "afterHash": "6b2506d2e4f6be5165b5f1a25cc702d720e3aa4b151e2f4feea329817c35d3c0",
+      "beforeHash": "d4b9d20a518ab3a9ce335b49338a96743ff66e761897ddc21d39173cd2aa9cd3",
+      "afterHash": "59051170bc13d7a17064399205c7177e17e3693eb4f3866913bcd7988b7b2c66",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -742,8 +742,8 @@
       "quotes": [
         "500 000"
       ],
-      "beforeHash": "6b2506d2e4f6be5165b5f1a25cc702d720e3aa4b151e2f4feea329817c35d3c0",
-      "afterHash": "b89dedb9b4a6d5a8aa7fd7f12ff119acf81d436f6457de314e6c0e43342817db",
+      "beforeHash": "59051170bc13d7a17064399205c7177e17e3693eb4f3866913bcd7988b7b2c66",
+      "afterHash": "22821aa40d3d3f2433a6ee273a0260d77d3589003a353451749f99d9655bc641",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -782,8 +782,8 @@
       "quotes": [
         "регистрацията"
       ],
-      "beforeHash": "b89dedb9b4a6d5a8aa7fd7f12ff119acf81d436f6457de314e6c0e43342817db",
-      "afterHash": "4540f52fdb041265a4f7712908f7fa6b0f2de524f42690d56b6eb815f358a0ab",
+      "beforeHash": "22821aa40d3d3f2433a6ee273a0260d77d3589003a353451749f99d9655bc641",
+      "afterHash": "55ca1675202969554c0b6c0ccc833ed8deead5a96778e2e9f94f64b78bf55cf8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -821,8 +821,8 @@
       "quotes": [
         "като посочва конкретно допуснатите нередности и начина за тяхното отстраняване и/или вида и обхвата на исканата информация."
       ],
-      "beforeHash": "4540f52fdb041265a4f7712908f7fa6b0f2de524f42690d56b6eb815f358a0ab",
-      "afterHash": "b6fa576165ed6fb36f1df5880a04720a4bad1f823a4ef71c20809456280349b3",
+      "beforeHash": "55ca1675202969554c0b6c0ccc833ed8deead5a96778e2e9f94f64b78bf55cf8",
+      "afterHash": "0cb50bf6628af455587978123959b0842d9039f5a69ea6f75f92ddf0c7c3e2d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -859,8 +859,8 @@
       "quotes": [
         "извършва или мотивирано отказва извършването на регистрация."
       ],
-      "beforeHash": "b6fa576165ed6fb36f1df5880a04720a4bad1f823a4ef71c20809456280349b3",
-      "afterHash": "25a1d42ed3638ae799e9a4774f0715e6b45b3460f2e358ac7664f5c5775f7aa6",
+      "beforeHash": "0cb50bf6628af455587978123959b0842d9039f5a69ea6f75f92ddf0c7c3e2d0",
+      "afterHash": "7b6b6dc39772b94b49fe8445216d029759720e19837512acb7b0f4ca1c1e8db8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -899,8 +899,8 @@
       "newText": "",
       "description": "Отменя чл. 87, ал. 2",
       "quotes": [],
-      "beforeHash": "25a1d42ed3638ae799e9a4774f0715e6b45b3460f2e358ac7664f5c5775f7aa6",
-      "afterHash": "995342b9c823047e9b2d568c2978f6284257ef6ec1f78087d62cf9c7a1f93166",
+      "beforeHash": "7b6b6dc39772b94b49fe8445216d029759720e19837512acb7b0f4ca1c1e8db8",
+      "afterHash": "75d63c6e16f285510a56f83e789ac5ca138354a7374816c3b28cc7a45a683f61",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -940,8 +940,8 @@
       "quotes": [
         "на удостоверение за регистрация"
       ],
-      "beforeHash": "995342b9c823047e9b2d568c2978f6284257ef6ec1f78087d62cf9c7a1f93166",
-      "afterHash": "451e4a33a716ee90caac147b027d1d18edb6df713b12046de4c569c6d00b1bc7",
+      "beforeHash": "75d63c6e16f285510a56f83e789ac5ca138354a7374816c3b28cc7a45a683f61",
+      "afterHash": "e76cf469e733e581c4a6b5f5585b0d4c02b173c7a23aace1e42b36d1bb033985",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -986,8 +986,8 @@
       "quotes": [
         "(4) Министърът на околната среда и водите не може да откаже регистрация, когато представената от заявителя програма съдържа всички изискуеми реквизити съгласно наредбата по чл. 13, ал. 1. Компетентният орган извършва проверка единствено за нормативното съответствие на подадените документи, без да упражнява преценка относно съдържанието на програмата."
       ],
-      "beforeHash": "451e4a33a716ee90caac147b027d1d18edb6df713b12046de4c569c6d00b1bc7",
-      "afterHash": "156c6b6b48c97d2912eef6a3388d20bf6aa5ecd8ea829b0eb01c6cf9009bea73",
+      "beforeHash": "e76cf469e733e581c4a6b5f5585b0d4c02b173c7a23aace1e42b36d1bb033985",
+      "afterHash": "fc708e7526e015562224f95ff3d446ccee5038f89a5729fb43c63780f54418dc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1015,8 +1015,8 @@
       "quotes": [
         "(5) Министерството на околната среда и водите не може да откаже регистрация, когато отказът е основан единствено на нередности в документите или липса на информация от заявителя, чието коригиране е можело да бъде изискано по реда на чл. 86, ал. 2."
       ],
-      "beforeHash": "156c6b6b48c97d2912eef6a3388d20bf6aa5ecd8ea829b0eb01c6cf9009bea73",
-      "afterHash": "c2e0a077a6706c6f45ad426ebf1bc9acf55eb26ac6ac50d771c091fa169b1c6c",
+      "beforeHash": "fc708e7526e015562224f95ff3d446ccee5038f89a5729fb43c63780f54418dc",
+      "afterHash": "2fb403b8d4fcdb9a26222a4a13a18ae1b29652d135db668f5c1e1879588f6d42",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1044,8 +1044,8 @@
       "quotes": [
         "(6) При отказ за извършване на регистрация, предоставената банкова гаранция се освобождава незабавно от министъра на околната среда и водите."
       ],
-      "beforeHash": "c2e0a077a6706c6f45ad426ebf1bc9acf55eb26ac6ac50d771c091fa169b1c6c",
-      "afterHash": "93960b34405df0c17a0c861ad8deabcb243d85b5863ffdbc53cae19829d353ee",
+      "beforeHash": "2fb403b8d4fcdb9a26222a4a13a18ae1b29652d135db668f5c1e1879588f6d42",
+      "afterHash": "4a30397d8386b3dd378f20bf224802d38d99fd0dff235e14e73ad6919dd1a4c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1073,8 +1073,8 @@
       "quotes": [
         "(7) Отказите за извършване на регистрацията се публикуват на интернет страницата на Министерството на околната среда и водите в 7-дневен срок от влизането им в сила."
       ],
-      "beforeHash": "93960b34405df0c17a0c861ad8deabcb243d85b5863ffdbc53cae19829d353ee",
-      "afterHash": "e912a7be4deb971cb2a05673b2698522c3fe3d6efa294f8d4af64757fe896e46",
+      "beforeHash": "4a30397d8386b3dd378f20bf224802d38d99fd0dff235e14e73ad6919dd1a4c6",
+      "afterHash": "5bdce37de73230da03800983b89546e72f94e1010460cf03dd335c751684b0ee",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1102,8 +1102,8 @@
       "quotes": [
         "удостоверението за регистрация"
       ],
-      "beforeHash": "e912a7be4deb971cb2a05673b2698522c3fe3d6efa294f8d4af64757fe896e46",
-      "afterHash": "c1341aca227c3743273aedb408af5eac1e64c3f654123f66cee4ed667b1b19ee",
+      "beforeHash": "5bdce37de73230da03800983b89546e72f94e1010460cf03dd335c751684b0ee",
+      "afterHash": "117bf3968f59a09511be116ba6b93dae9812ba043ed763f3c3a7c39ed7888933",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1143,8 +1143,8 @@
       "quotes": [
         "удостоверение за регистрация"
       ],
-      "beforeHash": "c1341aca227c3743273aedb408af5eac1e64c3f654123f66cee4ed667b1b19ee",
-      "afterHash": "a3acde08c70a3de90b03c00e774fc26207ec5a5104e1f578b58fbdc41944cd69",
+      "beforeHash": "117bf3968f59a09511be116ba6b93dae9812ba043ed763f3c3a7c39ed7888933",
+      "afterHash": "eb9b6f530291ca56b15b58f87f16049a78962af8af7d73dcdeff9a56c1c0d590",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1183,8 +1183,8 @@
       "quotes": [
         "(1) Всяка организация по оползотворяване ежегодно до 31 март предоставя в Министерството на околната среда и водите обобщена информация за:\n1. методиката за формиране на възнаграждението към членовете ѝ;\n2. приложимите цени и условия по договорите с членовете ѝ;\n3. предвидените промени в стойностите на възнаграждението, когато такива са налице и мотивите за изменението.\n(2) Министерството на околната среда и водите публикува предоставената информация по ал. 1 в срок до 15 април всяка година на интернет страницата си в структуриран и достъпен формат.\n(3) Организациите по оползотворяване са длъжни да уведомяват всички свои членове, както и Министерството на околната среда и водите, за всяко предстоящо увеличение на възнаграждението, таксите или промяна в методиката за тяхното изчисляване най-малко 6 месеца преди датата на влизането в сила на изменението."
       ],
-      "beforeHash": "a3acde08c70a3de90b03c00e774fc26207ec5a5104e1f578b58fbdc41944cd69",
-      "afterHash": "cf18bf30042ae56e6bacc0d45514b13b698dc84cb238c13ce8a486bb1da33337",
+      "beforeHash": "eb9b6f530291ca56b15b58f87f16049a78962af8af7d73dcdeff9a56c1c0d590",
+      "afterHash": "e1612a8ec455b6a4cc7c49f53a063e4377ea34a70e3c07a98e52c4e9a29516d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1212,8 +1212,8 @@
       "quotes": [
         "регистрацията"
       ],
-      "beforeHash": "cf18bf30042ae56e6bacc0d45514b13b698dc84cb238c13ce8a486bb1da33337",
-      "afterHash": "a45eb69132e0e77ab0dd4a46d4c11299904e06035333a358dc04fa0e127cd40c",
+      "beforeHash": "e1612a8ec455b6a4cc7c49f53a063e4377ea34a70e3c07a98e52c4e9a29516d9",
+      "afterHash": "ab28214af879df40b847cc3a0d6a5044c3653e8bcddb9afd05e4df4996a39053",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1253,8 +1253,8 @@
       "quotes": [
         "издадената регистрация"
       ],
-      "beforeHash": "a45eb69132e0e77ab0dd4a46d4c11299904e06035333a358dc04fa0e127cd40c",
-      "afterHash": "bab8df2c89d08aba50810f28a53c350483b25da70d5769f11d51265da4793d5b",
+      "beforeHash": "ab28214af879df40b847cc3a0d6a5044c3653e8bcddb9afd05e4df4996a39053",
+      "afterHash": "208ec8d38887a045e74ee92dfd21246eb48211df7386cbfab6e42815056b59ff",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1294,8 +1294,8 @@
       "quotes": [
         "регистрацията"
       ],
-      "beforeHash": "bab8df2c89d08aba50810f28a53c350483b25da70d5769f11d51265da4793d5b",
-      "afterHash": "dacb771ac5492a4d0978ba6b102cfb631f0d283831173827f5a30a48cf17b8d3",
+      "beforeHash": "208ec8d38887a045e74ee92dfd21246eb48211df7386cbfab6e42815056b59ff",
+      "afterHash": "d1ff08cb985d388d02635f981f579141926e7abf9c878f7a8b9d634ba79efccf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1339,8 +1339,8 @@
       "quotes": [
         "регистрацията"
       ],
-      "beforeHash": "dacb771ac5492a4d0978ba6b102cfb631f0d283831173827f5a30a48cf17b8d3",
-      "afterHash": "ece3b2aa33002f6105b7b6870bda834d5f23311ce7631840e6d7f815c8b0c3b4",
+      "beforeHash": "d1ff08cb985d388d02635f981f579141926e7abf9c878f7a8b9d634ba79efccf",
+      "afterHash": "ced09a2610bcf8c0a93a314e5f009e5224a356d451487c4036bf7f6766cda3fa",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1382,8 +1382,8 @@
       "quotes": [
         "извършената регистрация"
       ],
-      "beforeHash": "ece3b2aa33002f6105b7b6870bda834d5f23311ce7631840e6d7f815c8b0c3b4",
-      "afterHash": "a7916e207045b798991fbd24b5aa8e80bab8d746a618608dc98eb00c3360fd97",
+      "beforeHash": "ced09a2610bcf8c0a93a314e5f009e5224a356d451487c4036bf7f6766cda3fa",
+      "afterHash": "18edbf55f52dd9fbf96bbad2be704d3593d2c084d475a90c6cce3ad49740ea46",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1424,8 +1424,8 @@
       "quotes": [
         "извършената регистрация"
       ],
-      "beforeHash": "a7916e207045b798991fbd24b5aa8e80bab8d746a618608dc98eb00c3360fd97",
-      "afterHash": "f605e98c6c58ea45783de1805b96d95f8a8e0051365eeceeb817c2bc4f127a71",
+      "beforeHash": "18edbf55f52dd9fbf96bbad2be704d3593d2c084d475a90c6cce3ad49740ea46",
+      "afterHash": "1ba574c00e5ed51b50e2c2107f8aea7d7f808e1c77dc157f348148a80dc1fccc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1472,8 +1472,8 @@
       "quotes": [
         "извършената регистрация, както и за последващите ѝ изменения, актуализации или заличаване."
       ],
-      "beforeHash": "f605e98c6c58ea45783de1805b96d95f8a8e0051365eeceeb817c2bc4f127a71",
-      "afterHash": "36713ceea8f99568782bb29e619a13575eaf837bc5dfc132f4cf53d94a3acb0d",
+      "beforeHash": "1ba574c00e5ed51b50e2c2107f8aea7d7f808e1c77dc157f348148a80dc1fccc",
+      "afterHash": "912ccae839a383fba201a33b321b61c694c10c4e5821b18411faaebacf8effae",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1508,8 +1508,8 @@
       "quotes": [
         "(1) Извършената регистрация, решението за нейната актуализация, изменение или заличаване, както и отказът за извършване на регистрация, изменение или актуализация се обжалват пред съответния административен съд по реда на Административнопроцесуалния кодекс."
       ],
-      "beforeHash": "36713ceea8f99568782bb29e619a13575eaf837bc5dfc132f4cf53d94a3acb0d",
-      "afterHash": "4c8794810ad2b471b8fcf790052bfa141536de277f7da8f338248e7dbb947d64",
+      "beforeHash": "912ccae839a383fba201a33b321b61c694c10c4e5821b18411faaebacf8effae",
+      "afterHash": "bb8ad34b743a49fea8d37cf3f833bafa0b96e22f894eb8cd29e2f330528bf245",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1542,8 +1542,8 @@
       "quotes": [
         "регистрация"
       ],
-      "beforeHash": "4c8794810ad2b471b8fcf790052bfa141536de277f7da8f338248e7dbb947d64",
-      "afterHash": "363a9d47a406728a70fb963bce4c1dd7b2ac632926d845454be3105cd17ac5d3",
+      "beforeHash": "bb8ad34b743a49fea8d37cf3f833bafa0b96e22f894eb8cd29e2f330528bf245",
+      "afterHash": "b905fdd89475da843ce39ad12f9396bd0baf31a179d2c3cb15dfc4ae352ae06a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1575,8 +1575,8 @@
       "quotes": [
         "Чл. 94а. (1) Министърът на околната среда и водите съвместно с министъра на финансите ръководи и осъществява контрола по прилагане на закона.\n(2) Министърът на финансите осъществява контрола по ал. 1 чрез Национална агенция за приходите и агенция “Митница”.\n(3) Националната агенция за приходите осъществява контрол относно:\n1. законосъобразното формиране, събиране и разходване на възнаграждения, такси и банкови гаранции от организациите по оползотворяване и лицата по чл. 14, ал. 1;\n2. изпълнението на данъчните задължения във връзка с дейностите по оползотворяване;\n3. отчитането на приходите и разходите, свързани с изпълнение на задълженията по този закон.\n(4) Агенция „Митници“ осъществява контрол относно:\n1. декларирането и вноса на продукти, за които възникват задължения по чл. 14;\n2. участието на вносители в системи за оползотворяване на отпадъци съгласно приложимото законодателство;\n3. съответствието на декларирания обем и вид продукти с нормативните изисквания.\n(5) Министърът на околната среда и водите осъществява контрола по ал. 1 чрез Изпълнителната агенция по околна среда за:\n1. изпълнението на екологичните цели и програмите по чл. 53;\n2. спазването на нормативните изисквания за опазване на околната среда и условията по регистрацията.\n(5) Органите по ал. 1 обменят информация по служебен път и при необходимост извършват съвместни проверки."
       ],
-      "beforeHash": "363a9d47a406728a70fb963bce4c1dd7b2ac632926d845454be3105cd17ac5d3",
-      "afterHash": "c5c7a789e9d0864400c18793b77aaddb20ab51bf00a7cfc950e6ebc248fc0a4f",
+      "beforeHash": "b905fdd89475da843ce39ad12f9396bd0baf31a179d2c3cb15dfc4ae352ae06a",
+      "afterHash": "de2fa96c13bc99f9fb065dc7f72edc8b8534bce42a94e1d4ca7ef2ef257347f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1603,8 +1603,8 @@
       "quotes": [
         "регистрацията"
       ],
-      "beforeHash": "c5c7a789e9d0864400c18793b77aaddb20ab51bf00a7cfc950e6ebc248fc0a4f",
-      "afterHash": "dcd92fd2394f9ab6fb04ffb6ecf199843a07a20ece1185ca4f2e36ae611389f8",
+      "beforeHash": "de2fa96c13bc99f9fb065dc7f72edc8b8534bce42a94e1d4ca7ef2ef257347f4",
+      "afterHash": "81d24a2162299d376c529eb35208240353834f9d111fb90ebb39aa396718efa1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1639,8 +1639,8 @@
       "quotes": [
         "Министърът на околната среда и водите приема методиката по чл. 59, ал. 9 и\nпривежда размера на таксите в съответствие с нея в тримесечен срок от влизането в сила\nна този закон."
       ],
-      "beforeHash": "dcd92fd2394f9ab6fb04ffb6ecf199843a07a20ece1185ca4f2e36ae611389f8",
-      "afterHash": "478636d1624d329732cb9f9d2d0917fa396fdd1634876f2b2e99503d807c32ca",
+      "beforeHash": "81d24a2162299d376c529eb35208240353834f9d111fb90ebb39aa396718efa1",
+      "afterHash": "bd1209bcc6dac772f9a6b606f3eb6918e76ca8542ebb584ef47bda8507698f4d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1666,8 +1666,8 @@
       "quotes": [
         "За период от една година от влизането в сила на този закон, учредителният акт на\nорганизацията по оползотворяване задължително съдържа забранителни разпоредби за\nпредвиждане на условия, при които възнаграждението на членовете не се определя по\nеднакви критерии, приложими за всички членове на организацията, или които допускат\nиндивидуално договаряне с отделни членове на организацията“;"
       ],
-      "beforeHash": "478636d1624d329732cb9f9d2d0917fa396fdd1634876f2b2e99503d807c32ca",
-      "afterHash": "75ff1116268df3a57d916cff14e6d0ce2444d1df754201914e75873f68abb8bd",
+      "beforeHash": "bd1209bcc6dac772f9a6b606f3eb6918e76ca8542ebb584ef47bda8507698f4d",
+      "afterHash": "8405868c02af11b9ba8b646abc00833b8e9b5c9f6b44821a4e83114ff3550ef0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1693,8 +1693,8 @@
       "quotes": [
         "Организациите по оползотворяване, съществуващи към датата на влизане в сила на\nчл. 16, ал. 2, привеждат собствеността си в съответствие с изискванията на същата алинея\nв срок до една година. При неизпълнение на задължението по предходното изречение,\nМинистърът на околната среда и водите заличава служебно регистрацията на съответната\nорганизация по оползотворяване."
       ],
-      "beforeHash": "75ff1116268df3a57d916cff14e6d0ce2444d1df754201914e75873f68abb8bd",
-      "afterHash": "865b65d81a9e70d35a7a7a7b5d220a5fafd239af7d013562325dc45ef325fd77",
+      "beforeHash": "8405868c02af11b9ba8b646abc00833b8e9b5c9f6b44821a4e83114ff3550ef0",
+      "afterHash": "db3a6234c83dd4974b0975c1759265f34435f08f67834555d8cca4fd542304db",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1720,8 +1720,8 @@
       "quotes": [
         "В тримесечен срок от приемането на този закон министърът на околната среда и\nводите и министърът на вътрешните работи привеждат подзаконовите актове, които\nиздават, в съответствие с този закон."
       ],
-      "beforeHash": "865b65d81a9e70d35a7a7a7b5d220a5fafd239af7d013562325dc45ef325fd77",
-      "afterHash": "cda227b52a620956dd57eb7cb0f72fecf06c8f8c8cc9e25a84691d7839fd4044",
+      "beforeHash": "db3a6234c83dd4974b0975c1759265f34435f08f67834555d8cca4fd542304db",
+      "afterHash": "23a03b0bf2f0f0829341983db9871ebcb309458932367c488622def8c163433f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1747,8 +1747,8 @@
       "quotes": [
         "Този закон влиза в сила в деня на обнародването му в “Държавен вестник"
       ],
-      "beforeHash": "cda227b52a620956dd57eb7cb0f72fecf06c8f8c8cc9e25a84691d7839fd4044",
-      "afterHash": "aaef5c2def128459b22983cd9b1756e75f71e3c3c5ce74bdff6588b0a53e8cd6",
+      "beforeHash": "23a03b0bf2f0f0829341983db9871ebcb309458932367c488622def8c163433f",
+      "afterHash": "2aa223ff248b5498d784dbdc070abe7374dfbb30f87ac93d5cd71b0e6b10d854",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4639,7 +4639,7 @@
         "",
         "Приложение № 5 към § 20 от преходните и заключителните разпоредби",
         "",
-        "Поре-ден",
+        "Пореден",
         "",
         "№",
         "",
@@ -5874,7 +5874,7 @@
         "",
         "Приложение № 5 към § 20 от преходните и заключителните разпоредби",
         "",
-        "Поре-ден",
+        "Пореден",
         "",
         "№",
         "",
@@ -12197,7 +12197,7 @@
       "",
       "Приложение № 5 към § 20 от преходните и заключителните разпоредби",
       "",
-      "Поре-ден",
+      "Пореден",
       "",
       "№",
       "",
@@ -16992,7 +16992,7 @@
       "",
       "Приложение № 5 към § 20 от преходните и заключителните разпоредби",
       "",
-      "Поре-ден",
+      "Пореден",
       "",
       "№",
       "",
