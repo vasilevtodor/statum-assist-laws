@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-18T17:19:35.429Z",
+    "validatedAt": "2026-12-19T12:57:33.432Z",
     "totalOperations": 12,
     "appliedOperations": 12,
     "skippedOperations": []
@@ -48,8 +48,8 @@
       "quotes": [
         "Чл. 25. Вреда, причинена във валута, се възстановява в същата валута или в евро по референтния обменен курс на Европейската централна банка към деня на нейното причиняване или откриване."
       ],
-      "beforeHash": "d6bcb004dad77c333b820910c23473f403d80b9fa93712002061cd908e93a7fb",
-      "afterHash": "ecfee0d0ec3b31c5725ff2f438b424fd6aeb8ddbc526c96b75f571d0886cc1d7",
+      "beforeHash": "16f3e8eb17f29d044b628ad9e686404fff22ebdbca888a9fe45e6402137ed768",
+      "afterHash": "29d881edd29a8e800a5903a573f5a67a633dad6e1a4b61e88a40da5114e3f6c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -83,8 +83,8 @@
       "quotes": [
         "от 255,65 до 1533,88 евро"
       ],
-      "beforeHash": "ecfee0d0ec3b31c5725ff2f438b424fd6aeb8ddbc526c96b75f571d0886cc1d7",
-      "afterHash": "7db5dcc94198c20f0d64f0a31c8f82e4820185b06664bc677b9c84a67bfb0018",
+      "beforeHash": "29d881edd29a8e800a5903a573f5a67a633dad6e1a4b61e88a40da5114e3f6c4",
+      "afterHash": "7ebfe7b9b85dd1898fbe1be07fa8d16c11a665d2f194835a4ad4a141184463af",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -128,8 +128,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "7db5dcc94198c20f0d64f0a31c8f82e4820185b06664bc677b9c84a67bfb0018",
-      "afterHash": "f8a4d557a0e8ae4a5ad74d34e476325bbffbd6d6af4f668062b0ddba02fe8af6",
+      "beforeHash": "7ebfe7b9b85dd1898fbe1be07fa8d16c11a665d2f194835a4ad4a141184463af",
+      "afterHash": "7e0eddd8e482be80cc522a2ca0219e13dd02e412c6ec57655066301bea6d3548",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -175,8 +175,8 @@
       "quotes": [
         "от 255,65 до 306,78 евро"
       ],
-      "beforeHash": "f8a4d557a0e8ae4a5ad74d34e476325bbffbd6d6af4f668062b0ddba02fe8af6",
-      "afterHash": "98159692293038fecaa454589b296e9366cf4f6d012699fda4cffcdc80f11f02",
+      "beforeHash": "7e0eddd8e482be80cc522a2ca0219e13dd02e412c6ec57655066301bea6d3548",
+      "afterHash": "ec4ad25451b111d9236af1571f8c39a999e32ac40573dc6dd5a9116b03dc040a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -223,8 +223,8 @@
       "quotes": [
         "от 255,65 до 409,03 евро"
       ],
-      "beforeHash": "98159692293038fecaa454589b296e9366cf4f6d012699fda4cffcdc80f11f02",
-      "afterHash": "23fdda41ddf05e8234f95c30471947f6003a5f35c792206f2caa9ef7744b71dd",
+      "beforeHash": "ec4ad25451b111d9236af1571f8c39a999e32ac40573dc6dd5a9116b03dc040a",
+      "afterHash": "2407913ce20fa2b1eb7e3dcf07920bfba71a4315e5323e79f031931eaf8dec01",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -271,8 +271,8 @@
       "quotes": [
         "от 255,65 до 766,94 евро"
       ],
-      "beforeHash": "23fdda41ddf05e8234f95c30471947f6003a5f35c792206f2caa9ef7744b71dd",
-      "afterHash": "f0a0b39c70195349e17419ecad759fcdee9d308140f681ad03f5c77870d39202",
+      "beforeHash": "2407913ce20fa2b1eb7e3dcf07920bfba71a4315e5323e79f031931eaf8dec01",
+      "afterHash": "62e5c896df80850ff4aa3b3320498abbc8c49c78c51560409b166ab41ca59f10",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -318,8 +318,8 @@
       "quotes": [
         "от 255,65 до 1022,58 евро"
       ],
-      "beforeHash": "f0a0b39c70195349e17419ecad759fcdee9d308140f681ad03f5c77870d39202",
-      "afterHash": "948e1d5c66aabf7ca59be704dcb61987c2f2a2391b67037644b76d39c058bcea",
+      "beforeHash": "62e5c896df80850ff4aa3b3320498abbc8c49c78c51560409b166ab41ca59f10",
+      "afterHash": "732d52d919d1e5f882535418a307a4cd1c4471fbbc579e30f241f3e1c20c1781",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -366,8 +366,8 @@
       "quotes": [
         "от 127,82 до 511,29 евро"
       ],
-      "beforeHash": "948e1d5c66aabf7ca59be704dcb61987c2f2a2391b67037644b76d39c058bcea",
-      "afterHash": "5116b9cbc0bdd0a498f3805badeb489de46b52d9b125dcc982fa69b84dc8bb0b",
+      "beforeHash": "732d52d919d1e5f882535418a307a4cd1c4471fbbc579e30f241f3e1c20c1781",
+      "afterHash": "2c8b9837a254bbacea120a9afad03dfcc160acf576896449ff9da589ba955db4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -412,8 +412,8 @@
       "quotes": [
         "от 511,29 до 2045,17 евро"
       ],
-      "beforeHash": "5116b9cbc0bdd0a498f3805badeb489de46b52d9b125dcc982fa69b84dc8bb0b",
-      "afterHash": "fa087ae89aeec6d3345f667de7bcd3b35f8aba2b6f78129e0c0b2381603985a7",
+      "beforeHash": "2c8b9837a254bbacea120a9afad03dfcc160acf576896449ff9da589ba955db4",
+      "afterHash": "6f743a331cafe90a8a241633b746102650a7d7624e395b31afad0b5408683884",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -454,8 +454,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "fa087ae89aeec6d3345f667de7bcd3b35f8aba2b6f78129e0c0b2381603985a7",
-      "afterHash": "5871e144033ccc91f7497bfcf1e0e279c5016107b95c17e5fc4ed90c7733b31d",
+      "beforeHash": "6f743a331cafe90a8a241633b746102650a7d7624e395b31afad0b5408683884",
+      "afterHash": "745b9711cdfeef0b4a526b3e172313864849233f04dcd31e5866aedd0b1719be",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -487,8 +487,8 @@
       "quotes": [
         "от 511,29 до 2556,46 евро"
       ],
-      "beforeHash": "5871e144033ccc91f7497bfcf1e0e279c5016107b95c17e5fc4ed90c7733b31d",
-      "afterHash": "644e1ecf6da44275e89339512e07d724d2d1c77fb0ae13bf6c593cd9e9ef69b6",
+      "beforeHash": "745b9711cdfeef0b4a526b3e172313864849233f04dcd31e5866aedd0b1719be",
+      "afterHash": "46a8b6de1a14aa65206a0bffe5015af689f3ef27ffbdbd1f4fec04297f21dde4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -520,8 +520,8 @@
       "quotes": [
         "от 102,26 до 511,29 евро"
       ],
-      "beforeHash": "644e1ecf6da44275e89339512e07d724d2d1c77fb0ae13bf6c593cd9e9ef69b6",
-      "afterHash": "56bf5169587f642607e16ba43c7b27c964f81197a92f9d6e2f7648cd23388783",
+      "beforeHash": "46a8b6de1a14aa65206a0bffe5015af689f3ef27ffbdbd1f4fec04297f21dde4",
+      "afterHash": "6127f59c69b730d44f54bfa3d4a5f1f17526af1e603639e395dcbd5814266f6e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1293,7 +1293,7 @@
       "1. ръководи, провежда и контролира осъществяването на инспекционната дейност;",
       "",
       "",
-      "2. (изм. и доп. - ДВ, бр. 60 от 2011 г.) планира и осъществява последващ контрол за законосъобразност на дейността по възлагането и изпълнението на обществените поръчки;",
+      "2. (изм. - ДВ, бр. 60 от 2011 г.) планира и осъществява последващ контрол за законосъобразност на дейността по възлагането и изпълнението на обществените поръчки;",
       "",
       "3. (нова - ДВ, бр. 60 от 2011 г.) събира и анализира информация за дейността на лицата по чл. 4 по възлагане и изпълнение на обществени поръчки;",
       "",
@@ -2151,7 +2151,7 @@
       "1. ръководи, провежда и контролира осъществяването на инспекционната дейност;",
       "",
       "",
-      "2. (изм. и доп. - ДВ, бр. 60 от 2011 г.) планира и осъществява последващ контрол за законосъобразност на дейността по възлагането и изпълнението на обществените поръчки;",
+      "2. (изм. - ДВ, бр. 60 от 2011 г.) планира и осъществява последващ контрол за законосъобразност на дейността по възлагането и изпълнението на обществените поръчки;",
       "",
       "3. (нова - ДВ, бр. 60 от 2011 г.) събира и анализира информация за дейността на лицата по чл. 4 по възлагане и изпълнение на обществени поръчки;",
       "",

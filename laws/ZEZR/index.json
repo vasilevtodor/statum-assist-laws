@@ -14,20 +14,20 @@
     {
       "date": "2022-07-26",
       "path": "versions/2022-07-26.md",
-      "diff_from_prev": "diffs/2018-02-23_to_2022-07-26.diff",
       "published": "2022-04-26",
       "issues": [
         "32/2022"
-      ]
+      ],
+      "diff_from_prev": "diffs/2018-02-23_to_2022-07-26.diff"
     },
     {
       "date": "2024-04-26",
       "path": "versions/2024-04-26.md",
-      "diff_from_prev": "diffs/2022-07-26_to_2024-04-26.diff",
       "published": "2024-04-23",
       "issues": [
         "36/2024"
-      ]
+      ],
+      "diff_from_prev": "diffs/2022-07-26_to_2024-04-26.diff"
     }
   ]
 }

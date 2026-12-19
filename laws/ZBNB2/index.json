@@ -17,38 +17,38 @@
     {
       "date": "2026-02-13",
       "path": "versions/2026-02-13.md",
-      "diff_from_prev": "diffs/2026-01-01_to_2026-02-13.diff",
       "published": "2026-02-10",
       "issues": [
         "16/2026"
-      ]
+      ],
+      "diff_from_prev": "diffs/2026-01-01_to_2026-02-13.diff"
     },
     {
       "date": "2026-06-05",
       "path": "versions/2026-06-05.md",
-      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff",
       "published": "2026-06-05",
       "issues": [
         "51/2026"
-      ]
+      ],
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
     },
     {
       "date": "2026-07-27",
       "path": "versions/2026-07-27.md",
-      "diff_from_prev": "diffs/2026-06-05_to_2026-07-27.diff",
       "published": "2026-07-24",
       "issues": [
         "67/2026"
-      ]
+      ],
+      "diff_from_prev": "diffs/2026-06-05_to_2026-07-27.diff"
     },
     {
       "date": "2026-08-07",
       "path": "versions/2026-08-07.md",
-      "diff_from_prev": "diffs/2026-07-27_to_2026-08-07.diff",
       "published": "2026-08-07",
       "issues": [
         "71/2026"
-      ]
+      ],
+      "diff_from_prev": "diffs/2026-07-27_to_2026-08-07.diff"
     }
   ]
 }
