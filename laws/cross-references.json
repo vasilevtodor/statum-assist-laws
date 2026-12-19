@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:52:15.918Z",
+  "generatedAt": "2026-12-19T12:48:14.068Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -1689,6 +1689,1696 @@
     "zzwos": "ZZWOS"
   },
   "backward": {
+    "ZS": {
+      "2": [
+        {
+          "lawCode": "ZDSSIC",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZDSSIC",
+          "article": "22"
+        }
+      ],
+      "3": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "6"
+        }
+      ],
+      "4": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "30"
+        }
+      ],
+      "10": [
+        {
+          "lawCode": "ZKIR",
+          "article": "54"
+        },
+        {
+          "lawCode": "ZOZZ",
+          "article": "8"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "GPK",
+          "article": "280"
+        }
+      ],
+      "19": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "46"
+        }
+      ],
+      "30": [
+        {
+          "lawCode": "ZAZ",
+          "article": "3"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "GPK",
+          "article": "140а"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        },
+        {
+          "lawCode": "ZOZZ",
+          "article": "8"
+        }
+      ],
+      "32": [
+        {
+          "lawCode": "GPK",
+          "article": "140а"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "280"
+        },
+        {
+          "lawCode": "ZUES",
+          "article": "3"
+        }
+      ],
+      "34": [
+        {
+          "lawCode": "GPK",
+          "article": "140а"
+        },
+        {
+          "lawCode": "ZVSGZG",
+          "article": "20"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZSKI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
+      ],
+      "38": [
+        {
+          "lawCode": "ZUT",
+          "article": "43"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "GPK",
+          "article": "444"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZUES",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZUES",
+          "article": "17"
+        },
+        {
+          "lawCode": "ZUES",
+          "article": "33"
+        },
+        {
+          "lawCode": "ZUES",
+          "article": "38"
+        }
+      ],
+      "67": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "73": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "2"
+        }
+      ],
+      "76": [
+        {
+          "lawCode": "GPK",
+          "article": "360"
+        }
+      ],
+      "78": [
+        {
+          "lawCode": "GPK",
+          "article": "226"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "452"
+        }
+      ],
+      "91": [
+        {
+          "lawCode": "ZKN",
+          "article": "94"
+        }
+      ],
+      "102": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "110": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "112": [
+        {
+          "lawCode": "ZKIR",
+          "article": "61"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "62"
+        }
+      ],
+      "114": [
+        {
+          "lawCode": "GPK",
+          "article": "226"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "61"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "62"
+        }
+      ],
+      "37б": [
+        {
+          "lawCode": "ZAZ",
+          "article": "3"
+        }
+      ],
+      "37е": [
+        {
+          "lawCode": "ZKIR",
+          "article": "53а"
+        }
+      ],
+      "10б": [
+        {
+          "lawCode": "ZKIR",
+          "article": "53б"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        },
+        {
+          "lawCode": "ZOZZ",
+          "article": "46"
+        }
+      ],
+      "37и": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "24б"
+        }
+      ]
+    },
+    "ZBR": {
+      "31": [
+        {
+          "lawCode": "ZUT",
+          "article": "125"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "26а"
+        },
+        {
+          "lawCode": "ZOZZ",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZPPM",
+          "article": "92"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "68"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "78"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZEVI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZLR",
+          "article": "14"
+        }
+      ],
+      "49": [
+        {
+          "lawCode": "ZOPOEX",
+          "article": "5"
+        }
+      ],
+      "113": [
+        {
+          "lawCode": "ZUT",
+          "article": "63"
+        }
+      ],
+      "129": [
+        {
+          "lawCode": "ZZJ",
+          "article": "64"
+        }
+      ]
+    },
+    "ZESMFI": {
+      "3": [
+        {
+          "lawCode": "ZUT",
+          "article": "72"
+        }
+      ],
+      "5": [
+        {
+          "lawCode": "ZKIR",
+          "article": "32"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "ZUT",
+          "article": "131"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "149"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "151"
+        }
+      ],
+      "47": [
+        {
+          "lawCode": "ZUT",
+          "article": "147"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "ZUT",
+          "article": "93"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "151"
+        }
+      ]
+    },
+    "ZKIR": {
+      "6": [
+        {
+          "lawCode": "ZKN",
+          "article": "68"
+        }
+      ],
+      "8": [
+        {
+          "lawCode": "ZGK",
+          "article": "22"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZGK",
+          "article": "20"
+        },
+        {
+          "lawCode": "ZG",
+          "article": "38"
+        }
+      ],
+      "26": [
+        {
+          "lawCode": "ZPUO",
+          "article": "326"
+        },
+        {
+          "lawCode": "ZPUO",
+          "article": "331"
+        },
+        {
+          "lawCode": "ZPUO",
+          "article": "334"
+        }
+      ],
+      "32": [
+        {
+          "lawCode": "ZUT",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "177"
+        },
+        {
+          "lawCode": "ZGK",
+          "article": "23"
+        },
+        {
+          "lawCode": "ZZT",
+          "article": "47"
+        },
+        {
+          "lawCode": "ZKN",
+          "article": "19"
+        },
+        {
+          "lawCode": "ZLR",
+          "article": "43"
+        }
+      ],
+      "53": [
+        {
+          "lawCode": "ZUT",
+          "article": "134а"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZUT",
+          "article": "134а"
+        }
+      ],
+      "58": [
+        {
+          "lawCode": "ZGK",
+          "article": "22"
+        }
+      ],
+      "31а": [
+        {
+          "lawCode": "ZUT",
+          "article": "83а"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ]
+    },
+    "ZV3": {
+      "16": [
+        {
+          "lawCode": "ZVSGZG",
+          "article": "13"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
+      ],
+      "46": [
+        {
+          "lawCode": "ZG",
+          "article": "43"
+        }
+      ],
+      "135": [
+        {
+          "lawCode": "ZUT",
+          "article": "147"
+        },
+        {
+          "lawCode": "ZZR",
+          "article": "107"
+        },
+        {
+          "lawCode": "ZZR",
+          "article": "109"
+        },
+        {
+          "lawCode": "ZZR",
+          "article": "109а"
+        },
+        {
+          "lawCode": "ZOPOEX",
+          "article": "4"
+        }
+      ],
+      "193": [
+        {
+          "lawCode": "ZRVKU",
+          "article": "38"
+        }
+      ],
+      "125а": [
+        {
+          "lawCode": "ZUT",
+          "article": "84"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "148"
+        }
+      ],
+      "198п": [
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "118г": [
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "198о": [
+        {
+          "lawCode": "ZIP",
+          "article": "36"
+        }
+      ],
+      "118ж": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "156е": [
+        {
+          "lawCode": "ZOPOEX",
+          "article": "4"
+        }
+      ]
+    },
+    "ZZB": {
+      "9": [
+        {
+          "lawCode": "ZUT",
+          "article": "106"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "107"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "112"
+        },
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "19": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZMVR",
+          "article": "269"
+        }
+      ],
+      "41": [
+        {
+          "lawCode": "ZDP",
+          "article": "91"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZMVR",
+          "article": "124"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        }
+      ],
+      "8а": [
+        {
+          "lawCode": "ZESMFI",
+          "article": "21"
+        }
+      ]
+    },
+    "ZMPVVP": {
+      "47": [
+        {
+          "lawCode": "ZDDS",
+          "article": "25"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "82"
+        },
+        {
+          "lawCode": "ZDDS",
+          "article": "193"
+        }
+      ],
+      "111б": [
+        {
+          "lawCode": "ZUT",
+          "article": "111"
+        }
+      ],
+      "76а": [
+        {
+          "lawCode": "ZOIBPA",
+          "article": "21"
+        }
+      ],
+      "121а": [
+        {
+          "lawCode": "ZOT",
+          "article": "104"
+        }
+      ]
+    },
+    "ZIP": {
+      "21": [
+        {
+          "lawCode": "ZUT",
+          "article": "111"
+        }
+      ]
+    },
+    "ZOOS": {
+      "4": [
+        {
+          "lawCode": "ZP",
+          "article": "19"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "ZZWOS",
+          "article": "10"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "11"
+        }
+      ],
+      "21": [
+        {
+          "lawCode": "ZOPOEX",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZOPOEX",
+          "article": "34"
+        }
+      ],
+      "60": [
+        {
+          "lawCode": "ZPF2",
+          "article": "175"
+        }
+      ],
+      "72": [
+        {
+          "lawCode": "ZZVVHV",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZZVVHV",
+          "article": "7а"
+        },
+        {
+          "lawCode": "ZZVVHV",
+          "article": "22а"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "61"
+        }
+      ],
+      "81": [
+        {
+          "lawCode": "ZEVI",
+          "article": "5"
+        }
+      ],
+      "83": [
+        {
+          "lawCode": "ZOPOEX",
+          "article": "34"
+        }
+      ],
+      "92": [
+        {
+          "lawCode": "ZEVI",
+          "article": "5"
+        }
+      ],
+      "104": [
+        {
+          "lawCode": "ZUT",
+          "article": "125"
+        },
+        {
+          "lawCode": "ZZNN",
+          "article": "38"
+        }
+      ],
+      "117": [
+        {
+          "lawCode": "ZZWOS",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "12"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "16"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "18"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "31"
+        },
+        {
+          "lawCode": "ZZWOS",
+          "article": "38"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "33"
+        },
+        {
+          "lawCode": "ZOPOEX",
+          "article": "71"
+        },
+        {
+          "lawCode": "ZP",
+          "article": "29"
+        }
+      ],
+      "159": [
+        {
+          "lawCode": "ZOPOEX",
+          "article": "59"
+        }
+      ],
+      "131в": [
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
+      "142в": [
+        {
+          "lawCode": "ZPF2",
+          "article": "175"
+        }
+      ]
+    },
+    "ZE": {
+      "3": [
+        {
+          "lawCode": "ZEE",
+          "article": "3"
+        }
+      ],
+      "9": [
+        {
+          "lawCode": "ZEE",
+          "article": "7"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "16"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "ZRVKU",
+          "article": "38"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZRVKU",
+          "article": "6"
+        }
+      ],
+      "21": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "152"
+        }
+      ],
+      "27": [
+        {
+          "lawCode": "ZRVKU",
+          "article": "8"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
+      "29": [
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
+      "30": [
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZEVI",
+          "article": "6"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSPIRP",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZEVI",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "31"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "32"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "ZIP",
+          "article": "41"
+        }
+      ],
+      "43": [
+        {
+          "lawCode": "ZEVI",
+          "article": "10"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "18"
+        }
+      ],
+      "53": [
+        {
+          "lawCode": "ZEVI",
+          "article": "26а"
+        }
+      ],
+      "60": [
+        {
+          "lawCode": "ZEVI",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZIP",
+          "article": "41"
+        }
+      ],
+      "62": [
+        {
+          "lawCode": "ZIP",
+          "article": "16"
+        }
+      ],
+      "73": [
+        {
+          "lawCode": "ZEVI",
+          "article": "30"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "31"
+        }
+      ],
+      "83": [
+        {
+          "lawCode": "ZEVI",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "27"
+        }
+      ],
+      "91": [
+        {
+          "lawCode": "ZEVI",
+          "article": "18а"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "100": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "116": [
+        {
+          "lawCode": "ZEVI",
+          "article": "25а"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "25в"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "27"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "31"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "60а"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "125": [
+        {
+          "lawCode": "ZEVI",
+          "article": "18"
+        }
+      ],
+      "128": [
+        {
+          "lawCode": "ZZNN",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZZNN",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZZNN",
+          "article": "7а"
+        },
+        {
+          "lawCode": "ZZNN",
+          "article": "36"
+        }
+      ],
+      "140": [
+        {
+          "lawCode": "ZEE",
+          "article": "115"
+        }
+      ],
+      "196": [
+        {
+          "lawCode": "ZUT",
+          "article": "140а"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "63б": [
+        {
+          "lawCode": "ZUT",
+          "article": "128"
+        }
+      ],
+      "163в": [
+        {
+          "lawCode": "ZEE",
+          "article": "115"
+        }
+      ],
+      "38б": [
+        {
+          "lawCode": "ZEE",
+          "article": "115"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "34"
+        }
+      ],
+      "81г": [
+        {
+          "lawCode": "ZEVI",
+          "article": "5"
+        }
+      ],
+      "92в": [
+        {
+          "lawCode": "ZEVI",
+          "article": "18а"
+        }
+      ],
+      "92б": [
+        {
+          "lawCode": "ZEVI",
+          "article": "18б"
+        }
+      ],
+      "36з": [
+        {
+          "lawCode": "ZEVI",
+          "article": "31"
+        }
+      ],
+      "36и": [
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        },
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSPIRP",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "98а": [
+        {
+          "lawCode": "ZMDVIP",
+          "article": "28"
+        }
+      ],
+      "36к": [
+        {
+          "lawCode": "ZOIK",
+          "article": "55"
+        }
+      ],
+      "36ж": [
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
+        }
+      ],
+      "36д": [
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSPIRP",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "36б": [
+        {
+          "lawCode": "ZPRZDB2",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSPIRP",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "30а": [
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ]
+    },
+    "ZEE": {
+      "12": [
+        {
+          "lawCode": "ZEVI",
+          "article": "11"
+        }
+      ],
+      "43": [
+        {
+          "lawCode": "ZUT",
+          "article": "142"
+        }
+      ],
+      "44": [
+        {
+          "lawCode": "ZUT",
+          "article": "142"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "167"
+        }
+      ],
+      "57": [
+        {
+          "lawCode": "ZOIK",
+          "article": "46в"
+        }
+      ],
+      "62": [
+        {
+          "lawCode": "ZOIK",
+          "article": "43"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "46в"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
+      "75": [
+        {
+          "lawCode": "ZEVI",
+          "article": "34"
+        }
+      ],
+      "14б": [
+        {
+          "lawCode": "ZOIK",
+          "article": "55"
+        }
+      ]
+    },
+    "ZEVI": {
+      "12": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "24б"
+        }
+      ],
+      "40": [
+        {
+          "lawCode": "ZOIK",
+          "article": "37а"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
+      "44": [
+        {
+          "lawCode": "ZOIK",
+          "article": "64"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "65"
+        }
+      ],
+      "25а": [
+        {
+          "lawCode": "ZUT",
+          "article": "147"
+        }
+      ]
+    },
+    "ZKS": {
+      "3": [
+        {
+          "lawCode": "ZUT",
+          "article": "161"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "163"
+        },
+        {
+          "lawCode": "ZDPU",
+          "article": "42"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZUT",
+          "article": "157"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "158"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "159"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "163а"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "168"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "176б"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "237"
+        }
+      ]
+    },
+    "ZTIP": {
+      "7": [
+        {
+          "lawCode": "ZMI",
+          "article": "4"
+        },
+        {
+          "lawCode": "ZMI",
+          "article": "15"
+        },
+        {
+          "lawCode": "ZUO",
+          "article": "125"
+        }
+      ],
+      "9": [
+        {
+          "lawCode": "ZUT",
+          "article": "162"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "166"
+        }
+      ]
+    },
+    "ZKN": {
+      "7": [
+        {
+          "lawCode": "ZOBVVP",
+          "article": "217"
+        }
+      ],
+      "28": [
+        {
+          "lawCode": "ZRASRB",
+          "article": "36"
+        }
+      ],
+      "74": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "165": [
+        {
+          "lawCode": "ZUT",
+          "article": "166"
+        }
+      ]
+    },
+    "ZDPU": {
+      "2": [
+        {
+          "lawCode": "ZIDPU",
+          "article": "92"
+        }
+      ],
+      "27": [
+        {
+          "lawCode": "ZUT",
+          "article": "171а"
+        }
+      ]
+    },
+    "ZZD": {
+      "19": [
+        {
+          "lawCode": "GPK",
+          "article": "362"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "GPK",
+          "article": "440"
+        },
+        {
+          "lawCode": "GPK",
+          "article": "441"
+        }
+      ],
+      "49": [
+        {
+          "lawCode": "GPK",
+          "article": "441"
+        },
+        {
+          "lawCode": "KZ",
+          "article": "410"
+        }
+      ],
+      "50": [
+        {
+          "lawCode": "KZ",
+          "article": "410"
+        },
+        {
+          "lawCode": "KZ",
+          "article": "493"
+        }
+      ],
+      "87": [
+        {
+          "lawCode": "ZAZ",
+          "article": "28"
+        },
+        {
+          "lawCode": "ZKN",
+          "article": "119"
+        }
+      ],
+      "110": [
+        {
+          "lawCode": "ZNFL",
+          "article": "66"
+        }
+      ],
+      "115": [
+        {
+          "lawCode": "ZZP",
+          "article": "190"
+        }
+      ],
+      "133": [
+        {
+          "lawCode": "ZKNIP",
+          "article": "24"
+        }
+      ],
+      "135": [
+        {
+          "lawCode": "DPK",
+          "article": "216"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "12а"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "46"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "57"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "62"
+        }
+      ],
+      "136": [
+        {
+          "lawCode": "ZOZ",
+          "article": "16"
+        },
+        {
+          "lawCode": "ZOPOEX",
+          "article": "39"
+        }
+      ],
+      "156": [
+        {
+          "lawCode": "ZDFOPN",
+          "article": "16"
+        },
+        {
+          "lawCode": "ZPF2",
+          "article": "152г"
+        }
+      ],
+      "162": [
+        {
+          "lawCode": "ZOZ",
+          "article": "54"
+        }
+      ],
+      "173": [
+        {
+          "lawCode": "GPK",
+          "article": "417"
+        }
+      ],
+      "185": [
+        {
+          "lawCode": "GPK",
+          "article": "490"
+        }
+      ],
+      "205": [
+        {
+          "lawCode": "ZOZ",
+          "article": "54"
+        }
+      ],
+      "265": [
+        {
+          "lawCode": "ZUT",
+          "article": "176"
+        }
+      ],
+      "357": [
+        {
+          "lawCode": "KZ",
+          "article": "442"
+        },
+        {
+          "lawCode": "ZZMFOX",
+          "article": "13"
+        }
+      ]
+    },
+    "ZOS": {
+      "8": [
+        {
+          "lawCode": "ZUT",
+          "article": "183"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "185"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        },
+        {
+          "lawCode": "ZPSSI",
+          "article": "15"
+        },
+        {
+          "lawCode": "ZFVS",
+          "article": "104"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZKIR",
+          "article": "61"
+        },
+        {
+          "lawCode": "ZSN",
+          "article": "79"
+        }
+      ],
+      "14": [
+        {
+          "lawCode": "ZSN",
+          "article": "55"
+        }
+      ],
+      "21": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        }
+      ],
+      "39": [
+        {
+          "lawCode": "ZPSSI",
+          "article": "15"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZZB",
+          "article": "55"
+        },
+        {
+          "lawCode": "ZZB",
+          "article": "65"
+        }
+      ],
+      "51б": [
+        {
+          "lawCode": "ZIP",
+          "article": "8"
+        }
+      ]
+    },
+    "ZUO": {
+      "6": [
+        {
+          "lawCode": "ZEVI",
+          "article": "3а"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "11": [
+        {
+          "lawCode": "ZUT",
+          "article": "196"
+        },
+        {
+          "lawCode": "ZUT",
+          "article": "197"
+        }
+      ],
+      "31": [
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZIP",
+          "article": "35"
+        }
+      ],
+      "64": [
+        {
+          "lawCode": "DPK",
+          "article": "280"
+        },
+        {
+          "lawCode": "ZZ2",
+          "article": "236"
+        },
+        {
+          "lawCode": "ZSPIRP2",
+          "article": "8"
+        }
+      ],
+      "95": [
+        {
+          "lawCode": "ZZ2",
+          "article": "236"
+        }
+      ]
+    },
+    "ZOARAK": {
+      "7": [
+        {
+          "lawCode": "KZ",
+          "article": "184"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "18"
+        }
+      ],
+      "15": [
+        {
+          "lawCode": "ZVSN",
+          "article": "27"
+        }
+      ],
+      "7а": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        },
+        {
+          "lawCode": "ZESMFI",
+          "article": "6"
+        }
+      ]
+    },
+    "ZUQK": {
+      "6": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "23"
+        },
+        {
+          "lawCode": "ZPPM",
+          "article": "92"
+        }
+      ],
+      "10": [
+        {
+          "lawCode": "ZUT",
+          "article": "239"
+        },
+        {
+          "lawCode": "ZZ2",
+          "article": "236"
+        }
+      ],
+      "15": [
+        {
+          "lawCode": "ZZ2",
+          "article": "236"
+        }
+      ],
+      "21": [
+        {
+          "lawCode": "ZT2",
+          "article": "232"
+        }
+      ],
+      "17а": [
+        {
+          "lawCode": "ZG",
+          "article": "75"
+        }
+      ],
+      "8х": [
+        {
+          "lawCode": "ZZ2",
+          "article": "236"
+        }
+      ],
+      "8д": [
+        {
+          "lawCode": "ZK2",
+          "article": "204"
+        }
+      ],
+      "7а": [
+        {
+          "lawCode": "ZHU",
+          "article": "53"
+        },
+        {
+          "lawCode": "ZHU",
+          "article": "63"
+        }
+      ]
+    },
     "ZP3": {
       "3": [
         {
@@ -2070,6 +3760,12 @@
       ]
     },
     "ZEU": {
+      "1": [
+        {
+          "lawCode": "ZNZ",
+          "article": "25в"
+        }
+      ],
       "2": [
         {
           "lawCode": "ZDP",
@@ -2078,6 +3774,12 @@
         {
           "lawCode": "ZEI",
           "article": "32"
+        }
+      ],
+      "5": [
+        {
+          "lawCode": "ZKIR",
+          "article": "55"
         }
       ],
       "12": [
@@ -2090,8 +3792,18 @@
           "article": "3"
         },
         {
+          "lawCode": "ZDOI",
+          "article": "44"
+        },
+        {
           "lawCode": "ZEI",
           "article": "50"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "ZNZ",
+          "article": "74ж"
         }
       ],
       "26": [
@@ -2108,12 +3820,24 @@
           "article": "29"
         },
         {
+          "lawCode": "ZDOI",
+          "article": "25"
+        },
+        {
+          "lawCode": "ZDOI",
+          "article": "41а"
+        },
+        {
           "lawCode": "ZZO",
           "article": "45"
         },
         {
           "lawCode": "ZZO",
           "article": "59"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "25б"
         },
         {
           "lawCode": "ZQOD",
@@ -2184,6 +3908,12 @@
       ]
     },
     "ZLZ": {
+      "2": [
+        {
+          "lawCode": "ZPSK",
+          "article": "34б"
+        }
+      ],
       "3": [
         {
           "lawCode": "ZZK",
@@ -2509,50 +4239,6 @@
         }
       ]
     },
-    "ZZB": {
-      "9": [
-        {
-          "lawCode": "ZMVR",
-          "article": "269"
-        }
-      ],
-      "19": [
-        {
-          "lawCode": "ZMVR",
-          "article": "269"
-        }
-      ],
-      "35": [
-        {
-          "lawCode": "ZMVR",
-          "article": "269"
-        }
-      ],
-      "41": [
-        {
-          "lawCode": "ZDP",
-          "article": "91"
-        }
-      ],
-      "54": [
-        {
-          "lawCode": "ZMVR",
-          "article": "124"
-        }
-      ],
-      "56": [
-        {
-          "lawCode": "ZPRZDB2",
-          "article": "11"
-        }
-      ],
-      "8а": [
-        {
-          "lawCode": "ZESMFI",
-          "article": "21"
-        }
-      ]
-    },
     "ZOP": {
       "4": [
         {
@@ -2754,6 +4440,10 @@
       ],
       "100": [
         {
+          "lawCode": "ZZLZVN",
+          "article": "14д"
+        },
+        {
           "lawCode": "ZSV",
           "article": "393"
         }
@@ -2876,6 +4566,10 @@
           "article": "151"
         },
         {
+          "lawCode": "ZDOI",
+          "article": "44"
+        },
+        {
           "lawCode": "ZNNII",
           "article": "72"
         },
@@ -2954,6 +4648,12 @@
         {
           "lawCode": "ZPUO",
           "article": "168"
+        }
+      ],
+      "85": [
+        {
+          "lawCode": "ZSAI",
+          "article": "13"
         }
       ],
       "91": [
@@ -3214,6 +4914,12 @@
       ]
     },
     "ZPF2": {
+      "11": [
+        {
+          "lawCode": "ZUSEFS",
+          "article": "75"
+        }
+      ],
       "13": [
         {
           "lawCode": "ZDBRB",
@@ -3226,6 +4932,18 @@
         {
           "lawCode": "ZKRPT",
           "article": "7"
+        },
+        {
+          "lawCode": "ZNAP",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZSAI",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZSAI",
+          "article": "9"
         },
         {
           "lawCode": "ZPKSLZ",
@@ -3320,6 +5038,12 @@
           "article": "3"
         }
       ],
+      "60": [
+        {
+          "lawCode": "ZUSEFS",
+          "article": "79"
+        }
+      ],
       "79": [
         {
           "lawCode": "ZPRZDB2",
@@ -3384,6 +5108,10 @@
         {
           "lawCode": "ZDBRB2",
           "article": "99"
+        },
+        {
+          "lawCode": "ZUSEFS",
+          "article": "75"
         }
       ],
       "107": [
@@ -3482,6 +5210,12 @@
           "article": "21"
         }
       ],
+      "127": [
+        {
+          "lawCode": "ZPSK",
+          "article": "10"
+        }
+      ],
       "132": [
         {
           "lawCode": "ZOPB",
@@ -3498,6 +5232,12 @@
           "article": "79"
         }
       ],
+      "144": [
+        {
+          "lawCode": "ZNAP",
+          "article": "3"
+        }
+      ],
       "151": [
         {
           "lawCode": "DPK",
@@ -3505,6 +5245,10 @@
         }
       ],
       "152": [
+        {
+          "lawCode": "ZBN",
+          "article": "3"
+        },
         {
           "lawCode": "ZBNB2",
           "article": "46"
@@ -3516,6 +5260,12 @@
         {
           "lawCode": "ZDD",
           "article": "36"
+        }
+      ],
+      "153": [
+        {
+          "lawCode": "ZUSEFS",
+          "article": "5"
         }
       ],
       "154": [
@@ -3530,6 +5280,12 @@
         {
           "lawCode": "ZOPB",
           "article": "4"
+        }
+      ],
+      "155": [
+        {
+          "lawCode": "ZGVRSN",
+          "article": "17"
         }
       ],
       "156": [
@@ -3574,6 +5330,28 @@
           "article": "63"
         }
       ],
+      "171": [
+        {
+          "lawCode": "ZNAP",
+          "article": "3"
+        }
+      ],
+      "172": [
+        {
+          "lawCode": "ZSAI",
+          "article": "13"
+        }
+      ],
+      "152б": [
+        {
+          "lawCode": "ZBN",
+          "article": "63"
+        },
+        {
+          "lawCode": "ZPO",
+          "article": "77"
+        }
+      ],
       "130а": [
         {
           "lawCode": "ZDBRB",
@@ -3602,12 +5380,6 @@
         {
           "lawCode": "ZSPIRP2",
           "article": "3"
-        }
-      ],
-      "152б": [
-        {
-          "lawCode": "ZPO",
-          "article": "77"
         }
       ]
     },
@@ -3654,6 +5426,10 @@
         {
           "lawCode": "ZG",
           "article": "24"
+        },
+        {
+          "lawCode": "ZZT",
+          "article": "10"
         }
       ],
       "27": [
@@ -3824,6 +5600,10 @@
           "article": "411а"
         },
         {
+          "lawCode": "ZA",
+          "article": "5"
+        },
+        {
           "lawCode": "ZSV",
           "article": "165"
         },
@@ -3968,6 +5748,10 @@
         {
           "lawCode": "DPK",
           "article": "161"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "62а"
         }
       ]
     },
@@ -4184,6 +5968,12 @@
           "article": "118"
         }
       ],
+      "360в": [
+        {
+          "lawCode": "ZA",
+          "article": "50а"
+        }
+      ],
       "200л": [
         {
           "lawCode": "ZZ2",
@@ -4249,103 +6039,17 @@
         }
       ]
     },
-    "ZS": {
-      "2": [
-        {
-          "lawCode": "ZDSSIC",
-          "article": "21"
-        },
-        {
-          "lawCode": "ZDSSIC",
-          "article": "22"
-        }
-      ],
-      "11": [
-        {
-          "lawCode": "GPK",
-          "article": "280"
-        }
-      ],
-      "31": [
-        {
-          "lawCode": "GPK",
-          "article": "140а"
-        }
-      ],
-      "32": [
-        {
-          "lawCode": "GPK",
-          "article": "140а"
-        },
-        {
-          "lawCode": "GPK",
-          "article": "280"
-        },
-        {
-          "lawCode": "ZUES",
-          "article": "3"
-        }
-      ],
-      "34": [
-        {
-          "lawCode": "GPK",
-          "article": "140а"
-        }
-      ],
-      "39": [
-        {
-          "lawCode": "GPK",
-          "article": "444"
-        }
-      ],
-      "45": [
-        {
-          "lawCode": "ZUES",
-          "article": "11"
-        },
-        {
-          "lawCode": "ZUES",
-          "article": "17"
-        },
-        {
-          "lawCode": "ZUES",
-          "article": "33"
-        },
-        {
-          "lawCode": "ZUES",
-          "article": "38"
-        }
-      ],
-      "76": [
-        {
-          "lawCode": "GPK",
-          "article": "360"
-        }
-      ],
-      "78": [
-        {
-          "lawCode": "GPK",
-          "article": "226"
-        },
-        {
-          "lawCode": "GPK",
-          "article": "452"
-        }
-      ],
-      "91": [
-        {
-          "lawCode": "ZKN",
-          "article": "94"
-        }
-      ],
-      "114": [
-        {
-          "lawCode": "GPK",
-          "article": "226"
-        }
-      ]
-    },
     "ZVSGZG": {
+      "9": [
+        {
+          "lawCode": "ZSKI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
+      ],
       "13": [
         {
           "lawCode": "GPK",
@@ -4399,112 +6103,6 @@
         }
       ]
     },
-    "ZZD": {
-      "19": [
-        {
-          "lawCode": "GPK",
-          "article": "362"
-        }
-      ],
-      "45": [
-        {
-          "lawCode": "GPK",
-          "article": "440"
-        },
-        {
-          "lawCode": "GPK",
-          "article": "441"
-        }
-      ],
-      "49": [
-        {
-          "lawCode": "GPK",
-          "article": "441"
-        },
-        {
-          "lawCode": "KZ",
-          "article": "410"
-        }
-      ],
-      "50": [
-        {
-          "lawCode": "KZ",
-          "article": "410"
-        },
-        {
-          "lawCode": "KZ",
-          "article": "493"
-        }
-      ],
-      "87": [
-        {
-          "lawCode": "ZKN",
-          "article": "119"
-        }
-      ],
-      "110": [
-        {
-          "lawCode": "ZNFL",
-          "article": "66"
-        }
-      ],
-      "115": [
-        {
-          "lawCode": "ZZP",
-          "article": "190"
-        }
-      ],
-      "133": [
-        {
-          "lawCode": "ZKNIP",
-          "article": "24"
-        }
-      ],
-      "135": [
-        {
-          "lawCode": "DPK",
-          "article": "216"
-        }
-      ],
-      "136": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "39"
-        }
-      ],
-      "156": [
-        {
-          "lawCode": "ZDFOPN",
-          "article": "16"
-        },
-        {
-          "lawCode": "ZPF2",
-          "article": "152г"
-        }
-      ],
-      "173": [
-        {
-          "lawCode": "GPK",
-          "article": "417"
-        }
-      ],
-      "185": [
-        {
-          "lawCode": "GPK",
-          "article": "490"
-        }
-      ],
-      "357": [
-        {
-          "lawCode": "KZ",
-          "article": "442"
-        },
-        {
-          "lawCode": "ZZMFOX",
-          "article": "13"
-        }
-      ]
-    },
     "ZN": {
       "51": [
         {
@@ -4522,6 +6120,16 @@
         {
           "lawCode": "ZONPI",
           "article": "136"
+        }
+      ],
+      "67": [
+        {
+          "lawCode": "ZKIR",
+          "article": "60"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
         }
       ]
     },
@@ -4608,6 +6216,14 @@
           "article": "92"
         },
         {
+          "lawCode": "ZSP2",
+          "article": "12а"
+        },
+        {
+          "lawCode": "ZSP2",
+          "article": "12б"
+        },
+        {
           "lawCode": "ZHU",
           "article": "21"
         }
@@ -4622,6 +6238,10 @@
         {
           "lawCode": "ZDDFL",
           "article": "86"
+        },
+        {
+          "lawCode": "ZSP2",
+          "article": "38"
         }
       ],
       "32": [
@@ -4634,6 +6254,12 @@
         {
           "lawCode": "ZZDNI",
           "article": "27"
+        }
+      ],
+      "43в": [
+        {
+          "lawCode": "ZSP2",
+          "article": "38"
         }
       ],
       "5а": [
@@ -4670,6 +6296,12 @@
         {
           "lawCode": "GPK",
           "article": "536"
+        }
+      ],
+      "20": [
+        {
+          "lawCode": "ZOZ",
+          "article": "27д"
         }
       ],
       "22": [
@@ -4784,6 +6416,10 @@
           "article": "307"
         },
         {
+          "lawCode": "ZBIYE",
+          "article": "6"
+        },
+        {
           "lawCode": "ZZP",
           "article": "165"
         },
@@ -4794,6 +6430,10 @@
         {
           "lawCode": "ZLPHM",
           "article": "258"
+        },
+        {
+          "lawCode": "ZNAP",
+          "article": "9"
         },
         {
           "lawCode": "ZPP2",
@@ -4816,6 +6456,12 @@
           "article": "24"
         }
       ],
+      "60": [
+        {
+          "lawCode": "ZNZ",
+          "article": "86"
+        }
+      ],
       "61": [
         {
           "lawCode": "ZEI",
@@ -4826,6 +6472,12 @@
           "article": "50"
         }
       ],
+      "62": [
+        {
+          "lawCode": "ZDOI",
+          "article": "15"
+        }
+      ],
       "5а": [
         {
           "lawCode": "APK",
@@ -4834,8 +6486,18 @@
       ],
       "33а": [
         {
+          "lawCode": "ZDOI",
+          "article": "15б"
+        },
+        {
           "lawCode": "ZMVR",
           "article": "34б"
+        }
+      ],
+      "22а": [
+        {
+          "lawCode": "ZUSEFS",
+          "article": "8"
         }
       ]
     },
@@ -4950,6 +6612,12 @@
           "article": "17"
         }
       ],
+      "52": [
+        {
+          "lawCode": "ZK3",
+          "article": "63"
+        }
+      ],
       "52в": [
         {
           "lawCode": "ZTRRUL",
@@ -4974,10 +6642,22 @@
           "article": "84"
         }
       ],
+      "18": [
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        }
+      ],
       "22": [
         {
           "lawCode": "ZMDVIP",
           "article": "28"
+        }
+      ],
+      "60": [
+        {
+          "lawCode": "ZSBT",
+          "article": "67"
         }
       ],
       "62": [
@@ -5037,6 +6717,12 @@
           "lawCode": "DPK",
           "article": "264"
         }
+      ],
+      "61н": [
+        {
+          "lawCode": "ZZ",
+          "article": "68"
+        }
       ]
     },
     "ZHU": {
@@ -5094,6 +6780,12 @@
           "article": "13"
         }
       ],
+      "6": [
+        {
+          "lawCode": "ZZBUT",
+          "article": "28а"
+        }
+      ],
       "7": [
         {
           "lawCode": "ZZLPSI",
@@ -5138,6 +6830,10 @@
         {
           "lawCode": "ZIKRSM",
           "article": "21"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "24"
         }
       ],
       "36": [
@@ -5175,6 +6871,10 @@
         }
       ],
       "111": [
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        },
         {
           "lawCode": "ZSP",
           "article": "29"
@@ -5224,6 +6924,10 @@
           "article": "115"
         },
         {
+          "lawCode": "ZZLZVN",
+          "article": "27"
+        },
+        {
           "lawCode": "ZZ2",
           "article": "236"
         },
@@ -5232,12 +6936,24 @@
           "article": "111"
         },
         {
+          "lawCode": "ZKIR",
+          "article": "98"
+        },
+        {
           "lawCode": "ZKN",
           "article": "230"
         },
         {
+          "lawCode": "ZMSP",
+          "article": "26"
+        },
+        {
           "lawCode": "ZMVR",
           "article": "269"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "86"
         },
         {
           "lawCode": "ZNNII",
@@ -5252,12 +6968,20 @@
           "article": "68"
         },
         {
+          "lawCode": "ZOZ",
+          "article": "54"
+        },
+        {
           "lawCode": "ZONPI",
           "article": "178"
         },
         {
           "lawCode": "ZPUO",
           "article": "353"
+        },
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
         },
         {
           "lawCode": "ZPP3",
@@ -5272,8 +6996,16 @@
           "article": "51"
         },
         {
+          "lawCode": "ZSAI",
+          "article": "13"
+        },
+        {
           "lawCode": "ZSP",
           "article": "140"
+        },
+        {
+          "lawCode": "ZSP2",
+          "article": "38"
         },
         {
           "lawCode": "ZSRS",
@@ -5524,6 +7256,10 @@
         {
           "lawCode": "ZZDI",
           "article": "21"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "24"
         }
       ],
       "333": [
@@ -5570,6 +7306,10 @@
         {
           "lawCode": "ZMDVIP",
           "article": "15а"
+        },
+        {
+          "lawCode": "ZNAP",
+          "article": "9"
         },
         {
           "lawCode": "ZNSO",
@@ -5624,6 +7364,16 @@
         {
           "lawCode": "ZMDVIP",
           "article": "28"
+        }
+      ],
+      "107с": [
+        {
+          "lawCode": "ZNZ",
+          "article": "74м"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "86"
         }
       ],
       "233б": [
@@ -5854,6 +7604,12 @@
           "article": "15"
         }
       ],
+      "33": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "112"
+        }
+      ],
       "43": [
         {
           "lawCode": "NK2",
@@ -5961,6 +7717,10 @@
         }
       ],
       "7": [
+        {
+          "lawCode": "ZNAP",
+          "article": "9"
+        },
         {
           "lawCode": "ZNSO",
           "article": "39"
@@ -6116,6 +7876,10 @@
           "article": "230"
         },
         {
+          "lawCode": "ZMSP",
+          "article": "26"
+        },
+        {
           "lawCode": "ZMVR",
           "article": "269"
         },
@@ -6124,8 +7888,16 @@
           "article": "100"
         },
         {
+          "lawCode": "ZOZ",
+          "article": "54"
+        },
+        {
           "lawCode": "ZONPI",
           "article": "178"
+        },
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
         },
         {
           "lawCode": "ZPP3",
@@ -6372,6 +8144,12 @@
           "article": "4"
         }
       ],
+      "7": [
+        {
+          "lawCode": "ZNAP",
+          "article": "27"
+        }
+      ],
       "23": [
         {
           "lawCode": "ZBNZK",
@@ -6596,6 +8374,32 @@
       ]
     },
     "ZG": {
+      "2": [
+        {
+          "lawCode": "ZVSGZG",
+          "article": "14а"
+        },
+        {
+          "lawCode": "ZZT",
+          "article": "86"
+        }
+      ],
+      "20": [
+        {
+          "lawCode": "ZVSGZG",
+          "article": "13"
+        },
+        {
+          "lawCode": "ZVSGZG",
+          "article": "14"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "ZVSGZG",
+          "article": "13"
+        }
+      ],
       "163": [
         {
           "lawCode": "ZDDFL",
@@ -6738,6 +8542,10 @@
           "article": "16б"
         },
         {
+          "lawCode": "ZZBUT",
+          "article": "25г"
+        },
+        {
           "lawCode": "ZH2",
           "article": "112"
         }
@@ -6778,6 +8586,12 @@
         {
           "lawCode": "DPK",
           "article": "280"
+        }
+      ],
+      "65": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "16а"
         }
       ],
       "76": [
@@ -7074,6 +8888,12 @@
           "article": "229а"
         }
       ],
+      "26": [
+        {
+          "lawCode": "ZSBT",
+          "article": "3в"
+        }
+      ],
       "28": [
         {
           "lawCode": "ZBABH",
@@ -7153,33 +8973,11 @@
           "lawCode": "ZDDS",
           "article": "6"
         }
-      ]
-    },
-    "ZMPVVP": {
-      "47": [
-        {
-          "lawCode": "ZDDS",
-          "article": "25"
-        },
-        {
-          "lawCode": "ZDDS",
-          "article": "82"
-        },
-        {
-          "lawCode": "ZDDS",
-          "article": "193"
-        }
       ],
-      "76а": [
+      "43": [
         {
-          "lawCode": "ZOIBPA",
+          "lawCode": "ZBN",
           "article": "21"
-        }
-      ],
-      "121а": [
-        {
-          "lawCode": "ZOT",
-          "article": "104"
         }
       ]
     },
@@ -7310,6 +9108,12 @@
         {
           "lawCode": "ZDKISD",
           "article": "35"
+        }
+      ],
+      "24": [
+        {
+          "lawCode": "ZOIK",
+          "article": "53"
         }
       ],
       "28": [
@@ -7628,6 +9432,18 @@
     "ZKI": {
       "1": [
         {
+          "lawCode": "ZBN",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "92"
+        },
+        {
           "lawCode": "ZGVB",
           "article": "16"
         },
@@ -7662,6 +9478,14 @@
           "article": "142я"
         },
         {
+          "lawCode": "ZBN",
+          "article": "1"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "72"
+        },
+        {
           "lawCode": "ZBNB2",
           "article": "67"
         },
@@ -7676,6 +9500,10 @@
         {
           "lawCode": "ZDNFK",
           "article": "23"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "53"
         },
         {
           "lawCode": "ZPFI",
@@ -7740,8 +9568,38 @@
       ],
       "36": [
         {
+          "lawCode": "ZBN",
+          "article": "3"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "59"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "112"
+        },
+        {
           "lawCode": "ZPFI",
           "article": "19а"
+        }
+      ],
+      "37": [
+        {
+          "lawCode": "ZBN",
+          "article": "112"
         }
       ],
       "39": [
@@ -7758,6 +9616,10 @@
         {
           "lawCode": "ZLOKKK",
           "article": "59"
+        },
+        {
+          "lawCode": "ZNAP",
+          "article": "25а"
         }
       ],
       "57": [
@@ -7780,6 +9642,10 @@
         {
           "lawCode": "DPK",
           "article": "143е"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "112"
         },
         {
           "lawCode": "ZBNB",
@@ -7828,6 +9694,10 @@
       ],
       "76": [
         {
+          "lawCode": "ZBN",
+          "article": "80"
+        },
+        {
           "lawCode": "ZPO",
           "article": "32"
         }
@@ -7842,6 +9712,10 @@
         {
           "lawCode": "ZARIDS",
           "article": "27б"
+        },
+        {
+          "lawCode": "ZBN",
+          "article": "11"
         },
         {
           "lawCode": "ZDKISD",
@@ -7916,6 +9790,10 @@
           "article": "30"
         },
         {
+          "lawCode": "ZNAP",
+          "article": "25"
+        },
+        {
           "lawCode": "ZSPIRP2",
           "article": "8"
         }
@@ -7942,6 +9820,12 @@
       ]
     },
     "ZADS": {
+      "3": [
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
+        }
+      ],
       "4": [
         {
           "lawCode": "ZVSN",
@@ -7972,6 +9856,10 @@
         {
           "lawCode": "ZDDS",
           "article": "193"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
         }
       ],
       "26": [
@@ -7988,6 +9876,12 @@
         {
           "lawCode": "ZDDS",
           "article": "193"
+        }
+      ],
+      "35": [
+        {
+          "lawCode": "ZOIK",
+          "article": "83"
         }
       ],
       "48": [
@@ -8100,6 +9994,18 @@
           "article": "4"
         }
       ],
+      "16": [
+        {
+          "lawCode": "ZKIR",
+          "article": "53а"
+        }
+      ],
+      "17": [
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        }
+      ],
       "41": [
         {
           "lawCode": "ZMR",
@@ -8186,6 +10092,10 @@
         {
           "lawCode": "ZIP",
           "article": "41"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
         }
       ],
       "83": [
@@ -8216,6 +10126,12 @@
           "article": "27"
         }
       ],
+      "115": [
+        {
+          "lawCode": "ZKIR",
+          "article": "34"
+        }
+      ],
       "121": [
         {
           "lawCode": "ZUZSO",
@@ -8229,6 +10145,10 @@
         }
       ],
       "126": [
+        {
+          "lawCode": "ZOZZ",
+          "article": "21"
+        },
         {
           "lawCode": "ZPPM",
           "article": "92"
@@ -8290,6 +10210,12 @@
         {
           "lawCode": "ZIP",
           "article": "31"
+        }
+      ],
+      "142": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "33"
         }
       ],
       "148": [
@@ -8432,6 +10358,20 @@
           "article": "169"
         }
       ],
+      "124а": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "33"
+        },
+        {
+          "lawCode": "ZESMFI",
+          "article": "39"
+        },
+        {
+          "lawCode": "ZESMFI",
+          "article": "59"
+        }
+      ],
       "176а": [
         {
           "lawCode": "ZDRVZ",
@@ -8440,16 +10380,6 @@
         {
           "lawCode": "ZHU",
           "article": "57"
-        }
-      ],
-      "124а": [
-        {
-          "lawCode": "ZESMFI",
-          "article": "39"
-        },
-        {
-          "lawCode": "ZESMFI",
-          "article": "59"
         }
       ],
       "156б": [
@@ -8540,68 +10470,6 @@
         {
           "lawCode": "ZSPIRP2",
           "article": "7"
-        }
-      ]
-    },
-    "ZV3": {
-      "46": [
-        {
-          "lawCode": "ZG",
-          "article": "43"
-        }
-      ],
-      "135": [
-        {
-          "lawCode": "ZZR",
-          "article": "107"
-        },
-        {
-          "lawCode": "ZZR",
-          "article": "109"
-        },
-        {
-          "lawCode": "ZZR",
-          "article": "109а"
-        },
-        {
-          "lawCode": "ZOPOEX",
-          "article": "4"
-        }
-      ],
-      "193": [
-        {
-          "lawCode": "ZRVKU",
-          "article": "38"
-        }
-      ],
-      "198п": [
-        {
-          "lawCode": "ZDDS",
-          "article": "193"
-        }
-      ],
-      "118г": [
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        }
-      ],
-      "198о": [
-        {
-          "lawCode": "ZIP",
-          "article": "36"
-        }
-      ],
-      "118ж": [
-        {
-          "lawCode": "ZK2",
-          "article": "204"
-        }
-      ],
-      "156е": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "4"
         }
       ]
     },
@@ -8707,6 +10575,18 @@
           "lawCode": "ZPF2",
           "article": "175"
         }
+      ],
+      "11": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "4"
+        }
+      ],
+      "32": [
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
       ]
     },
     "ZDP": {
@@ -8730,6 +10610,12 @@
         {
           "lawCode": "KZ",
           "article": "500"
+        }
+      ],
+      "165": [
+        {
+          "lawCode": "ZOZ",
+          "article": "31а"
         }
       ],
       "189": [
@@ -8860,6 +10746,10 @@
         {
           "lawCode": "ZBNB2",
           "article": "13"
+        },
+        {
+          "lawCode": "ZOIK",
+          "article": "54"
         }
       ]
     },
@@ -9264,6 +11154,10 @@
           "article": "84"
         },
         {
+          "lawCode": "ZMSP",
+          "article": "4"
+        },
+        {
           "lawCode": "ZPP3",
           "article": "2"
         }
@@ -9314,6 +11208,12 @@
         {
           "lawCode": "KZ",
           "article": "68"
+        }
+      ],
+      "151": [
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
         }
       ],
       "152": [
@@ -9497,50 +11397,6 @@
         }
       ]
     },
-    "ZUO": {
-      "6": [
-        {
-          "lawCode": "ZEVI",
-          "article": "3а"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        }
-      ],
-      "31": [
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        }
-      ],
-      "35": [
-        {
-          "lawCode": "ZIP",
-          "article": "35"
-        }
-      ],
-      "64": [
-        {
-          "lawCode": "DPK",
-          "article": "280"
-        },
-        {
-          "lawCode": "ZZ2",
-          "article": "236"
-        },
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "95": [
-        {
-          "lawCode": "ZZ2",
-          "article": "236"
-        }
-      ]
-    },
     "ZMDVIP": {
       "26а": [
         {
@@ -9638,6 +11494,12 @@
       ]
     },
     "ZAURB": {
+      "10": [
+        {
+          "lawCode": "ZKIR",
+          "article": "98"
+        }
+      ],
       "14": [
         {
           "lawCode": "IK",
@@ -9993,30 +11855,6 @@
         }
       ]
     },
-    "ZOARAK": {
-      "7": [
-        {
-          "lawCode": "KZ",
-          "article": "184"
-        },
-        {
-          "lawCode": "ZPFI",
-          "article": "18"
-        }
-      ],
-      "15": [
-        {
-          "lawCode": "ZVSN",
-          "article": "27"
-        }
-      ],
-      "7а": [
-        {
-          "lawCode": "ZESMFI",
-          "article": "6"
-        }
-      ]
-    },
     "ZPPPTR": {
       "43": [
         {
@@ -10258,6 +12096,12 @@
           "article": "44"
         }
       ],
+      "39": [
+        {
+          "lawCode": "ZA",
+          "article": "149"
+        }
+      ],
       "52": [
         {
           "lawCode": "ZMDVIP",
@@ -10278,6 +12122,12 @@
           "article": "18"
         }
       ],
+      "62": [
+        {
+          "lawCode": "ZFI",
+          "article": "51"
+        }
+      ],
       "63": [
         {
           "lawCode": "ZZDPDP",
@@ -10294,6 +12144,210 @@
         {
           "lawCode": "ZARPOD",
           "article": "68"
+        }
+      ]
+    },
+    "ZVPKII": {
+      "1": [
+        {
+          "lawCode": "ZPFI",
+          "article": "136"
+        },
+        {
+          "lawCode": "ZPFI",
+          "article": "285"
+        }
+      ],
+      "2": [
+        {
+          "lawCode": "ZKI",
+          "article": "79г"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "103а"
+        },
+        {
+          "lawCode": "ZPO",
+          "article": "60"
+        }
+      ],
+      "3": [
+        {
+          "lawCode": "ZPFI",
+          "article": "276и"
+        }
+      ],
+      "45": [
+        {
+          "lawCode": "ZKI",
+          "article": "11"
+        }
+      ],
+      "46": [
+        {
+          "lawCode": "ZBN",
+          "article": "11"
+        }
+      ],
+      "54": [
+        {
+          "lawCode": "ZKI",
+          "article": "11"
+        }
+      ],
+      "114": [
+        {
+          "lawCode": "ZPFI",
+          "article": "137"
+        }
+      ],
+      "116": [
+        {
+          "lawCode": "ZBNB",
+          "article": "62"
+        },
+        {
+          "lawCode": "ZBNB2",
+          "article": "67"
+        },
+        {
+          "lawCode": "ZPO",
+          "article": "77"
+        }
+      ],
+      "131": [
+        {
+          "lawCode": "ZKI",
+          "article": "40а"
+        }
+      ],
+      "144": [
+        {
+          "lawCode": "ZGVB",
+          "article": "7"
+        },
+        {
+          "lawCode": "ZGVB",
+          "article": "19"
+        }
+      ],
+      "51а": [
+        {
+          "lawCode": "ZKI",
+          "article": "36"
+        }
+      ]
+    },
+    "ZPO": {
+      "2": [
+        {
+          "lawCode": "ZDKISD",
+          "article": "277"
+        }
+      ],
+      "26": [
+        {
+          "lawCode": "ZBN",
+          "article": "63"
+        },
+        {
+          "lawCode": "ZKI",
+          "article": "124"
+        }
+      ],
+      "63": [
+        {
+          "lawCode": "ZBNB",
+          "article": "62"
+        },
+        {
+          "lawCode": "ZBNB2",
+          "article": "67"
+        }
+      ]
+    },
+    "ZMSP": {
+      "3": [
+        {
+          "lawCode": "ZBN",
+          "article": "112"
+        },
+        {
+          "lawCode": "ZEE",
+          "article": "8"
+        },
+        {
+          "lawCode": "ZEE",
+          "article": "57"
+        },
+        {
+          "lawCode": "ZZLD",
+          "article": "10г"
+        },
+        {
+          "lawCode": "ZK",
+          "article": "4а"
+        },
+        {
+          "lawCode": "ZTMTM",
+          "article": "7"
+        }
+      ],
+      "4": [
+        {
+          "lawCode": "ZK",
+          "article": "4"
+        }
+      ]
+    },
+    "ZDS2": {
+      "6": [
+        {
+          "lawCode": "ZSAI",
+          "article": "11"
+        },
+        {
+          "lawCode": "ZSAI",
+          "article": "12"
+        }
+      ],
+      "16": [
+        {
+          "lawCode": "ZS3",
+          "article": "78"
+        }
+      ],
+      "18": [
+        {
+          "lawCode": "ZPSK",
+          "article": "3"
+        }
+      ],
+      "19": [
+        {
+          "lawCode": "ZESMFI",
+          "article": "19"
+        }
+      ],
+      "46": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "86"
+        }
+      ],
+      "57а": [
+        {
+          "lawCode": "ZIP",
+          "article": "8"
+        }
+      ]
+    },
+    "ZI": {
+      "14": [
+        {
+          "lawCode": "ZBIYE",
+          "article": "152"
         }
       ]
     },
@@ -10328,6 +12382,18 @@
           "article": "30"
         }
       ],
+      "55": [
+        {
+          "lawCode": "ZJ",
+          "article": "58"
+        }
+      ],
+      "56": [
+        {
+          "lawCode": "ZJ",
+          "article": "43"
+        }
+      ],
       "70": [
         {
           "lawCode": "ZZJ",
@@ -10347,6 +12413,10 @@
         }
       ],
       "137": [
+        {
+          "lawCode": "ZJ",
+          "article": "38а"
+        },
         {
           "lawCode": "ZZJ",
           "article": "23"
@@ -10416,6 +12486,12 @@
           "article": "39"
         }
       ],
+      "229": [
+        {
+          "lawCode": "ZF",
+          "article": "78"
+        }
+      ],
       "246": [
         {
           "lawCode": "ZH2",
@@ -10426,6 +12502,12 @@
         {
           "lawCode": "ZZJ",
           "article": "52"
+        }
+      ],
+      "407": [
+        {
+          "lawCode": "ZF",
+          "article": "78"
         }
       ],
       "422": [
@@ -10749,116 +12831,6 @@
         }
       ]
     },
-    "ZVPKII": {
-      "1": [
-        {
-          "lawCode": "ZPFI",
-          "article": "136"
-        },
-        {
-          "lawCode": "ZPFI",
-          "article": "285"
-        }
-      ],
-      "2": [
-        {
-          "lawCode": "ZKI",
-          "article": "79г"
-        },
-        {
-          "lawCode": "ZKI",
-          "article": "103а"
-        },
-        {
-          "lawCode": "ZPO",
-          "article": "60"
-        }
-      ],
-      "3": [
-        {
-          "lawCode": "ZPFI",
-          "article": "276и"
-        }
-      ],
-      "45": [
-        {
-          "lawCode": "ZKI",
-          "article": "11"
-        }
-      ],
-      "54": [
-        {
-          "lawCode": "ZKI",
-          "article": "11"
-        }
-      ],
-      "114": [
-        {
-          "lawCode": "ZPFI",
-          "article": "137"
-        }
-      ],
-      "116": [
-        {
-          "lawCode": "ZBNB",
-          "article": "62"
-        },
-        {
-          "lawCode": "ZBNB2",
-          "article": "67"
-        },
-        {
-          "lawCode": "ZPO",
-          "article": "77"
-        }
-      ],
-      "131": [
-        {
-          "lawCode": "ZKI",
-          "article": "40а"
-        }
-      ],
-      "144": [
-        {
-          "lawCode": "ZGVB",
-          "article": "7"
-        },
-        {
-          "lawCode": "ZGVB",
-          "article": "19"
-        }
-      ],
-      "51а": [
-        {
-          "lawCode": "ZKI",
-          "article": "36"
-        }
-      ]
-    },
-    "ZPO": {
-      "2": [
-        {
-          "lawCode": "ZDKISD",
-          "article": "277"
-        }
-      ],
-      "26": [
-        {
-          "lawCode": "ZKI",
-          "article": "124"
-        }
-      ],
-      "63": [
-        {
-          "lawCode": "ZBNB",
-          "article": "62"
-        },
-        {
-          "lawCode": "ZBNB2",
-          "article": "67"
-        }
-      ]
-    },
     "ZPUO": {
       "10": [
         {
@@ -10976,6 +12948,20 @@
         {
           "lawCode": "ZOB",
           "article": "68"
+        }
+      ],
+      "9": [
+        {
+          "lawCode": "ZNZ",
+          "article": "30а"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "30б"
+        },
+        {
+          "lawCode": "ZNZ",
+          "article": "66а"
         }
       ],
       "40": [
@@ -11102,6 +13088,12 @@
           "article": "8"
         }
       ],
+      "27": [
+        {
+          "lawCode": "ZNAP",
+          "article": "3"
+        }
+      ],
       "31": [
         {
           "lawCode": "ZVSN",
@@ -11190,6 +13182,16 @@
         {
           "lawCode": "ZVERB",
           "article": "38"
+        },
+        {
+          "lawCode": "ZOZ",
+          "article": "18"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZOZ",
+          "article": "18"
         }
       ],
       "38": [
@@ -11284,6 +13286,10 @@
       ],
       "94": [
         {
+          "lawCode": "ZOZ",
+          "article": "16"
+        },
+        {
           "lawCode": "ZPO",
           "article": "50"
         },
@@ -11345,65 +13351,17 @@
         }
       ]
     },
-    "ZKIR": {
-      "6": [
-        {
-          "lawCode": "ZKN",
-          "article": "68"
-        }
-      ],
-      "8": [
-        {
-          "lawCode": "ZGK",
-          "article": "22"
-        }
-      ],
-      "12": [
-        {
-          "lawCode": "ZGK",
-          "article": "20"
-        },
-        {
-          "lawCode": "ZG",
-          "article": "38"
-        }
-      ],
-      "26": [
-        {
-          "lawCode": "ZPUO",
-          "article": "326"
-        },
-        {
-          "lawCode": "ZPUO",
-          "article": "331"
-        },
-        {
-          "lawCode": "ZPUO",
-          "article": "334"
-        }
-      ],
-      "32": [
-        {
-          "lawCode": "ZGK",
-          "article": "23"
-        },
-        {
-          "lawCode": "ZKN",
-          "article": "19"
-        }
-      ],
-      "58": [
-        {
-          "lawCode": "ZGK",
-          "article": "22"
-        }
-      ]
-    },
     "ZP2": {
       "8": [
         {
           "lawCode": "ZG",
           "article": "70"
+        }
+      ],
+      "17": [
+        {
+          "lawCode": "ZSAI",
+          "article": "13"
         }
       ],
       "32": [
@@ -11420,60 +13378,6 @@
         {
           "lawCode": "ZUAV",
           "article": "10"
-        }
-      ]
-    },
-    "ZUQK": {
-      "6": [
-        {
-          "lawCode": "ZPPM",
-          "article": "92"
-        }
-      ],
-      "10": [
-        {
-          "lawCode": "ZZ2",
-          "article": "236"
-        }
-      ],
-      "15": [
-        {
-          "lawCode": "ZZ2",
-          "article": "236"
-        }
-      ],
-      "21": [
-        {
-          "lawCode": "ZT2",
-          "article": "232"
-        }
-      ],
-      "17а": [
-        {
-          "lawCode": "ZG",
-          "article": "75"
-        }
-      ],
-      "8х": [
-        {
-          "lawCode": "ZZ2",
-          "article": "236"
-        }
-      ],
-      "8д": [
-        {
-          "lawCode": "ZK2",
-          "article": "204"
-        }
-      ],
-      "7а": [
-        {
-          "lawCode": "ZHU",
-          "article": "53"
-        },
-        {
-          "lawCode": "ZHU",
-          "article": "63"
         }
       ]
     },
@@ -11501,14 +13405,6 @@
         }
       ]
     },
-    "ZKS": {
-      "3": [
-        {
-          "lawCode": "ZDPU",
-          "article": "42"
-        }
-      ]
-    },
     "ZBNB": {
       "29": [
         {
@@ -11530,6 +13426,28 @@
         {
           "lawCode": "ZKI",
           "article": "56а"
+        }
+      ]
+    },
+    "ZNAF": {
+      "6": [
+        {
+          "lawCode": "ZDOI",
+          "article": "44"
+        }
+      ]
+    },
+    "ZDPD": {
+      "6": [
+        {
+          "lawCode": "ZDOI",
+          "article": "44"
+        }
+      ],
+      "12": [
+        {
+          "lawCode": "ZZWOS",
+          "article": "10"
         }
       ]
     },
@@ -11772,6 +13690,10 @@
           "article": "172"
         },
         {
+          "lawCode": "ZSP2",
+          "article": "12а"
+        },
+        {
           "lawCode": "ZHU",
           "article": "71"
         }
@@ -11788,6 +13710,10 @@
         {
           "lawCode": "ZMDVIP",
           "article": "12"
+        },
+        {
+          "lawCode": "ZSP2",
+          "article": "12а"
         }
       ],
       "10а": [
@@ -11856,6 +13782,10 @@
         {
           "lawCode": "ZDBRB",
           "article": "115"
+        },
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
         }
       ],
       "61": [
@@ -11997,26 +13927,6 @@
         }
       ]
     },
-    "ZDS2": {
-      "16": [
-        {
-          "lawCode": "ZS3",
-          "article": "78"
-        }
-      ],
-      "19": [
-        {
-          "lawCode": "ZESMFI",
-          "article": "19"
-        }
-      ],
-      "57а": [
-        {
-          "lawCode": "ZIP",
-          "article": "8"
-        }
-      ]
-    },
     "ZES": {
       "4": [
         {
@@ -12061,344 +13971,6 @@
         }
       ]
     },
-    "ZE": {
-      "3": [
-        {
-          "lawCode": "ZEE",
-          "article": "3"
-        }
-      ],
-      "9": [
-        {
-          "lawCode": "ZEE",
-          "article": "7"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "4"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "16"
-        }
-      ],
-      "11": [
-        {
-          "lawCode": "ZRVKU",
-          "article": "38"
-        }
-      ],
-      "14": [
-        {
-          "lawCode": "ZRVKU",
-          "article": "6"
-        }
-      ],
-      "27": [
-        {
-          "lawCode": "ZRVKU",
-          "article": "8"
-        }
-      ],
-      "35": [
-        {
-          "lawCode": "ZEVI",
-          "article": "6"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        },
-        {
-          "lawCode": "ZPRZDB2",
-          "article": "11"
-        },
-        {
-          "lawCode": "ZSPIRP",
-          "article": "8"
-        },
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "36": [
-        {
-          "lawCode": "ZEVI",
-          "article": "26"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "31"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "32"
-        }
-      ],
-      "39": [
-        {
-          "lawCode": "ZIP",
-          "article": "41"
-        }
-      ],
-      "43": [
-        {
-          "lawCode": "ZEVI",
-          "article": "10"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "18"
-        }
-      ],
-      "53": [
-        {
-          "lawCode": "ZEVI",
-          "article": "26а"
-        }
-      ],
-      "60": [
-        {
-          "lawCode": "ZEVI",
-          "article": "30"
-        },
-        {
-          "lawCode": "ZIP",
-          "article": "41"
-        }
-      ],
-      "62": [
-        {
-          "lawCode": "ZIP",
-          "article": "16"
-        }
-      ],
-      "73": [
-        {
-          "lawCode": "ZEVI",
-          "article": "30"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "31"
-        }
-      ],
-      "83": [
-        {
-          "lawCode": "ZEVI",
-          "article": "26"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "27"
-        }
-      ],
-      "91": [
-        {
-          "lawCode": "ZEVI",
-          "article": "18а"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        }
-      ],
-      "100": [
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "116": [
-        {
-          "lawCode": "ZEVI",
-          "article": "25а"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "25в"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "26"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "27"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "31"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "60а"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        }
-      ],
-      "125": [
-        {
-          "lawCode": "ZEVI",
-          "article": "18"
-        }
-      ],
-      "128": [
-        {
-          "lawCode": "ZZNN",
-          "article": "3"
-        },
-        {
-          "lawCode": "ZZNN",
-          "article": "4"
-        },
-        {
-          "lawCode": "ZZNN",
-          "article": "7а"
-        },
-        {
-          "lawCode": "ZZNN",
-          "article": "36"
-        }
-      ],
-      "140": [
-        {
-          "lawCode": "ZEE",
-          "article": "115"
-        }
-      ],
-      "163в": [
-        {
-          "lawCode": "ZEE",
-          "article": "115"
-        }
-      ],
-      "38б": [
-        {
-          "lawCode": "ZEE",
-          "article": "115"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "34"
-        }
-      ],
-      "81г": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
-        }
-      ],
-      "92в": [
-        {
-          "lawCode": "ZEVI",
-          "article": "18а"
-        }
-      ],
-      "92б": [
-        {
-          "lawCode": "ZEVI",
-          "article": "18б"
-        }
-      ],
-      "36з": [
-        {
-          "lawCode": "ZEVI",
-          "article": "31"
-        }
-      ],
-      "36и": [
-        {
-          "lawCode": "ZEVI",
-          "article": "73"
-        },
-        {
-          "lawCode": "ZPRZDB2",
-          "article": "11"
-        },
-        {
-          "lawCode": "ZSPIRP",
-          "article": "8"
-        },
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "98а": [
-        {
-          "lawCode": "ZMDVIP",
-          "article": "28"
-        }
-      ],
-      "36д": [
-        {
-          "lawCode": "ZPRZDB2",
-          "article": "11"
-        },
-        {
-          "lawCode": "ZSPIRP",
-          "article": "8"
-        },
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "36б": [
-        {
-          "lawCode": "ZPRZDB2",
-          "article": "11"
-        },
-        {
-          "lawCode": "ZSPIRP",
-          "article": "8"
-        },
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ],
-      "30а": [
-        {
-          "lawCode": "ZSPIRP2",
-          "article": "8"
-        }
-      ]
-    },
-    "ZMSP": {
-      "3": [
-        {
-          "lawCode": "ZEE",
-          "article": "8"
-        },
-        {
-          "lawCode": "ZEE",
-          "article": "57"
-        },
-        {
-          "lawCode": "ZZLD",
-          "article": "10г"
-        },
-        {
-          "lawCode": "ZK",
-          "article": "4а"
-        },
-        {
-          "lawCode": "ZTMTM",
-          "article": "7"
-        }
-      ],
-      "4": [
-        {
-          "lawCode": "ZK",
-          "article": "4"
-        }
-      ]
-    },
     "ZRR": {
       "4": [
         {
@@ -12408,188 +13980,6 @@
         {
           "lawCode": "ZEE",
           "article": "12"
-        }
-      ]
-    },
-    "ZBR": {
-      "31": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "26"
-        },
-        {
-          "lawCode": "ZEVI",
-          "article": "26а"
-        },
-        {
-          "lawCode": "ZPPM",
-          "article": "92"
-        },
-        {
-          "lawCode": "ZUO",
-          "article": "68"
-        },
-        {
-          "lawCode": "ZUO",
-          "article": "78"
-        }
-      ],
-      "37": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
-        }
-      ],
-      "49": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "5"
-        }
-      ],
-      "129": [
-        {
-          "lawCode": "ZZJ",
-          "article": "64"
-        }
-      ]
-    },
-    "ZOOS": {
-      "4": [
-        {
-          "lawCode": "ZP",
-          "article": "19"
-        }
-      ],
-      "11": [
-        {
-          "lawCode": "ZZWOS",
-          "article": "10"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "11"
-        }
-      ],
-      "21": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "30"
-        },
-        {
-          "lawCode": "ZOPOEX",
-          "article": "34"
-        }
-      ],
-      "60": [
-        {
-          "lawCode": "ZPF2",
-          "article": "175"
-        }
-      ],
-      "72": [
-        {
-          "lawCode": "ZZVVHV",
-          "article": "6"
-        },
-        {
-          "lawCode": "ZZVVHV",
-          "article": "7а"
-        },
-        {
-          "lawCode": "ZZVVHV",
-          "article": "22а"
-        }
-      ],
-      "81": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
-        }
-      ],
-      "83": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "34"
-        }
-      ],
-      "92": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
-        }
-      ],
-      "104": [
-        {
-          "lawCode": "ZZNN",
-          "article": "38"
-        }
-      ],
-      "117": [
-        {
-          "lawCode": "ZZWOS",
-          "article": "1"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "6"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "12"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "16"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "18"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "31"
-        },
-        {
-          "lawCode": "ZZWOS",
-          "article": "38"
-        },
-        {
-          "lawCode": "ZOPOEX",
-          "article": "71"
-        },
-        {
-          "lawCode": "ZP",
-          "article": "29"
-        }
-      ],
-      "159": [
-        {
-          "lawCode": "ZOPOEX",
-          "article": "59"
-        }
-      ],
-      "142в": [
-        {
-          "lawCode": "ZPF2",
-          "article": "175"
-        }
-      ]
-    },
-    "ZEE": {
-      "12": [
-        {
-          "lawCode": "ZEVI",
-          "article": "11"
-        }
-      ],
-      "75": [
-        {
-          "lawCode": "ZEVI",
-          "article": "34"
         }
       ]
     },
@@ -12664,6 +14054,38 @@
           "article": "38"
         },
         {
+          "lawCode": "ZF",
+          "article": "16"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "17б"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "17в"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "18"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "19"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "48"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "51а"
+        },
+        {
+          "lawCode": "ZF",
+          "article": "55б"
+        },
+        {
           "lawCode": "ZH2",
           "article": "112"
         },
@@ -12674,64 +14096,32 @@
       ]
     },
     "ZUAV": {
+      "29": [
+        {
+          "lawCode": "ZF",
+          "article": "48"
+        }
+      ],
       "33": [
         {
           "lawCode": "ZZR",
           "article": "32"
         }
-      ]
-    },
-    "ZDPD": {
-      "12": [
+      ],
+      "51": [
         {
-          "lawCode": "ZZWOS",
-          "article": "10"
-        }
-      ]
-    },
-    "ZOS": {
-      "8": [
-        {
-          "lawCode": "ZPSSI",
-          "article": "15"
+          "lawCode": "ZF",
+          "article": "34а"
         },
         {
-          "lawCode": "ZFVS",
-          "article": "104"
+          "lawCode": "ZF",
+          "article": "49"
         }
       ],
-      "12": [
+      "62": [
         {
-          "lawCode": "ZSN",
-          "article": "79"
-        }
-      ],
-      "14": [
-        {
-          "lawCode": "ZSN",
-          "article": "55"
-        }
-      ],
-      "39": [
-        {
-          "lawCode": "ZPSSI",
-          "article": "15"
-        }
-      ],
-      "45": [
-        {
-          "lawCode": "ZZB",
-          "article": "55"
-        },
-        {
-          "lawCode": "ZZB",
-          "article": "65"
-        }
-      ],
-      "51б": [
-        {
-          "lawCode": "ZIP",
-          "article": "8"
+          "lawCode": "ZF",
+          "article": "34а"
         }
       ]
     },
@@ -12822,6 +14212,12 @@
           "article": "81"
         }
       ],
+      "54": [
+        {
+          "lawCode": "ZOZ",
+          "article": "31а"
+        }
+      ],
       "46а": [
         {
           "lawCode": "ZMVR",
@@ -12902,6 +14298,10 @@
     "ZUB": {
       "29": [
         {
+          "lawCode": "ZNZ",
+          "article": "18"
+        },
+        {
           "lawCode": "ZTMTM",
           "article": "9"
         }
@@ -12932,14 +14332,6 @@
         {
           "lawCode": "ZSV",
           "article": "30"
-        }
-      ]
-    },
-    "ZDPU": {
-      "2": [
-        {
-          "lawCode": "ZIDPU",
-          "article": "92"
         }
       ]
     },
@@ -13008,6 +14400,18 @@
         {
           "lawCode": "ZS3",
           "article": "78"
+        }
+      ]
+    },
+    "ZGK": {
+      "25": [
+        {
+          "lawCode": "ZKIR",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZKIR",
+          "article": "97а"
         }
       ]
     },
@@ -13134,26 +14538,16 @@
           "article": "168"
         }
       ],
+      "29": [
+        {
+          "lawCode": "ZF",
+          "article": "52"
+        }
+      ],
       "33": [
         {
           "lawCode": "ZLPHM",
           "article": "87"
-        }
-      ]
-    },
-    "ZTIP": {
-      "7": [
-        {
-          "lawCode": "ZMI",
-          "article": "4"
-        },
-        {
-          "lawCode": "ZMI",
-          "article": "15"
-        },
-        {
-          "lawCode": "ZUO",
-          "article": "125"
         }
       ]
     },
@@ -13190,6 +14584,70 @@
         {
           "lawCode": "ZPP",
           "article": "31"
+        }
+      ]
+    },
+    "ZPU": {
+      "20": [
+        {
+          "lawCode": "ZNAP",
+          "article": "25б"
+        }
+      ]
+    },
+    "ZVSONI": {
+      "2": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "3"
+        }
+      ],
+      "3": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "1"
+        }
+      ],
+      "7": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZOSOI",
+          "article": "9"
+        },
+        {
+          "lawCode": "ZOSOI",
+          "article": "10"
+        }
+      ]
+    },
+    "ZVSNOI": {
+      "1": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "10"
+        }
+      ],
+      "4": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "10"
+        }
+      ]
+    },
+    "ZAVOI": {
+      "5": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "10"
+        }
+      ],
+      "8": [
+        {
+          "lawCode": "ZOSOI",
+          "article": "10"
         }
       ]
     },
@@ -13231,25 +14689,15 @@
         }
       ]
     },
-    "ZKN": {
-      "7": [
-        {
-          "lawCode": "ZOBVVP",
-          "article": "217"
-        }
-      ],
-      "28": [
-        {
-          "lawCode": "ZRASRB",
-          "article": "36"
-        }
-      ]
-    },
     "ZDP2": {
       "9": [
         {
           "lawCode": "ZPFI",
           "article": "191ж"
+        },
+        {
+          "lawCode": "ZFI",
+          "article": "51"
         }
       ]
     },
@@ -13307,19 +14755,43 @@
         }
       ]
     },
+    "ZK2": {
+      "42": [
+        {
+          "lawCode": "ZPSK",
+          "article": "22а"
+        },
+        {
+          "lawCode": "ZPSK",
+          "article": "22б"
+        },
+        {
+          "lawCode": "ZPP3",
+          "article": "33"
+        }
+      ]
+    },
+    "ZOSOI": {
+      "6": [
+        {
+          "lawCode": "ZPSK",
+          "article": "45"
+        },
+        {
+          "lawCode": "ZSKI",
+          "article": "5"
+        },
+        {
+          "lawCode": "ZSKI",
+          "article": "14"
+        }
+      ]
+    },
     "ZLP": {
       "13": [
         {
           "lawCode": "ZPRZDB",
           "article": "3"
-        }
-      ]
-    },
-    "ZK2": {
-      "42": [
-        {
-          "lawCode": "ZPP3",
-          "article": "33"
         }
       ]
     },
