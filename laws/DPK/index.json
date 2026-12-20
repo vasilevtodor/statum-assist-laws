@@ -98,23 +98,31 @@
       "diff_from_prev": "diffs/2007-07-13_to_2007-11-01.diff"
     },
     {
+      "date": "2007-12-19",
+      "path": "versions/2007-12-19.md",
+      "published": "2007-12-19",
+      "issues": [
+        "108/2007"
+      ],
+      "diff_from_prev": "diffs/2007-11-01_to_2007-12-19.diff"
+    },
+    {
       "date": "2008-01-01",
       "path": "versions/2008-01-01.md",
-      "published": "2007-06-12",
+      "published": "2007-12-20",
       "issues": [
         "34/2006",
-        "46/2007"
+        "46/2007",
+        "109/2007"
       ],
-      "diff_from_prev": "diffs/2007-11-01_to_2008-01-01.diff"
+      "diff_from_prev": "diffs/2007-12-19_to_2008-01-01.diff"
     },
     {
       "date": "2008-03-01",
       "path": "versions/2008-03-01.md",
-      "published": "2007-12-20",
+      "published": "2007-07-20",
       "issues": [
-        "59/2007",
-        "108/2007",
-        "109/2007"
+        "59/2007"
       ],
       "diff_from_prev": "diffs/2008-01-01_to_2008-03-01.diff"
     },
