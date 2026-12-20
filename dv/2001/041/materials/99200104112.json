@@ -1,12 +1,10 @@
 {
   "idMat": "99200104112",
-  "title": "Закон за допълнение на Закона за здравното осигуряване",
+  "title": "Закон за изменение и допълнение на Закона за бюджета на държавното обществено осигуряване за 2001 г. (ДВ, бр. 108 от 2000 г.)",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [
-    "ZZO"
-  ],
-  "textSha256": "f1627de3656061fd2b2afb0335938bf49bca2214673c1ab0c410929b4078f87d",
+  "targetLawCodes": [],
+  "textSha256": "51d2165746321abbe266920a9d9f2e386c49370249fd077944bde21e11ab13cd",
   "path": "materials/99200104112.md"
 }
