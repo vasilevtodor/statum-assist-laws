@@ -6,11 +6,13 @@
   "materials": [
     {
       "idMat": "99199908801",
-      "title": "Закон за ратифициране на Протокола към Спогодбата между правителството на Република България и правителството на Република Португалия за насърчаване и взаимна защита на инвестициите",
+      "title": "Закон за допълнение на Закона за лечебните заведения",
       "issuer": "Народно събрание",
-      "kind": "law",
+      "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
+      "targetLawCodes": [
+        "ZLZ"
+      ],
       "textSha256": "4000fca163b4d7583971512221b7d41ec6d171c789c7f2e3a8f97039e2edc9e3",
       "path": "materials/99199908801.md"
     },
@@ -21,7 +23,7 @@
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "8a9654415f5f3e5cf61c4b1c773f82050a721c6146437c3d2eec24d07a67a92d",
+      "textSha256": "91d67ed309da85eb7fe91d6acf9c3b9f82bb0e6e9ca0f0a401c6bf49293799c9",
       "path": "materials/99199908802.md"
     },
     {
