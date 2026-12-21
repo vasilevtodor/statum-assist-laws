@@ -1406,6 +1406,17 @@
     "versionCount": 1
   },
   {
+    "code": "ZODOV",
+    "bgCode": "ЗОДОВ",
+    "title": "Закон за отговорността на държавата и общините за вреди",
+    "aliases": [
+      "Zakon Za Otgovornostta Na Darzhavata I Obshtinite Za Vredi",
+      "Закон за отговорността на държавата за вреди, причинени на граждани"
+    ],
+    "latestDate": "2026-07-03",
+    "versionCount": 21
+  },
+  {
     "code": "ZOETDD",
     "bgCode": "ЗОЕТДД",
     "title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
