@@ -18,14 +18,14 @@
     },
     {
       "idMat": "99200104102",
-      "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
+      "title": "Закон за изменение и допълнение на Закона за българското гражданство",
       "issuer": "Народно събрание",
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [
-        "ZUT"
+        "ZBG"
       ],
-      "textSha256": "a92236c97721e1a79b6b1436c152addd4ff77fbca1b3b8dfa266091b1e55cf00",
+      "textSha256": "32fd2f1ffff9a3fd1b2567fb1172e5b6a4ef3ef1e73f8b3445ee1f8bbc3492b6",
       "path": "materials/99200104102.md"
     },
     {
@@ -149,6 +149,14 @@
       "targetLawCodes": [],
       "textSha256": "720d2931a826bec958ae28d3c520b3acdddcd6ef4bfcdb0b62ee0c5bce97f9aa",
       "path": "materials/99200104115.md"
+    },
+    {
+      "idMat": "99200104116",
+      "title": "Закон за ратифициране на Финансовото споразумение между правителството на Република България и Френската агенция за развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
     }
   ]
 }
