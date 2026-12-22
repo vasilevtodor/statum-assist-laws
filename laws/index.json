@@ -1825,6 +1825,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZPPK",
+    "bgCode": "ЗППК",
+    "title": "Закон за признаване на професионални квалификации",
+    "aliases": [
+      "Zakon Za Priznavane Na Profesionalni Kvalifikatsii"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 22
+  },
+  {
     "code": "ZPPM",
     "bgCode": "ЗППМ",
     "title": "Закон за посевния и посадъчния материал",
@@ -2011,6 +2021,16 @@
     ],
     "latestDate": "2026-01-01",
     "versionCount": 14
+  },
+  {
+    "code": "ZS2",
+    "bgCode": "ЗС",
+    "title": "Закон за статистиката",
+    "aliases": [
+      "Zakon Za Statistikata"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 23
   },
   {
     "code": "ZS3",
@@ -2313,6 +2333,16 @@
     ],
     "latestDate": "2026-10-30",
     "versionCount": 24
+  },
+  {
+    "code": "ZUQK",
+    "bgCode": "ЗУЧК",
+    "title": "Закон за устройството на черноморското крайбрежие",
+    "aliases": [
+      "Zakon Za Ustroystvoto Na Chernomorskoto Kraybrezhie"
+    ],
+    "latestDate": "2026-01-29",
+    "versionCount": 36
   },
   {
     "code": "ZUSEFS",
