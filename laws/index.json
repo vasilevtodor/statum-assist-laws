@@ -2445,6 +2445,22 @@
     "versionCount": 4
   },
   {
+    "code": "ZVO",
+    "bgCode": "ЗВО",
+    "title": "Закон за висшето образование",
+    "aliases": [],
+    "latestDate": "2026-09-18",
+    "versionCount": 68
+  },
+  {
+    "code": "ZVOPS",
+    "bgCode": "ЗВОПС",
+    "title": "Закон за вътрешния одит в публичния сектор",
+    "aliases": [],
+    "latestDate": "2024-09-20",
+    "versionCount": 27
+  },
+  {
     "code": "ZVP",
     "bgCode": "ЗВП",
     "title": "Закон за военната полиция",
