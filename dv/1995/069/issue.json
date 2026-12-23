@@ -3,5 +3,16 @@
   "year": 1995,
   "publishedAt": "1995-08-04",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199506901",
+      "title": "Закон за изменение и допълнение на Закона за използуване на атомната енергия за мирни цели",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "aebaa528202992a45aa65b13c689b90beab49395c45dfb9bde4a8224c7c2cbe0",
+      "path": "materials/99199506901.md"
+    }
+  ]
 }
