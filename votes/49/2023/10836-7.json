@@ -1,0 +1,89 @@
+{
+  "id": "10836-7",
+  "assembly": 49,
+  "sitting_id": 10836,
+  "event_number": 7,
+  "voted_at": "2023-12-11T19:59:00+02:00",
+  "reading": "first",
+  "kind": "first_reading",
+  "revote": true,
+  "result": "adopted",
+  "topic": "Закон за държавния бюджет на Република България за 2024 г. - първо гласуване - прегласуване",
+  "motion": "прегласуване.",
+  "announced": "Гласували 210 народни представители: за 144, против 66, въздържали се няма. Предложението е прието.",
+  "bill": {
+    "id": "165235",
+    "signature": "49-302-01-76",
+    "url": "https://www.parliament.bg/bg/bills/ID/165235"
+  },
+  "scope": {
+    "kind": "bill"
+  },
+  "totals": {
+    "for": 144,
+    "against": 66,
+    "abstained": 0,
+    "voted": 210
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ-СДС",
+      "for": 61,
+      "against": 1,
+      "abstained": 0,
+      "voted": 62
+    },
+    {
+      "name": "ПП-ДБ",
+      "for": 53,
+      "against": 0,
+      "abstained": 0,
+      "voted": 53
+    },
+    {
+      "name": "ВЪЗРАЖДАНЕ",
+      "for": 0,
+      "against": 35,
+      "abstained": 0,
+      "voted": 35
+    },
+    {
+      "name": "ДПС",
+      "for": 30,
+      "against": 0,
+      "abstained": 0,
+      "voted": 30
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 22,
+      "abstained": 0,
+      "voted": 22
+    },
+    {
+      "name": "ИТН",
+      "for": 0,
+      "against": 8,
+      "abstained": 0,
+      "voted": 8
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/49/ID/10836",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20231212121307_gv111223.xlsx",
+    "roll_call_url": null
+  }
+}
