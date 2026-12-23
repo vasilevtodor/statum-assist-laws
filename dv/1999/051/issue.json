@@ -3,5 +3,16 @@
   "year": 1999,
   "publishedAt": "1999-06-04",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199905101",
+      "title": "Закон за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f7745359886d1bc2c456b64f9d5167876c9f867d3c7a4bf0fabd75bfc6e20291",
+      "path": "materials/99199905101.md"
+    }
+  ]
 }
