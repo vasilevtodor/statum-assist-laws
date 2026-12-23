@@ -55,7 +55,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "fd9a6d97b6b539f3c0901058d783490d0c9455a48f6212459c5b44fe76a7222c",
+      "textSha256": "e0ee09265618572ef1751ce9085c5521cbc852ca525bb1b4a4831db595c70b07",
       "path": "materials/99199801506.md"
     },
     {
@@ -80,7 +80,9 @@
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "388a494561c21226433d4a5cb304c353645f526d3086c632abdcdbbbc73b6084",
+      "path": "materials/99199801509.md"
     }
   ]
 }

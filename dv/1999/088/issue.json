@@ -10,7 +10,9 @@
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "05914da408ff3ddf4426b3932d2d47d47e8259c8fd5175d40043ff3f306d8315",
+      "path": "materials/99199908801.md"
     },
     {
       "idMat": "99199908802",
