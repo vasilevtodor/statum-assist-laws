@@ -1,12 +1,12 @@
 {
   "idMat": "99200104102",
-  "title": "Закон за изменение и допълнение на Закона за българското гражданство",
+  "title": "Закон за изменение и допълнение на Закона за българското гражданство (ДВ, бр. 136 от 1998 г.)",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [
     "ZBG"
   ],
-  "textSha256": "32fd2f1ffff9a3fd1b2567fb1172e5b6a4ef3ef1e73f8b3445ee1f8bbc3492b6",
+  "textSha256": "a76f44880a2cd93759c382601bb7472a53321cc98652308d0b6aedbda28274e2",
   "path": "materials/99200104102.md"
 }
