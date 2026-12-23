@@ -311,7 +311,7 @@
       "year": 1996,
       "publishedAt": "1996-06-14",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 0
+      "materialCount": 1
     },
     {
       "number": 61,
@@ -403,6 +403,13 @@
       "publishedAt": "1997-07-15",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 2
+    },
+    {
+      "number": 57,
+      "year": 1997,
+      "publishedAt": "1997-07-18",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 58,
@@ -1313,6 +1320,13 @@
       "publishedAt": "2001-01-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 3
+    },
+    {
+      "number": 22,
+      "year": 2001,
+      "publishedAt": "2001-03-09",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
     },
     {
       "number": 25,
