@@ -3,5 +3,18 @@
   "year": 1996,
   "publishedAt": "1996-04-02",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199602801",
+      "title": "Закон за изменение и допълнение на Кодекса на труда от 1951 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT"
+      ],
+      "textSha256": "b7a268a2aab7e032547e3b58fc209822f8f4ac752a3aaad7360dd6335906e969",
+      "path": "materials/99199602801.md"
+    }
+  ]
 }
