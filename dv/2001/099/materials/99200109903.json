@@ -1,0 +1,13 @@
+{
+  "idMat": "99200109903",
+  "title": "Закон за изменение и допълнение на Закона за администрацията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZA2",
+    "ZDS3"
+  ],
+  "textSha256": "27fa14014a2a3ab4ff1f5e8d7f5e67ef790020db03857c3bdd9a451249f1f135",
+  "path": "materials/99200109903.md"
+}
