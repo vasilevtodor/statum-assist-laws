@@ -4,5 +4,7 @@
   "issuer": "Народно събрание",
   "kind": "law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": []
+  "targetLawCodes": [],
+  "textSha256": "388a494561c21226433d4a5cb304c353645f526d3086c632abdcdbbbc73b6084",
+  "path": "materials/99199801509.md"
 }
