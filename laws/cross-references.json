@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:57:37.434Z",
+  "generatedAt": "2026-12-24T18:30:29.625Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -2116,6 +2116,10 @@
         {
           "lawCode": "ZLR",
           "article": "43"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "7"
         }
       ],
       "53": [
@@ -2178,6 +2182,28 @@
           "article": "43"
         }
       ],
+      "51": [
+        {
+          "lawCode": "ZPB",
+          "article": "54"
+        }
+      ],
+      "60": [
+        {
+          "lawCode": "ZPB",
+          "article": "54"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "57б"
+        }
+      ],
+      "118": [
+        {
+          "lawCode": "ZPB",
+          "article": "22г"
+        }
+      ],
       "135": [
         {
           "lawCode": "ZUT",
@@ -2198,6 +2224,10 @@
         {
           "lawCode": "ZOPOEX",
           "article": "4"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "15а"
         }
       ],
       "193": [
@@ -6274,6 +6304,22 @@
           "article": "9"
         },
         {
+          "lawCode": "ZPB",
+          "article": "47"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "51"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "54"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "57б"
+        },
+        {
           "lawCode": "ZSVDZN",
           "article": "39"
         }
@@ -6726,6 +6772,14 @@
         {
           "lawCode": "ZOD",
           "article": "58"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "26"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "56"
         }
       ],
       "27": [
@@ -7308,6 +7362,10 @@
         {
           "lawCode": "ZONPI",
           "article": "178"
+        },
+        {
+          "lawCode": "ZPB",
+          "article": "97"
         },
         {
           "lawCode": "ZPUO",
@@ -8324,6 +8382,10 @@
           "article": "178"
         },
         {
+          "lawCode": "ZPB",
+          "article": "97"
+        },
+        {
           "lawCode": "ZPSK",
           "article": "45"
         },
@@ -8854,7 +8916,17 @@
           "article": "37"
         }
       ],
+      "78": [
+        {
+          "lawCode": "ZPB",
+          "article": "97"
+        }
+      ],
       "79": [
+        {
+          "lawCode": "ZPB",
+          "article": "97"
+        },
         {
           "lawCode": "ZUQK",
           "article": "37"
@@ -15639,6 +15711,46 @@
         }
       ]
     },
+    "ZK2": {
+      "4": [
+        {
+          "lawCode": "ZPB",
+          "article": "97"
+        }
+      ],
+      "42": [
+        {
+          "lawCode": "ZPSK",
+          "article": "22а"
+        },
+        {
+          "lawCode": "ZPSK",
+          "article": "22б"
+        },
+        {
+          "lawCode": "ZPP3",
+          "article": "33"
+        }
+      ],
+      "70": [
+        {
+          "lawCode": "ZUQK",
+          "article": "37"
+        }
+      ],
+      "78": [
+        {
+          "lawCode": "ZP3",
+          "article": "11"
+        }
+      ],
+      "137": [
+        {
+          "lawCode": "ZUQK",
+          "article": "8х"
+        }
+      ]
+    },
     "ZVP": {
       "13": [
         {
@@ -15682,40 +15794,6 @@
         {
           "lawCode": "ZSPIRP2",
           "article": "8"
-        }
-      ]
-    },
-    "ZK2": {
-      "42": [
-        {
-          "lawCode": "ZPSK",
-          "article": "22а"
-        },
-        {
-          "lawCode": "ZPSK",
-          "article": "22б"
-        },
-        {
-          "lawCode": "ZPP3",
-          "article": "33"
-        }
-      ],
-      "70": [
-        {
-          "lawCode": "ZUQK",
-          "article": "37"
-        }
-      ],
-      "78": [
-        {
-          "lawCode": "ZP3",
-          "article": "11"
-        }
-      ],
-      "137": [
-        {
-          "lawCode": "ZUQK",
-          "article": "8х"
         }
       ]
     },
