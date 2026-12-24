@@ -63,7 +63,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-23T12:28:28.959Z",
+    "validatedAt": "2026-12-24T10:04:19.699Z",
     "totalOperations": 15,
     "appliedOperations": 15,
     "skippedOperations": []
@@ -95,8 +95,8 @@
       "quotes": [
         "индивидуални електрически превозни средства"
       ],
-      "beforeHash": "f308d27ad85e438d19990dd221147af5859e6eda09c94332ead415d3bc7e3831",
-      "afterHash": "a2d45c5fcd112ceda0b5385617ba86165a977da0f9131e3da00f3ca8fbf95742",
+      "beforeHash": "c7a38a44af5b5b3860a5b9b4485e545b0ecf0c1d4dbeecb1ca5ede33943941ba",
+      "afterHash": "505c349b318f08bf09cb533a0850d3401782a3f4b0b5535db5933470d4607f99",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -131,8 +131,8 @@
       "quotes": [
         "(8) Забранено е управлението на индивидуални електрически превозни средства\nв паркове, градини, детски площадки и зони, предназначени за пешеходци"
       ],
-      "beforeHash": "a2d45c5fcd112ceda0b5385617ba86165a977da0f9131e3da00f3ca8fbf95742",
-      "afterHash": "47c508f62a934acf21dfdbe95e208d974233ffcd1850ebb6146e4467a642eb74",
+      "beforeHash": "505c349b318f08bf09cb533a0850d3401782a3f4b0b5535db5933470d4607f99",
+      "afterHash": "22a90460a5d054b6576b983160974e7e84b3e5ae549791be97d42ddf370c1c50",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -159,8 +159,8 @@
       "description": "Изменя чл. 79, ал. 1, т. 1",
       "leadIn": true,
       "quotes": [],
-      "beforeHash": "47c508f62a934acf21dfdbe95e208d974233ffcd1850ebb6146e4467a642eb74",
-      "afterHash": "bdec86c4e6d4a4310bf9c68e75e08ffac032c1e7a70cfd2a6d5b52f392826641",
+      "beforeHash": "22a90460a5d054b6576b983160974e7e84b3e5ae549791be97d42ddf370c1c50",
+      "afterHash": "9edcbd966a435391fe47f2384809cace6eea9b61d454856d1de085ba852303f6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -196,8 +196,8 @@
       "newText": "",
       "description": "Отменя чл. 79, ал. 1, т. 4",
       "quotes": [],
-      "beforeHash": "bdec86c4e6d4a4310bf9c68e75e08ffac032c1e7a70cfd2a6d5b52f392826641",
-      "afterHash": "c08825c262392ff4dc632edbbfedb0ba445975b5893494295eb43eb81ab06feb",
+      "beforeHash": "9edcbd966a435391fe47f2384809cace6eea9b61d454856d1de085ba852303f6",
+      "afterHash": "ef07bdbd3d7b3b9c2da6e422b1bbf386f4d99d4b7085f4afd876512b97d2dbb2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -230,8 +230,8 @@
       "newText": "",
       "description": "Отменя чл. 80а",
       "quotes": [],
-      "beforeHash": "c08825c262392ff4dc632edbbfedb0ba445975b5893494295eb43eb81ab06feb",
-      "afterHash": "1cea2c3d44486189628d71b7559b90b9e206e1d51aa64b85feaae4ad1154d414",
+      "beforeHash": "ef07bdbd3d7b3b9c2da6e422b1bbf386f4d99d4b7085f4afd876512b97d2dbb2",
+      "afterHash": "8390032d24b20de4aa7f2ef002836f7f3f16827bda2df3ab16563d33f4f4e91c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -268,8 +268,8 @@
       "description": "Изменя чл. 87, т. 2",
       "commaAfterGoes": true,
       "quotes": [],
-      "beforeHash": "1cea2c3d44486189628d71b7559b90b9e206e1d51aa64b85feaae4ad1154d414",
-      "afterHash": "a5b3614fdc196cc721f743d393100e3b408f28008f0e467b958a32f5f440400c",
+      "beforeHash": "8390032d24b20de4aa7f2ef002836f7f3f16827bda2df3ab16563d33f4f4e91c",
+      "afterHash": "aa973a5243f4702b27eeaf17ef37cfb5bcf2aeb1c61a375229ac379da7e7ad24",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -308,8 +308,8 @@
         "мотопед",
         "или"
       ],
-      "beforeHash": "a5b3614fdc196cc721f743d393100e3b408f28008f0e467b958a32f5f440400c",
-      "afterHash": "879303d3a52f8b6e610aa777df93c47c44032cb271a0d4156a6a7a8c25c3c221",
+      "beforeHash": "aa973a5243f4702b27eeaf17ef37cfb5bcf2aeb1c61a375229ac379da7e7ad24",
+      "afterHash": "58a6fb09ee004d1288f225aac82e0ba25b4e6730378521d2934ce27d2dea49e0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -344,8 +344,8 @@
       "newText": "",
       "description": "Изменя чл. 107, т. 2",
       "quotes": [],
-      "beforeHash": "879303d3a52f8b6e610aa777df93c47c44032cb271a0d4156a6a7a8c25c3c221",
-      "afterHash": "e661b4b238855d15fc6e6f1d0d7abf7d8a1eda6115f8733a6439822b8f8af863",
+      "beforeHash": "58a6fb09ee004d1288f225aac82e0ba25b4e6730378521d2934ce27d2dea49e0",
+      "afterHash": "43f07b835f5f13009d0ee3aa3b923d65f5f2f7cf0577a15c24f46c937e3be5a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -382,8 +382,8 @@
         "мотопед",
         "или"
       ],
-      "beforeHash": "e661b4b238855d15fc6e6f1d0d7abf7d8a1eda6115f8733a6439822b8f8af863",
-      "afterHash": "cd0c61485e5ab68f03bcf89a84d5ecd9bc89f62a2a20e3567abd136aa671e998",
+      "beforeHash": "43f07b835f5f13009d0ee3aa3b923d65f5f2f7cf0577a15c24f46c937e3be5a6",
+      "afterHash": "5042d9ada9d6e74c7280877917c63672307058ddf3310794b866492e056e5db3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -412,8 +412,8 @@
       "newText": "",
       "description": "Изменя чл. 110",
       "quotes": [],
-      "beforeHash": "cd0c61485e5ab68f03bcf89a84d5ecd9bc89f62a2a20e3567abd136aa671e998",
-      "afterHash": "256c63effa61ac0235a291c7608f03122832b66e66fa060f6d43339ea7cc788e",
+      "beforeHash": "5042d9ada9d6e74c7280877917c63672307058ddf3310794b866492e056e5db3",
+      "afterHash": "1e74614f395c73bdf0020acb02723b922c1671c75fbeac37c1c3a66d56f66264",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -442,8 +442,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "256c63effa61ac0235a291c7608f03122832b66e66fa060f6d43339ea7cc788e",
-      "afterHash": "b61434b0d84bc19162f44677e662af2a1e8cc1f10c4308b66fc56f5bdff3fce2",
+      "beforeHash": "1e74614f395c73bdf0020acb02723b922c1671c75fbeac37c1c3a66d56f66264",
+      "afterHash": "727c5a64d6d561cf5cb6ad9386ff3846152916b3eec586107278e146d8389634",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -474,8 +474,8 @@
       "newText": "",
       "description": "Отменя чл. 167, ал. 2, т. 5",
       "quotes": [],
-      "beforeHash": "b61434b0d84bc19162f44677e662af2a1e8cc1f10c4308b66fc56f5bdff3fce2",
-      "afterHash": "85ba58b69d6910fb6ee8e3eb53e06f497f1bbd77edbc2e4ddbc41f809567acee",
+      "beforeHash": "727c5a64d6d561cf5cb6ad9386ff3846152916b3eec586107278e146d8389634",
+      "afterHash": "a141f757ae797e736936cb2c1859af40db20e45f9f18c6e1708db3d028f3e8df",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -515,8 +515,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "85ba58b69d6910fb6ee8e3eb53e06f497f1bbd77edbc2e4ddbc41f809567acee",
-      "afterHash": "779c2942ee1fa9268e44a2ba82b29c942d13b17adab83422b288015ba57d1288",
+      "beforeHash": "a141f757ae797e736936cb2c1859af40db20e45f9f18c6e1708db3d028f3e8df",
+      "afterHash": "c289d66b4f646ce482cd5e88a5131a75f2865b21b50b263640403cb365e5d341",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -562,8 +562,8 @@
       "quotes": [
         "т. 13. който управлява индивидуално електрическо превозно средство по\nпътищата, отворени за обществено ползване, паркове, градини, детски площадки и зони,\nпредназначени за пешеходци, а при повторно нарушение се наказва с глоба от 500 евро."
       ],
-      "beforeHash": "779c2942ee1fa9268e44a2ba82b29c942d13b17adab83422b288015ba57d1288",
-      "afterHash": "776f47aff6e3dad57a112057054be14510ab1d993caddb22b75efdcf9e927b45",
+      "beforeHash": "c289d66b4f646ce482cd5e88a5131a75f2865b21b50b263640403cb365e5d341",
+      "afterHash": "9cac3796e20199a1ada30ca8c7b8f0b0718efd1d91973007b32305415bbb3b93",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -597,8 +597,8 @@
       "newText": "",
       "description": "Отменя чл. 183а",
       "quotes": [],
-      "beforeHash": "776f47aff6e3dad57a112057054be14510ab1d993caddb22b75efdcf9e927b45",
-      "afterHash": "a620bccd246216d2b207be32ce76c7d6c2451b0de854d60c6067b7fa16f6ccf7",
+      "beforeHash": "9cac3796e20199a1ada30ca8c7b8f0b0718efd1d91973007b32305415bbb3b93",
+      "afterHash": "ebcb70bdcfe8e9f74493084890ff42da69455e08131cf837d91ff92ab8a22331",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7706,7 +7706,7 @@
       "",
       "",
       "",
-      "19. \"Велосипед\" е пътно превозно средство наймалко с две колела, което се привежда в движение с мускулната сила на лицето, което го управлява, с изключение на инвалидните колички.",
+      "19. \"Велосипед\" е пътно превозно средство най-малко с две колела, което се привежда в движение с мускулната сила на лицето, което го управлява, с изключение на инвалидните колички.",
       "",
       "20. \"Състав от пътни превозни средства\" са механично свързани пътни превозни средства, които участват в движението по пътищата като едно цяло.",
       "",
@@ -13648,7 +13648,7 @@
       "",
       "",
       "",
-      "19. \"Велосипед\" е пътно превозно средство наймалко с две колела, което се привежда в движение с мускулната сила на лицето, което го управлява, с изключение на инвалидните колички.",
+      "19. \"Велосипед\" е пътно превозно средство най-малко с две колела, което се привежда в движение с мускулната сила на лицето, което го управлява, с изключение на инвалидните колички.",
       "",
       "20. \"Състав от пътни превозни средства\" са механично свързани пътни превозни средства, които участват в движението по пътищата като едно цяло.",
       "",
