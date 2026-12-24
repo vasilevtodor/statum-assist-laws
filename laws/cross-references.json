@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:07:02.373Z",
+  "generatedAt": "2026-12-24T21:18:13.924Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -4826,6 +4826,12 @@
           "article": "11"
         }
       ],
+      "66": [
+        {
+          "lawCode": "ZQRB",
+          "article": "61"
+        }
+      ],
       "68": [
         {
           "lawCode": "ZPUO",
@@ -5014,6 +5020,18 @@
         {
           "lawCode": "ZOORPS",
           "article": "51"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "51а"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "51б"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "52"
         }
       ],
       "41": [
@@ -6530,6 +6548,10 @@
         {
           "lawCode": "ZTMTM",
           "article": "79"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "61"
         }
       ],
       "34": [
@@ -6588,6 +6610,12 @@
           "article": "230"
         }
       ],
+      "173": [
+        {
+          "lawCode": "ZQRB",
+          "article": "61"
+        }
+      ],
       "187": [
         {
           "lawCode": "ZHU",
@@ -6604,6 +6632,10 @@
         {
           "lawCode": "ZBJE",
           "article": "10"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24и"
         }
       ],
       "228": [
@@ -8128,6 +8160,40 @@
         {
           "lawCode": "ZBIYE",
           "article": "112"
+        }
+      ],
+      "41": [
+        {
+          "lawCode": "ZQRB",
+          "article": "9м"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24в"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24и"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24к"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24л"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24р"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "33к"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "33п"
         }
       ],
       "43": [
@@ -11759,6 +11825,30 @@
           "lawCode": "ZOP",
           "article": "54"
         }
+      ],
+      "17": [
+        {
+          "lawCode": "ZQRB",
+          "article": "40"
+        }
+      ],
+      "20": [
+        {
+          "lawCode": "ZQRB",
+          "article": "33к"
+        }
+      ],
+      "25": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24к"
+        }
+      ],
+      "38а": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24в"
+        }
       ]
     },
     "ZZK": {
@@ -12074,6 +12164,12 @@
         {
           "lawCode": "ZMDVIP",
           "article": "24"
+        }
+      ],
+      "36": [
+        {
+          "lawCode": "ZQRB",
+          "article": "25"
         }
       ],
       "46": [
@@ -13214,6 +13310,10 @@
         {
           "lawCode": "ZTMTM",
           "article": "15"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24и"
         }
       ],
       "94а": [
@@ -13936,6 +14036,18 @@
         {
           "lawCode": "ZMVR",
           "article": "116"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "9ж"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "9л"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "9н"
         }
       ],
       "37": [
@@ -15510,6 +15622,20 @@
       ]
     },
     "ZPPK": {
+      "3": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24и"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24к"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "33к"
+        }
+      ],
       "4": [
         {
           "lawCode": "ZZ2",
@@ -15906,6 +16032,12 @@
           "article": "6"
         }
       ],
+      "116": [
+        {
+          "lawCode": "ZQRB",
+          "article": "28"
+        }
+      ],
       "165": [
         {
           "lawCode": "ZOIBPA",
@@ -16062,6 +16194,16 @@
         {
           "lawCode": "ZTMTM",
           "article": "9"
+        },
+        {
+          "lawCode": "ZQRB",
+          "article": "24"
+        }
+      ],
+      "27": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24н"
         }
       ]
     },
@@ -16140,6 +16282,20 @@
         {
           "lawCode": "ZH",
           "article": "10а"
+        }
+      ],
+      "40": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24"
+        }
+      ]
+    },
+    "ZNNII": {
+      "81": [
+        {
+          "lawCode": "ZQRB",
+          "article": "24б"
         }
       ]
     }
