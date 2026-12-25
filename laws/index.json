@@ -1651,6 +1651,14 @@
     "versionCount": 21
   },
   {
+    "code": "ZOOS",
+    "bgCode": "ЗООС",
+    "title": "Закон за опазване на околната среда",
+    "aliases": [],
+    "latestDate": "2026-06-05",
+    "versionCount": 69
+  },
+  {
     "code": "ZOP",
     "bgCode": "ЗОП",
     "title": "ЗАКОН ЗА ОБЩЕСТВЕНИТЕ ПОРЪЧКИ",
@@ -2207,6 +2215,14 @@
     ],
     "latestDate": "2022-07-01",
     "versionCount": 16
+  },
+  {
+    "code": "ZRT",
+    "bgCode": "ЗРТ",
+    "title": "Закон за радиото и телевизията",
+    "aliases": [],
+    "latestDate": "2026-07-31",
+    "versionCount": 70
   },
   {
     "code": "ZRVKU",
