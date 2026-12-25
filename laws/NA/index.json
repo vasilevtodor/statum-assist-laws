@@ -1,0 +1,50 @@
+{
+  "law_code": "NA",
+  "law_title": "Наредба-закон за амнистия",
+  "aliases": [
+    "НА",
+    "Наредба-закон за амнистия"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10521",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 5 redactions listed by Апис, 5 converted.",
+  "gazette_history": "Обн. ДВ, бр. 204 от 19.09.1944 г., попр. бр. 208 от 23.09.1944 г., доп., бр. 284 от 21.12.1944 г., бр. 13 от 17.01.1945 г., бр. 17 от 25.07.1945 г.",
+  "history": [
+    {
+      "date": "1944-09-19",
+      "path": "versions/1944-09-19.md",
+      "dv_issue": "бр. 204 от 1944-09-19",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1944-09-23",
+      "path": "versions/1944-09-23.md",
+      "diff_from_prev": "diffs/1944-09-19_to_1944-09-23.diff",
+      "dv_issue": "бр. 208 от 1944-09-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1944-12-21",
+      "path": "versions/1944-12-21.md",
+      "diff_from_prev": "diffs/1944-09-23_to_1944-12-21.diff",
+      "dv_issue": "бр. 284 от 1944-12-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1945-01-17",
+      "path": "versions/1945-01-17.md",
+      "diff_from_prev": "diffs/1944-12-21_to_1945-01-17.diff",
+      "dv_issue": "бр. 13 от 1945-01-17",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1945-07-25",
+      "path": "versions/1945-07-25.md",
+      "diff_from_prev": "diffs/1945-01-17_to_1945-07-25.diff",
+      "dv_issue": "бр. 17 от 1945-07-25",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

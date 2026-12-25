@@ -1,0 +1,22 @@
+{
+  "law_code": "NZBPLN",
+  "law_title": "Наредба-закон за запазване на българското поданство от лица, напуснали страната поради преследване от властта",
+  "aliases": [
+    "НЗБПЛНСП",
+    "Наредба-закон за запазване на българското поданство от лица, напуснали страната поради преследване от властта"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10629",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Приета с ПМС № 2 от 18.09.1945 г., обн., ДВ, бр. 230 от 3.10.1945 г.",
+  "history": [
+    {
+      "date": "1945-10-03",
+      "path": "versions/1945-10-03.md",
+      "dv_issue": "бр. 230 от 1945-10-03",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

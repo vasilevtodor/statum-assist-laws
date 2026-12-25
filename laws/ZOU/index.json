@@ -1,0 +1,36 @@
+{
+  "law_code": "ZOU",
+  "law_title": "Закон за отменяне на Укази № 4 от 1974 г., № 606 от 1977 г. и № 3407 от 1984 г.",
+  "aliases": [
+    "ЗОУ",
+    "Закон за отменяне на Укази № 4 от 1974 г., № 606 от 1977 г. и № 3407 от 1984 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10595",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 3 redactions listed by Апис, 3 converted.",
+  "gazette_history": "Обн., ДВ, бр. 67 от 21.08.1990 г., изм., бр. 32 от 23.04.1991 г., бр. 85 от 15.10.1991 г.",
+  "history": [
+    {
+      "date": "1990-08-21",
+      "path": "versions/1990-08-21.md",
+      "dv_issue": "бр. 67 от 1990-08-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1991-04-23",
+      "path": "versions/1991-04-23.md",
+      "diff_from_prev": "diffs/1990-08-21_to_1991-04-23.diff",
+      "dv_issue": "бр. 32 от 1991-04-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1991-10-15",
+      "path": "versions/1991-10-15.md",
+      "diff_from_prev": "diffs/1991-04-23_to_1991-10-15.diff",
+      "dv_issue": "бр. 85 от 1991-10-15",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

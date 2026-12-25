@@ -1,0 +1,64 @@
+{
+  "law_code": "ZLDTDP",
+  "law_title": "Закон за лихвите върху данъци, такси и други подобни държавни вземания",
+  "aliases": [
+    "ЗЛДТДПДВ",
+    "Закон за лихвите върху данъци, такси и други подобни държавни вземания"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10202",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 7 redactions listed by Апис, 7 converted.",
+  "gazette_history": "Обн., Изв., бр. 91 от 12.11.1957 г., в сила от 1.01.1958 г., изм. и доп., ДВ, бр. 52 от 2.07.1965 г., бр. 38 от 19.05.1989 г., бр. 21 от 15.03.1991 г., изм., бр. 51 от 27.06.1997 г., бр. 153 от 23.12.1998 г., в сила от 1.01.1999 г., бр. 103 от 30.11.1999 г., в сила от 1.01.2000 г.",
+  "history": [
+    {
+      "date": "1958-01-01",
+      "path": "versions/1958-01-01.md",
+      "dv_issue": "бр. 91 от 1957-11-12",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1965-07-02",
+      "path": "versions/1965-07-02.md",
+      "diff_from_prev": "diffs/1958-01-01_to_1965-07-02.diff",
+      "dv_issue": "бр. 52 от 1965-07-02",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1989-05-19",
+      "path": "versions/1989-05-19.md",
+      "diff_from_prev": "diffs/1965-07-02_to_1989-05-19.diff",
+      "dv_issue": "бр. 38 от 1989-05-19",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1991-03-15",
+      "path": "versions/1991-03-15.md",
+      "diff_from_prev": "diffs/1989-05-19_to_1991-03-15.diff",
+      "dv_issue": "бр. 21 от 1991-03-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1997-06-27",
+      "path": "versions/1997-06-27.md",
+      "diff_from_prev": "diffs/1991-03-15_to_1997-06-27.diff",
+      "dv_issue": "бр. 51 от 1997-06-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-01-01",
+      "path": "versions/1999-01-01.md",
+      "diff_from_prev": "diffs/1997-06-27_to_1999-01-01.diff",
+      "dv_issue": "бр. 153 от 1998-12-23",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2000-01-01",
+      "path": "versions/2000-01-01.md",
+      "diff_from_prev": "diffs/1999-01-01_to_2000-01-01.diff",
+      "dv_issue": "бр. 103 от 1999-11-30",
+      "date_basis": "in_force"
+    }
+  ]
+}

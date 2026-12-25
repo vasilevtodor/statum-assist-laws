@@ -1,0 +1,71 @@
+{
+  "law_code": "ZUKTS",
+  "law_title": "Закон за уреждане на колективните трудови спорове",
+  "aliases": [
+    "ЗУКТС",
+    "Закон за уреждане на колективните трудови спорове"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9924",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 8 redactions listed by Апис, 8 converted.",
+  "gazette_history": "Обн., ДВ, бр. 21 от 13.03.1990 г., изм., бр. 27 от 5.04.1991 г., бр. 57 от 14.07.2000 г., изм. и доп., бр. 25 от 16.03.2001 г., в сила от 31.03.2001 г., бр. 87 от 27.10.2006 г., доп., бр. 7 от 24.01.2012 г., бр. 79 от 13.10.2015 г., в сила от 1.11.2015 г.",
+  "history": [
+    {
+      "date": "1990-03-13",
+      "path": "versions/1990-03-13.md",
+      "dv_issue": "бр. 21 от 1990-03-13",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1991-04-05",
+      "path": "versions/1991-04-05.md",
+      "diff_from_prev": "diffs/1990-03-13_to_1991-04-05.diff",
+      "dv_issue": "бр. 27 от 1991-04-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-03-05",
+      "path": "versions/1999-03-05.md",
+      "diff_from_prev": "diffs/1991-04-05_to_1999-03-05.diff",
+      "dv_issue": "бр. 20 от 1999-03-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2000-07-14",
+      "path": "versions/2000-07-14.md",
+      "diff_from_prev": "diffs/1999-03-05_to_2000-07-14.diff",
+      "dv_issue": "бр. 57 от 2000-07-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2001-03-31",
+      "path": "versions/2001-03-31.md",
+      "diff_from_prev": "diffs/2000-07-14_to_2001-03-31.diff",
+      "dv_issue": "бр. 25 от 2001-03-16",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2006-10-27",
+      "path": "versions/2006-10-27.md",
+      "diff_from_prev": "diffs/2001-03-31_to_2006-10-27.diff",
+      "dv_issue": "бр. 87 от 2006-10-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2012-01-24",
+      "path": "versions/2012-01-24.md",
+      "diff_from_prev": "diffs/2006-10-27_to_2012-01-24.diff",
+      "dv_issue": "бр. 7 от 2012-01-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-11-01",
+      "path": "versions/2015-11-01.md",
+      "diff_from_prev": "diffs/2012-01-24_to_2015-11-01.diff",
+      "dv_issue": "бр. 79 от 2015-10-13",
+      "date_basis": "in_force"
+    }
+  ]
+}

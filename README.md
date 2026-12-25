@@ -5,6 +5,9 @@ built from the State Gazette (Държавен вестник) by applying each 
 
 This copy holds 206 laws and 134 bills. More laws are added as their history is built.
 
+151 further laws, marked `"source": "apis-consolidated"` in their `index.json`, are consolidated texts taken from
+the legal database Апис (retrieved 2026-12-13 to 2026-12-16), not rebuilt from the State Gazette; see `reports/apis-import-20261216.csv`.
+
 ## Structure
 
 - `laws/index.json`: the list of laws.

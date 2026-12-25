@@ -1,0 +1,155 @@
+{
+  "law_code": "ZLS",
+  "law_title": "Закон за лицата и семейството",
+  "aliases": [
+    "ЗЛС",
+    "Закон за лицата и семейството"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9201",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 20 redactions listed by Апис, 20 converted.",
+  "gazette_history": "Обн., ДВ, бр. 182 от 9.08.1949 г., в сила от 10.09.1949 г., попр., бр. 193 от 22.08.1949 г., изм. и доп., Изв., бр. 12 от 9.02.1951 г., изм., бр. 12 от 8.02.1952 г., бр. 92 от 7.11.1952 г., бр. 15 от 20.02.1953 г., попр., бр. 16 от 24.02.1953 г., изм. и доп., бр. 89 от 6.11.1953 г., бр. 90 от 8.11.1955 г., бр. 90 от 9.11.1956 г., бр. 50 от 23.06.1961 г., изм., ДВ, бр. 23 от 22.03.1968 г., в сила от 23.05.1968 г., изм. и доп., бр. 36 от 8.05.1979 г., изм., бр. 41 от 28.05.1985 г., бр. 46 от 16.06.1989 г., бр. 20 от 9.03.1990 г., доп., бр. 15 от 18.02.1994 г., изм., бр. 67 от 27.07.1999 г., бр. 81 от 6.10.2000 г., в сила от 1.01.2001 г., бр. 120 от 29.12.2002 г.",
+  "history": [
+    {
+      "date": "1949-08-09",
+      "path": "versions/1949-08-09.md",
+      "dv_issue": "бр. 182 от 1949-08-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1949-08-22",
+      "path": "versions/1949-08-22.md",
+      "diff_from_prev": "diffs/1949-08-09_to_1949-08-22.diff",
+      "dv_issue": "бр. 193 от 1949-08-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1951-02-09",
+      "path": "versions/1951-02-09.md",
+      "diff_from_prev": "diffs/1949-08-22_to_1951-02-09.diff",
+      "dv_issue": "бр. 12 от 1951-02-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1952-02-08",
+      "path": "versions/1952-02-08.md",
+      "diff_from_prev": "diffs/1951-02-09_to_1952-02-08.diff",
+      "dv_issue": "бр. 12 от 1952-02-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1952-11-07",
+      "path": "versions/1952-11-07.md",
+      "diff_from_prev": "diffs/1952-02-08_to_1952-11-07.diff",
+      "dv_issue": "бр. 92 от 1952-11-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1953-02-20",
+      "path": "versions/1953-02-20.md",
+      "diff_from_prev": "diffs/1952-11-07_to_1953-02-20.diff",
+      "dv_issue": "бр. 15 от 1953-02-20",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1953-02-24",
+      "path": "versions/1953-02-24.md",
+      "diff_from_prev": "diffs/1953-02-20_to_1953-02-24.diff",
+      "dv_issue": "бр. 16 от 1953-02-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1953-11-06",
+      "path": "versions/1953-11-06.md",
+      "diff_from_prev": "diffs/1953-02-24_to_1953-11-06.diff",
+      "dv_issue": "бр. 89 от 1953-11-06",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1955-11-08",
+      "path": "versions/1955-11-08.md",
+      "diff_from_prev": "diffs/1953-11-06_to_1955-11-08.diff",
+      "dv_issue": "бр. 90 от 1955-11-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1956-11-09",
+      "path": "versions/1956-11-09.md",
+      "diff_from_prev": "diffs/1955-11-08_to_1956-11-09.diff",
+      "dv_issue": "бр. 90 от 1956-11-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1961-06-23",
+      "path": "versions/1961-06-23.md",
+      "diff_from_prev": "diffs/1956-11-09_to_1961-06-23.diff",
+      "dv_issue": "бр. 50 от 1961-06-23",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1968-05-23",
+      "path": "versions/1968-05-23.md",
+      "diff_from_prev": "diffs/1961-06-23_to_1968-05-23.diff",
+      "dv_issue": "бр. 23 от 1968-03-22",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1979-05-08",
+      "path": "versions/1979-05-08.md",
+      "diff_from_prev": "diffs/1968-05-23_to_1979-05-08.diff",
+      "dv_issue": "бр. 36 от 1979-05-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1985-05-28",
+      "path": "versions/1985-05-28.md",
+      "diff_from_prev": "diffs/1979-05-08_to_1985-05-28.diff",
+      "dv_issue": "бр. 41 от 1985-05-28",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1989-06-16",
+      "path": "versions/1989-06-16.md",
+      "diff_from_prev": "diffs/1985-05-28_to_1989-06-16.diff",
+      "dv_issue": "бр. 46 от 1989-06-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1990-03-09",
+      "path": "versions/1990-03-09.md",
+      "diff_from_prev": "diffs/1989-06-16_to_1990-03-09.diff",
+      "dv_issue": "бр. 20 от 1990-03-09",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1994-02-18",
+      "path": "versions/1994-02-18.md",
+      "diff_from_prev": "diffs/1990-03-09_to_1994-02-18.diff",
+      "dv_issue": "бр. 15 от 1994-02-18",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1999-07-27",
+      "path": "versions/1999-07-27.md",
+      "diff_from_prev": "diffs/1994-02-18_to_1999-07-27.diff",
+      "dv_issue": "бр. 67 от 1999-07-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2001-01-01",
+      "path": "versions/2001-01-01.md",
+      "diff_from_prev": "diffs/1999-07-27_to_2001-01-01.diff",
+      "dv_issue": "бр. 81 от 2000-10-06",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2002-12-29",
+      "path": "versions/2002-12-29.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2002-12-29.diff",
+      "dv_issue": "бр. 120 от 2002-12-29",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

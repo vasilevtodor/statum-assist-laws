@@ -1,0 +1,22 @@
+{
+  "law_code": "ZPDQAK",
+  "law_title": "Закон за приемане на Декларация по чл. 287, ал. 1 от Конвенцията на Организацията на обединените нации по морско право за признаване на юрисдикцията на Международния трибунал по морско право",
+  "aliases": [
+    "ЗПДЧАКОО",
+    "Закон за приемане на Декларация по чл. 287, ал. 1 от Конвенцията на Организацията на обединените нации по морско право за признаване на юрисдикцията на Международния трибунал по морско право"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "2691084",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 89 от 17.11.2015 г., в сила от 17.11.2015 г.",
+  "history": [
+    {
+      "date": "2015-11-17",
+      "path": "versions/2015-11-17.md",
+      "dv_issue": "бр. 89 от 2015-11-17",
+      "date_basis": "in_force"
+    }
+  ]
+}

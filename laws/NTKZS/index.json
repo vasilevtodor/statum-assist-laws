@@ -1,0 +1,22 @@
+{
+  "law_code": "NTKZS",
+  "law_title": "Наредба-закон за трудови кооперативни земеделски стопанства",
+  "aliases": [
+    "НТКЗС",
+    "Наредба-закон за трудови кооперативни земеделски стопанства"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "206316",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Приета с Указ № 82 от 18.04.1945 г., обн., ДВ, бр. 95 от 25.04.1945 г.",
+  "history": [
+    {
+      "date": "1945-04-25",
+      "path": "versions/1945-04-25.md",
+      "dv_issue": "бр. 95 от 1945-04-25",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

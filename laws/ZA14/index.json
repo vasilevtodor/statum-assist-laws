@@ -1,0 +1,85 @@
+{
+  "law_code": "ZA14",
+  "law_title": "Закон за арбитража (Загл. изм. – ДВ, бр. 63 от 2025 г., в сила от 1.08.2025 г.)",
+  "aliases": [
+    "ЗА",
+    "Закон за арбитража"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10833",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 10 redactions listed by Апис, 10 converted.",
+  "gazette_history": "Обн., ДВ, бр. 60 от 5.08.1988 г., изм. и доп., бр. 93 от 2.11.1993 г., изм., бр. 59 от 26.05.1998 г., изм. и доп., бр. 38 от 17.04.2001 г., бр. 46 от 7.05.2002 г.; Решение № 9 от 24.10.2002 г. на Конституционния съд на РБ - бр. 102 от 1.11.2002 г.; изм., бр. 59 от 20.07.2007 г., в сила от 1.03.2008 г., изм. и доп., бр. 8 от 24.01.2017 г., бр. 63 от 1.08.2025 г., в сила от 1.08.2025 г., изм., бр. 87 от 17.10.2025 г.",
+  "history": [
+    {
+      "date": "1988-08-05",
+      "path": "versions/1988-08-05.md",
+      "dv_issue": "бр. 60 от 1988-08-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1993-11-02",
+      "path": "versions/1993-11-02.md",
+      "diff_from_prev": "diffs/1988-08-05_to_1993-11-02.diff",
+      "dv_issue": "бр. 93 от 1993-11-02",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1998-05-26",
+      "path": "versions/1998-05-26.md",
+      "diff_from_prev": "diffs/1993-11-02_to_1998-05-26.diff",
+      "dv_issue": "бр. 59 от 1998-05-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2001-04-17",
+      "path": "versions/2001-04-17.md",
+      "diff_from_prev": "diffs/1998-05-26_to_2001-04-17.diff",
+      "dv_issue": "бр. 38 от 2001-04-17",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2002-05-07",
+      "path": "versions/2002-05-07.md",
+      "diff_from_prev": "diffs/2001-04-17_to_2002-05-07.diff",
+      "dv_issue": "бр. 46 от 2002-05-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2002-11-01",
+      "path": "versions/2002-11-01.md",
+      "diff_from_prev": "diffs/2002-05-07_to_2002-11-01.diff",
+      "dv_issue": "бр. 102 от 2002-11-01",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2002-11-01_to_2008-03-01.diff",
+      "dv_issue": "бр. 59 от 2007-07-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2017-01-24",
+      "path": "versions/2017-01-24.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2017-01-24.diff",
+      "dv_issue": "бр. 8 от 2017-01-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2025-08-01",
+      "path": "versions/2025-08-01.md",
+      "diff_from_prev": "diffs/2017-01-24_to_2025-08-01.diff",
+      "dv_issue": "бр. 63 от 2025-08-01",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2025-10-17",
+      "path": "versions/2025-10-17.md",
+      "diff_from_prev": "diffs/2025-08-01_to_2025-10-17.diff",
+      "dv_issue": "бр. 87 от 2025-10-17",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

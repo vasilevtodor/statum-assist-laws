@@ -1,0 +1,85 @@
+{
+  "law_code": "ZJK",
+  "law_title": "Закон за жилищностроителните кооперации",
+  "aliases": [
+    "ЗЖК",
+    "Закон за жилищностроителните кооперации"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "8985",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 11 redactions listed by Апис, 10 converted. 1 redaction(s) share a date with the next one and are represented by the later text.",
+  "gazette_history": "Обн., ДВ, бр. 55 от 14.07.1978 г., изм., бр. 102 от 29.12.1981 г., бр. 45 от 8.06.1984 г., бр. 75 от 30.09.1988 г., бр. 46 от 16.06.1989 г., бр. 21 от 13.03.1990 г., изм. и доп., бр. 60 от 24.07.1992 г., изм., бр. 104 от 6.12.1996 г., в сила от 7.01.1997 г., бр. 117 от 10.12.1997 г., в сила от 1.01.1998 г., бр. 59 от 26.05.1998 г.",
+  "history": [
+    {
+      "date": "1978-07-14",
+      "path": "versions/1978-07-14.md",
+      "dv_issue": "бр. 55 от 1978-07-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1981-12-29",
+      "path": "versions/1981-12-29.md",
+      "diff_from_prev": "diffs/1978-07-14_to_1981-12-29.diff",
+      "dv_issue": "бр. 102 от 1981-12-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1984-06-08",
+      "path": "versions/1984-06-08.md",
+      "diff_from_prev": "diffs/1981-12-29_to_1984-06-08.diff",
+      "dv_issue": "бр. 45 от 1984-06-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1988-09-30",
+      "path": "versions/1988-09-30.md",
+      "diff_from_prev": "diffs/1984-06-08_to_1988-09-30.diff",
+      "dv_issue": "бр. 75 от 1988-09-30",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1989-06-16",
+      "path": "versions/1989-06-16.md",
+      "diff_from_prev": "diffs/1988-09-30_to_1989-06-16.diff",
+      "dv_issue": "бр. 46 от 1989-06-16",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1990-03-13",
+      "path": "versions/1990-03-13.md",
+      "diff_from_prev": "diffs/1989-06-16_to_1990-03-13.diff",
+      "dv_issue": "бр. 21 от 1990-03-13",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1992-07-24",
+      "path": "versions/1992-07-24.md",
+      "diff_from_prev": "diffs/1990-03-13_to_1992-07-24.diff",
+      "dv_issue": "бр. 60 от 1992-07-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1997-01-07",
+      "path": "versions/1997-01-07.md",
+      "diff_from_prev": "diffs/1992-07-24_to_1997-01-07.diff",
+      "dv_issue": "бр. 104 от 1996-12-06",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1998-01-01",
+      "path": "versions/1998-01-01.md",
+      "diff_from_prev": "diffs/1997-01-07_to_1998-01-01.diff",
+      "dv_issue": "бр. 117 от 1997-12-10",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1998-05-26",
+      "path": "versions/1998-05-26.md",
+      "diff_from_prev": "diffs/1998-01-01_to_1998-05-26.diff",
+      "dv_issue": "бр. 59 от 1998-05-26",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

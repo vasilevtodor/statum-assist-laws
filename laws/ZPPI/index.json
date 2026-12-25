@@ -1,0 +1,29 @@
+{
+  "law_code": "ZPPI",
+  "law_title": "Закон за прозрачност при представителство на интереси",
+  "aliases": [
+    "ЗППИ",
+    "Закон за прозрачност при представителство на интереси"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6884775",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Oбн., ДВ, бр. 30 от 27.03.2026 г., изм., бр. 55 от 16.06.2026 г.",
+  "history": [
+    {
+      "date": "2026-03-27",
+      "path": "versions/2026-03-27.md",
+      "dv_issue": "бр. 30 от 2026-03-27",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2026-06-16",
+      "path": "versions/2026-06-16.md",
+      "diff_from_prev": "diffs/2026-03-27_to_2026-06-16.diff",
+      "dv_issue": "бр. 55 от 2026-06-16",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

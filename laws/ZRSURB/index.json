@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSURB",
+  "law_title": "Закон за ратифициране на Споразумение за участие на Република България в Регионалната програма на Организацията за икономическо сътрудничество и развитие за Югоизточна Европа с доброволен финансов принос в размер на 100 000 евро (195 583 лв.) между Република България, от една страна, и Организацията за икономическо сътрудничество и развитие, от друга, сключено чрез размяна на писма от 31 януари и 23 февруари 2024 г.",
+  "aliases": [
+    "ЗРСУРБРП",
+    "Закон за ратифициране на Споразумение за участие на Република България в Регионалната програма на Организацията за икономическо сътрудничество и развитие за Югоизточна Европа с доброволен финансов принос в размер на 100 000 евро (195 583 лв.) между Република България, от една страна, и Организацията за икономическо сътрудничество и развитие, от друга, сключено чрез размяна на писма от 31 януари и 23 февруари 2024 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6414352",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 45 от 3.06.2025 г., в сила от 3.06.2025 г.",
+  "history": [
+    {
+      "date": "2025-06-03",
+      "path": "versions/2025-06-03.md",
+      "dv_issue": "бр. 45 от 2025-06-03",
+      "date_basis": "in_force"
+    }
+  ]
+}

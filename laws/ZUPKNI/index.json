@@ -1,0 +1,22 @@
+{
+  "law_code": "ZUPKNI",
+  "law_title": "Закон за уреждане правата на купувачи на недвижими имоти с частни договори",
+  "aliases": [
+    "ЗУПКНИЧД",
+    "Закон за уреждане правата на купувачи на недвижими имоти с частни договори"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10616",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 171 от 26.07.1947 г.",
+  "history": [
+    {
+      "date": "1947-07-26",
+      "path": "versions/1947-07-26.md",
+      "dv_issue": "бр. 171 от 1947-07-26",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSPRB5",
+  "law_title": "Закон за ратифициране на Споразумението между правителството на Република България и Университетската агенция на Франкофонията относно седалище на Националното бюро - България, на Университетската агенция на Франкофонията - Централна и Източна Европа, подписано на 10 декември 2024 г. в гр. София",
+  "aliases": [
+    "ЗРСПРБУА",
+    "Закон за ратифициране на Споразумението между правителството на Република България и Университетската агенция на Франкофонията относно седалище на Националното бюро - България, на Университетската агенция на Франкофонията - Централна и Източна Европа, подписано на 10 декември 2024 г. в гр. София"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6344301",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 34 от 22.04.2025 г., в сила от 22.04.2025 г.",
+  "history": [
+    {
+      "date": "2025-04-22",
+      "path": "versions/2025-04-22.md",
+      "dv_issue": "бр. 34 от 2025-04-22",
+      "date_basis": "in_force"
+    }
+  ]
+}

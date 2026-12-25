@@ -1,0 +1,78 @@
+{
+  "law_code": "KRB",
+  "law_title": "Конституция на Република България",
+  "aliases": [
+    "КРБ",
+    "Конституция на Република България"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "301958",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 9 redactions listed by Апис, 9 converted.",
+  "gazette_history": "Обн., ДВ, бр. 56 от 13.07.1991 г., в сила от 13.07.1991 г., изм. и доп., бр. 85 от 26.09.2003 г., бр. 18 от 25.02.2005 г., бр. 27 от 31.03.2006 г.; Решение № 7 от 13.09.2006 г. на Конституционния съд на РБ - бр. 78 от 26.09.2006 г.; изм. и доп., бр. 12 от 6.02.2007 г., бр. 100 от 18.12.2015 г., бр. 106 от 22.12.2023 г.; Решение № 13 от 26.07.2024 г. на Конституционния съд на РБ - бр. 66 от 6.08.2024 г.",
+  "history": [
+    {
+      "date": "1991-07-13",
+      "path": "versions/1991-07-13.md",
+      "dv_issue": "бр. 56 от 1991-07-13",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2003-09-26",
+      "path": "versions/2003-09-26.md",
+      "diff_from_prev": "diffs/1991-07-13_to_2003-09-26.diff",
+      "dv_issue": "бр. 85 от 2003-09-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2005-02-25",
+      "path": "versions/2005-02-25.md",
+      "diff_from_prev": "diffs/2003-09-26_to_2005-02-25.diff",
+      "dv_issue": "бр. 18 от 2005-02-25",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2006-03-31",
+      "path": "versions/2006-03-31.md",
+      "diff_from_prev": "diffs/2005-02-25_to_2006-03-31.diff",
+      "dv_issue": "бр. 27 от 2006-03-31",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2006-09-26",
+      "path": "versions/2006-09-26.md",
+      "diff_from_prev": "diffs/2006-03-31_to_2006-09-26.diff",
+      "dv_issue": "бр. 78 от 2006-09-26",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2007-02-06",
+      "path": "versions/2007-02-06.md",
+      "diff_from_prev": "diffs/2006-09-26_to_2007-02-06.diff",
+      "dv_issue": "бр. 12 от 2007-02-06",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2015-12-18",
+      "path": "versions/2015-12-18.md",
+      "diff_from_prev": "diffs/2007-02-06_to_2015-12-18.diff",
+      "dv_issue": "бр. 100 от 2015-12-18",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2023-12-22",
+      "path": "versions/2023-12-22.md",
+      "diff_from_prev": "diffs/2015-12-18_to_2023-12-22.diff",
+      "dv_issue": "бр. 106 от 2023-12-22",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2024-08-06",
+      "path": "versions/2024-08-06.md",
+      "diff_from_prev": "diffs/2023-12-22_to_2024-08-06.diff",
+      "dv_issue": "бр. 66 от 2024-08-06",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

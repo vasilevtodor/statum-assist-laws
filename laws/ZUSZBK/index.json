@@ -1,0 +1,29 @@
+{
+  "law_code": "ZUSZBK",
+  "law_title": "Закон за уреждане на стари задължения по банкови кредити",
+  "aliases": [
+    "ЗУСЗБК",
+    "Закон за уреждане на стари задължения по банкови кредити"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10996",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 21 от 15.03.1991 г., попр., бр. 36 от 7.05.1991 г.",
+  "history": [
+    {
+      "date": "1991-03-15",
+      "path": "versions/1991-03-15.md",
+      "dv_issue": "бр. 21 от 1991-03-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1991-05-07",
+      "path": "versions/1991-05-07.md",
+      "diff_from_prev": "diffs/1991-03-15_to_1991-05-07.diff",
+      "dv_issue": "бр. 36 от 1991-05-07",
+      "date_basis": "dv_issue"
+    }
+  ]
+}

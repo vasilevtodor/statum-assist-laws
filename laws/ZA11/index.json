@@ -1,0 +1,22 @@
+{
+  "law_code": "ZA11",
+  "law_title": "Закон за амнистия от 20.11.1989 г.",
+  "aliases": [
+    "ЗА",
+    "Закон за амнистия от 20.11.1989 г."
+  ],
+  "source": "apis-consolidated",
+  "source_id": "10238",
+  "retrieved": "2026-12-13",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Обн., ДВ, бр. 91 от 24.11.1989 г., в сила от 24.11.1989 г.",
+  "history": [
+    {
+      "date": "1989-11-24",
+      "path": "versions/1989-11-24.md",
+      "dv_issue": "бр. 91 от 1989-11-24",
+      "date_basis": "in_force"
+    }
+  ]
+}

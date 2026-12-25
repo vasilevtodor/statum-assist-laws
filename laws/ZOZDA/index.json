@@ -1,0 +1,29 @@
+{
+  "law_code": "ZOZDA",
+  "law_title": "Закон за отмяна на Закона за Държавния арбитраж",
+  "aliases": [
+    "ЗОЗДА",
+    "Закон за отмяна на Закона за Държавния арбитраж"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "438697",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 2 redactions listed by Апис, 2 converted.",
+  "gazette_history": "Обн., ДВ, бр. 85 от 15.10.1991 г., изм. и доп., бр. 23 от 19.03.1992 г., в сила от 19.03.1992 г.",
+  "history": [
+    {
+      "date": "1991-10-15",
+      "path": "versions/1991-10-15.md",
+      "dv_issue": "бр. 85 от 1991-10-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1992-03-19",
+      "path": "versions/1992-03-19.md",
+      "diff_from_prev": "diffs/1991-10-15_to_1992-03-19.diff",
+      "dv_issue": "бр. 23 от 1992-03-19",
+      "date_basis": "in_force"
+    }
+  ]
+}

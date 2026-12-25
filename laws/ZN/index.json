@@ -1,0 +1,99 @@
+{
+  "law_code": "ZN",
+  "law_title": "Закон за наследството",
+  "aliases": [
+    "ЗН",
+    "Закон за наследството"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "9317",
+  "retrieved": "2026-12-14",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 12 redactions listed by Апис, 12 converted.",
+  "gazette_history": "Обн., ДВ, бр. 22 от 29.01.1949 г., в сила от 29.04.1949 г., попр., бр. 41 от 21.02.1949 г., изм., бр. 275 от 22.11.1950 г., в сила от 1.01.1951 г., бр. 41 от 28.05.1985 г., в сила от 1.07.1985 г., изм. и доп., бр. 60 от 24.07.1992 г.; Решение № 4 на Конституционния съд на РБ от 27.02.1996 г. - бр. 21 от 12.03.1996 г.; доп., бр. 104 от 6.12.1996 г., в сила от 7.01.1997 г., бр. 117 от 10.12.1997 г., в сила от 1.01.1998 г., бр. 96 от 5.11.1999 г., изм., бр. 34 от 25.04.2000 г., в сила от 1.01.2001 г., бр. 59 от 20.07.2007 г., в сила от 1.03.2008 г., бр. 47 от 23.06.2009 г., в сила от 1.10.2009 г.",
+  "history": [
+    {
+      "date": "1949-01-29",
+      "path": "versions/1949-01-29.md",
+      "dv_issue": "бр. 22 от 1949-01-29",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1949-02-21",
+      "path": "versions/1949-02-21.md",
+      "diff_from_prev": "diffs/1949-01-29_to_1949-02-21.diff",
+      "dv_issue": "бр. 41 от 1949-02-21",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1951-01-01",
+      "path": "versions/1951-01-01.md",
+      "diff_from_prev": "diffs/1949-02-21_to_1951-01-01.diff",
+      "dv_issue": "бр. 275 от 1950-11-22",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1985-07-01",
+      "path": "versions/1985-07-01.md",
+      "diff_from_prev": "diffs/1951-01-01_to_1985-07-01.diff",
+      "dv_issue": "бр. 41 от 1985-05-28",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1992-07-24",
+      "path": "versions/1992-07-24.md",
+      "diff_from_prev": "diffs/1985-07-01_to_1992-07-24.diff",
+      "dv_issue": "бр. 60 от 1992-07-24",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1996-03-12",
+      "path": "versions/1996-03-12.md",
+      "diff_from_prev": "diffs/1992-07-24_to_1996-03-12.diff",
+      "dv_issue": "бр. 21 от 1996-03-12",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1997-01-07",
+      "path": "versions/1997-01-07.md",
+      "diff_from_prev": "diffs/1996-03-12_to_1997-01-07.diff",
+      "dv_issue": "бр. 104 от 1996-12-06",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1998-01-01",
+      "path": "versions/1998-01-01.md",
+      "diff_from_prev": "diffs/1997-01-07_to_1998-01-01.diff",
+      "dv_issue": "бр. 117 от 1997-12-10",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "1999-11-05",
+      "path": "versions/1999-11-05.md",
+      "diff_from_prev": "diffs/1998-01-01_to_1999-11-05.diff",
+      "dv_issue": "бр. 96 от 1999-11-05",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "2001-01-01",
+      "path": "versions/2001-01-01.md",
+      "diff_from_prev": "diffs/1999-11-05_to_2001-01-01.diff",
+      "dv_issue": "бр. 34 от 2000-04-25",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2008-03-01.diff",
+      "dv_issue": "бр. 59 от 2007-07-20",
+      "date_basis": "in_force"
+    },
+    {
+      "date": "2009-10-01",
+      "path": "versions/2009-10-01.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2009-10-01.diff",
+      "dv_issue": "бр. 47 от 2009-06-23",
+      "date_basis": "in_force"
+    }
+  ]
+}

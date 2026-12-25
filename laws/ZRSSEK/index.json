@@ -1,0 +1,22 @@
+{
+  "law_code": "ZRSSEK",
+  "law_title": "Закон за ратифициране на Споразумението за създаване на Европейската конференция по молекулярна биология (EMBC)",
+  "aliases": [
+    "ЗРССЕКМБ",
+    "Закон за ратифициране на Споразумението за създаване на Европейската конференция по молекулярна биология (EMBC)"
+  ],
+  "source": "apis-consolidated",
+  "source_id": "6409777",
+  "retrieved": "2026-12-15",
+  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. Апис lists a single redaction: only the current consolidated text is available.",
+  "gazette_history": "Oбн., ДВ, бр. 44 от 30.05.2025 г.",
+  "history": [
+    {
+      "date": "2025-05-30",
+      "path": "versions/2025-05-30.md",
+      "dv_issue": "бр. 44 от 2025-05-30",
+      "date_basis": "dv_issue"
+    }
+  ]
+}
