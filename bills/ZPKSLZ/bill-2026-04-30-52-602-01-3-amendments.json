@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-24T11:58:58.588Z",
+    "validatedAt": "2026-12-24T21:28:00.421Z",
     "totalOperations": 211,
     "appliedOperations": 209,
     "skippedOperations": [
@@ -4188,8 +4188,8 @@
       "quotes": [
         "Комисията за противодействие на корупцията при осъществяване на оперативно-издирвателна дейност"
       ],
-      "beforeHash": "d18d8cc0fdf326d33e2e8b81861faf807d3a5959565c734d808768920ece15cf",
-      "afterHash": "4daac8d6bec775f37af46e6832bb37010fe9cadbbc4e21a3443f504c03e85c7f",
+      "beforeHash": "0c13137d50b6ffcbe1b65ed1896a1d846bf77d9d3c5fdd6c14dcc0861a81145f",
+      "afterHash": "791723c225916535fa6c40dd8b9b0c8f19462a3d4be741dd30dcc6cc555e9dc5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
