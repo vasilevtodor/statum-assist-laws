@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:33:29.228Z",
+  "generatedAt": "2026-12-25T17:59:52.765Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -2434,6 +2434,12 @@
           "article": "34"
         }
       ],
+      "22": [
+        {
+          "lawCode": "ZQAV",
+          "article": "10а"
+        }
+      ],
       "60": [
         {
           "lawCode": "ZPF2",
@@ -2478,12 +2484,6 @@
         {
           "lawCode": "ZOPOEX",
           "article": "34"
-        }
-      ],
-      "92": [
-        {
-          "lawCode": "ZEVI",
-          "article": "5"
         }
       ],
       "104": [
@@ -2566,6 +2566,12 @@
         {
           "lawCode": "ZPF2",
           "article": "175"
+        }
+      ],
+      "131л": [
+        {
+          "lawCode": "ZQAV",
+          "article": "10а"
         }
       ]
     },
@@ -2940,6 +2946,20 @@
           "article": "11"
         }
       ],
+      "31": [
+        {
+          "lawCode": "ZEVI",
+          "article": "5в"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "20"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "73"
+        }
+      ],
       "43": [
         {
           "lawCode": "ZUT",
@@ -2980,6 +3000,10 @@
         {
           "lawCode": "ZEVI",
           "article": "34"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "36б"
         }
       ],
       "14б": [
@@ -5286,10 +5310,6 @@
         {
           "lawCode": "ZFSAKM",
           "article": "6"
-        },
-        {
-          "lawCode": "ZFSAKM",
-          "article": "23"
         }
       ],
       "32": [
@@ -10832,6 +10852,10 @@
         {
           "lawCode": "ZDDS",
           "article": "193"
+        },
+        {
+          "lawCode": "ZEVI",
+          "article": "36а"
         }
       ],
       "35": [
@@ -12348,6 +12372,10 @@
         {
           "lawCode": "ZOP",
           "article": "237б"
+        },
+        {
+          "lawCode": "ZFSAKM",
+          "article": "16"
         }
       ],
       "13": [
@@ -14187,6 +14215,12 @@
         }
       ],
       "427": [
+        {
+          "lawCode": "ZZJ",
+          "article": "62"
+        }
+      ],
+      "420б": [
         {
           "lawCode": "ZZJ",
           "article": "62"
@@ -16712,6 +16746,14 @@
         {
           "lawCode": "ZQRB",
           "article": "24"
+        }
+      ]
+    },
+    "ZOIK": {
+      "5": [
+        {
+          "lawCode": "ZQAV",
+          "article": "10а"
         }
       ]
     },
