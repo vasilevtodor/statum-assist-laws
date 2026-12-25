@@ -1,0 +1,108 @@
+{
+  "number": 115,
+  "year": 2026,
+  "publishedAt": "2026-12-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "248406",
+      "title": "Закон за бюджета на Националната здравноосигурителна каса за 2027 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248406",
+      "textSha256": "359fe3b7a060e2fb10eabd7138f74c63e40cb11c0c2fea6bdfba30fef4199379",
+      "path": "materials/248406.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248405",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2027 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248405",
+      "textSha256": "c89ec70bdb53dd03026c36ccb885c73a02fd2e3990d8e1d789ab6b7715d39d38",
+      "path": "materials/248405.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248496",
+      "title": "Закон за държавния бюджет на Република България за 2027 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248496",
+      "textSha256": "cb2bb3c98d4036358363efba59c4b4d832947bd74750d1f2c4b619c18f894728",
+      "path": "materials/248496.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248404",
+      "title": "Закон за изменение и допълнение на Закона за хазарта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248404",
+      "textSha256": "883bfa8d048a61d6541bc5d03a06ef74a788125e48e217f313b8ff7b18c2af21",
+      "path": "materials/248404.md",
+      "targetLawCodes": [
+        "ZH",
+        "ZKPO",
+        "ZOPB"
+      ]
+    },
+    {
+      "idMat": "248541",
+      "title": "Решение за предсрочно прекратяване на мандата на генералния директор на Българската телеграфна агенция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248541",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248643",
+      "title": "Указ № 368 за награждаване на акад. Олег Кръстев Мушкаров с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248643",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248597",
+      "title": "Постановление № 353 от 17 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248597",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248598",
+      "title": "Постановление № 354 от 17 декември 2026 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерския съвет за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248598",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248599",
+      "title": "Постановление № 355 от 17 декември 2026 г. за приемане на Наредба за реда, начина и сроковете за подаване на годишни отчети за дейността, консолидирани годишни отчети за дейността, годишни финансови отчети, консолидирани годишни финансови отчети и други актове, подлежащи на обявяване в търговския регистър и регистъра на юридическите лица с нестопанска цел съгласно изискванията на Закона за счетоводството",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248474",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-344 от 2014 г. за назначаване на държавна служба в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248445",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2017 г. за реда за установяване концентрацията на алкохол в кръвта и/или употребата на наркотични вещества или техни аналози",
+      "issuer": "Министерство на здравеопазването, Министерство на вътрешните работи, Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248445",
+      "targetLawCodes": []
+    }
+  ]
+}
