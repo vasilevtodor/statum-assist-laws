@@ -25,7 +25,11 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111584",
       "textSha256": "245c49be4478fcbc1418d1b4edd9de53b2b2388577f72c377c20bdd595c82526",
       "path": "materials/111584.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "APK",
+        "NK",
+        "NK2"
+      ]
     },
     {
       "idMat": "111585",
@@ -92,7 +96,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=111589",
       "textSha256": "03688147d8dc6b79e92c3503cf38b440c6c8a29dc33465c47811bc58814fbf04",
       "path": "materials/111589.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "GPK"
+      ]
     },
     {
       "idMat": "111590",

@@ -35,7 +35,8 @@
       "textSha256": "f0a7a02870940e96e3274972cd409cb396a3914c50afca049b27f5958190b50e",
       "path": "materials/10764.md",
       "targetLawCodes": [
-        "ZS2"
+        "ZS2",
+        "DPK"
       ]
     },
     {

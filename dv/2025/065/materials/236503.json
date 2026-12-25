@@ -7,6 +7,8 @@
   "textSha256": "e3e75d95e4d174dc3c5dfe2080f5ac7dbddf85f41d435b65a0396195ee43c0d5",
   "path": "materials/236503.md",
   "targetLawCodes": [
+    "NK",
+    "NK2",
     "ZNAP"
   ]
 }

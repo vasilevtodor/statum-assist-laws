@@ -12,7 +12,10 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=155923",
       "textSha256": "76f826b8ca02cf8a7ce255679de2dfd78d87876b3305ea1ff048400648dded6d",
       "path": "materials/155923.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "APK",
+        "GPK"
+      ]
     },
     {
       "idMat": "155953",

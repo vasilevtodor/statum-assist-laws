@@ -23,7 +23,9 @@
       "textSha256": "fa2cf488d0fab5c468107d699da145357fdb83d2db1d8aa6fa77127e31aad9e8",
       "path": "materials/93360.md",
       "targetLawCodes": [
-        "ZES"
+        "ZES",
+        "NK",
+        "NK2"
       ]
     },
     {

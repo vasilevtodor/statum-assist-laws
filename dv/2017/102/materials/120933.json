@@ -8,6 +8,8 @@
   "path": "materials/120933.md",
   "targetLawCodes": [
     "KT",
+    "GPK",
+    "TZ",
     "ZGVRSN",
     "ZOP"
   ]

@@ -7,6 +7,7 @@
   "textSha256": "5661e357f4d7d2b891c4cad6a2e3f2b9f5a846c5ab25cc9de5181ba316725435",
   "path": "materials/5259.md",
   "targetLawCodes": [
+    "GPK",
     "ZK2",
     "ZZD"
   ]

@@ -6,5 +6,7 @@
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25670",
   "textSha256": "05e59e3f59a3334ac24d2b25ab1eb948cf4068704316eeb9ff6a53b9c734ac94",
   "path": "materials/25670.md",
-  "targetLawCodes": []
+  "targetLawCodes": [
+    "TZ"
+  ]
 }

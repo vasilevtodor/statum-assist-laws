@@ -63,7 +63,9 @@
       "issuer": "Народно събрание",
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
+      "targetLawCodes": [
+        "NK"
+      ],
       "textSha256": "dd6582470db3787fc385cdca437f0e27df8225c09a29ba580bfc3f7d73d62d3d",
       "path": "materials/99199815305.md"
     }
