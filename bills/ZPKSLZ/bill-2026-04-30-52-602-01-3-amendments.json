@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-25T14:25:32.078Z",
+    "validatedAt": "2026-12-25T16:15:13.601Z",
     "totalOperations": 211,
     "appliedOperations": 209,
     "skippedOperations": [
@@ -7219,8 +7219,8 @@
       "quotes": [
         "Комисията за противодействие на корупцията"
       ],
-      "beforeHash": "abb56119fb30b73c7dd76d299eb0c507891554b65747272c17cb10f4d92af90f",
-      "afterHash": "d16b5d93431a3c87769e2a8adfa631507efc884040973f640f776352dabf455a",
+      "beforeHash": "9d12b40205e29de06c14e8327d0b72726d5e7d75610874ca720fdc24dc3a0cd2",
+      "afterHash": "663a951d21d91ea32c7b88858ab588e8af1dd1628863dd664f36bbfb28541621",
       "matchCount": 1,
       "display": {
         "contextBefore": [
