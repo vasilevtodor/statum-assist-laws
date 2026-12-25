@@ -14,20 +14,20 @@
     {
       "date": "2003-10-03",
       "path": "versions/2003-10-03.md",
+      "diff_from_prev": "diffs/2002-09-28_to_2003-10-03.diff",
       "published": "2003-09-30",
       "issues": [
         "86/2003"
-      ],
-      "diff_from_prev": "diffs/2002-09-28_to_2003-10-03.diff"
+      ]
     },
     {
       "date": "2005-01-01",
       "path": "versions/2005-01-01.md",
+      "diff_from_prev": "diffs/2003-10-03_to_2005-01-01.diff",
       "published": "2004-08-10",
       "issues": [
         "70/2004"
-      ],
-      "diff_from_prev": "diffs/2003-10-03_to_2005-01-01.diff"
+      ]
     },
     {
       "date": "2005-09-30",
