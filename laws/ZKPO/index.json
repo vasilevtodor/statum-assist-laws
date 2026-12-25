@@ -597,7 +597,18 @@
       "path": "versions/2027-01-01.md",
       "diff_from_prev": "diffs/2026-06-16_to_2027-01-01.diff",
       "dv_issue": "бр. 110 от 2026-12-08",
-      "date_basis": "in_force"
+      "date_basis": "in_force",
+      "amendment_id": "167629",
+      "state_gazette": "ДВ, бр. 110 от 2026 г.",
+      "bill_url": "https://www.parliament.bg/bg/bills/ID/167629"
+    }
+  ],
+  "amendments": [
+    {
+      "id": "167629",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "date": "2026-11-26",
+      "bill_url": "https://www.parliament.bg/bg/bills/ID/167629"
     }
   ]
 }
