@@ -9,12 +9,82 @@
   "source_id": "9968",
   "retrieved": "2026-12-13",
   "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
-  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 28 redactions listed by Апис, 18 converted. History is partial: the earliest redaction available is of 1997-01-10, the act was promulgated in ДВ бр. 13 of 1958-02-14.",
+  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 28 redactions listed by Апис, 28 converted.",
   "gazette_history": "Обн., Изв., бр. 13 от 14.02.1958 г., изм., бр. 11 от 7.02.1961 г., ДВ, бр. 35 от 3.05.1966 г., бр. 30 от 15.04.1969 г., бр. 89 от 15.11.1974 г., бр. 53 от 11.07.1975 г., попр., бр. 55 от 18.07.1975 г., изм., бр. 63 от 14.09.1976 г., бр. 36 от 8.05.1979 г., бр. 75 от 30.09.1988 г., изм. и доп., бр. 110 от 30.12.1996 г., попр., бр. 3 от 10.01.1997 г., изм., бр. 69 от 3.08.1999 г., в сила от 3.08.1999 г., изм. и доп., бр. 66 от 30.07.2004 г., бр. 96 от 29.10.2004 г., в сила от 30.11.2004 г., изм., бр. 28 от 1.04.2005 г., в сила от 1.04.2005 г., бр. 94 от 25.11.2005 г., в сила от 25.11.2005 г., бр. 103 от 23.12.2005 г., бр. 25 от 3.04.2009 г., в сила от 1.06.2009 г., бр. 47 от 23.06.2009 г., в сила от 1.10.2009 г., бр. 74 от 15.09.2009 г., в сила от 15.09.2009 г., бр. 50 от 2.07.2010 г., доп., бр. 82 от 26.10.2012 г., изм., бр. 15 от 15.02.2013 г., в сила от 1.01.2014 г., бр. 68 от 2.08.2013 г., в сила от 2.08.2013 г., бр. 59 от 29.07.2016 г., в сила от 1.08.2016 г., бр. 24 от 22.03.2019 г., в сила от 1.07.2020 г. - изм., бр. 101 от 27.12.2019 г.",
   "history": [
     {
+      "date": "1958-02-14",
+      "path": "versions/1958-02-14.md",
+      "dv_issue": "бр. 13 от 1958-02-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1961-02-07",
+      "path": "versions/1961-02-07.md",
+      "diff_from_prev": "diffs/1958-02-14_to_1961-02-07.diff",
+      "dv_issue": "бр. 11 от 1961-02-07",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1966-05-03",
+      "path": "versions/1966-05-03.md",
+      "diff_from_prev": "diffs/1961-02-07_to_1966-05-03.diff",
+      "dv_issue": "бр. 35 от 1966-05-03",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1969-04-15",
+      "path": "versions/1969-04-15.md",
+      "diff_from_prev": "diffs/1966-05-03_to_1969-04-15.diff",
+      "dv_issue": "бр. 30 от 1969-04-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1974-11-15",
+      "path": "versions/1974-11-15.md",
+      "diff_from_prev": "diffs/1969-04-15_to_1974-11-15.diff",
+      "dv_issue": "бр. 89 от 1974-11-15",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1975-07-11",
+      "path": "versions/1975-07-11.md",
+      "diff_from_prev": "diffs/1974-11-15_to_1975-07-11.diff",
+      "dv_issue": "бр. 53 от 1975-07-11",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1975-07-18",
+      "path": "versions/1975-07-18.md",
+      "diff_from_prev": "diffs/1975-07-11_to_1975-07-18.diff",
+      "dv_issue": "бр. 55 от 1975-07-18",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1976-09-14",
+      "path": "versions/1976-09-14.md",
+      "diff_from_prev": "diffs/1975-07-18_to_1976-09-14.diff",
+      "dv_issue": "бр. 63 от 1976-09-14",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1979-05-08",
+      "path": "versions/1979-05-08.md",
+      "diff_from_prev": "diffs/1976-09-14_to_1979-05-08.diff",
+      "dv_issue": "бр. 36 от 1979-05-08",
+      "date_basis": "dv_issue"
+    },
+    {
+      "date": "1988-09-30",
+      "path": "versions/1988-09-30.md",
+      "diff_from_prev": "diffs/1979-05-08_to_1988-09-30.diff",
+      "dv_issue": "бр. 75 от 1988-09-30",
+      "date_basis": "dv_issue"
+    },
+    {
       "date": "1997-01-10",
       "path": "versions/1997-01-10.md",
+      "diff_from_prev": "diffs/1988-09-30_to_1997-01-10.diff",
       "dv_issue": "бр. 3 от 1997-01-10",
       "date_basis": "dv_issue"
     },
