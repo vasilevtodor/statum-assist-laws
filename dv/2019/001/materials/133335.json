@@ -7,6 +7,7 @@
   "textSha256": "e5c38aff6ec9d67fe60dd5f461b76e2ea8d95ba01e0d24c0b98a5ff187063b62",
   "path": "materials/133335.md",
   "targetLawCodes": [
-    "ZKN"
+    "ZKN",
+    "NK"
   ]
 }

@@ -1,0 +1,226 @@
+{
+  "number": 110,
+  "year": 2026,
+  "publishedAt": "2026-12-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "247995",
+      "title": "Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247995",
+      "textSha256": "7991276beceafc0d37593ee20d71ba6240339cd1c93322d14d3ed559df17b6ca",
+      "path": "materials/247995.md",
+      "targetLawCodes": [
+        "ZDDFL"
+      ]
+    },
+    {
+      "idMat": "248012",
+      "title": "Закон за изменение и допълнение на Закона за корпоративното подоходно облагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248012",
+      "textSha256": "20c66c020ab1310082cb392dad220b539c574cd08836f29b67169b21039939d0",
+      "path": "materials/248012.md",
+      "targetLawCodes": [
+        "ZKPO",
+        "ZDDFL",
+        "DPK"
+      ]
+    },
+    {
+      "idMat": "248034",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248034",
+      "textSha256": "f727eaf8a26286bf3bed28fead6844f2da04a500f89dea55499f2833bf33adcf",
+      "path": "materials/248034.md",
+      "targetLawCodes": [
+        "ZMDT",
+        "ZKPO"
+      ]
+    },
+    {
+      "idMat": "248035",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248035",
+      "textSha256": "1e84341cc3d795b87f980ba36eabc69297c7c17434ae8700a02b0b776c19603c",
+      "path": "materials/248035.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZDP"
+      ]
+    },
+    {
+      "idMat": "248036",
+      "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248036",
+      "textSha256": "fe7899db0848b1c005205ef909f8fffd534e588b162cc1d4474c3ff8229a95ce",
+      "path": "materials/248036.md",
+      "targetLawCodes": [
+        "ZDDS",
+        "DPK",
+        "ZNFOIS"
+      ]
+    },
+    {
+      "idMat": "248226",
+      "title": "Решение за приемане на Проект за инвестиционен разход „Придобиване на системи за откриване и противодействие на безпилотни летателни апарати“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248225",
+      "title": "Решение за приемане на Проект за инвестиционен разход „Развитие на способности за транспортно осигуряване на въоръжените сили“",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248225",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248184",
+      "title": "Постановление № 287 от 3 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248184",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248185",
+      "title": "Постановление № 288 от 3 декември 2026 г. за одобряване на допълнителен трансфер по бюджета на Столичната община за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248185",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248186",
+      "title": "Постановление № 289 от 3 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248186",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248187",
+      "title": "Постановление № 290 от 3 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248187",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248188",
+      "title": "Постановление № 291 от 3 декември 2026 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2026 г. за компенсиране на извършените от родителите разходи за периода от 15 септември до 31 октомври 2026 г. за отглеждането и обучението на децата, които не са приети в държавни или в общински детски градини или училища поради липса на свободни места",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248189",
+      "title": "Постановление № 292 от 3 декември 2026 г. за одобряване на промени по бюджета на Министерството на здравеопазването за 2026 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248189",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248190",
+      "title": "Постановление № 293 от 3 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на регионалното развитие и благоустройството за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248190",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248191",
+      "title": "Постановление № 294 от 3 декември 2026 г. за изменение и допълнение на Класификатора на длъжностите на военнослужещите в Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия, приет с Постановление № 309 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248191",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248192",
+      "title": "Постановление № 295 от 3 декември 2026 г. за изменение на Устройствения правилник на Държавна агенция „Технически операции“, приет с Постановление № 247 на Министерския съвет от 2013 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248192",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248232",
+      "title": "Постановление № 296 от 4 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на вътрешните работи за 2026 г. за изплащане на минимални диференцирани размери на паричните средства за физическа активност, физическо възпитание, спорт и спортно-туристическа дейност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248232",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248233",
+      "title": "Постановление № 297 от 4 декември 2026 г. за одобряване на промени по бюджета на Министерството на регионалното развитие и благоустройството за 2026 г. във връзка с увеличаване капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248233",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248234",
+      "title": "Постановление № 298 от 4 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта и съобщенията за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248234",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248235",
+      "title": "Постановление № 299 от 4 декември 2026 г. за одобряване на допълнителни разходи по бюджета на Държавна агенция „Национална сигурност“ за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248235",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248236",
+      "title": "Постановление № 300 от 4 декември 2026 г. за изменение и допълнение на Постановление № 240 на Министерския съвет от 2019 г. за създаване на Национален координационен механизъм за върховенство на правото и на Съвет за неговото прилагане",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248236",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248237",
+      "title": "Решение № 925 от 4 декември 2026 г. за определяне на дните за религиозни празници на вероизповеданията, различни от източноправославното, през 2027 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248237",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248062",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-311 от 2014 г. за реда за прекратяване на служебното правоотношение на държавните служители в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248062",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "248149",
+      "title": "Наредба № 59 от 30 ноември 2026 г. за придобиване на квалификация по професията „Помощник-учител“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248149",
+      "targetLawCodes": []
+    }
+  ]
+}

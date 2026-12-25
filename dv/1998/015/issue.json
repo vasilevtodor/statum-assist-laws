@@ -45,17 +45,17 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "974450e91f3d5e065eb87fb9c5f73b8be853ce2c96a30ac6c58ca67d2e5a4722",
+      "textSha256": "6569d6b9102a50371e175f5d2db72af61e343b7b6139602ad0d9bcc26bc902ac",
       "path": "materials/99199801505.md"
     },
     {
       "idMat": "99199801506",
-      "title": "Закон за ратифициране на Протокола за ограничаване на емисиите от летливи органични съединения или техните трансгранични потоци към Конвенцията за трансгранично замърсяване на въздуха на далечни разстояния от 13 ноември 1979 г.",
+      "title": "Закон за ратифициране на Протокола за ограничаване на емисиите от летливи органични съединения или техните трансгранични потоци към Конвенцията за трансгранично замърсяване на въздуха на далечни разстояния",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "32d1f3600ab3adaf194c9bd95b6b5f3953bc181e76000c39fd2cb23370fe01e4",
+      "textSha256": "4a6c3df19b74430f7c5ec18dc9b6a2b90456feccdbd03a97557466f14d8abbc7",
       "path": "materials/99199801506.md"
     },
     {
@@ -73,6 +73,16 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "99199801509",
+      "title": "Закон за ратифициране на Споразумението между правителството на Република България и правителството на Република Турция за оперативно уведомяване при ядрена авария и за обмен на информация за ядрени съоръжения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1a945efc3bea57bc77c5054772e80b9f5797fde3fb1d90fa2d95b2d35d3edeff",
+      "path": "materials/99199801509.md"
     }
   ]
 }

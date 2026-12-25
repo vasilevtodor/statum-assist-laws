@@ -150,5 +150,9 @@
   {
     "date": "2026-08-07",
     "reason": "Rebuilt: in the provisions of another act kept as text, the quotation that opens a created letter is printed like the others there, not as „,,“."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Rebuilt: a unit an act writes anew is noted as the act says: „изм.“ for „… се изменя така“, „изм. и доп.“ for „… се изменя и допълва така“, not by the words it added or took out."
   }
 ]

@@ -1,0 +1,30 @@
+{
+  "number": 101,
+  "year": 2001,
+  "publishedAt": "2001-11-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200110101",
+      "title": "Закон за изменение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "NK"
+      ],
+      "textSha256": "69e81c3cf10f69d75a71b20778d8431bcb9819021184f8ac9c440c1b13a423a1",
+      "path": "materials/99200110101.md"
+    },
+    {
+      "idMat": "99200110102",
+      "title": "Закон за независимия финансов одит",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a1ac49cce391efdac71d57ed1a8de404983c869f98ccc83c0971c018ef496801",
+      "path": "materials/99200110102.md"
+    }
+  ]
+}

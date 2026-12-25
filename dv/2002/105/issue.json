@@ -3,5 +3,19 @@
   "year": 2002,
   "publishedAt": "2002-11-08",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200210501",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "GPK",
+        "KT"
+      ],
+      "textSha256": "2b5f66ea25588271acec6555cbcbfc59cd81ffb4837489b66838cf4f60510734",
+      "path": "materials/99200210501.md"
+    }
+  ]
 }

@@ -1,0 +1,12 @@
+{
+  "idMat": "99200102802",
+  "title": "Закон за изменение и допълнение на Закона за гражданската регистрация (ДВ, бр. 67 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZGR"
+  ],
+  "textSha256": "9152e239948fa43d84ec56088f2c115591c64a9fbaafece66f3db814ac08c706",
+  "path": "materials/99200102802.md"
+}

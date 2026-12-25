@@ -14,7 +14,7 @@
         "ZAURB",
         "ZMSMA"
       ],
-      "textSha256": "973934dedca177206974eda6befc4b8837c66e496f2d4e4ceac8d96e7ebd3d3b",
+      "textSha256": "f5862583a199c31b2dead9d77f6c0996a2ffe37a73763e8f1364e08a329a703d",
       "path": "materials/99199815401.md"
     },
     {
@@ -24,18 +24,16 @@
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "2f9b3b4a95c0ddc0877076814e5723b5ac156d7bae6f8f215fa9ba089a5a9dcf",
+      "textSha256": "679940f31650459280711274d9d6e8a58950389c3e97bdd715e1398951f0dbeb",
       "path": "materials/99199815402.md"
     },
     {
       "idMat": "99199815403",
-      "title": "Закон за изменение и допълнение на Закона за устройството на държавния бюджет",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Федерална република Германия за финансово сътрудничество (1998 г.)",
       "issuer": "Народно събрание",
-      "kind": "amending-law",
+      "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
-      "textSha256": "2f9b3b4a95c0ddc0877076814e5723b5ac156d7bae6f8f215fa9ba089a5a9dcf",
-      "path": "materials/99199815403.md"
+      "targetLawCodes": []
     },
     {
       "idMat": "99199815404",
@@ -47,11 +45,13 @@
     },
     {
       "idMat": "99199815405",
-      "title": "Закон за ратифициране на споразумението между правителството на Република България и правителството на Съединените американски щати за икономическа, техническа и съответна друга помощ",
+      "title": "Закон за ретифициране на Споразумението за техническо и финансово сътрудничество между правителството на република България и правителството на Кралство Нидерландия",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "a1dbf674ada288000b463b7b320cce548284507e75716aa898177840f758635a",
+      "path": "materials/99199815405.md"
     }
   ]
 }

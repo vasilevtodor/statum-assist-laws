@@ -13,6 +13,7 @@
       "textSha256": "05d52507db7ccc68331be5757771072a3235f48efd9e83aaf5eff3fc5bd21f5e",
       "path": "materials/116448.md",
       "targetLawCodes": [
+        "DPK",
         "ZDDFL",
         "ZKI",
         "KZ",
@@ -50,12 +51,15 @@
       "textSha256": "fc207a78410cc15460383bd418188fce6b4ca3f0ecbb58c1e77360a8586fb24b",
       "path": "materials/116789.md",
       "targetLawCodes": [
+        "NK2",
+        "APK",
         "ZANN",
         "ZSRS",
         "ZINZPS",
         "ZSV",
         "ZPFKPP",
-        "ZPP2"
+        "ZPP2",
+        "GPK"
       ]
     },
     {

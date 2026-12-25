@@ -22,7 +22,9 @@
       "issuer": "Народно събрание",
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
+      "targetLawCodes": [
+        "TZ"
+      ],
       "textSha256": "5245ce7d33f08791adab927ca08b3c74755a7db27a11d5844409e66321715c8a",
       "path": "materials/99199909002.md"
     },
@@ -62,14 +64,12 @@
     },
     {
       "idMat": "99199909006",
-      "title": "Закон за изменение на Закона за народните читалища",
+      "title": "Закон за отменяне на Закона за откриване на извънбюджетна сметка на Бюрото за обслужване на дипломатическия корпус",
       "issuer": "Народно събрание",
-      "kind": "amending-law",
+      "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [
-        "ZNQ"
-      ],
-      "textSha256": "2b9ea00d0f7d7f216209dc137c55760d4d535da04a73a2c36b60661cb89ec98c",
+      "targetLawCodes": [],
+      "textSha256": "792608120eb90100a154e5a574489f76222731ae58a62cb3d4becba6fc3c3a75",
       "path": "materials/99199909006.md"
     },
     {
@@ -81,7 +81,7 @@
       "targetLawCodes": [
         "ZNQ"
       ],
-      "textSha256": "2b9ea00d0f7d7f216209dc137c55760d4d535da04a73a2c36b60661cb89ec98c",
+      "textSha256": "eb99f700488311aa77e1ae9649e52b4b3b130cd16cd4cee23ae8a82c262abfc4",
       "path": "materials/99199909007.md"
     },
     {
@@ -91,7 +91,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "51717a6a2d9a1ccffb8cbbcda257d894d53534433eee7e510d6588aa30e0d4e1",
+      "textSha256": "a2237810e44a730de19b5a7bef5099e9c322ac7cd26179b585b26f4e13043dbc",
       "path": "materials/99199909008.md"
     },
     {

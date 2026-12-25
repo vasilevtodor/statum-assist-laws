@@ -27,6 +27,7 @@
       "textSha256": "e48a1684fe5d98aacf88f804aa29d924e6b97e12659e934fbbc2b5a625d9af37",
       "path": "materials/140265.md",
       "targetLawCodes": [
+        "DPK",
         "ZVOPS",
         "ZKPO"
       ]

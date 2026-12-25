@@ -1,57 +1,60 @@
 {
   "law_code": "ZSKI",
   "law_title": "Закон за сделките с компенсаторни инструменти",
-  "aliases": [
-    "ЗСКИ",
-    "Закон за сделките с компенсаторни инструменти"
-  ],
-  "source": "apis-consolidated",
-  "source_id": "9157",
-  "retrieved": "2026-12-15",
-  "date_basis": "Each version is dated by the entry into force printed for its State Gazette issue in the act's promulgation line when that keeps the redactions in order; otherwise by the date of the issue. See date_basis per version.",
-  "history_note": "Built from the publisher Апис's consolidated redactions, not by replaying State Gazette issues. 6 redactions listed by Апис, 6 converted.",
-  "gazette_history": "Обн., ДВ, бр. 47 от 10.05.2002 г., в сила от 11.06.2002 г., изм. и доп., бр. 71 от 12.08.2003 г., изм., бр. 52 от 29.06.2007 г., в сила от 1.11.2007 г., доп., бр. 18 от 5.03.2010 г., в сила от 5.03.2010 г., изм., бр. 61 от 11.08.2015 г., бр. 79 от 8.10.2019 г.",
+  "aliases": [],
   "history": [
     {
-      "date": "2002-06-11",
-      "path": "versions/2002-06-11.md",
-      "dv_issue": "бр. 47 от 2002-05-10",
-      "date_basis": "in_force"
+      "date": "2002-06-10",
+      "path": "versions/2002-06-10.md",
+      "published": "2002-05-10",
+      "issues": [
+        "47/2002"
+      ]
     },
     {
-      "date": "2003-08-12",
-      "path": "versions/2003-08-12.md",
-      "diff_from_prev": "diffs/2002-06-11_to_2003-08-12.diff",
-      "dv_issue": "бр. 71 от 2003-08-12",
-      "date_basis": "dv_issue"
+      "date": "2003-08-15",
+      "path": "versions/2003-08-15.md",
+      "published": "2003-08-12",
+      "issues": [
+        "71/2003"
+      ],
+      "diff_from_prev": "diffs/2002-06-10_to_2003-08-15.diff"
     },
     {
       "date": "2007-11-01",
       "path": "versions/2007-11-01.md",
-      "diff_from_prev": "diffs/2003-08-12_to_2007-11-01.diff",
-      "dv_issue": "бр. 52 от 2007-06-29",
-      "date_basis": "in_force"
+      "published": "2007-06-29",
+      "issues": [
+        "52/2007"
+      ],
+      "diff_from_prev": "diffs/2003-08-15_to_2007-11-01.diff"
     },
     {
       "date": "2010-03-05",
       "path": "versions/2010-03-05.md",
-      "diff_from_prev": "diffs/2007-11-01_to_2010-03-05.diff",
-      "dv_issue": "бр. 18 от 2010-03-05",
-      "date_basis": "in_force"
+      "published": "2010-03-05",
+      "issues": [
+        "18/2010"
+      ],
+      "diff_from_prev": "diffs/2007-11-01_to_2010-03-05.diff"
     },
     {
-      "date": "2015-08-11",
-      "path": "versions/2015-08-11.md",
-      "diff_from_prev": "diffs/2010-03-05_to_2015-08-11.diff",
-      "dv_issue": "бр. 61 от 2015-08-11",
-      "date_basis": "dv_issue"
+      "date": "2015-08-14",
+      "path": "versions/2015-08-14.md",
+      "published": "2015-08-11",
+      "issues": [
+        "61/2015"
+      ],
+      "diff_from_prev": "diffs/2010-03-05_to_2015-08-14.diff"
     },
     {
-      "date": "2019-10-08",
-      "path": "versions/2019-10-08.md",
-      "diff_from_prev": "diffs/2015-08-11_to_2019-10-08.diff",
-      "dv_issue": "бр. 79 от 2019-10-08",
-      "date_basis": "dv_issue"
+      "date": "2019-10-11",
+      "path": "versions/2019-10-11.md",
+      "published": "2019-10-08",
+      "issues": [
+        "79/2019"
+      ],
+      "diff_from_prev": "diffs/2015-08-14_to_2019-10-11.diff"
     }
   ]
 }

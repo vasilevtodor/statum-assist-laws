@@ -11,7 +11,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "4000fca163b4d7583971512221b7d41ec6d171c789c7f2e3a8f97039e2edc9e3",
+      "textSha256": "05914da408ff3ddf4426b3932d2d47d47e8259c8fd5175d40043ff3f306d8315",
       "path": "materials/99199908801.md"
     },
     {
@@ -21,7 +21,7 @@
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "8a9654415f5f3e5cf61c4b1c773f82050a721c6146437c3d2eec24d07a67a92d",
+      "textSha256": "eb3c077607137d8adfe8c4eaf71be8d1ec1b9d4ba77728aa7090ef45c9eff29c",
       "path": "materials/99199908802.md"
     },
     {
@@ -31,6 +31,18 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "99199908804",
+      "title": "Закон за допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZLZ"
+      ],
+      "textSha256": "3cb39a27a384427b585f2416f101f9dbe621728c7daece228f566d51ff4346cc",
+      "path": "materials/99199908804.md"
     }
   ]
 }

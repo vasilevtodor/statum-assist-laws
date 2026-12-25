@@ -3,5 +3,18 @@
   "year": 1996,
   "publishedAt": "1996-01-05",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199600201",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT"
+      ],
+      "textSha256": "c430139afb94e9b0bb3484367691a81134fd95a80d3129065fe3f4705cd512b8",
+      "path": "materials/99199600201.md"
+    }
+  ]
 }

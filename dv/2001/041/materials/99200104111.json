@@ -1,10 +1,12 @@
 {
   "idMat": "99200104111",
-  "title": "Закон за изменение и допълнение на Закона за лекарствата и аптеките в хуманната медицина",
+  "title": "Закон за допълнение на Закона за здравното осигуряване",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [],
-  "textSha256": "0e097779577012379b55df6edb4e9d12be396804f95a5d588952054ba587bbf4",
+  "targetLawCodes": [
+    "ZZO"
+  ],
+  "textSha256": "f1627de3656061fd2b2afb0335938bf49bca2214673c1ab0c410929b4078f87d",
   "path": "materials/99200104111.md"
 }

@@ -3,5 +3,16 @@
   "year": 1996,
   "publishedAt": "1996-02-09",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199601201",
+      "title": "Закон за държавния финансов контрол",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "716c9c1ef2ba020364f3da93706d223a34ccc169880e3d1506074cbef839afd9",
+      "path": "materials/99199601201.md"
+    }
+  ]
 }

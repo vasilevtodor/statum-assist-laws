@@ -6,5 +6,8 @@
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108266",
   "textSha256": "34f1f5b52642d86ebe4fef36cbd6c23af6457361ce18e802d2bd4692bce44c1e",
   "path": "materials/108266.md",
-  "targetLawCodes": []
+  "targetLawCodes": [
+    "TZ",
+    "GPK"
+  ]
 }

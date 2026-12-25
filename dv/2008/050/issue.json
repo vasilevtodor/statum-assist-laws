@@ -23,7 +23,8 @@
       "textSha256": "eb5a1d2df90e1bb3fd892be4ff29e6d53e635e551fb4f217aeec67e00912c44b",
       "path": "materials/5257.md",
       "targetLawCodes": [
-        "ZS3"
+        "ZS3",
+        "TZ"
       ]
     },
     {
@@ -45,6 +46,7 @@
       "textSha256": "5661e357f4d7d2b891c4cad6a2e3f2b9f5a846c5ab25cc9de5181ba316725435",
       "path": "materials/5259.md",
       "targetLawCodes": [
+        "GPK",
         "ZK2",
         "ZZD"
       ]

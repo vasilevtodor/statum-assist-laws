@@ -34,6 +34,7 @@
       "path": "materials/1460.md",
       "targetLawCodes": [
         "ZDS2",
+        "GPK",
         "ZS"
       ]
     },

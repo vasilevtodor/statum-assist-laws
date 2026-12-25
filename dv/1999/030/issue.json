@@ -38,23 +38,31 @@
     },
     {
       "idMat": "99199903005",
+      "title": "Закон за ратифициране на Договора между правителството на Република България и правителството на Република Куба за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199903006",
       "title": "Закон за ратифициране на Конвенцията за сътрудничество при опазване и устойчиво използване на река Дунав",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "1c5d991fad31c01b1eb72f109c7b8d9fee35ab8da88732aac3dae72c11d67f7f",
-      "path": "materials/99199903005.md"
+      "textSha256": "c4f5e4e61fc59fe42c49cfa9dc8478ac48c0615a0e765913228639d06b74226d",
+      "path": "materials/99199903006.md"
     },
     {
-      "idMat": "99199903006",
+      "idMat": "99199903007",
       "title": "Закон за контрол върху наркотичните вещества и прекурсорите",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "511d81111ec2fdd23e10d6e38ea61dee82514de50df2b081f865f6638ea9db9c",
-      "path": "materials/99199903006.md"
+      "textSha256": "3b8602dc366cecf98b24821e51a10dbae76c9d5c47e7d134741e58501556d693",
+      "path": "materials/99199903007.md"
     }
   ]
 }

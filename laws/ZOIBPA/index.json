@@ -5,11 +5,19 @@
   "history": [
     {
       "date": "2026-02-13",
-      "path": "versions/2026-02-13.md"
+      "path": "versions/2026-02-13.md",
+      "published": "2026-02-10",
+      "issues": [
+        "16/2026"
+      ]
     },
     {
       "date": "2026-06-19",
       "path": "versions/2026-06-19.md",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ],
       "diff_from_prev": "diffs/2026-02-13_to_2026-06-19.diff"
     }
   ]

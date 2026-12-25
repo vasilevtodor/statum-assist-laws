@@ -11,7 +11,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "2a8c3949e6f41ef29c575cf1cce3747b263c5b59c72a0aa0daf3382b045cd09e",
+      "textSha256": "497202cd3a981a0ef729fc50ea30148c2c8744841f24e780a996653ee47a48e0",
       "path": "materials/99200212001.md"
     },
     {
@@ -69,7 +69,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "c83b5ceb72a0e98f41482745cab96ba98c2e011a9db75268f54584750a7e0743",
+      "textSha256": "64797cfbed203ebd895d0c9ef711b7be1478fc10c717d5e03a24b8d6fb73d274",
       "path": "materials/99200212006.md"
     },
     {
@@ -79,8 +79,32 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "5201e3436fce54a5c53e521a8fd2ac32615fb705496ba8ecf5a4f8f13eca0b23",
+      "textSha256": "18f39fc5130bbb6b351432ec1a3b8710cc06d70078d943fef50e6abdf2332b96",
       "path": "materials/99200212007.md"
+    },
+    {
+      "idMat": "99200212008",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Европейската общност и Република България за участие на Република България в програмата на Общността „Действия на Общността за насърчаване на сътрудничеството между страните членки да се борят със социалната изолация“ (2002—2006)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200212009",
+      "title": "Закон за ратифициране на Конвенцията за временен внос",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200212010",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между Европейската общност и Република България за участие на Република България в програмата на Общността „Действия на Общността за насърчаване на сътрудничеството между страните членки да се борят със социалната изолация“ (2002—2006)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
     }
   ]
 }

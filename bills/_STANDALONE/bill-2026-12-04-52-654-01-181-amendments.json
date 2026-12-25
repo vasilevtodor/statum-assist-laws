@@ -40,7 +40,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-16T09:54:33.139Z",
+    "validatedAt": "2026-12-19T13:03:12.062Z",
     "totalOperations": 5,
     "appliedOperations": 5,
     "skippedOperations": []
@@ -68,9 +68,9 @@
       "quotes": [
         "Чл. 35. (1) Младежка доброволческа дейност е доброволческа дейност по смисъла на Закона за насърчаване на доброволчеството, извършвана от младежи.\n\n(2) За младежката доброволческа дейност се прилагат разпоредбите на Закона за насърчаване на доброволчеството, доколкото в тази глава не е предвидено друго."
       ],
+      "beforeHash": "c4ffa956b856d7b70cca12fa1d5bd015cdc28cb288bfab266ad2a77833d6b790",
+      "afterHash": "35e4b32acd9f31437ef463e51b6399bb822d40de90a7f086e70b65dcdcf5083c",
       "matchCount": 1,
-      "beforeHash": "e12f831034d61d92eedfbda84549b6980e63643c1383839f80d76bdbe86b8cab",
-      "afterHash": "982529ed6c7b7ce56376732c5a996d3cc88e840146c4d6e61b10dbf7b438b343",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -98,9 +98,9 @@
       "newText": "",
       "description": "Отменя чл. 37",
       "quotes": [],
+      "beforeHash": "35e4b32acd9f31437ef463e51b6399bb822d40de90a7f086e70b65dcdcf5083c",
+      "afterHash": "ba25153421dfba29a38ab93b42ab8cb9a8d0bee540e80b1c3f778d31c222002d",
       "matchCount": 1,
-      "beforeHash": "982529ed6c7b7ce56376732c5a996d3cc88e840146c4d6e61b10dbf7b438b343",
-      "afterHash": "d8a00c9c3e5903846a7878cef4d511b213574625d33ef1fd1230254c1b8e9653",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -133,9 +133,9 @@
       "newText": "",
       "description": "Отменя чл. 38",
       "quotes": [],
+      "beforeHash": "ba25153421dfba29a38ab93b42ab8cb9a8d0bee540e80b1c3f778d31c222002d",
+      "afterHash": "f465d2effb3d1d033b36f3dee5deceef2d93077cc9efc5368fa73285c3b54e12",
       "matchCount": 1,
-      "beforeHash": "d8a00c9c3e5903846a7878cef4d511b213574625d33ef1fd1230254c1b8e9653",
-      "afterHash": "b635216811be90651c1115919e485137e5590591c4dafd783d9d9f9ea20e7799",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -162,9 +162,9 @@
       "newText": "",
       "description": "Отменя чл. 42",
       "quotes": [],
+      "beforeHash": "f465d2effb3d1d033b36f3dee5deceef2d93077cc9efc5368fa73285c3b54e12",
+      "afterHash": "47ad4401c0daa8d4dd3b7549ab42cebfeb5308b7c42016d3eec38fbe69417c65",
       "matchCount": 1,
-      "beforeHash": "b635216811be90651c1115919e485137e5590591c4dafd783d9d9f9ea20e7799",
-      "afterHash": "dbd08ce974e3aae2dcda7d2b795b998cbb6244f24be4098108ad252dbfd8ae5c",
       "display": {
         "contextBefore": [],
         "contextAfter": [
@@ -191,9 +191,9 @@
       "newText": "",
       "description": "Отменя чл. 43",
       "quotes": [],
+      "beforeHash": "47ad4401c0daa8d4dd3b7549ab42cebfeb5308b7c42016d3eec38fbe69417c65",
+      "afterHash": "e4f013053ea54355e02f1779a80afd64f4ae3757db9f06cf8c3287a8c9178df2",
       "matchCount": 1,
-      "beforeHash": "dbd08ce974e3aae2dcda7d2b795b998cbb6244f24be4098108ad252dbfd8ae5c",
-      "afterHash": "c622e76edfb8fc6202dd4ca0fa092a4cb8117d8d6da50623da26652a45f5285f",
       "display": {
         "contextBefore": [],
         "contextAfter": [
