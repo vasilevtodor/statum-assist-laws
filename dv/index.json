@@ -1,8 +1,8 @@
 {
   "lastIssue": {
-    "number": 102,
+    "number": 116,
     "year": 2026,
-    "publishedAt": "2026-11-10"
+    "publishedAt": "2026-12-23"
   },
   "issues": [
     {
@@ -9363,6 +9363,104 @@
       "publishedAt": "2026-11-10",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 14
+    },
+    {
+      "number": 103,
+      "year": 2026,
+      "publishedAt": "2026-11-13",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 20
+    },
+    {
+      "number": 104,
+      "year": 2026,
+      "publishedAt": "2026-11-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 12
+    },
+    {
+      "number": 105,
+      "year": 2026,
+      "publishedAt": "2026-11-20",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 12
+    },
+    {
+      "number": 106,
+      "year": 2026,
+      "publishedAt": "2026-11-24",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 25
+    },
+    {
+      "number": 107,
+      "year": 2026,
+      "publishedAt": "2026-11-27",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 15
+    },
+    {
+      "number": 108,
+      "year": 2026,
+      "publishedAt": "2026-12-01",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 13
+    },
+    {
+      "number": 109,
+      "year": 2026,
+      "publishedAt": "2026-12-04",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 6
+    },
+    {
+      "number": 110,
+      "year": 2026,
+      "publishedAt": "2026-12-08",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 24
+    },
+    {
+      "number": 111,
+      "year": 2026,
+      "publishedAt": "2026-12-11",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 17
+    },
+    {
+      "number": 112,
+      "year": 2026,
+      "publishedAt": "2026-12-15",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 12
+    },
+    {
+      "number": 113,
+      "year": 2026,
+      "publishedAt": "2026-12-16",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 16
+    },
+    {
+      "number": 114,
+      "year": 2026,
+      "publishedAt": "2026-12-18",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 37
+    },
+    {
+      "number": 115,
+      "year": 2026,
+      "publishedAt": "2026-12-22",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 11
+    },
+    {
+      "number": 116,
+      "year": 2026,
+      "publishedAt": "2026-12-23",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 12
     }
   ]
 }
