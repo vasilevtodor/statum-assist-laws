@@ -277,6 +277,16 @@
     "versionCount": 5
   },
   {
+    "code": "ZBLDI",
+    "bgCode": "ЗБДС",
+    "title": "Закон за българските документи за самоличност",
+    "aliases": [
+      "Zakon Za Balgarskite Lichni Dokumenti (zagl. Izm. - Dv, Br. 82 Ot 2009 G.)"
+    ],
+    "latestDate": "2025-12-09",
+    "versionCount": 74
+  },
+  {
     "code": "ZBN",
     "bgCode": "ЗБН",
     "title": "Закон за банковата несъстоятелност",
@@ -2107,6 +2117,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZQAV",
+    "bgCode": "ЗЧАВ",
+    "title": "Закон за чистотата на атмосферния въздух",
+    "aliases": [
+      "Zakon Za Chistotata Na Atmosferniya Vazduh"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 52
+  },
+  {
     "code": "ZQOD",
     "bgCode": "ЗЧОД",
     "title": "Закон за частната охранителна дейност",
@@ -2587,6 +2607,16 @@
     ],
     "latestDate": "2026-10-01",
     "versionCount": 17
+  },
+  {
+    "code": "ZVD",
+    "bgCode": "ЗВД",
+    "title": "Закон за ветеринарномедицинската дейност",
+    "aliases": [
+      "Zakon Za Veterinarnomeditsinskata Deynost"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 50
   },
   {
     "code": "ZVERB",
