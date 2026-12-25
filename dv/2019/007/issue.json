@@ -13,6 +13,8 @@
       "textSha256": "23e45a05e0ddd8cad4963af1617fb2f307699df474b13e46bd58eb79b6062ffb",
       "path": "materials/134075.md",
       "targetLawCodes": [
+        "NK",
+        "NK2",
         "ZADS",
         "ZVP",
         "ZEEZA",

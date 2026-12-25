@@ -70,6 +70,8 @@
       "textSha256": "16b9522fff7c5af72390ea899b809012c73c371ed08d5a56fcba09d3d0867238",
       "path": "materials/199800.md",
       "targetLawCodes": [
+        "VZ",
+        "NK",
         "ZMSIP",
         "ZM3",
         "ZADS"

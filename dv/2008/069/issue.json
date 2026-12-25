@@ -59,6 +59,8 @@
       "path": "materials/7316.md",
       "targetLawCodes": [
         "ZMVR",
+        "GPK",
+        "DPK",
         "KZ",
         "ZDP",
         "ZZKI",
@@ -85,7 +87,8 @@
         "ZA",
         "ZNNDI",
         "ZSV",
-        "ZQSI"
+        "ZQSI",
+        "NK2"
       ]
     },
     {

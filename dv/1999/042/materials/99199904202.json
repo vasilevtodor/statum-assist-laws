@@ -5,7 +5,8 @@
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [
-    "ZOZ"
+    "ZOZ",
+    "TZ"
   ],
   "textSha256": "1ff7338c6203bfc94e83c5a40a13779280871273fe457f515993f0e9c56747f4",
   "path": "materials/99199904202.md"

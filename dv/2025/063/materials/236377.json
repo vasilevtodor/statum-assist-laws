@@ -8,6 +8,8 @@
   "path": "materials/236377.md",
   "targetLawCodes": [
     "ZSV",
+    "GPK",
+    "DPK",
     "ZZ",
     "ZSBT"
   ]

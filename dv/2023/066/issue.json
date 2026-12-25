@@ -13,6 +13,9 @@
       "textSha256": "6157bb82644c4ef741a340798bfbb7bc062b6c26fd5c576d9237e975a86e6df0",
       "path": "materials/197682.md",
       "targetLawCodes": [
+        "TZ",
+        "GPK",
+        "DPK",
         "ZMSP",
         "ZOZ",
         "ZSV",

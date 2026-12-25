@@ -12,7 +12,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=69472",
       "textSha256": "2994b01889ec5640aded92bf53be4605f1e4f10b112d8ab584dfed91ce356c4b",
       "path": "materials/69472.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "DPK"
+      ]
     },
     {
       "idMat": "69470",
@@ -35,7 +37,8 @@
         "ZPP2",
         "ZVD",
         "ZH",
-        "ZEZ"
+        "ZEZ",
+        "SK"
       ]
     },
     {

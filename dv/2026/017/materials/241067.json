@@ -8,6 +8,9 @@
   "path": "materials/241067.md",
   "targetLawCodes": [
     "ZA",
+    "GPK",
+    "DPK",
+    "APK",
     "ZANN"
   ]
 }

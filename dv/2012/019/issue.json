@@ -12,7 +12,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61951",
       "textSha256": "01e460f5af845dfed0071064a79f16c921c2282a4bdbb82bca9190884e65647e",
       "path": "materials/61951.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "NK2"
+      ]
     },
     {
       "idMat": "61950",
@@ -23,6 +25,7 @@
       "textSha256": "2e77fee4e7fedcdcb8958b86984c66ed1ed4a0ddebc341a1d66f879016076663",
       "path": "materials/61950.md",
       "targetLawCodes": [
+        "NK",
         "ZANN"
       ]
     },

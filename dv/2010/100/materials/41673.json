@@ -8,6 +8,8 @@
   "path": "materials/41673.md",
   "targetLawCodes": [
     "ZDDS",
+    "APK",
+    "DPK",
     "KZ",
     "ZDP",
     "ZZO"

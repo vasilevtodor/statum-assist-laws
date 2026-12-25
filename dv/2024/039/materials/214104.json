@@ -7,6 +7,8 @@
   "textSha256": "a26d12fa7520af510ac721ec5f6e9e58036dcd23afa4938afcd2451e399659a1",
   "path": "materials/214104.md",
   "targetLawCodes": [
+    "NK",
+    "NK2",
     "ZANN"
   ]
 }

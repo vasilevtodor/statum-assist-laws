@@ -7,6 +7,7 @@
   "textSha256": "eb5a1d2df90e1bb3fd892be4ff29e6d53e635e551fb4f217aeec67e00912c44b",
   "path": "materials/5257.md",
   "targetLawCodes": [
-    "ZS3"
+    "ZS3",
+    "TZ"
   ]
 }

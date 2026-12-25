@@ -24,6 +24,7 @@
       "path": "materials/41424.md",
       "targetLawCodes": [
         "ZMDT",
+        "DPK",
         "ZT2"
       ]
     },
@@ -47,6 +48,7 @@
       "path": "materials/41376.md",
       "targetLawCodes": [
         "ZZ2",
+        "SK",
         "ZV3",
         "ZDP",
         "ZZD3",

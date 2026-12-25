@@ -7,6 +7,8 @@
   "textSha256": "c52eff2f7ed91df0497b55c709a41d890702529e626abc9b04c7f8d4f6d58599",
   "path": "materials/76549.md",
   "targetLawCodes": [
+    "DPK",
+    "NK2",
     "ZES",
     "ZZKI",
     "ZKNVP",

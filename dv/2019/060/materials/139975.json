@@ -8,6 +8,7 @@
   "path": "materials/139975.md",
   "targetLawCodes": [
     "ZPP",
+    "IK",
     "ZDS2",
     "ZOS"
   ]
