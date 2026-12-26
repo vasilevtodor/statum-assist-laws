@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:14:11.156Z",
+  "generatedAt": "2026-12-26T05:36:58.052Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -11746,6 +11746,10 @@
         {
           "lawCode": "ZOARAK",
           "article": "9"
+        },
+        {
+          "lawCode": "ZPU",
+          "article": "107"
         }
       ],
       "22": [
@@ -12694,6 +12698,10 @@
         {
           "lawCode": "ZMDVIP",
           "article": "24"
+        },
+        {
+          "lawCode": "ZPU",
+          "article": "15"
         }
       ],
       "36": [
@@ -12746,6 +12754,10 @@
         {
           "lawCode": "ZPFI",
           "article": "276"
+        },
+        {
+          "lawCode": "ZPU",
+          "article": "58"
         }
       ],
       "124": [
@@ -12755,6 +12767,10 @@
         }
       ],
       "125": [
+        {
+          "lawCode": "ZPU",
+          "article": "57"
+        },
         {
           "lawCode": "ZH",
           "article": "85"
