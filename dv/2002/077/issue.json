@@ -53,6 +53,22 @@
       "targetLawCodes": [],
       "textSha256": "e53f8eeb45b4d9f93acafee7cb8c1b3e6facb33555cf7e804d9ae582fcba57e1",
       "path": "materials/99200207705.md"
+    },
+    {
+      "idMat": "99200207706",
+      "title": "Закон за ратифициране на измененията и допълненията в Устава на Международната агенция по атомна енергия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200207707",
+      "title": "Закон за ратифициране на Договора между правителството на Република България и правителството на Република Судан за взаимно насърчаване и защита на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
     }
   ]
 }

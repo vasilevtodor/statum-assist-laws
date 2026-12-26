@@ -10,9 +10,9 @@
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124338",
-      "targetLawCodes": [],
       "textSha256": "8f975c9b242b64fe2b331a39ea66c21207eead2b4ce291525d96465fddf73a49",
-      "path": "materials/124338.md"
+      "path": "materials/124338.md",
+      "targetLawCodes": []
     },
     {
       "idMat": "124339",
@@ -64,9 +64,9 @@
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124343",
-      "targetLawCodes": [],
       "textSha256": "2cc20a6ef703e4d9af3a2191c0f30c433dd6fc810f83d80938191bff15f353e5",
-      "path": "materials/124343.md"
+      "path": "materials/124343.md",
+      "targetLawCodes": []
     },
     {
       "idMat": "124344",
