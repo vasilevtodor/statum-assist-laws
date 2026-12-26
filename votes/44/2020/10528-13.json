@@ -1,0 +1,90 @@
+{
+  "id": "10528-13",
+  "assembly": 44,
+  "sitting_id": 10528,
+  "event_number": 13,
+  "voted_at": "2020-12-18T11:40:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за мерките и действията по време на извънредното положение, обявено с решение на НС от 13.03.2020 г., и за преодоляване на последиците - второ гласуване - вносител Даниела Савеклиева - наименование, параграф 1, Заключителна разпоредба и параграф 2 - редакция в параграф 1",
+  "bill": {
+    "id": "163466",
+    "signature": "054-01-118",
+    "url": "https://www.parliament.bg/bg/bills/ID/163466"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 1",
+        "plenary": "§ 1"
+      },
+      {
+        "bill": "§ 2",
+        "plenary": "§ 2"
+      }
+    ]
+  },
+  "totals": {
+    "for": 77,
+    "against": 4,
+    "abstained": 3,
+    "voted": 84
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 69,
+      "against": 0,
+      "abstained": 0,
+      "voted": 69
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 4,
+      "abstained": 3,
+      "voted": 7
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 8,
+      "against": 0,
+      "abstained": 0,
+      "voted": 8
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10528",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111900gv181220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

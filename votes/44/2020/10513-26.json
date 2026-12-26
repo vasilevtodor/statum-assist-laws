@@ -1,0 +1,89 @@
+{
+  "id": "10513-26",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 26,
+  "voted_at": "2020-11-18T11:09:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за защита от шума в околната среда - второ гласуване - наименование, параграф 1",
+  "motion": "Подлагам на гласуване текста на вносителя за наименованието на Закона и текста на вносителя за § 1.",
+  "announced": "Гласували 98 народни представители: за 81, против няма, въздържали се 17. Предложението е прието.",
+  "read_text": "Уважаеми господин Председател, уважаеми колеги народни представители! „Закон за изменение и допълнение на Закона за защита от шума в околната среда“. Комисията подкрепя текста на вносителя за наименованието на Закона. Комисията подкрепя текста на вносителя за § 1.",
+  "bill": {
+    "id": "163348",
+    "signature": "002-01-45",
+    "url": "https://www.parliament.bg/bg/bills/ID/163348"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 1",
+        "plenary": "§ 1"
+      }
+    ]
+  },
+  "totals": {
+    "for": 81,
+    "against": 0,
+    "abstained": 17,
+    "voted": 98
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 70,
+      "against": 0,
+      "abstained": 0,
+      "voted": 70
+    },
+    {
+      "name": "БСП",
+      "for": 2,
+      "against": 0,
+      "abstained": 17,
+      "voted": 19
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 6,
+      "against": 0,
+      "abstained": 0,
+      "voted": 6
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

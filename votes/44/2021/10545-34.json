@@ -1,0 +1,88 @@
+{
+  "id": "10545-34",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 34,
+  "voted_at": "2021-02-18T14:00:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 108 - нов",
+  "motion": "Подлагам на гласуване създаването на нов § 108 с текст по Доклада на Комисията с приетата вече редакционна поправка.",
+  "announced": "Гласували 95 народни представители: за 70, против няма, въздържали се 25. Предложението е прието.",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 108"
+      }
+    ]
+  },
+  "totals": {
+    "for": 70,
+    "against": 0,
+    "abstained": 25,
+    "voted": 95
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 63,
+      "against": 0,
+      "abstained": 0,
+      "voted": 63
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 0,
+      "abstained": 25,
+      "voted": 25
+    },
+    {
+      "name": "ДПС",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 5,
+      "against": 0,
+      "abstained": 0,
+      "voted": 5
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

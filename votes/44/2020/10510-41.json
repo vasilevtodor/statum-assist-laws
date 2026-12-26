@@ -1,0 +1,112 @@
+{
+  "id": "10510-41",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 41,
+  "voted_at": "2020-11-12T13:35:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф 10 (става праграф 20), параграф 21 до параграф 26 - нови",
+  "motion": "подлагам на гласуване следните текстове: редакцията, предложена от Комисията за текста на § 10, който става § 20; предложението на Комисията за създаване на нов § 21 с текст по Доклада на Комисията; предложението на Комисията за създаване на нов § 22 с текст по Доклада на Комисията; предложение за създаване на нов § 23 с текст по Доклада на Комисията; предложение за създаване на нов § 24 с текст по Доклада на Комисията; предложение за създаване на нов § 25 с текст по Доклада на Комисията и предложение за създаване на нов § 26 с текст по Доклада на Комисията. Моля, режим на гласуване.",
+  "announced": "Гласували 107 народни представители: за 79, против 24, въздържали се 4. Предложените текстове са приети.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 10",
+        "plenary": "§ 20"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 21"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 22"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 23"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 24"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 25"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 26"
+      }
+    ]
+  },
+  "totals": {
+    "for": 79,
+    "against": 24,
+    "abstained": 4,
+    "voted": 107
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 70,
+      "against": 0,
+      "abstained": 0,
+      "voted": 70
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 24,
+      "abstained": 1,
+      "voted": 25
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 9,
+      "against": 0,
+      "abstained": 0,
+      "voted": 9
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 3,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

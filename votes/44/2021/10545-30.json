@@ -1,0 +1,88 @@
+{
+  "id": "10545-30",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 30,
+  "voted_at": "2021-02-18T13:54:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 39 (става параграф 107) - предложение от Георги Гьоков и група н.п.",
+  "motion": "подлагам на гласуване неподкрепеното предложение от народния представител Георги Гьоков и група народни представители.",
+  "announced": "Гласували 97 народни представители: за 28, против 62, въздържали се 7. Предложението не е прието.",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 39",
+        "plenary": "§ 107"
+      }
+    ]
+  },
+  "totals": {
+    "for": 28,
+    "against": 62,
+    "abstained": 7,
+    "voted": 97
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 0,
+      "against": 59,
+      "abstained": 5,
+      "voted": 64
+    },
+    {
+      "name": "БСП",
+      "for": 28,
+      "against": 0,
+      "abstained": 0,
+      "voted": 28
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 3,
+      "abstained": 1,
+      "voted": 4
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

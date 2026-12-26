@@ -1,0 +1,120 @@
+{
+  "id": "10527-31",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 31,
+  "voted_at": "2020-12-17T12:25:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за административните нарушения и наказания - второ гласуване - параграф 1 (става параграф 2), параграф 3 - нов, параграф 2 (става параграф 4) до параграф 9 (става параграф 11)",
+  "motion": "подлагам на гласуване: текста на § 1 по вносител, който става § 2; новия текст на § 3 с текст, предложен от народния представител Искрен Веселинов и група народни представители; § 2 по вносител, който става § 4 по редакция на Комисията; § 3, който става § 5 по редакция на Комисията; параграфи 4 и 5 по вносител, които стават параграфи 6 и 7 по вносител; § 6, който става § 8 по редакция на Комисията; § 7, който става § 9 по вносител по редакция на Комисията; § 8, който става § 10 по вносител; и § 9, който става § 11 по редакция на Комисията.",
+  "announced": "Гласували 102 народни представители: за 87, против няма, въздържали се 15. Гореизброените параграфи са приети.",
+  "bill": {
+    "id": "163283",
+    "signature": "002-01-30",
+    "url": "https://www.parliament.bg/bg/bills/ID/163283"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 1",
+        "plenary": "§ 2"
+      },
+      {
+        "bill": "§ 3",
+        "plenary": "§ 5"
+      },
+      {
+        "bill": "§ 2",
+        "plenary": "§ 4"
+      },
+      {
+        "bill": "§ 4",
+        "plenary": "§ 6"
+      },
+      {
+        "bill": "§ 5",
+        "plenary": "§ 7"
+      },
+      {
+        "bill": "§ 6",
+        "plenary": "§ 8"
+      },
+      {
+        "bill": "§ 7",
+        "plenary": "§ 9"
+      },
+      {
+        "bill": "§ 8",
+        "plenary": "§ 10"
+      },
+      {
+        "bill": "§ 9",
+        "plenary": "§ 11"
+      }
+    ]
+  },
+  "totals": {
+    "for": 87,
+    "against": 0,
+    "abstained": 15,
+    "voted": 102
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 74,
+      "against": 0,
+      "abstained": 0,
+      "voted": 74
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 0,
+      "abstained": 15,
+      "voted": 15
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 11,
+      "against": 0,
+      "abstained": 0,
+      "voted": 11
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

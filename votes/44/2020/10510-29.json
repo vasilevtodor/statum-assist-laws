@@ -1,0 +1,88 @@
+{
+  "id": "10510-29",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 29,
+  "voted_at": "2020-11-12T13:24:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф 5 (става праграф 14)",
+  "motion": "подлагам на гласуване редакцията, предложена от Комисията за текста на § 5, който става § 14.",
+  "announced": "Гласували 102 народни представители: за 76, против 22, въздържали се 4. Предложението е прието.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 5",
+        "plenary": "§ 14"
+      }
+    ]
+  },
+  "totals": {
+    "for": 76,
+    "against": 22,
+    "abstained": 4,
+    "voted": 102
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 66,
+      "against": 1,
+      "abstained": 0,
+      "voted": 67
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 21,
+      "abstained": 2,
+      "voted": 23
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 10,
+      "against": 0,
+      "abstained": 0,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 2,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

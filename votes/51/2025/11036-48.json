@@ -12,16 +12,16 @@
   "motion": "подлагам на гласуване § 19 с току-що приетата редакция. Моля, режим на гласуване.",
   "announced": "Гласували 161 народни представители: за 161, против няма, въздържали се няма. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 19",
-        "plenary": null
+        "plenary": "§ 20"
       }
     ]
   },

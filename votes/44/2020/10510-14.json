@@ -1,0 +1,88 @@
+{
+  "id": "10510-14",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 14,
+  "voted_at": "2020-11-12T12:45:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за публичните финанси - второ гласуване - параграф 6д - предложение от Валентин Ламбев и група н.п.",
+  "motion": "Подлагам на гласуване предложението на същите народни представители за създаването на нов § 6д, отхвърлен от Комисията.",
+  "announced": "Гласували 114 народни представители: за 31, против 77, въздържали се 6. Предложението не е прието.",
+  "bill": {
+    "id": "163403",
+    "signature": "002-01-54",
+    "url": "https://www.parliament.bg/bg/bills/ID/163403"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 6д"
+      }
+    ]
+  },
+  "totals": {
+    "for": 31,
+    "against": 77,
+    "abstained": 6,
+    "voted": 114
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 3,
+      "against": 72,
+      "abstained": 0,
+      "voted": 75
+    },
+    {
+      "name": "БСП",
+      "for": 24,
+      "against": 0,
+      "abstained": 0,
+      "voted": 24
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 5,
+      "abstained": 4,
+      "voted": 9
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 2,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 4,
+      "against": 0,
+      "abstained": 0,
+      "voted": 4
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

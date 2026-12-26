@@ -1,0 +1,104 @@
+{
+  "id": "10510-53",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 53,
+  "voted_at": "2020-11-12T14:25:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - от параграф 60 до параграф 64 - нови",
+  "motion": "Подлагам на гласуване предложението на Комисията за създаване на параграфи 60, 61, 62, 63 и 64 – текстът на изброените параграфи, съгласно Доклада на Комисията.",
+  "announced": "Гласували 90 народни представители: за 79, против няма, въздържали се 11. Подложените на гласуване текстове са приети.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 60"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 61"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 62"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 63"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 64"
+      }
+    ]
+  },
+  "totals": {
+    "for": 79,
+    "against": 0,
+    "abstained": 11,
+    "voted": 90
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 67,
+      "against": 0,
+      "abstained": 0,
+      "voted": 67
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 0,
+      "abstained": 11,
+      "voted": 11
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 8,
+      "against": 0,
+      "abstained": 0,
+      "voted": 8
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 4,
+      "against": 0,
+      "abstained": 0,
+      "voted": 4
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

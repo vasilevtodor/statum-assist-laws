@@ -12,32 +12,32 @@
   "motion": "подлагам на гласуване § 4 по вносител, § 5 по вносител, § 6 по вносител, § 7 по вносител и § 8 по вносител. Моля, режим на гласуване.",
   "announced": "Гласували 164 народни представители: за 127, против няма, въздържали се 37. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
-        "bill": null,
+        "bill": "§ 4",
         "plenary": "§ 4"
       },
       {
         "bill": "§ 5",
-        "plenary": null
+        "plenary": "§ 5"
       },
       {
         "bill": "§ 6",
-        "plenary": null
+        "plenary": "§ 6"
       },
       {
         "bill": "§ 7",
-        "plenary": null
+        "plenary": "§ 7"
       },
       {
         "bill": "§ 8",
-        "plenary": null
+        "plenary": "§ 8"
       }
     ]
   },

@@ -12,20 +12,20 @@
   "motion": "подлагам на гласуване § 35, който става § 37 по вносител, с току-що приетата редакция и § 36, който става § 38 по вносител.",
   "announced": "Гласували 165 народни представители: за 158, против няма, въздържали се 7. Предложенията са приети.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 35",
-        "plenary": null
+        "plenary": "§ 37"
       },
       {
         "bill": "§ 36",
-        "plenary": null
+        "plenary": "§ 38"
       }
     ]
   },

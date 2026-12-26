@@ -1,0 +1,96 @@
+{
+  "id": "10527-36",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 36,
+  "voted_at": "2020-12-17T13:16:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за административните нарушения и наказания - второ гласуване - параграф 49 и 50- нови, параграф 42 (става параграф 51)",
+  "motion": "Подлагам на гласуване текстовете на: нови параграфи 49 и 50; § 42, който става § 51 по редакция на Комисията.",
+  "announced": "Гласували 86 народни представители: за 84, против няма, въздържали се 2. Текстовете са приети, с което е приет и Законът за административните нарушения и наказания.",
+  "bill": {
+    "id": "163283",
+    "signature": "002-01-30",
+    "url": "https://www.parliament.bg/bg/bills/ID/163283"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 49"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 50"
+      },
+      {
+        "bill": "§ 42",
+        "plenary": "§ 51"
+      }
+    ]
+  },
+  "totals": {
+    "for": 84,
+    "against": 0,
+    "abstained": 2,
+    "voted": 86
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 60,
+      "against": 0,
+      "abstained": 0,
+      "voted": 60
+    },
+    {
+      "name": "БСП",
+      "for": 11,
+      "against": 0,
+      "abstained": 2,
+      "voted": 13
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 11,
+      "against": 0,
+      "abstained": 0,
+      "voted": 11
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

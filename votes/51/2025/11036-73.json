@@ -12,28 +12,28 @@
   "motion": "подлагам на гласуване § 55, който става § 59 с току-що приетите редакции, § 56, който става § 60 по вносител, § 57, който става § 61 по вносител, и § 58, който става § 62 в редакцията на Комисията.",
   "announced": "Гласували 159 народни представители: за 125, против 3, въздържали се 31. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 55",
-        "plenary": null
+        "plenary": "§ 59"
       },
       {
         "bill": "§ 56",
-        "plenary": null
+        "plenary": "§ 60"
       },
       {
         "bill": "§ 57",
-        "plenary": null
+        "plenary": "§ 61"
       },
       {
         "bill": "§ 58",
-        "plenary": null
+        "plenary": "§ 62"
       }
     ]
   },

@@ -1,0 +1,82 @@
+{
+  "id": "10528-10",
+  "assembly": 44,
+  "sitting_id": 10528,
+  "event_number": 10,
+  "voted_at": "2020-12-18T11:32:00+02:00",
+  "reading": "first",
+  "kind": "first_reading",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за мерките и действията по време на извънредното положение, обявено с решение на НС от 13.03.2020 г., и за преодоляване на последиците - първо гласуване - вносител Даниела Савеклиева",
+  "motion": "Подлагам на гласуване Законопроект за изменение и допълнение на Закона за мерките и действията по време на извънредното положение, обявено с решение на Народното събрание от 13 март 2020 г., и за преодоляване на последиците, № 054-01-118, внесен от Даниела Савеклиева на 16 декември 2020 г. Това също е Доклад на първо четене. Моля, режим на гласуване. Господин Кърчев?",
+  "announced": "Гласували 70 народни представители в залата плюс 2 дистанционно – стават 72: за 65 в залата плюс 2 дистанционно – стават 67, против няма, въздържали се 5. Предложението е прието.",
+  "bill": {
+    "id": "163466",
+    "signature": "054-01-118",
+    "url": "https://www.parliament.bg/bg/bills/ID/163466"
+  },
+  "scope": {
+    "kind": "bill"
+  },
+  "totals": {
+    "for": 67,
+    "against": 0,
+    "abstained": 5,
+    "voted": 72
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 60,
+      "against": 0,
+      "abstained": 0,
+      "voted": 60
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 0,
+      "abstained": 5,
+      "voted": 5
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 0,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10528",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111900gv181220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

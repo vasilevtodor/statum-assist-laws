@@ -12,16 +12,16 @@
   "motion": "подлагам на гласуване § 38, който става § 40 в редакцията на Комисията, в останалата част.",
   "announced": "Гласували 165 народни представители: за 126, против няма, въздържали се 39. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 38",
-        "plenary": null
+        "plenary": "§ 40"
       }
     ]
   },

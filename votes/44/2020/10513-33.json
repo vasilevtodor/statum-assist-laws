@@ -1,0 +1,84 @@
+{
+  "id": "10513-33",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 33,
+  "voted_at": "2020-11-18T11:25:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за защита от шума в околната среда - второ гласуване - Заключителна разпоредба",
+  "motion": "Подлагам на гласуване предложението на Комисията за редакция в наименованието на подразделението.",
+  "announced": "Гласували 100 народни представители: за 90, против няма, въздържали се 10. Предложението е прието.",
+  "read_text": "„Преходни и заключителни разпоредби“. Комисията подкрепя по принцип текста на вносителя и предлага следната редакция на наименованието на подразделението: „Заключителна разпоредба“.",
+  "bill": {
+    "id": "163348",
+    "signature": "002-01-45",
+    "url": "https://www.parliament.bg/bg/bills/ID/163348"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 90,
+    "against": 0,
+    "abstained": 10,
+    "voted": 100
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 69,
+      "against": 0,
+      "abstained": 0,
+      "voted": 69
+    },
+    {
+      "name": "БСП",
+      "for": 8,
+      "against": 0,
+      "abstained": 10,
+      "voted": 18
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 10,
+      "against": 0,
+      "abstained": 0,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

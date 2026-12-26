@@ -1,0 +1,88 @@
+{
+  "id": "10510-8",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 8,
+  "voted_at": "2020-11-12T12:38:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за публичните финанси - второ гласуване - параграф 6",
+  "motion": "Подлагам на гласуване § 6 по редакция на Комисията. Моля, включете биометрията на колегите от БСП, защото нещо масово не могат да гласуват. Цели двама човека не могат да гласуват, те са четирима както виждам.",
+  "announced": "Гласували 94 народни представители: за 83, против 6, въздържали се 5. Предложението е прието.",
+  "bill": {
+    "id": "163403",
+    "signature": "002-01-54",
+    "url": "https://www.parliament.bg/bg/bills/ID/163403"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 6",
+        "plenary": "§ 6"
+      }
+    ]
+  },
+  "totals": {
+    "for": 83,
+    "against": 6,
+    "abstained": 5,
+    "voted": 94
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 74,
+      "against": 0,
+      "abstained": 0,
+      "voted": 74
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 5,
+      "abstained": 5,
+      "voted": 10
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 8,
+      "against": 0,
+      "abstained": 0,
+      "voted": 8
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 1,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

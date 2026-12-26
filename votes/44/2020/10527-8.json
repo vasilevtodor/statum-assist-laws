@@ -1,0 +1,92 @@
+{
+  "id": "10527-8",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 8,
+  "voted_at": "2020-12-17T10:05:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за радиото и телевизията - второ гласуване - параграф 48 (става парагарф 50) и параграф 49 (става парагарф 51)",
+  "motion": "Подлагам на гласуване редакцията на § 48, който става § 50, и текста на вносителя за § 49, който става § 51. Господин Кърчев?",
+  "announced": "Гласували 90 народни представители в залата плюс 2 дистанционно – стават 92: за 90 в залата плюс 2 дистанционно – стават 92, против и въздържали се няма. Предложенията са приети.",
+  "bill": {
+    "id": "163419",
+    "signature": "002-01-62",
+    "url": "https://www.parliament.bg/bg/bills/ID/163419"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 48",
+        "plenary": "§ 50"
+      },
+      {
+        "bill": "§ 49",
+        "plenary": "§ 51"
+      }
+    ]
+  },
+  "totals": {
+    "for": 92,
+    "against": 0,
+    "abstained": 0,
+    "voted": 92
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 55,
+      "against": 0,
+      "abstained": 0,
+      "voted": 55
+    },
+    {
+      "name": "БСП",
+      "for": 22,
+      "against": 0,
+      "abstained": 0,
+      "voted": 22
+    },
+    {
+      "name": "ДПС",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "ОП",
+      "for": 8,
+      "against": 0,
+      "abstained": 0,
+      "voted": 8
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

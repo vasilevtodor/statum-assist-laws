@@ -1,0 +1,44 @@
+{
+  "id": "10458-t85578",
+  "assembly": 44,
+  "sitting_id": 10458,
+  "event_number": null,
+  "voted_at": "2020-07-22",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "motion": "Подлагам на гласуване отхвърлянето на § 2.",
+  "announced": "Гласували 95 народни представители: за 95, против и въздържали се няма. Предложението е прието.",
+  "read_text": "По § 2 има предложение от народния представител Христиан Митев. Предложението е оттеглено. Предложение на народния представител Иглика Събева. Комисията подкрепя предложението. Комисията не подкрепя текста на вносителя и предлага § 2 да бъде отхвърлен. Предложение на народния представител Христиан Митев. Предложението е оттеглено.",
+  "bill": {
+    "id": "157309",
+    "signature": "054-01-3",
+    "url": "https://www.parliament.bg/bg/bills/ID/157309"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 2",
+        "plenary": null
+      }
+    ]
+  },
+  "totals": {
+    "for": 95,
+    "against": 0,
+    "abstained": 0,
+    "voted": 95
+  },
+  "data": {
+    "totals": "transcript",
+    "groups": null,
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10458",
+    "group_votes_url": null,
+    "roll_call_url": null
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "10513-21",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 21,
+  "voted_at": "2020-11-18T10:35:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за българските лични документи - второ гласуване - параграф 4 - предложение от Юлиян Ангелов и група н.п.",
+  "motion": "Подлагам на гласуване неподкрепеното от Комисията предложение на народния представител Юлиан Ангелов и група народни представители за редакцията на § 4.",
+  "announced": "Гласували 107 народни представители: за 20 против 12, въздържали се 75. Предложението не е прието.",
+  "bill": {
+    "id": "157510",
+    "signature": "002-01-28",
+    "url": "https://www.parliament.bg/bg/bills/ID/157510"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 4",
+        "plenary": null
+      }
+    ]
+  },
+  "totals": {
+    "for": 20,
+    "against": 12,
+    "abstained": 75,
+    "voted": 107
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 3,
+      "against": 0,
+      "abstained": 65,
+      "voted": 68
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 12,
+      "abstained": 7,
+      "voted": 19
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 14,
+      "against": 0,
+      "abstained": 0,
+      "voted": 14
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 3,
+      "voted": 3
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

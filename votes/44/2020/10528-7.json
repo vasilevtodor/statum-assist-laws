@@ -1,0 +1,83 @@
+{
+  "id": "10528-7",
+  "assembly": 44,
+  "sitting_id": 10528,
+  "event_number": 7,
+  "voted_at": "2020-12-18T11:13:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "Ратификация на Споразумението за подпомагане на препродажбата от и между Република България и Кралство Швеция и Janssen Pharmaceutica NV на целите на закупуването и доставката на ваксина срещу COVID - 19 за България и на Споразумението между Кралство Швеция и Република България за препродажба на ваксина срещу COVID - 19, разработена от Janssen Pharmaceutica NV - второ гласуване",
+  "motion": "Подлагам на гласуване наименованието на Закона със съответната редакция, която приехме, чл. 1 и чл. 2. Господин Кърчев?",
+  "announced": "Гласували 101 народни представители плюс двама дистанционно – стават 103: за 98 плюс двама дистанционно – стават 100, против няма, въздържали се 3. Предложението е прието.",
+  "bill": {
+    "id": "163468",
+    "signature": "002-02-24",
+    "url": "https://www.parliament.bg/bg/bills/ID/163468"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 100,
+    "against": 0,
+    "abstained": 3,
+    "voted": 103
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 82,
+      "against": 0,
+      "abstained": 0,
+      "voted": 82
+    },
+    {
+      "name": "БСП",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "ДПС",
+      "for": 10,
+      "against": 0,
+      "abstained": 0,
+      "voted": 10
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 0,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 3,
+      "voted": 3
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10528",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111900gv181220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

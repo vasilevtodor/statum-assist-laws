@@ -1,0 +1,84 @@
+{
+  "id": "10513-18",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 18,
+  "voted_at": "2020-11-18T10:30:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за българските лични документи - второ гласуване - Заключителна разпоредба - предложение от Юлиян Ангелов и група н.п.",
+  "motion": "Подлагам на гласуване неподкрепеното предложение на народния представител Юлиан Ангелов и група народни представители за промяна в наименованието на подразделението.",
+  "announced": "Гласували 106 народни представители: за 22, против 7, въздържали се 77. Предложението не е прието.",
+  "read_text": "„Заключителна разпоредба“. Предложение от народния представител Юлиан Ангелов и група народни представители: „Думите „Заключителна разпоредба“ се заменят с „Преходните и заключителни разпоредби“.“ Комисията не подкрепя предложението. Комисията не подкрепя текста на вносителя и предлага наименованието на подразделението да бъде отхвърлено.",
+  "bill": {
+    "id": "157510",
+    "signature": "002-01-28",
+    "url": "https://www.parliament.bg/bg/bills/ID/157510"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 22,
+    "against": 7,
+    "abstained": 77,
+    "voted": 106
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 8,
+      "against": 0,
+      "abstained": 60,
+      "voted": 68
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 7,
+      "abstained": 15,
+      "voted": 22
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 13,
+      "against": 0,
+      "abstained": 0,
+      "voted": 13
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 1,
+      "against": 0,
+      "abstained": 2,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

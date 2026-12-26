@@ -12,16 +12,20 @@
   "motion": "Подлагам на гласуване § 16, който става § 17 по вносител и § 17, който става § 18 по вносител. Моля, режим на гласуване.",
   "announced": "Гласували 162 народни представители: за 110, против 51, въздържал се 1. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 16",
-        "plenary": null
+        "plenary": "§ 17"
+      },
+      {
+        "bill": "§ 17",
+        "plenary": "§ 18"
       }
     ]
   },

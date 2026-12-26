@@ -1,0 +1,96 @@
+{
+  "id": "10545-24",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 24,
+  "voted_at": "2021-02-18T13:12:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 35 - 36 (става параграф 83 - 84), параграф 85 - нов",
+  "motion": "Подлагам на гласуване следните текстове: текста на § 35, който получава номерация § 83 в редакция на Комисията; текста на § 36, който получава номерация § 84 в редакция на Комисията; и нов § 85.",
+  "announced": "Гласували 78 народни представители: за 69, против няма, въздържали се 9. Параграфи 83, 84 и 85 са приети.",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 35",
+        "plenary": "§ 83"
+      },
+      {
+        "bill": "§ 36",
+        "plenary": "§ 84"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 85"
+      }
+    ]
+  },
+  "totals": {
+    "for": 69,
+    "against": 0,
+    "abstained": 9,
+    "voted": 78
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 59,
+      "against": 0,
+      "abstained": 0,
+      "voted": 59
+    },
+    {
+      "name": "БСП",
+      "for": 2,
+      "against": 0,
+      "abstained": 8,
+      "voted": 10
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 0,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

@@ -12,24 +12,24 @@
   "motion": "подлагам на гласуване § 9 с приетите редакции, § 10 по вносител, § 11 по вносител, нов § 12 в редакция на Комисията и § 12 по вносител, който става § 13. Моля, режим на гласуване.",
   "announced": "Гласували 167 народни представители: за 159, против няма, въздържали се 8. Предложението е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 9",
-        "plenary": null
+        "plenary": "§ 9"
       },
       {
         "bill": "§ 10",
-        "plenary": null
+        "plenary": "§ 10"
       },
       {
         "bill": "§ 11",
-        "plenary": null
+        "plenary": "§ 11"
       },
       {
         "bill": null,
@@ -37,7 +37,7 @@
       },
       {
         "bill": "§ 12",
-        "plenary": null
+        "plenary": "§ 13"
       }
     ]
   },

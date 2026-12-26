@@ -1,0 +1,37 @@
+{
+  "id": "10458-t107786",
+  "assembly": 44,
+  "sitting_id": 10458,
+  "event_number": null,
+  "voted_at": "2020-07-22",
+  "reading": "first",
+  "kind": "first_reading",
+  "revote": false,
+  "result": "adopted",
+  "motion": "Подлагам на гласуване втория Законопроект за допълнение на Гражданския процесуален кодекс, № 054-01-67, внесен от Валери Симеонов и група народни представители на 10 юли 2020 г.",
+  "announced": "Гласували 145 народни представители: за 82, против 62, въздържал се 1. Предложението е прието.",
+  "bill": {
+    "id": "163325",
+    "signature": "053-03-43",
+    "url": "https://www.parliament.bg/bg/bills/ID/163325"
+  },
+  "scope": {
+    "kind": "bill"
+  },
+  "totals": {
+    "for": 82,
+    "against": 62,
+    "abstained": 1,
+    "voted": 145
+  },
+  "data": {
+    "totals": "transcript",
+    "groups": null,
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10458",
+    "group_votes_url": null,
+    "roll_call_url": null
+  }
+}

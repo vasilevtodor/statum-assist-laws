@@ -12,16 +12,16 @@
   "motion": "Подлагам на гласуване предложението на народния представител Петър Петров, неподкрепено от Комисията.",
   "announced": "Гласували 166 народни представители: за 44, против 48, въздържали се 74. Предложението не е прието.",
   "bill": {
-    "id": "166522",
-    "signature": "51-502-01-33",
-    "url": "https://www.parliament.bg/bg/bills/ID/166522"
+    "id": "166498",
+    "signature": "51-553-37-34",
+    "url": "https://www.parliament.bg/bg/bills/ID/166498"
   },
   "scope": {
     "kind": "provisions",
     "provisions": [
       {
         "bill": "§ 38",
-        "plenary": null
+        "plenary": "§ 40"
       }
     ]
   },

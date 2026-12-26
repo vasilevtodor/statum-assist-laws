@@ -1,0 +1,88 @@
+{
+  "id": "10513-22",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 22,
+  "voted_at": "2020-11-18T10:36:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за българските лични документи - второ гласуване - параграф 4 - отпада",
+  "motion": "Подлагам на гласуване предложението на Комисията за отхвърлянето на § 4 по вносител.",
+  "announced": "Гласували 98 народни представители: за 94, против няма, въздържали се 4. Предложението е прието.",
+  "bill": {
+    "id": "157510",
+    "signature": "002-01-28",
+    "url": "https://www.parliament.bg/bg/bills/ID/157510"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 4",
+        "plenary": null
+      }
+    ]
+  },
+  "totals": {
+    "for": 94,
+    "against": 0,
+    "abstained": 4,
+    "voted": 98
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 66,
+      "against": 0,
+      "abstained": 0,
+      "voted": 66
+    },
+    {
+      "name": "БСП",
+      "for": 14,
+      "against": 0,
+      "abstained": 2,
+      "voted": 16
+    },
+    {
+      "name": "ДПС",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 10,
+      "against": 0,
+      "abstained": 1,
+      "voted": 11
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 1,
+      "voted": 2
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

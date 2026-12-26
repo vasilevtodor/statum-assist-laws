@@ -1,0 +1,88 @@
+{
+  "id": "10510-34",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 34,
+  "voted_at": "2020-11-12T13:28:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф 17 - нов",
+  "motion": "гласуваме предложението за създаване на § 17 с текст по Доклада на Комисията.",
+  "announced": "Гласували 99 народни представители: за 82, против 15, въздържали се 2. Предложението е прието.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 17"
+      }
+    ]
+  },
+  "totals": {
+    "for": 82,
+    "against": 15,
+    "abstained": 2,
+    "voted": 99
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 67,
+      "against": 0,
+      "abstained": 0,
+      "voted": 67
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 15,
+      "abstained": 2,
+      "voted": 17
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 12,
+      "against": 0,
+      "abstained": 0,
+      "voted": 12
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

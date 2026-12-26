@@ -1,0 +1,88 @@
+{
+  "id": "10527-29",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 29,
+  "voted_at": "2020-12-17T12:23:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за административните нарушения и наказания - второ гласуване - параграф 1 - нов",
+  "motion": "Подлагам на гласуване текста на новия § 1, който беше зачетен от докладчика.",
+  "announced": "Гласували 103 народни представители: за 93, против 8, въздържали се 2. Параграф 1 е приет.",
+  "bill": {
+    "id": "163283",
+    "signature": "002-01-30",
+    "url": "https://www.parliament.bg/bg/bills/ID/163283"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 1"
+      }
+    ]
+  },
+  "totals": {
+    "for": 93,
+    "against": 8,
+    "abstained": 2,
+    "voted": 103
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 73,
+      "against": 0,
+      "abstained": 0,
+      "voted": 73
+    },
+    {
+      "name": "БСП",
+      "for": 5,
+      "against": 8,
+      "abstained": 2,
+      "voted": 15
+    },
+    {
+      "name": "ДПС",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 12,
+      "against": 0,
+      "abstained": 0,
+      "voted": 12
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

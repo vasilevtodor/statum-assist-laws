@@ -1,0 +1,39 @@
+{
+  "id": "10458-t39289",
+  "assembly": 44,
+  "sitting_id": 10458,
+  "event_number": null,
+  "voted_at": "2020-07-22",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "motion": "Моля, гласувайте допуска на посочените господа от господин Лазаров.",
+  "announced": "Гласували 94 народни представители: за 92, против няма, въздържали се 2. Предложението е прието.",
+  "read_text": "Уважаема госпожо Председател, моля преди да пристъпим към разглеждане на Законопроекта да подложите на гласуване за допуск в залата на заместник-министъра на отбраната господин Запрянов и на полковник Велко Атанасов – временно изпълняващ длъжността началник на Служба „Военна информация“.",
+  "bill": {
+    "id": "157492",
+    "signature": "054-01-59",
+    "url": "https://www.parliament.bg/bg/bills/ID/157492"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 92,
+    "against": 0,
+    "abstained": 2,
+    "voted": 94
+  },
+  "data": {
+    "totals": "transcript",
+    "groups": null,
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10458",
+    "group_votes_url": null,
+    "roll_call_url": null
+  }
+}
