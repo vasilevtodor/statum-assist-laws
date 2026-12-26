@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-26T05:52:18.104Z",
+    "validatedAt": "2026-12-26T13:54:11.264Z",
     "totalOperations": 230,
     "appliedOperations": 228,
     "skippedOperations": [
@@ -8005,8 +8005,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "1c0231c3e1a3770d265c068e47ae7167c81ca6a2ae39a05607bb41cecc3ffb2f",
-      "afterHash": "79ee72d35cea4a59169e3597d42ebe0a9b2850a4f7014a68476af12bc25c7bdc",
+      "beforeHash": "aec9d1fb1d992e8acca9d27135b65ab5b8f2126c22f8ac054d747c56b9a14d57",
+      "afterHash": "541b33c65077348c7aab3da7918c1ecd12dc9feff6e97dacc1051a8685b2fc97",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8056,8 +8056,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "79ee72d35cea4a59169e3597d42ebe0a9b2850a4f7014a68476af12bc25c7bdc",
-      "afterHash": "ed4f73aafcc565512c455558adb645b81e3f6dfcf38240895fd0ce7ced44f3eb",
+      "beforeHash": "541b33c65077348c7aab3da7918c1ecd12dc9feff6e97dacc1051a8685b2fc97",
+      "afterHash": "ce66e23c72729f1c1e39afa6764258375f54472ee009997857164d260e443b28",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8104,8 +8104,8 @@
       "quotes": [
         "§ 1, т. 8 от Допълнителните разпоредби на Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "ed4f73aafcc565512c455558adb645b81e3f6dfcf38240895fd0ce7ced44f3eb",
-      "afterHash": "f131c5959d2ebbeacc0cde512481423929b0fb1b0cbeb7f74c0d1723defb877a",
+      "beforeHash": "ce66e23c72729f1c1e39afa6764258375f54472ee009997857164d260e443b28",
+      "afterHash": "841944b3ed688e7a86bfd8e9d8f16efe8af8efddca161afc0ab23523d87db0c8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
