@@ -7,6 +7,8 @@
   "textSha256": "63ebc2b70bcf9557b3e08ff808add3b8510fafdf611b4ea24d95a8c71bb8c77b",
   "path": "materials/119036.md",
   "targetLawCodes": [
+    "GPK",
+    "DPK",
     "ZQSI",
     "KT",
     "ZDS3",

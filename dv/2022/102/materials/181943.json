@@ -8,6 +8,7 @@
   "path": "materials/181943.md",
   "targetLawCodes": [
     "ZPZP",
+    "DPK",
     "ZAURB",
     "ZARIDS",
     "ZADS",
@@ -36,6 +37,7 @@
     "ZZR",
     "ZZT",
     "ZZ2",
+    "APK",
     "ZDDFL",
     "ZKPO",
     "ZI",
@@ -60,7 +62,6 @@
     "ZRKZGT",
     "ZRA",
     "ZSN",
-    "ZS",
     "ZSOVLB",
     "ZT2",
     "ZUAV",
@@ -68,6 +69,7 @@
     "ZF",
     "ZH2",
     "ZCORHV",
-    "ZQAV"
+    "ZQAV",
+    "ZS"
   ]
 }

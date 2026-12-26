@@ -21,7 +21,7 @@
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "ae15fbb21f6455d0c18d27f08a239f666ebbb24b9d8984d1fc7340f00ff923fc",
+      "textSha256": "eb3c077607137d8adfe8c4eaf71be8d1ec1b9d4ba77728aa7090ef45c9eff29c",
       "path": "materials/99199908802.md"
     },
     {
@@ -41,7 +41,7 @@
       "targetLawCodes": [
         "ZLZ"
       ],
-      "textSha256": "29b30e5f32d34d244013bc6861c6f85c61d5bdb6626887b44bd2bc8c5273de9e",
+      "textSha256": "3cb39a27a384427b585f2416f101f9dbe621728c7daece228f566d51ff4346cc",
       "path": "materials/99199908804.md"
     }
   ]

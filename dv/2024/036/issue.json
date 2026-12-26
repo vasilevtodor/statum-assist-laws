@@ -13,7 +13,8 @@
       "textSha256": "7cbefd1d694f2f5b77b6628e106ceff7d2b9bbc6c740f9eba9914f7ece7d74de",
       "path": "materials/212720.md",
       "targetLawCodes": [
-        "ZEZR"
+        "ZEZR",
+        "NK2"
       ]
     },
     {
@@ -24,7 +25,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212723",
       "textSha256": "a874eab4dc459e67508ec734710c28c63088fc03721be8eedac06e93acb5b736",
       "path": "materials/212723.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "DPK"
+      ]
     },
     {
       "idMat": "212884",

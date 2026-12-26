@@ -1,0 +1,32 @@
+{
+  "number": 96,
+  "year": 2001,
+  "publishedAt": "2001-11-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200109601",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZRT"
+      ],
+      "textSha256": "4733756ab003b9e981596c090375f7fa69bd7868b6bbe57a92b6e99b0fd8d89f",
+      "path": "materials/99200109601.md"
+    },
+    {
+      "idMat": "99200109602",
+      "title": "Закон за изменение и допълнение на Закона за защита на растенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZR"
+      ],
+      "textSha256": "e63f9eb097bfbb02e18628deec9cedfede78682ce46b5eee787cf86201b3740e",
+      "path": "materials/99200109602.md"
+    }
+  ]
+}

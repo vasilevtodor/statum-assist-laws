@@ -3,5 +3,24 @@
   "year": 1998,
   "publishedAt": "1998-05-08",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199805201",
+      "title": "Закон за ратифициране на Конвенция № 144 относно тристранните консултации за насърчаване прилагането на международните трудови норми, приета от Международната конференция на труда",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199805202",
+      "title": "Закон за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "48e63d7a80cd08790cae5627741012d99aee5d1c35ba8e740a4901378f2558a3",
+      "path": "materials/99199805202.md"
+    }
+  ]
 }

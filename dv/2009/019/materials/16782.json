@@ -7,6 +7,7 @@
   "textSha256": "dfa4f480995166c0dfd6a478bf563020b7b42c12d86d0cc612eea86fd7c3d2bd",
   "path": "materials/16782.md",
   "targetLawCodes": [
-    "ZGR"
+    "ZGR",
+    "GPK"
   ]
 }

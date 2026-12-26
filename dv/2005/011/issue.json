@@ -5,6 +5,18 @@
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "materials": [
     {
+      "idMat": "14797",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14797",
+      "textSha256": "b67d0628e03e671c475e74f813938e3b689d3d8a871bd7370473174606a3394e",
+      "path": "materials/14797.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
       "idMat": "14803",
       "title": "Решение № 44 от 25 януари 2005 г. за определяне на обекти с национално значение",
       "issuer": "Министерски съвет",

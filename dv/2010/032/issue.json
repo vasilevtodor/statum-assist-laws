@@ -29,6 +29,8 @@
       "textSha256": "14537c7ffea3719b6c3daa7c53747b2479732ceb9c5f3d4c62fb8e026c3cdd59",
       "path": "materials/32347.md",
       "targetLawCodes": [
+        "NK2",
+        "NK",
         "ZINZPS",
         "ZSRS",
         "ZPFKPP",

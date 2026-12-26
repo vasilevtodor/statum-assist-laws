@@ -3,5 +3,38 @@
   "year": 1998,
   "publishedAt": "1998-02-24",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199802201",
+      "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOS"
+      ],
+      "textSha256": "cf9ccec54bf1d6c52d1699189b4c27300aef240e4ee946b7d89434fc00970f9b",
+      "path": "materials/99199802201.md"
+    },
+    {
+      "idMat": "99199802202",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Държавата Бахрейн за въздушни съобщения между и отвъд техните съответни територии",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199802203",
+      "title": "Закон за допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT"
+      ],
+      "textSha256": "71243c56d4dabf40fde9fbdf9c728ade1a970d3c3e3c4b611dfdaa26bd8ed42f",
+      "path": "materials/99199802203.md"
+    }
+  ]
 }

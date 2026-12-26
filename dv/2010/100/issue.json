@@ -13,7 +13,9 @@
       "textSha256": "20a0e4a53e7544c097fd67771778ce170fc006d2796fc23708da286336248859",
       "path": "materials/41671.md",
       "targetLawCodes": [
+        "GPK",
         "ZS",
+        "SK",
         "ZBLDI"
       ]
     },
@@ -27,6 +29,8 @@
       "path": "materials/41673.md",
       "targetLawCodes": [
         "ZDDS",
+        "APK",
+        "DPK",
         "KZ",
         "ZBLDI",
         "ZDP",
@@ -56,6 +60,7 @@
       "textSha256": "c1f7076321b8db7b2aed1f89153ff6b4d1cad2b93d7ee28e9bc467525c11e913",
       "path": "materials/41709.md",
       "targetLawCodes": [
+        "SK",
         "KMQP"
       ]
     },

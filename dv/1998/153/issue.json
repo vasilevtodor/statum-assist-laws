@@ -44,7 +44,7 @@
         "ZMVR",
         "ZZO"
       ],
-      "textSha256": "5414073ee5ca885aa395581aa22ffd43c1ce885619c333ea14bdbe8465cd2530",
+      "textSha256": "bb29833d87ec23aae4b15a7380dfbc7968dd61eb4c0ac8bebc8ea79e12a298ab",
       "path": "materials/99199815303.md"
     },
     {
@@ -54,7 +54,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "217f3b50cce64394d47afc0f8e5bdb08759f601f602d117e076c03564303786d",
+      "textSha256": "3637c09a7d2de540f3c7c7fd9b7e1e5afb25e13fb133fd736f4fe570f3da97bc",
       "path": "materials/99199815304.md"
     },
     {
@@ -63,7 +63,9 @@
       "issuer": "Народно събрание",
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
+      "targetLawCodes": [
+        "NK"
+      ],
       "textSha256": "dd6582470db3787fc385cdca437f0e27df8225c09a29ba580bfc3f7d73d62d3d",
       "path": "materials/99199815305.md"
     }

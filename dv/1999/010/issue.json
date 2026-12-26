@@ -59,6 +59,18 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "99199901008",
+      "title": "Закон за изменение на Закона за административно-териториалното устройство на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZAURB"
+      ],
+      "textSha256": "ae4dd465a33027f6218b1ee3ff56168fecc491e511963eb674e2d922ba43b5c8",
+      "path": "materials/99199901008.md"
     }
   ]
 }

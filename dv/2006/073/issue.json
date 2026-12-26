@@ -12,7 +12,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2498",
       "textSha256": "7e115cc64635efcd4c17c35f5df905c8d1d5d8c636b237b3fb3380339aa728ab",
       "path": "materials/2498.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "DPK"
+      ]
     },
     {
       "idMat": "2499",

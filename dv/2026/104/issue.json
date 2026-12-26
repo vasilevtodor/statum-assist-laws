@@ -1,0 +1,124 @@
+{
+  "number": 104,
+  "year": 2026,
+  "publishedAt": "2026-11-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "247341",
+      "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247341",
+      "textSha256": "fb275a065299078ecf21d8d43b1b20c1ab1ec6a564a5d8917f0e5fd68c83ded0",
+      "path": "materials/247341.md",
+      "targetLawCodes": [
+        "ZPPCK",
+        "ZDKISD",
+        "ZPFI",
+        "KSOI",
+        "ZPK",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "247342",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247342",
+      "textSha256": "3e51e3c8ed8dd93366ddd226c205f622c6b32487fc84fc7ad5ccaddf92949b7c",
+      "path": "materials/247342.md",
+      "targetLawCodes": [
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "247373",
+      "title": "Закон за изменение и допълнение на Закона за енергията от възобновяеми източници",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247373",
+      "textSha256": "f4f51734edc659269d732e6be72a3b0fe08c9f86c2d722453ab8d89c072a5c2e",
+      "path": "materials/247373.md",
+      "targetLawCodes": [
+        "ZEVI",
+        "ZE",
+        "ZOIK",
+        "ZNA"
+      ]
+    },
+    {
+      "idMat": "247371",
+      "title": "Закон за ратифициране на Споразумението за засилено партньорство и сътрудничество между Европейския съюз и неговите държави членки, от една страна, и Република Узбекистан, от друга страна",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247372",
+      "title": "Закон за ратифициране на Конвенцията за Бюрото на Европейската конференция за гражданска авиация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247513",
+      "title": "Постановление № 257 от 12 ноември 2026 г. за одобряване на допълнителни разходи/трансфери от резерва по чл. 1, ал. 2, раздел ІІ, т. 5.1 от Закона за държавния бюджет на Република България за 2026 г. за непредвидени и/или неотложни разходи за предотвратяване, овладяване и преодоляване на последиците от бедствия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247513",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247525",
+      "title": "Постановление № 258 от 12 ноември 2026 г. за изменение и допълнение на Постановление № 44 на Министерския съвет от 2010 г. за определяне на зоните във въздушното пространство на Република България, в които се ограничава въздухоплаването",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247525",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247526",
+      "title": "Постановление № 259 от 12 ноември 2026 г. за одобряване на допълнителни разходи по бюджета на Министерството на отбраната за 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247526",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247527",
+      "title": "Постановление № 260 от 12 ноември 2026 г. за приемане на Програма на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2026 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247538",
+      "title": "Постановление № 261 от 13 ноември 2026 г. за изменение и допълнение на Устройствения правилник на Агенция „Митници“, приет с Постановление № 227 на Министерския съвет от 2021 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247538",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247539",
+      "title": "Постановление № 262 от 13 ноември 2026 г. за изменение и допълнение на Устройствения правилник на Агенцията за социално подпомагане, приет с Постановление № 25 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247539",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "247365",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2013 г. за здравословно хранене на децата на възраст от 0 до 3 години в детските заведения и детските кухни",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247365",
+      "targetLawCodes": []
+    }
+  ]
+}

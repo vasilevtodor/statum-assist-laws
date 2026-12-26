@@ -13,7 +13,8 @@
       "textSha256": "b10336cc48cf403069b0f4169b527ead4ddcb4b8585c33876d19f243de3ae5db",
       "path": "materials/237772.md",
       "targetLawCodes": [
-        "ZGV"
+        "ZGV",
+        "NK"
       ]
     },
     {
@@ -52,6 +53,7 @@
       "targetLawCodes": [
         "ZTRRUL",
         "ZZNN",
+        "TZ",
         "ZNFL",
         "ZSV",
         "ZAID"

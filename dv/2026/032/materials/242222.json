@@ -6,5 +6,8 @@
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242222",
   "textSha256": "c3755f5d7d9cb2269c629709705deeca0d98f4bdcb7649bc4095db9e221768ed",
   "path": "materials/242222.md",
-  "targetLawCodes": []
+  "targetLawCodes": [
+    "NK",
+    "NK2"
+  ]
 }

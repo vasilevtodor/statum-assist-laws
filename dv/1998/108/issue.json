@@ -3,5 +3,26 @@
   "year": 1998,
   "publishedAt": "1998-09-15",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199810801",
+      "title": "Закон за допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT"
+      ],
+      "textSha256": "e7fc5ae0b293f71f9104a2e1995f6d561693b569f48f252abd1763e875aee070",
+      "path": "materials/99199810801.md"
+    },
+    {
+      "idMat": "99199810802",
+      "title": "Закон за ратифициране на Споразумението за присъединяване на Република България към Централноевропейското споразумение за свободна търговия и на Централноевропейското споразумение за свободна търговия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
 }

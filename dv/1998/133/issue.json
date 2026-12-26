@@ -11,7 +11,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "f7a9f43de2f66c5f25e35f4adca0e9d293617965b1f6577413885d155a3f46be",
+      "textSha256": "a9ab3238a1073bd8ddec9a16a82149a5e17e41e4a6594dfc59b4184896eaedea",
       "path": "materials/99199813301.md"
     },
     {
@@ -21,7 +21,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "9940df2476ce6e61df121a0bedadc6425861ea69cc038d7adfb59a10cc7178c7",
+      "textSha256": "a9ffd21a92a18a49ad1cafc7c27c501a353eb0ef60bc5b78421dfd0510f7c3cb",
       "path": "materials/99199813302.md"
     },
     {
@@ -31,6 +31,18 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "99199813304",
+      "title": "Закон за изменение на Закона за възстановяване на собствеността върху горите и земите от горския фонд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZVSGZG"
+      ],
+      "textSha256": "efe5f07be2ce09fa8ae02eac2ff6128239d4047c3c5849351578177f0506c335",
+      "path": "materials/99199813304.md"
     }
   ]
 }

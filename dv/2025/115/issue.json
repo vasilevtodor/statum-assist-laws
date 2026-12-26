@@ -38,7 +38,10 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240237",
       "textSha256": "ca9fc3333df7218c8c7835242789af42c536a46e78aa272c07c6865b30cc8e75",
       "path": "materials/240237.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "SK",
+        "GPK"
+      ]
     },
     {
       "idMat": "240235",
@@ -61,6 +64,7 @@
       "textSha256": "318f265901245bc78335e4a9cdd3fd2d6bcff7f4f6598655c601f36ad46c4be1",
       "path": "materials/240236.md",
       "targetLawCodes": [
+        "NK",
         "ZANN",
         "ZSU"
       ]

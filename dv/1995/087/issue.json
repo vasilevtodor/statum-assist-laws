@@ -3,5 +3,38 @@
   "year": 1995,
   "publishedAt": "1995-09-29",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199508701",
+      "title": "Закон за Българския Червен кръст",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "639d8f2ab6e3a7d9304938aa0b67c3421dfa57738491fedb6a44cbcdb0ab3f46",
+      "path": "materials/99199508701.md"
+    },
+    {
+      "idMat": "99199508702",
+      "title": "Закон за изменение и допълнение на Закона за възстановяване собствеността върху одържавени недвижими имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZVSONI"
+      ],
+      "textSha256": "db1276b47f15f666a68f2234257cce321aa7da5defc6deb3916894f876a615e6",
+      "path": "materials/99199508702.md"
+    },
+    {
+      "idMat": "99199508703",
+      "title": "Закон за цените",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "817d8abe9f802b5f8cea899983da026ff163e55e7c825964bc5635d36dcdf20a",
+      "path": "materials/99199508703.md"
+    }
+  ]
 }

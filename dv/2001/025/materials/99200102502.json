@@ -6,9 +6,10 @@
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [
     "KT",
+    "GPK",
     "ZDS3",
     "ZUKTS"
   ],
-  "textSha256": "b1cd60a0717cb38f2771b01c979669a35d51b03e927280ac50ece8caff7ecead",
+  "textSha256": "7d3729cbd4a4d632451b6ba69bbb24287b14ef3ad95f0969bcbeefae995330b7",
   "path": "materials/99200102502.md"
 }

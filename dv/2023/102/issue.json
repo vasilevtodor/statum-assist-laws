@@ -14,6 +14,8 @@
       "path": "materials/201486.md",
       "targetLawCodes": [
         "ZZR",
+        "GPK",
+        "DPK",
         "ZAURB",
         "ZARIDS",
         "ZADS",
@@ -41,6 +43,7 @@
         "ZZVVHV",
         "ZZT",
         "ZZ2",
+        "APK",
         "ZDDFL",
         "ZKPO",
         "ZI",

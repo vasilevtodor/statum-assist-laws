@@ -21,6 +21,8 @@
       "textSha256": "fd83d10dce21127d575f8fec624fe024ccaf2ee4363fa8639eb42be5095f960c",
       "path": "materials/130127.md",
       "targetLawCodes": [
+        "APK",
+        "DPK",
         "ZBIYE",
         "ZBR",
         "ZBG",

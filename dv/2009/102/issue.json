@@ -55,6 +55,7 @@
       "textSha256": "a413fec9268789afe370d24dd115b735c276783697d49eaabefc535dd1e1b4fd",
       "path": "materials/27784.md",
       "targetLawCodes": [
+        "NK",
         "ZSV"
       ]
     },

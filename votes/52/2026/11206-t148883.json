@@ -1,0 +1,67 @@
+{
+  "id": "11206-t148883",
+  "assembly": 52,
+  "sitting_id": 11206,
+  "event_number": null,
+  "voted_at": "2026-12-03",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "motion": "Подлагам на гласуване: § 26 по текст на вносител; § 27 по текст на вносител; § 28 в редакция на Комисията; § 29 по текст на вносител; § 30 по текст на вносител; § 31 по текст на вносител заедно с редакционното предложение на Комисията; § 32 по текст на вносител – дотук. Гласуваме анблок. (Шум и реплики.)",
+  "announced": "Гласували 180 народни представители: за 117… (Шум и реплики.) Ще помоля за тишина в залата, уважаеми колеги! Уважаеми колеги, ще обява резултата, след като чуя тишина в залата! Уважаеми колеги! Гласували 180 народни представители: за 117, против 38, въздържали",
+  "bill": {
+    "id": "167610",
+    "signature": "52-602-01-55",
+    "url": "https://www.parliament.bg/bg/bills/ID/167610"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 26",
+        "plenary": "§ 26"
+      },
+      {
+        "bill": "§ 27",
+        "plenary": "§ 27"
+      },
+      {
+        "bill": "§ 28",
+        "plenary": "§ 28"
+      },
+      {
+        "bill": "§ 29",
+        "plenary": "§ 29"
+      },
+      {
+        "bill": "§ 30",
+        "plenary": "§ 30"
+      },
+      {
+        "bill": "§ 31",
+        "plenary": "§ 31"
+      },
+      {
+        "bill": "§ 32",
+        "plenary": "§ 32"
+      }
+    ]
+  },
+  "totals": {
+    "for": 117,
+    "against": 0,
+    "abstained": 0,
+    "voted": 180
+  },
+  "data": {
+    "totals": "transcript",
+    "groups": null,
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/52/ID/11206",
+    "group_votes_url": null,
+    "roll_call_url": null
+  }
+}

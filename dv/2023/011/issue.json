@@ -26,6 +26,7 @@
       "textSha256": "3ec3d569e3168c05cb5a26bcab726fab73d18feb2590b354396d12cb99e7182d",
       "path": "materials/185262.md",
       "targetLawCodes": [
+        "GPK",
         "ZSV",
         "ZG",
         "ZUO"
@@ -41,6 +42,7 @@
       "path": "materials/185263.md",
       "targetLawCodes": [
         "ZM",
+        "GPK",
         "ZSV",
         "KT",
         "ZUES"

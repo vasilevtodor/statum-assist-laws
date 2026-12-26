@@ -8,9 +8,9 @@
   "path": "materials/244694.md",
   "targetLawCodes": [
     "ZKI",
+    "DPK",
     "ZBN",
     "ZBBR",
-    "ZBNB",
     "ZVPKII",
     "ZGVB",
     "ZDKISD",
@@ -21,6 +21,7 @@
     "ZPFI",
     "ZPUPS",
     "ZS3",
-    "KZ"
+    "KZ",
+    "ZBNB"
   ]
 }

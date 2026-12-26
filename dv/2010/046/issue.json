@@ -253,6 +253,78 @@
       "kind": "decree",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33836",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "33840",
+      "title": "Постановление № 114 от 10 юни 2010 г. за наблюдение и контрол върху финансовото състояние на държавни предприятия и търговски дружества с над 50 на сто държавно участие в капитала и на дружествата, които те контролират",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33840",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33841",
+      "title": "Постановление № 115 от 10 юни 2010 г. за изменение на Правилника за организацията на дейността на Съвета за административната реформа, приет с Постановление № 283 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33841",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33860",
+      "title": "Постановление № 116 от 10 юни 2010 г. за изменение на Устройствения правилник на Министерството на културата, приет с Постановление № 239 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33860",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33861",
+      "title": "Постановление № 117 от 10 юни 2010 г. за закриване на Агенцията за икономически анализи и прогнози към министъра на финансите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33861",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33744",
+      "title": "Наредба № 16 от 4 юни 2010 г. за утвърждаване на медицински стандарт „Пневмология и фтизиатрия“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33744",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33785",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2002 г. за изискванията към използване на добавки в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33785",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33795",
+      "title": "Наредба № Н-00-0005 от 8 юни 2010 г. за условията и реда за възпроизвеждане на културни ценности в копия, реплики и предмети с търговско предназначение",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33795",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33586",
+      "title": "Наредба № 1 от 27 май 2010 г. за проектиране, изграждане и поддържане на електрически уредби за ниско напрежение в сгради",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на икономиката, енергетиката и туризма",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33586",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "33874",
+      "title": "Поправка в Наредбата за допълнение на Наредба № 32 от 1997 г. за служебните архиви на нотариусите и нотариалните кантори (ДВ, бр. 33 от 2010 г.)",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33874",
+      "targetLawCodes": []
     }
   ]
 }

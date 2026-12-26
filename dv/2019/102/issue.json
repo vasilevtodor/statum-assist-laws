@@ -13,6 +13,7 @@
       "textSha256": "0aa824eb42c253545e890da0ae051f8e5b91da526264acb33f513acb3988cb69",
       "path": "materials/144176.md",
       "targetLawCodes": [
+        "DPK",
         "ZM3",
         "ZMDT",
         "ZDDS"

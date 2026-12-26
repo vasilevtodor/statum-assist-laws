@@ -60,12 +60,13 @@
       "path": "materials/241044.md",
       "targetLawCodes": [
         "ZSP",
+        "NK2",
+        "DPK",
         "KZ",
         "KSOI",
         "KT",
         "ZA2",
         "ZBIYE",
-        "ZBNB",
         "ZBTA",
         "ZVR",
         "ZGVB",
@@ -129,7 +130,8 @@
         "ZUSEFS",
         "ZFSAKM",
         "ZNFOIS",
-        "ZVO"
+        "ZVO",
+        "ZBNB"
       ]
     },
     {

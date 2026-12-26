@@ -13,6 +13,8 @@
       "textSha256": "e3e75d95e4d174dc3c5dfe2080f5ac7dbddf85f41d435b65a0396195ee43c0d5",
       "path": "materials/236503.md",
       "targetLawCodes": [
+        "NK",
+        "NK2",
         "ZNAP"
       ]
     },
@@ -25,6 +27,7 @@
       "textSha256": "16ad536b72be3286b63a5bcb54f6e22d055dba241a7c93632e9c3ccc0b617f17",
       "path": "materials/236504.md",
       "targetLawCodes": [
+        "NK2",
         "ZSV"
       ]
     },
@@ -49,7 +52,8 @@
       "textSha256": "ad4e9c0b8e072d329f9dfd83bfe09a03393b764fb6cad1a2bc3b80b5610d759f",
       "path": "materials/236528.md",
       "targetLawCodes": [
-        "ZVERB"
+        "ZVERB",
+        "DPK"
       ]
     },
     {

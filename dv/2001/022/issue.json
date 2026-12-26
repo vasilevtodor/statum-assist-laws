@@ -1,0 +1,20 @@
+{
+  "number": 22,
+  "year": 2001,
+  "publishedAt": "2001-03-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200102201",
+      "title": "Закон за изменение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZVO"
+      ],
+      "textSha256": "9e4fc48df519dee760bb4a8f2eb68c3117a62f58d9a14711c218388484b44649",
+      "path": "materials/99200102201.md"
+    }
+  ]
+}

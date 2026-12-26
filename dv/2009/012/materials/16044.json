@@ -7,6 +7,10 @@
   "textSha256": "7b883a8d991990f8d11f36a1a2b8e56bc9be49c5b82519edf0ef60fd35e9711a",
   "path": "materials/16044.md",
   "targetLawCodes": [
+    "DPK",
+    "GPK",
+    "NK",
+    "NK2",
     "ZAPSMP",
     "ZANN",
     "ZV3",
@@ -24,6 +28,7 @@
     "ZP3",
     "ZRA",
     "ZQRB",
+    "TZ",
     "ZDDS",
     "ZMDT"
   ]
