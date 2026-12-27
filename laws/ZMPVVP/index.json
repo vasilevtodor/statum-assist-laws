@@ -193,13 +193,22 @@
       "diff_from_prev": "diffs/2008-08-15_to_2008-11-17.diff"
     },
     {
+      "date": "2008-12-22",
+      "path": "versions/2008-12-22.md",
+      "published": "2008-12-19",
+      "issues": [
+        "108/2008"
+      ],
+      "diff_from_prev": "diffs/2008-11-17_to_2008-12-22.diff"
+    },
+    {
       "date": "2009-06-26",
       "path": "versions/2009-06-26.md",
       "published": "2009-06-23",
       "issues": [
         "47/2009"
       ],
-      "diff_from_prev": "diffs/2008-11-17_to_2009-06-26.diff"
+      "diff_from_prev": "diffs/2008-12-22_to_2009-06-26.diff"
     },
     {
       "date": "2009-10-16",
