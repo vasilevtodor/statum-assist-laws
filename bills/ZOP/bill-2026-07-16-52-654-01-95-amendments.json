@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-19T12:59:02.655Z",
+    "validatedAt": "2026-12-27T05:46:44.609Z",
     "totalOperations": 8,
     "appliedOperations": 8,
     "skippedOperations": []
@@ -92,8 +92,8 @@
       "quotes": [
         "8"
       ],
-      "beforeHash": "40c773421fc949f5016f4ae182cef4c978f3eb41163758e978d761305e0bb720",
-      "afterHash": "ae81b9a81982704161256f5d2faad51345d7c00d2c761d9ceae2eba89213cba1",
+      "beforeHash": "49a5436def2f909057c3755baf579bdbdc4b080515f19a20ed8feb6a9932545d",
+      "afterHash": "2843f49e2a5f0c24ba99b0bf874a15649141579327523500efefadf35c7738eb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -136,8 +136,8 @@
       "quotes": [
         "Когато лекарственият продукт се заплаща с публични средства се прилага чл. 266а, ал. 5 - 7."
       ],
-      "beforeHash": "ae81b9a81982704161256f5d2faad51345d7c00d2c761d9ceae2eba89213cba1",
-      "afterHash": "2200ede8c790b5eaac9c5e39b86580eccd0a0ad718ab95bf398f59662c07f15e",
+      "beforeHash": "2843f49e2a5f0c24ba99b0bf874a15649141579327523500efefadf35c7738eb",
+      "afterHash": "67048d5cf3deb03032125d4ee5e2c17d3e6da99d4b8bc70e11aa93a172ad818a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -172,8 +172,8 @@
       "quotes": [
         "(5) Лекарственият продукт по ал. 1 се доставя по специална поръчка на лечебно заведение за болнична помощ при условия и по ред, определени с наредбата по чл. 9, ал. 1."
       ],
-      "beforeHash": "2200ede8c790b5eaac9c5e39b86580eccd0a0ad718ab95bf398f59662c07f15e",
-      "afterHash": "5b589fbcd3b384e7d014110f07b8eba6da5aadc8efde3c4e7f6ed579b2c40f66",
+      "beforeHash": "67048d5cf3deb03032125d4ee5e2c17d3e6da99d4b8bc70e11aa93a172ad818a",
+      "afterHash": "55a9e06bfd731af76d351eaa8f43a9f624d911c8895fb2c1b4913e4a507d83e9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -220,8 +220,8 @@
       "quotes": [
         "(6) Лекарствените продукти от списъка по ал. 2 се осигуряват чрез поръчки,\nпровеждани от централния орган за покупки в сектор „Здравеопазване“."
       ],
-      "beforeHash": "5b589fbcd3b384e7d014110f07b8eba6da5aadc8efde3c4e7f6ed579b2c40f66",
-      "afterHash": "efdb62d7f2a67e5bf5e289aa30194cbfbee6aa146b26e98786917b3b7eeb1597",
+      "beforeHash": "55a9e06bfd731af76d351eaa8f43a9f624d911c8895fb2c1b4913e4a507d83e9",
+      "afterHash": "964a7384d34e8e1fd6daf28dc411ced946fbb667333e462a4e04f47e02fe7201",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -260,8 +260,8 @@
       "quotes": [
         "(7) При липса на възложена поръчка от централния орган за покупки в сектор\n„Здравеопазване“ лечебните заведения осигуряват лекарствените продукти по реда на\nЗакона за обществените поръчки, като при обективна невъзможност за провеждане на\nсъответната процедура и само при неотложна нужда в интерес на здравето на\nпациентите, прилагат по изключение условията и реда, уредени в наредбата по чл. 9, ал.\n1."
       ],
-      "beforeHash": "efdb62d7f2a67e5bf5e289aa30194cbfbee6aa146b26e98786917b3b7eeb1597",
-      "afterHash": "8fbb662cd68b3abed9114c245002280b75e9ccb59542fa375feacbd78219ffbd",
+      "beforeHash": "964a7384d34e8e1fd6daf28dc411ced946fbb667333e462a4e04f47e02fe7201",
+      "afterHash": "16b4cd24e80bdcd95dbf6c4d4d1d2e93fb6692d72fbaf24076c1a3f312db182e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -290,8 +290,8 @@
       "quotes": [
         "и за провеждането на\nпроцедурите за осигуряването на лекарствените продукти по ал. 6 и 7"
       ],
-      "beforeHash": "8fbb662cd68b3abed9114c245002280b75e9ccb59542fa375feacbd78219ffbd",
-      "afterHash": "cdc1b276add77d44fb229d8cda229ef7e5af002237da5870d5311d5f73c7074e",
+      "beforeHash": "16b4cd24e80bdcd95dbf6c4d4d1d2e93fb6692d72fbaf24076c1a3f312db182e",
+      "afterHash": "bf7b5935fb41c7352ff8d82f01b3ae38a52e91276ec7cc108610f923d14c65a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -319,8 +319,8 @@
       "quotes": [
         "(8) Когато лекарственият продукт ал. 1 се заплаща с публични средства, той се\nосигурява при условията и по реда на чл. 266а, ал. 5 – 7 и съгласно наредбата по чл. 9,\nал. 1."
       ],
-      "beforeHash": "cdc1b276add77d44fb229d8cda229ef7e5af002237da5870d5311d5f73c7074e",
-      "afterHash": "b9b8a8e133d95404bedfa1e656d3ec0df8f6bf91883ceb7795011fdc698c6c9e",
+      "beforeHash": "bf7b5935fb41c7352ff8d82f01b3ae38a52e91276ec7cc108610f923d14c65a7",
+      "afterHash": "017b5da6d9a23c4b0ba55069edded074ea5414ea18d81d7d5474ceb0357c2eca",
       "matchCount": 1,
       "display": {
         "contextBefore": [],

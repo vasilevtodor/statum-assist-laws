@@ -2746,5 +2746,233 @@
   {
     "date": "2026-08-01",
     "reason": "Rebuilt: ДВ 8/2003 § 12, т. 14, printed with straight closing marks, is read with each mark where it belongs: чл. 99ж, ал. 1 ends „… надзор.“ and ал. 2 „… управление „Застрахователен надзор“.“ (laws/ZZO/errata.json); ДВ 98/2010 § 11 and ДВ 114/2003 are read with their errata."
+  },
+  {
+    "date": "2003-03-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2003-06-02",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2003-12-09",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2004-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2004-05-14",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2004-06-11",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2004-10-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2004-12-21",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2005-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2005-06-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2005-12-09",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-02-10",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-04-14",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-04-24",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-05-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-07-11",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2006-11-24",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-02-05",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-03-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-04-13",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-11-26",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-12-20",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2007-12-28",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2008-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2008-03-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2008-04-11",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2008-08-12",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-05-12",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-06-02",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-06-08",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-11-27",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2009-12-18",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-01-02",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-02-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-03-12",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-04-09",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-06-11",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-07-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-07-30",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-07-31",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-08-10",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-12-10",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-12-14",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2010-12-17",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-01-31",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-03-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-07-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-08-05",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-09-30",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2011-12-16",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2012-01-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
+  },
+  {
+    "date": "2012-07-01",
+    "reason": "Rebuilt: ДВ 8/2003 § 12, т. 10 (чл. 99б ал. 2) and т. 18 (чл. 99к ал. 1) prints a semicolon after the closing quote („…надзор.“;) as the punctuation of the list of changes, not as part of the new text; the stored text had kept it at the end of the paragraph. The semicolon is dropped; the words are unchanged."
   }
 ]
