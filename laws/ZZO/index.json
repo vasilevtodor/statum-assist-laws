@@ -1273,6 +1273,24 @@
         "68/2026"
       ],
       "diff_from_prev": "diffs/2026-07-28_to_2026-08-01.diff"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "versions/2026-12-04.md",
+      "published": "2026-12-01",
+      "issues": [
+        "108/2026"
+      ],
+      "diff_from_prev": "diffs/2026-08-01_to_2026-12-04.diff"
+    },
+    {
+      "date": "2027-01-01",
+      "path": "versions/2027-01-01.md",
+      "published": "2026-12-22",
+      "issues": [
+        "115/2026"
+      ],
+      "diff_from_prev": "diffs/2026-12-04_to_2027-01-01.diff"
     }
   ]
 }

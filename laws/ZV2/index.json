@@ -154,6 +154,15 @@
         "69/2026"
       ],
       "diff_from_prev": "diffs/2025-03-27_to_2026-10-01.diff"
+    },
+    {
+      "date": "2027-01-01",
+      "path": "versions/2027-01-01.md",
+      "published": "2026-12-22",
+      "issues": [
+        "115/2026"
+      ],
+      "diff_from_prev": "diffs/2026-10-01_to_2027-01-01.diff"
     }
   ]
 }

@@ -263,6 +263,15 @@
         "55/2026"
       ],
       "diff_from_prev": "diffs/2026-06-05_to_2026-06-19.diff"
+    },
+    {
+      "date": "2026-11-17",
+      "path": "versions/2026-11-17.md",
+      "published": "2026-11-17",
+      "issues": [
+        "104/2026"
+      ],
+      "diff_from_prev": "diffs/2026-06-19_to_2026-11-17.diff"
     }
   ]
 }
