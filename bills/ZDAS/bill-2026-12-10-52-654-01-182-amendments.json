@@ -34,7 +34,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-25T18:04:11.155Z",
+    "validatedAt": "2026-12-27T14:23:33.807Z",
     "totalOperations": 42,
     "appliedOperations": 42,
     "skippedOperations": [],
@@ -1397,8 +1397,8 @@
       "quotes": [
         "(3) Контролът по ал. 1, както и контролът върху дейността на Държавна агенция\n\"Технически операции\" се осъществява по реда на чл. 132-132в от Закона за Държавна\nагенция \"Национална сигурност"
       ],
-      "beforeHash": "7361e038de124fcb3382ca5069e0de3c2554520888ec8f85f966c82c0fb3d586",
-      "afterHash": "1a5e34fa83a4a2fa67a86370af577d7c7858a7b1f7be03c5aea0ccfb3c4951f0",
+      "beforeHash": "ef7f2ee804d078f581b830b2497a1daf34ccf33b5c54835a70d108c4c61c3c05",
+      "afterHash": "c9ca4fc1bd52222d1fa68f81a658b466f2e457edfa85ba7e29fa3cceb83194ab",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
