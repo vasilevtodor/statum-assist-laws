@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-27T14:24:17.120Z",
+    "validatedAt": "2026-12-27T15:27:35.116Z",
     "totalOperations": 230,
     "appliedOperations": 228,
     "skippedOperations": [
@@ -3432,8 +3432,8 @@
       "quotes": [
         "председателя на Комисията за противодействие на корупцията или оправомощени от него длъжностни лица"
       ],
-      "beforeHash": "31a35910be66ed97966e283da36f5c6ccc6aace964ae531db3e9e3a3327f7b90",
-      "afterHash": "94090727d5726d4e7bd48017c97bc3759246cdfd25eb0dab869847d3e7fdcf7b",
+      "beforeHash": "995802c1f70d5736a8a08ee756cfcd28141f1438048b1bb492caf4b8ead4e07c",
+      "afterHash": "ee95f5e18be802ab4ddbc424a71bae94fb60d04c8c105e455850d20dc4bcf13f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
