@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-19T12:59:10.109Z",
+    "validatedAt": "2026-12-27T17:43:06.431Z",
     "totalOperations": 100,
     "appliedOperations": 100,
     "skippedOperations": []
@@ -3756,8 +3756,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "e908d15766d09de384742d141dc74221919419a58874ad4f573d84fc1df3a8f9",
-      "afterHash": "e37ddc9a9773f040bf6fb5b695d5bab4d3b5f896323f294fc0ecf9e6e7565199",
+      "beforeHash": "c19e56371071fc5dff437b757e5ea20df4e3d8d02217ff1fc00eb828e46bd694",
+      "afterHash": "f159b29c6fe7f48d101d5e712e7f5d56b818c8ec53e40633b7ea7f9358521537",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
