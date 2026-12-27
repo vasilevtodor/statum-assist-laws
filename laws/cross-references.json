@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:36:58.052Z",
+  "generatedAt": "2026-12-27T06:07:23.155Z",
   "aliases": {
     "административен процесуален кодекс": "APK",
     "административнопроцесуален кодекс": "APK",
@@ -10473,6 +10473,64 @@
         }
       ]
     },
+    "ZM3": {
+      "12": [
+        {
+          "lawCode": "ZMGO",
+          "article": "126"
+        },
+        {
+          "lawCode": "ZMGO",
+          "article": "135"
+        }
+      ],
+      "15": [
+        {
+          "lawCode": "VZ",
+          "article": "10а"
+        },
+        {
+          "lawCode": "VZ",
+          "article": "11"
+        },
+        {
+          "lawCode": "VZ",
+          "article": "16"
+        },
+        {
+          "lawCode": "VZ",
+          "article": "18в"
+        }
+      ],
+      "22": [
+        {
+          "lawCode": "VZ",
+          "article": "11а"
+        }
+      ],
+      "19б": [
+        {
+          "lawCode": "ZDDS",
+          "article": "125"
+        }
+      ],
+      "17а": [
+        {
+          "lawCode": "VZ",
+          "article": "11а"
+        }
+      ],
+      "16а": [
+        {
+          "lawCode": "ZPP2",
+          "article": "21"
+        },
+        {
+          "lawCode": "ZPP2",
+          "article": "28"
+        }
+      ]
+    },
     "ZKI": {
       "1": [
         {
@@ -13708,58 +13766,6 @@
         {
           "lawCode": "NK2",
           "article": "490"
-        }
-      ]
-    },
-    "ZM3": {
-      "12": [
-        {
-          "lawCode": "ZMGO",
-          "article": "126"
-        },
-        {
-          "lawCode": "ZMGO",
-          "article": "135"
-        }
-      ],
-      "15": [
-        {
-          "lawCode": "VZ",
-          "article": "10а"
-        },
-        {
-          "lawCode": "VZ",
-          "article": "11"
-        },
-        {
-          "lawCode": "VZ",
-          "article": "16"
-        },
-        {
-          "lawCode": "VZ",
-          "article": "18в"
-        }
-      ],
-      "22": [
-        {
-          "lawCode": "VZ",
-          "article": "11а"
-        }
-      ],
-      "17а": [
-        {
-          "lawCode": "VZ",
-          "article": "11а"
-        }
-      ],
-      "16а": [
-        {
-          "lawCode": "ZPP2",
-          "article": "21"
-        },
-        {
-          "lawCode": "ZPP2",
-          "article": "28"
         }
       ]
     },
