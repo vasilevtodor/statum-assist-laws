@@ -46,6 +46,15 @@
         "98/2020"
       ],
       "diff_from_prev": "diffs/2017-11-17_to_2020-11-17.diff"
+    },
+    {
+      "date": "2027-01-01",
+      "path": "versions/2027-01-01.md",
+      "published": "2026-12-15",
+      "issues": [
+        "112/2026"
+      ],
+      "diff_from_prev": "diffs/2020-11-17_to_2027-01-01.diff"
     }
   ]
 }
