@@ -427,13 +427,22 @@
       "diff_from_prev": "diffs/2025-07-29_to_2025-11-07.diff"
     },
     {
+      "date": "2026-01-29",
+      "path": "versions/2026-01-29.md",
+      "published": "2025-07-29",
+      "issues": [
+        "61/2025"
+      ],
+      "diff_from_prev": "diffs/2025-11-07_to_2026-01-29.diff"
+    },
+    {
       "date": "2026-02-13",
       "path": "versions/2026-02-13.md",
       "published": "2026-02-10",
       "issues": [
         "16/2026"
       ],
-      "diff_from_prev": "diffs/2025-11-07_to_2026-02-13.diff"
+      "diff_from_prev": "diffs/2026-01-29_to_2026-02-13.diff"
     },
     {
       "date": "2026-06-05",

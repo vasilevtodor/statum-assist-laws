@@ -28,7 +28,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-19T12:57:01.186Z",
+    "validatedAt": "2026-12-27T14:22:55.167Z",
     "totalOperations": 20,
     "appliedOperations": 20,
     "skippedOperations": []
@@ -549,8 +549,8 @@
       "quotes": [
         "назначава\nс указ на президента на републиката"
       ],
-      "beforeHash": "7361e038de124fcb3382ca5069e0de3c2554520888ec8f85f966c82c0fb3d586",
-      "afterHash": "9d0a3598adfc300c8554ce0b961ef6468f5399355007b71d89537e597dbee799",
+      "beforeHash": "ef7f2ee804d078f581b830b2497a1daf34ccf33b5c54835a70d108c4c61c3c05",
+      "afterHash": "919e33d1a15039158f05f34149e6149ad3a8a6eb791c041fbbc6b6ab6f77d074",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -593,8 +593,8 @@
       "quotes": [
         "преназначаван"
       ],
-      "beforeHash": "9d0a3598adfc300c8554ce0b961ef6468f5399355007b71d89537e597dbee799",
-      "afterHash": "6a375b2910cb51634516a649c439c429c8abbfb6959744922996497860ecda1a",
+      "beforeHash": "919e33d1a15039158f05f34149e6149ad3a8a6eb791c041fbbc6b6ab6f77d074",
+      "afterHash": "7a843e5946be660622949d442c33ab63b8c454c4b663c3c56de1ff7305b7cd00",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -639,8 +639,8 @@
       "quotes": [
         "назначавани"
       ],
-      "beforeHash": "6a375b2910cb51634516a649c439c429c8abbfb6959744922996497860ecda1a",
-      "afterHash": "91a37aa9b844db4e863b43504f096b85c4f3f3bb7a9423d31442a50725800bfe",
+      "beforeHash": "7a843e5946be660622949d442c33ab63b8c454c4b663c3c56de1ff7305b7cd00",
+      "afterHash": "ba9bc1335b09172c6e5afe787d4eb60a2ecda839d87aa3cb1ca6e1a4b36d3cfc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -687,8 +687,8 @@
       "quotes": [
         "указ на президента на\nрепубликата"
       ],
-      "beforeHash": "91a37aa9b844db4e863b43504f096b85c4f3f3bb7a9423d31442a50725800bfe",
-      "afterHash": "e28f377bafd8586518668e036b346622e4fd653670afc0779949a6343f11bb77",
+      "beforeHash": "ba9bc1335b09172c6e5afe787d4eb60a2ecda839d87aa3cb1ca6e1a4b36d3cfc",
+      "afterHash": "7a95b0a6d357f2f7d8ae789f08dd99df55056fdd24e9fadbd14347ef1d65906c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -734,8 +734,8 @@
       "quotes": [
         "президента\nна републиката с указ да назначи"
       ],
-      "beforeHash": "e28f377bafd8586518668e036b346622e4fd653670afc0779949a6343f11bb77",
-      "afterHash": "7474230a912f12e6f3a40e6feeac78b5aff68e165fbde923912780a4e631e57d",
+      "beforeHash": "7a95b0a6d357f2f7d8ae789f08dd99df55056fdd24e9fadbd14347ef1d65906c",
+      "afterHash": "e56bd72d45f47c93d9fbb2772777895d84ebe396a8ddb4de53fcc40f0d3bdb6e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -779,8 +779,8 @@
       "quotes": [
         "назначаващия"
       ],
-      "beforeHash": "7474230a912f12e6f3a40e6feeac78b5aff68e165fbde923912780a4e631e57d",
-      "afterHash": "ad90b608d2dad363f15e04d9fa069544cb3e6f050f8be6d078287b8e8183fa9e",
+      "beforeHash": "e56bd72d45f47c93d9fbb2772777895d84ebe396a8ddb4de53fcc40f0d3bdb6e",
+      "afterHash": "0d243a543a1fc1a47b65441ae5de08b5e35b8ddbd4e6faaf2cece12e9013de2e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -820,8 +820,8 @@
       "quotes": [
         "(11) Предложението по ал. 1 се внася след изслушване на кандидата от постоянната комисия на Народното събрание, осъществяваща парламентарен контрол върху дейността на агенцията. Комисията предоставя доклад от изслушването на Министерския съвет и на президента на републиката."
       ],
-      "beforeHash": "ad90b608d2dad363f15e04d9fa069544cb3e6f050f8be6d078287b8e8183fa9e",
-      "afterHash": "8270e52773d0889ce8b8e30e119cd0dfdf8fdb25156b5a5ac8e99c03f69d241a",
+      "beforeHash": "0d243a543a1fc1a47b65441ae5de08b5e35b8ddbd4e6faaf2cece12e9013de2e",
+      "afterHash": "0cb64fea213cdfb48a2c14c23b32c9e54186d8dbee41e14670b6c6f3d9c8311e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
