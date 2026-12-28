@@ -102,9 +102,18 @@
       ]
     },
     {
+      "date": "2005-02-04",
+      "path": "versions/2005-02-04.md",
+      "diff_from_prev": "diffs/2005-01-01_to_2005-02-04.diff",
+      "published": "2005-02-01",
+      "issues": [
+        "11/2005"
+      ]
+    },
+    {
       "date": "2005-08-05",
       "path": "versions/2005-08-05.md",
-      "diff_from_prev": "diffs/2005-01-01_to_2005-08-05.diff",
+      "diff_from_prev": "diffs/2005-02-04_to_2005-08-05.diff",
       "published": "2005-08-02",
       "issues": [
         "63/2005"
