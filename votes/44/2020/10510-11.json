@@ -1,0 +1,88 @@
+{
+  "id": "10510-11",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 11,
+  "voted_at": "2020-11-12T12:42:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": true,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за публичните финанси - второ гласуване - параграф 6б - предложение от Валентин Ламбев и група н.п. - прегласуване",
+  "motion": "Прегласуване на предложението на народните представители Валентин Ламбев, Николай Тишев, Светла Бъчварова, Иван Иванов и Георги Свиленски за създаването на нов § 6б.",
+  "announced": "Гласували 117 народни представители: за 29, против 83, въздържали се 5. Предложението не е прието.",
+  "bill": {
+    "id": "163403",
+    "signature": "002-01-54",
+    "url": "https://www.parliament.bg/bg/bills/ID/163403"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 6б"
+      }
+    ]
+  },
+  "totals": {
+    "for": 29,
+    "against": 83,
+    "abstained": 5,
+    "voted": 117
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 1,
+      "against": 75,
+      "abstained": 1,
+      "voted": 77
+    },
+    {
+      "name": "БСП",
+      "for": 24,
+      "against": 0,
+      "abstained": 0,
+      "voted": 24
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 8,
+      "abstained": 2,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 2,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 4,
+      "against": 0,
+      "abstained": 0,
+      "voted": 4
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

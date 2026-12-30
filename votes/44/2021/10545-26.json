@@ -1,0 +1,89 @@
+{
+  "id": "10545-26",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 26,
+  "voted_at": "2021-02-18T13:31:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 37 (става параграф 86) - предложение от Георги Гьоков и група н.п.",
+  "motion": "Подлагам на гласуване предложението на народния представител Георги Гьоков и група народни представители за промяна на § 37.",
+  "announced": "Гласували 113 народни представители: за 35, против 70, въздържали се 8. Предложението не е прието.",
+  "read_text": "Уважаеми господин Председател,...",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 37",
+        "plenary": "§ 86"
+      }
+    ]
+  },
+  "totals": {
+    "for": 35,
+    "against": 70,
+    "abstained": 8,
+    "voted": 113
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 4,
+      "against": 65,
+      "abstained": 3,
+      "voted": 72
+    },
+    {
+      "name": "БСП",
+      "for": 30,
+      "against": 0,
+      "abstained": 0,
+      "voted": 30
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 5,
+      "abstained": 4,
+      "voted": 9
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

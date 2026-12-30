@@ -1,0 +1,88 @@
+{
+  "id": "10513-16",
+  "assembly": 44,
+  "sitting_id": 10513,
+  "event_number": 16,
+  "voted_at": "2020-11-18T10:27:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за българските лични документи - второ гласуване - параграф 3 (става параграф 6)",
+  "motion": "Подлагам на гласуване текста на вносителя за § 3, който става § 6.",
+  "announced": "Гласували 103 народни представители: за 102, против няма, въздържал се 1. Предложението е прието.",
+  "bill": {
+    "id": "157510",
+    "signature": "002-01-28",
+    "url": "https://www.parliament.bg/bg/bills/ID/157510"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 3",
+        "plenary": "§ 6"
+      }
+    ]
+  },
+  "totals": {
+    "for": 102,
+    "against": 0,
+    "abstained": 1,
+    "voted": 103
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 69,
+      "against": 0,
+      "abstained": 0,
+      "voted": 69
+    },
+    {
+      "name": "БСП",
+      "for": 21,
+      "against": 0,
+      "abstained": 0,
+      "voted": 21
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 10,
+      "against": 0,
+      "abstained": 0,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10513",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201125042354gv181120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

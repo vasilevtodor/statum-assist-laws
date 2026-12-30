@@ -1,0 +1,88 @@
+{
+  "id": "10510-16",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 16,
+  "voted_at": "2020-11-12T12:47:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за публичните финанси - второ гласуване - параграф 6ж - предложение от Валентин Ламбев и група н.п.",
+  "motion": "Предложението не е прието. И последното предложение на същите народни представители е за създаването на § 6ж, отхвърлен от Комисията.",
+  "announced": "Гласували 112 народни представители: за 28, против 78, въздържали се 6. Предложението не е прието.",
+  "bill": {
+    "id": "163403",
+    "signature": "002-01-54",
+    "url": "https://www.parliament.bg/bg/bills/ID/163403"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 6ж"
+      }
+    ]
+  },
+  "totals": {
+    "for": 28,
+    "against": 78,
+    "abstained": 6,
+    "voted": 112
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 1,
+      "against": 71,
+      "abstained": 0,
+      "voted": 72
+    },
+    {
+      "name": "БСП",
+      "for": 23,
+      "against": 0,
+      "abstained": 0,
+      "voted": 23
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 7,
+      "abstained": 3,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 3,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 4,
+      "against": 0,
+      "abstained": 0,
+      "voted": 4
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

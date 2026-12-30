@@ -1,0 +1,88 @@
+{
+  "id": "10510-9",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 9,
+  "voted_at": "2020-11-12T12:40:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за публичните финанси - второ гласуване - параграф 6а - предложение от Валентин Ламбев и група н.п.",
+  "motion": "Подлагам на гласуване предложението на народните представители Валентин Ламбев, Николай Тишев, Светла Бъчварова, Иван Иванов и Георги Свиленски за създаването на нов § 6а – отхвърлено от Комисията.",
+  "announced": "Гласували 100 народни представители: за 19, против 77, въздържали се 4. Предложението не е прието.",
+  "bill": {
+    "id": "163403",
+    "signature": "002-01-54",
+    "url": "https://www.parliament.bg/bg/bills/ID/163403"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 6а"
+      }
+    ]
+  },
+  "totals": {
+    "for": 19,
+    "against": 77,
+    "abstained": 4,
+    "voted": 100
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 3,
+      "against": 72,
+      "abstained": 2,
+      "voted": 77
+    },
+    {
+      "name": "БСП",
+      "for": 11,
+      "against": 0,
+      "abstained": 0,
+      "voted": 11
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 2,
+      "against": 5,
+      "abstained": 2,
+      "voted": 9
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    },
+    {
+      "name": "НЕЗ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

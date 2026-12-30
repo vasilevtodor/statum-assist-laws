@@ -1,0 +1,89 @@
+{
+  "id": "10527-28",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 28,
+  "voted_at": "2020-12-17T12:21:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за административните нарушения и наказания - второ гласуване - параграф 1 - нов - предл. от Искрен Веселинов за редакция",
+  "motion": "гласувайте „за“.",
+  "announced": "Гласували 104 народни представители: за 18, против 34, въздържали се 52. Предложението не е прието.",
+  "read_text": "Ама то е прието по принцип. Да, предложението е прието по принцип.",
+  "bill": {
+    "id": "163283",
+    "signature": "002-01-30",
+    "url": "https://www.parliament.bg/bg/bills/ID/163283"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": null,
+        "plenary": "§ 1"
+      }
+    ]
+  },
+  "totals": {
+    "for": 18,
+    "against": 34,
+    "abstained": 52,
+    "voted": 104
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 3,
+      "against": 20,
+      "abstained": 50,
+      "voted": 73
+    },
+    {
+      "name": "БСП",
+      "for": 1,
+      "against": 14,
+      "abstained": 1,
+      "voted": 16
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 12,
+      "against": 0,
+      "abstained": 0,
+      "voted": 12
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "10510-54",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 54,
+  "voted_at": "2020-11-12T14:26:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф ... - предложение от А.Сабанов, А.Сиди и Й.Йорданов и група н.п.",
+  "motion": "Подлагам на гласуване неподкрепеното от Комисията предложение на народните представители Александър Сабанов, Александър Сиди и Йордан Йорданов.",
+  "announced": "Гласували 87 народни представители: за 12, против 2, въздържали се 73. Предложението не е прието.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 12,
+    "against": 2,
+    "abstained": 73,
+    "voted": 87
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 2,
+      "against": 2,
+      "abstained": 62,
+      "voted": 66
+    },
+    {
+      "name": "БСП",
+      "for": 0,
+      "against": 0,
+      "abstained": 10,
+      "voted": 10
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 1,
+      "voted": 8
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

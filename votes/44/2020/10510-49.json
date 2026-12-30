@@ -1,0 +1,83 @@
+{
+  "id": "10510-49",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 49,
+  "voted_at": "2020-11-12T14:09:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф ... - предложение от Росен Малинов и група н.п.",
+  "motion": "Подлагам на гласуване неподкрепеното предложение от Комисията на народния представител Росен Малинов.",
+  "announced": "Гласували 90 народни представители: за 19, против 60, въздържали се 11. Предложението не е прието.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 19,
+    "against": 60,
+    "abstained": 11,
+    "voted": 90
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 1,
+      "against": 58,
+      "abstained": 7,
+      "voted": 66
+    },
+    {
+      "name": "БСП",
+      "for": 13,
+      "against": 0,
+      "abstained": 0,
+      "voted": 13
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 1,
+      "against": 2,
+      "abstained": 4,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 4,
+      "against": 0,
+      "abstained": 0,
+      "voted": 4
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

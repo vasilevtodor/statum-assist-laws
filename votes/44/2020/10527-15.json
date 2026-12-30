@@ -1,0 +1,83 @@
+{
+  "id": "10527-15",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 15,
+  "voted_at": "2020-12-17T10:37:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за преброяване на населението и жилищния фонд в Република България през 2021 г. - първо гласуване - предложение от Ал.Ненков за второ гласуване",
+  "motion": "Подлагам на гласуване направеното предложение.",
+  "announced": "Гласували 95 народни представители: за 90, против 2, въздържали се 3. Предложението е прието.",
+  "bill": {
+    "id": "163456",
+    "signature": "054-01-113",
+    "url": "https://www.parliament.bg/bg/bills/ID/163456"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": []
+  },
+  "totals": {
+    "for": 90,
+    "against": 2,
+    "abstained": 3,
+    "voted": 95
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 64,
+      "against": 0,
+      "abstained": 0,
+      "voted": 64
+    },
+    {
+      "name": "БСП",
+      "for": 16,
+      "against": 2,
+      "abstained": 2,
+      "voted": 20
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 0,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

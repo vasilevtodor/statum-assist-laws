@@ -1,0 +1,88 @@
+{
+  "id": "10510-23",
+  "assembly": 44,
+  "sitting_id": 10510,
+  "event_number": 23,
+  "voted_at": "2020-11-12T13:09:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "rejected",
+  "topic": "ЗИД на Закона за оръжията, боеприпасите, взривните вещества и пиротехническите изделия - второ гласуване - параграф 2 - предложение от Иван Иванов и група н.п.",
+  "motion": "Подлагам на гласуване неподкрепеното от Комисията предложение на народния представител Иван Иванов и група народни представители.",
+  "announced": "Гласували 107 народни представители: за 30, против 52, въздържали се 25. Предложението не е прието.",
+  "bill": {
+    "id": "163335",
+    "signature": "054-01-87",
+    "url": "https://www.parliament.bg/bg/bills/ID/163335"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 2",
+        "plenary": "§ 3"
+      }
+    ]
+  },
+  "totals": {
+    "for": 30,
+    "against": 52,
+    "abstained": 25,
+    "voted": 107
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 3,
+      "against": 51,
+      "abstained": 19,
+      "voted": 73
+    },
+    {
+      "name": "БСП",
+      "for": 22,
+      "against": 0,
+      "abstained": 0,
+      "voted": 22
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 2,
+      "against": 1,
+      "abstained": 6,
+      "voted": 9
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10510",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201119024835gv121120%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

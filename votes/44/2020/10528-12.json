@@ -1,0 +1,90 @@
+{
+  "id": "10528-12",
+  "assembly": 44,
+  "sitting_id": 10528,
+  "event_number": 12,
+  "voted_at": "2020-12-18T11:37:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за мерките и действията по време на извънредното положение, обявено с решение на НС от 13.03.2020 г., и за преодоляване на последиците - второ гласуване - вносител Искрен Веселинов - наименование, параграф 1, Заключителни разпоредби и параграф 2",
+  "bill": {
+    "id": "163466",
+    "signature": "054-01-118",
+    "url": "https://www.parliament.bg/bg/bills/ID/163466"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 1",
+        "plenary": "§ 1"
+      },
+      {
+        "bill": "§ 2",
+        "plenary": "§ 2"
+      }
+    ]
+  },
+  "totals": {
+    "for": 81,
+    "against": 0,
+    "abstained": 2,
+    "voted": 83
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 71,
+      "against": 0,
+      "abstained": 0,
+      "voted": 71
+    },
+    {
+      "name": "БСП",
+      "for": 3,
+      "against": 0,
+      "abstained": 2,
+      "voted": 5
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 7,
+      "against": 0,
+      "abstained": 0,
+      "voted": 7
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10528",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111900gv181220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "10545-37",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 37,
+  "voted_at": "2021-02-18T14:21:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 43 (става параграф 114), параграф 115 до параграф 117 - нови",
+  "motion": "Подлагам на гласуване редакцията, предложена от Комисията за текста на § 43, който става § 114 с приетите вече редакционни поправки от господин Иванов; предложението на Комисията за създаване на нов § 115 с текст по Доклада на Комисията; предложението на Комисията за създаване на нов § 116 с текст по Доклада на Комисията; и предложението на Комисията за създаване на нов § 117 с текст съгласно Доклада на Комисията.",
+  "announced": "Гласували 94 народни представители: за 91, против няма, въздържали се 3. Подложените на гласуване текстове са приети.",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 43",
+        "plenary": "§ 114"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 115"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 116"
+      },
+      {
+        "bill": null,
+        "plenary": "§ 117"
+      }
+    ]
+  },
+  "totals": {
+    "for": 91,
+    "against": 0,
+    "abstained": 3,
+    "voted": 94
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 71,
+      "against": 0,
+      "abstained": 0,
+      "voted": 71
+    },
+    {
+      "name": "БСП",
+      "for": 14,
+      "against": 0,
+      "abstained": 2,
+      "voted": 16
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 1,
+      "voted": 1
+    },
+    {
+      "name": "ОП",
+      "for": 5,
+      "against": 0,
+      "abstained": 0,
+      "voted": 5
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

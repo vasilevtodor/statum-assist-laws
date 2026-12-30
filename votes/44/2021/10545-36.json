@@ -1,0 +1,88 @@
+{
+  "id": "10545-36",
+  "assembly": 44,
+  "sitting_id": 10545,
+  "event_number": 36,
+  "voted_at": "2021-02-18T14:20:00+02:00",
+  "reading": "second",
+  "kind": "proposal",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Кодекса за социално осигуряване - второ гласуване - параграф 43 (става параграф 114) - предложение от Ал.Иванов за редакция",
+  "motion": "Подлагам на гласуване редакционните поправки, направени от господин Иванов.",
+  "announced": "Гласували 100 народни представители: за 91, против няма, въздържали се 9. Предложението е прието.",
+  "bill": {
+    "id": "163479",
+    "signature": "102-01-2",
+    "url": "https://www.parliament.bg/bg/bills/ID/163479"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 43",
+        "plenary": "§ 114"
+      }
+    ]
+  },
+  "totals": {
+    "for": 91,
+    "against": 0,
+    "abstained": 9,
+    "voted": 100
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 70,
+      "against": 0,
+      "abstained": 0,
+      "voted": 70
+    },
+    {
+      "name": "БСП",
+      "for": 18,
+      "against": 0,
+      "abstained": 9,
+      "voted": 27
+    },
+    {
+      "name": "ДПС",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "ОП",
+      "for": 2,
+      "against": 0,
+      "abstained": 0,
+      "voted": 2
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 0,
+      "against": 0,
+      "abstained": 0,
+      "voted": 0
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10545",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20210226034822gv180221%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}

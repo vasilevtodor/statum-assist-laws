@@ -1,0 +1,88 @@
+{
+  "id": "10527-7",
+  "assembly": 44,
+  "sitting_id": 10527,
+  "event_number": 7,
+  "voted_at": "2020-12-17T10:04:00+02:00",
+  "reading": "second",
+  "kind": "text",
+  "revote": false,
+  "result": "adopted",
+  "topic": "ЗИД на Закона за радиото и телевизията - второ гласуване - параграф 47 (става парагарф 49)",
+  "motion": "Подлагам на гласуване редакцията на § 47, който става § 49 по Доклада на Комисията. Господин Кърчев?",
+  "announced": "Гласували 96 народни представители в залата плюс 2 дистанционно – стават 98: за 85 в залата плюс 2 дистанционно – стават 87, против няма, въздържали се 11. Предложението е прието.",
+  "bill": {
+    "id": "163419",
+    "signature": "002-01-62",
+    "url": "https://www.parliament.bg/bg/bills/ID/163419"
+  },
+  "scope": {
+    "kind": "provisions",
+    "provisions": [
+      {
+        "bill": "§ 47",
+        "plenary": "§ 49"
+      }
+    ]
+  },
+  "totals": {
+    "for": 87,
+    "against": 0,
+    "abstained": 11,
+    "voted": 98
+  },
+  "groups": [
+    {
+      "name": "ГЕРБ",
+      "for": 59,
+      "against": 0,
+      "abstained": 0,
+      "voted": 59
+    },
+    {
+      "name": "БСП",
+      "for": 19,
+      "against": 0,
+      "abstained": 1,
+      "voted": 20
+    },
+    {
+      "name": "ДПС",
+      "for": 5,
+      "against": 0,
+      "abstained": 0,
+      "voted": 5
+    },
+    {
+      "name": "ОП",
+      "for": 0,
+      "against": 0,
+      "abstained": 10,
+      "voted": 10
+    },
+    {
+      "name": "ВОЛЯ",
+      "for": 3,
+      "against": 0,
+      "abstained": 0,
+      "voted": 3
+    },
+    {
+      "name": "НЕЗ",
+      "for": 1,
+      "against": 0,
+      "abstained": 0,
+      "voted": 1
+    }
+  ],
+  "data": {
+    "totals": "groups",
+    "groups": "published",
+    "members": null
+  },
+  "sources": {
+    "transcript_url": "https://www.parliament.bg/bg/plenaryst/ns/44/ID/10527",
+    "group_votes_url": "https://www.parliament.bg/pub/StenD/20201229111501gv171220%2Bonline.xlsx",
+    "roll_call_url": null
+  }
+}
