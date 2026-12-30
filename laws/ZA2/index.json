@@ -21,13 +21,22 @@
       "diff_from_prev": "diffs/1998-12-05_to_1999-08-27.diff"
     },
     {
+      "date": "2000-08-04",
+      "path": "versions/2000-08-04.md",
+      "published": "2000-08-04",
+      "issues": [
+        "64/2000"
+      ],
+      "diff_from_prev": "diffs/1999-08-27_to_2000-08-04.diff"
+    },
+    {
       "date": "2001-01-01",
       "path": "versions/2001-01-01.md",
       "published": "2000-10-06",
       "issues": [
         "81/2000"
       ],
-      "diff_from_prev": "diffs/1999-08-27_to_2001-01-01.diff"
+      "diff_from_prev": "diffs/2000-08-04_to_2001-01-01.diff"
     },
     {
       "date": "2001-11-20",

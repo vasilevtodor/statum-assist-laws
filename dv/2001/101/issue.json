@@ -25,6 +25,16 @@
       "targetLawCodes": [],
       "textSha256": "a1ac49cce391efdac71d57ed1a8de404983c869f98ccc83c0971c018ef496801",
       "path": "materials/99200110102.md"
+    },
+    {
+      "idMat": "99200110103",
+      "title": "Поправка в Закона за изменение и допълнение на Закона за администрацията (ДВ, бр. 99 от 2001 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "aee6fced4130eeb6b12e5112fc4b8f004819f255739ded794d9414b708fb4a26",
+      "path": "materials/99200110103.md"
     }
   ]
 }

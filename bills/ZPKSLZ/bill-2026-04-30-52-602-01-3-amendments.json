@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-27T15:27:35.116Z",
+    "validatedAt": "2026-12-30T19:53:21.125Z",
     "totalOperations": 230,
     "appliedOperations": 228,
     "skippedOperations": [
@@ -3744,8 +3744,8 @@
       "quotes": [
         "чл. 62, ал. 3 от Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "ba6302ee257f49a03bb2c47e567b7fe31541ebbf7556381dc29a30e94050f28c",
-      "afterHash": "88c625dd2a0623d26146bbb396fb7b3eab12280d0aaf8565359afe6a5b2e43c9",
+      "beforeHash": "903b663692a57e618fd15b3714a83bbf62248463a5ea676470f6965e863deb55",
+      "afterHash": "7b2de5e1d86fdf37c2d760d306b231941efbc7bc33344468fc840d88575eeabe",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3783,8 +3783,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "88c625dd2a0623d26146bbb396fb7b3eab12280d0aaf8565359afe6a5b2e43c9",
-      "afterHash": "808b63ac17b6cbfa2f12a63d1803c3b551e0d4e3bc2982d2a4f07bfef74271d0",
+      "beforeHash": "7b2de5e1d86fdf37c2d760d306b231941efbc7bc33344468fc840d88575eeabe",
+      "afterHash": "227bb7ced7e4a05b74d15ce5b8efa24c41f26a3d61e36d71e39addf8564909a0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3823,8 +3823,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "808b63ac17b6cbfa2f12a63d1803c3b551e0d4e3bc2982d2a4f07bfef74271d0",
-      "afterHash": "28f2ae39483f4b490685dcc4ea1bf9c371fac6c328dda9791c4865289806d510",
+      "beforeHash": "227bb7ced7e4a05b74d15ce5b8efa24c41f26a3d61e36d71e39addf8564909a0",
+      "afterHash": "fd5f234a758169faef4874d2c7e9f8839eb76a3261a7db4c88a127b7ac0918e1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3874,8 +3874,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "28f2ae39483f4b490685dcc4ea1bf9c371fac6c328dda9791c4865289806d510",
-      "afterHash": "4a24e0f0bb41ea2388b2ab23a5ba18bab1ac028b59e48007c4e1bc5325b967a9",
+      "beforeHash": "fd5f234a758169faef4874d2c7e9f8839eb76a3261a7db4c88a127b7ac0918e1",
+      "afterHash": "ff465c0038dbbf7bc89cab12c580debed04c8d392e5e2638c5a70f3412f94164",
       "matchCount": 1,
       "display": {
         "contextBefore": [
