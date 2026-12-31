@@ -2,7 +2,9 @@
   "idMat": "3455",
   "title": "Решение № 3 от 13 март 2007 г. по конституционно дело № 2 от 2007 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3455",
+  "textSha256": "208eea422e50513e8b6a924bc9f0355d493397702a5dd7eed4229029de584a52",
+  "path": "materials/3455.md",
   "targetLawCodes": []
 }
