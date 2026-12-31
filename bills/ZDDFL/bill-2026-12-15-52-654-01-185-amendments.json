@@ -28,7 +28,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-31T04:29:39.045Z",
+    "validatedAt": "2026-12-31T15:21:50.132Z",
     "totalOperations": 7,
     "appliedOperations": 7,
     "skippedOperations": [],
@@ -281,8 +281,8 @@
       "quotes": [
         "В данъчната основа не се включва доброволното допълнително плащане по смисъла на § 1, т. 67 от Допълнителните разпоредби на Закона за данъците върху доходите на физическите лица, когато е отразено на отделен ред във фискалния или системния бон."
       ],
-      "beforeHash": "bbfacd674398d9eaf0ff6cff986d603611402c65f690420c5ba409d388781a3e",
-      "afterHash": "8e6991c72cec41d21736ef8d84ef1dcfddfb93c7fd1e2f47128fdfc30a576b3e",
+      "beforeHash": "b9bca266f58a56a8bfa2e531647d377ada914029dc68e13e3d31536a288d566f",
+      "afterHash": "ffc69b08a79f121515f35fea348584424d76bb2b7d292cfc8d2b59f81f1c8890",
       "matchCount": 1,
       "display": {
         "contextBefore": [
