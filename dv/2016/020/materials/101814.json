@@ -2,7 +2,9 @@
   "idMat": "101814",
   "title": "Решение № 3 от 8 март 2016 г. по конституционно дело № 6 от 2015 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101814",
+  "textSha256": "53391500763b1e00f7a54ee1579690a7888ad5aeef0cb6b3a0ce6c66f81dc8f3",
+  "path": "materials/101814.md",
   "targetLawCodes": []
 }
