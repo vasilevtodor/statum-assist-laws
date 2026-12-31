@@ -3,5 +3,18 @@
   "year": 2000,
   "publishedAt": "2000-03-24",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200002401",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPZP"
+      ],
+      "textSha256": "cec97c2b7531bed25750588b4c43253ac07c2c6aae815c7e05e49034f7e03775",
+      "path": "materials/99200002401.md"
+    }
+  ]
 }

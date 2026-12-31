@@ -1,0 +1,40 @@
+{
+  "number": 36,
+  "year": 1998,
+  "publishedAt": "1998-03-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199803601",
+      "title": "Закон за изменение и допълнение на Закона за народната просвета",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "c8b4d08ea9962f7b25cc2b6e5abd7325ab071bb54045ce8ab73648d2a5beb6d9",
+      "path": "materials/99199803601.md"
+    },
+    {
+      "idMat": "99199803602",
+      "title": "Закон за създаване на фонд „Развитие на системата на народната просвета“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "7b1cbec1dac44633540670b0c9239c84324cbbefb8dc8ffdb6bd78b3216c1b54",
+      "path": "materials/99199803602.md"
+    },
+    {
+      "idMat": "99199803603",
+      "title": "Закон за изменение на Закона за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи (ДВ, бр. 98 от 1997 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "7fe814688723ba743a1f207cc094941989c4257319a58680b7e08b8e7813445e",
+      "path": "materials/99199803603.md"
+    }
+  ]
+}

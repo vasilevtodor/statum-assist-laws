@@ -1,0 +1,124 @@
+{
+  "number": 26,
+  "year": 2009,
+  "publishedAt": "2009-04-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "18013",
+      "title": "Закон за амнистия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18013",
+      "textSha256": "2870e89e75dc585ac7edd4936c4ed61416d6610d62bd008fc9bfa6d7774266b3",
+      "path": "materials/18013.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18492",
+      "title": "Закон за изменение и допълнение на Закона за предотвратяване и разкриване на конфликт на интереси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18492",
+      "textSha256": "54799b512b5b0622f87d9b82af40ec0daae3ced90246d8d48847de80af98247d",
+      "path": "materials/18492.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18531",
+      "title": "Решение за освобождаване на член на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18531",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18749",
+      "title": "Решение за даване на съгласие за водене на преговори и сключване на заемно споразумение (Трети заем за развитие на политиките - институционална реформа в социалните сектори) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18749",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18205",
+      "title": "Постановление № 69 от 27 март 2009 г. за изменение и допълнение на Правилника за прилагане на Закона за социално подпомагане, приет с Постановление № 243 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18205",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18206",
+      "title": "Постановление № 70 от 27 март 2009 г. за приемане на Наредба за ранното предупреждение и оповестяването при бедствия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18206",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18217",
+      "title": "Постановление № 71 от 30 март 2009 г. за изменение и допълнение на Устройствения правилник на Министерството на регионалното развитие и благоустройството, приет с Постановление № 68 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18217",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18235",
+      "title": "Постановление № 72 от 30 март 2009 г. за одобряване на бюджетни кредити по инвестиционната програма за 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18235",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18218",
+      "title": "Постановление № 73 от 30 март 2009 г. за изменение и допълнение на Устройствения правилник на Министерството на здравеопазването, приет с Постановление № 43 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18218",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18236",
+      "title": "Постановление № 74 от 30 март 2009 г. за плащане от Държавен фонд “Земеделие” по договори с крайни бенефициенти по Програма САПАРД",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18236",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18294",
+      "title": "Постановление № 75 от 31 март 2009 г. за приемане на Наредба за провеждане на конкурси в устройственото планиране и инвестиционното проектиране",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18032",
+      "title": "Споразумение за икономическо сътрудничество между правителството на Република България и правителството на Република Корея",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18032",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18051",
+      "title": "Протокол за привилегиите и имунитетите на Парламентарната асамблея на Организацията за Черноморско икономическо сътрудничество (ПАЧИС)",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18051",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "17969",
+      "title": "Решение № 230 от 12 март 2009 г. за изменение на Функционални спецификации за осъществяване на преносимост на национално значими номера при промяна на доставчика на обществена мобилна телефонна услуга",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=17969",
+      "targetLawCodes": []
+    }
+  ]
+}

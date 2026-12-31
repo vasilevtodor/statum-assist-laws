@@ -44,7 +44,9 @@
       "issuer": "Конституционен съд",
       "kind": "other",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25471",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "c23612ccd3c1e06599b5c05c3d828ada7f1f94e7f0884780b91f76dc4d9e6b51",
+      "path": "materials/25471.md"
     },
     {
       "idMat": "25548",

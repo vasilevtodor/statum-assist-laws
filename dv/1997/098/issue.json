@@ -1,0 +1,20 @@
+{
+  "number": 98,
+  "year": 1997,
+  "publishedAt": "1997-10-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199709801",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "6e6ce4881778d09bbe2f670c00d775e60c4ba5f0b1671c27951b3878e3205a39",
+      "path": "materials/99199709801.md"
+    }
+  ]
+}

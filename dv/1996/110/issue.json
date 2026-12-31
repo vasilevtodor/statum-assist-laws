@@ -1,0 +1,48 @@
+{
+  "number": 110,
+  "year": 1996,
+  "publishedAt": "1996-12-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199611001",
+      "title": "Закон за изменение и допълнение на Закона за тютюна и тютюневите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "e12fbeeaa3c931209eb143b35cbe231ba9e83229b90fac67f32809e166bf9b72",
+      "path": "materials/99199611001.md"
+    },
+    {
+      "idMat": "99199611002",
+      "title": "Закон за ратифициране на Споразумението за учредяване на Черноморска банка за търговия и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199611003",
+      "title": "Закон за изменение и допълнение на Закона за данък върху печалбата (ДВ, бр. 59 от 1996 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "3b41cf5e8f0e3a4af78b8f6b64edec76b2e0ff9e35b69107dbceb4d2d82b8ef9",
+      "path": "materials/99199611003.md"
+    },
+    {
+      "idMat": "99199611004",
+      "title": "Закон за изменение и допълнение на Закона за борба срещу противообществените прояви на малолетните и непълнолетните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZBSPPM"
+      ],
+      "textSha256": "3dc0f3eb927126036288d17320a915c14a24affbc0778e711aecd44a3fdb065a",
+      "path": "materials/99199611004.md"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "number": 79,
+  "year": 1996,
+  "publishedAt": "1996-09-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199607901",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 1996 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "4dc0f99b4384d41fede30f39cbc21c22241181194f23e095215ecc7ba478ca11",
+      "path": "materials/99199607901.md"
+    },
+    {
+      "idMat": "99199607902",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "2a33ee3ea87439c4b43097cd0c25e2e87c6bc10252a99d3cacdea157cb9fc5ee",
+      "path": "materials/99199607902.md"
+    }
+  ]
+}

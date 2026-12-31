@@ -1,0 +1,354 @@
+{
+  "number": 57,
+  "year": 2004,
+  "publishedAt": "2004-07-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "19797",
+      "title": "Закон за изменение и допълнение на Закона за тютюна и тютюневите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19797",
+      "textSha256": "3e98c565b813fe24baa986910642fa86a728f2cab5d731252f9a883a78c78849",
+      "path": "materials/19797.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19798",
+      "title": "Решение за ново определяне числеността на съставите на постоянните комисии на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19799",
+      "title": "Решение за промени в Комисията по икономическата политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19800",
+      "title": "Решение за промени в Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19801",
+      "title": "Решение за промени в Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19749",
+      "title": "Решение за промени в Комисията по местно самоуправление, регионална политика и благоустройство",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19749",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19802",
+      "title": "Решение за промени в Комисията по външна политика, отбрана и сигурност",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19802",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19803",
+      "title": "Решение за промени в Комисията по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19804",
+      "title": "Решение за промени в Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19804",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19805",
+      "title": "Решение за промени в Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19805",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19750",
+      "title": "Решение за промени в Комисията за борба с корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19750",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19806",
+      "title": "Решение за промени в Комисията по въпросите на гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19807",
+      "title": "Решение за промени в Комисията по транспорт и телекомуникации",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19808",
+      "title": "Решение за промени в Комисията по жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19808",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19809",
+      "title": "Решение за промени в Комисията по правата на човека и вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19809",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19751",
+      "title": "Решение за промени в Комисията по медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19810",
+      "title": "Решение за промени в Комисията по културата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19810",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19811",
+      "title": "Решение за промени в Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19811",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19812",
+      "title": "Решение за промени в Комисията по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19812",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19813",
+      "title": "Решение за промени в Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19813",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19752",
+      "title": "Решение за промени в Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19814",
+      "title": "Решение за промени в Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19815",
+      "title": "Решение за промени в Комисията по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19816",
+      "title": "Указ № 223 за награждаване на проф. Васил Желязков Мръчков с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19816",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19817",
+      "title": "Указ № 230 за освобождаване на генерал-лейтенант Димитър Владимиров Николов от длъжността началник на Националната служба за охрана при Президента на Република България и от кадрова военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19817",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19818",
+      "title": "Указ № 231 за назначаване на генерал-майор Румен Атанасов Миланов за временно изпълняващ длъжността началник на Националната служба за охрана при Президента на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19818",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19753",
+      "title": "Указ № 232 за назначаване на подполковник Стоян Петров Томчев на длъжността заместник-началник на Националната служба за охрана при Президента на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19753",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19819",
+      "title": "Указ № 233 за назначаване на полковник Димитър Радославов Димитров на длъжността заместник-началник на Националната служба за охрана при Президента на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19819",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19820",
+      "title": "Постановление № 139 от 24 юни 2004 г. за приемане на Наредба за условията, реда и методите за извършване на екологична оценка на планове и програми",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19754",
+      "title": "Постановление № 140 от 25 юни 2004 г. за приемане на Наредба за прилагане на чл. 4 от Закона за политическа и гражданска реабилитация на репресирани лица",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19754",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19821",
+      "title": "Постановление № 141 от 25 юни 2004 г. за предоставяне на средства от републиканския бюджет за 2004 г. за увеличаване участието на държавата в капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19821",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19822",
+      "title": "Постановление № 142 от 25 юни 2004 г. за предоставяне на допълнителни средства по бюджета на Столичната община за извършване на неотложен текущ ремонт",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19822",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19755",
+      "title": "Постановление № 143 от 25 юни 2004 г. за осигуряване на средства от централния бюджет за 2004 г. за поемане на разходи, свързани със защитата на подсъдимите български граждани и един палестински гражданин по делото в Либия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19755",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19823",
+      "title": "Постановление № 144 от 28 юни 2004 г. за определяне на горни граници на продажната цена на топлинната енергия за битови нужди, доставяна от топлопреносните предприятия, които получават субсидия от републиканския бюджет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19823",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19824",
+      "title": "Решение № 450 от 28 май 2004 г. за издаване на разрешение за търсене и проучване на нефт и газ - подземни богатства по чл. 2, т. 3 от Закона за подземните богатства, в блок “Бургас”, разположен на територията на област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19825",
+      "title": "Решение № 521 от 21 юни 2004 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - пясъци и чакъли, от находище “Нова Шипка”, участък “Южен”, община Долни чифлик, област Варна, на “ЗСК - Девня” - АД, Девня",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19825",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19826",
+      "title": "Решение № 524 от 23 юни 2004 г. за предоставяне на концесия за добив на природен газ - подземно богатство по чл. 2, т. 3 от Закона за подземните богатства, от находище “Дуранкулак”, община Шабла, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19826",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19827",
+      "title": "Решение № 527 от 25 юни 2004 г. за административно-териториална промяна в община Пазарджик, област Пазарджик - отделяне на части от населено място и присъединяването им към друго населено място",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19827",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19828",
+      "title": "Наредба № 5 от 22 юни 2004 г. за условията и реда за участие на лечебни заведения в международен обмен на тъкани и клетки",
+      "issuer": "Министерство на здравеопазването, Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19828",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19829",
+      "title": "Наредба № 26 от 7 юни 2004 г. за изискванията и реда за работа във ветеринарномедицинска аптека",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19829",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19756",
+      "title": "Наредба № 27 от 10 юни 2004 г. за породните групи и изискванията, на които трябва да отговарят ловните кучета, условията за тяхното използване и редът за провеждане на изпитания с тях",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19830",
+      "title": "Наредба за изменение и допълнение на Наредба № 42 от 2003 г. за условията и реда за изплащане на експортни субсидии при износ на земеделски продукти",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19830",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19831",
+      "title": "Наредба № 116 от 8 януари 2004 г. за одобряване на типа на нови моторни превозни средства по отношение защитата на пътниците при челен удар",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19831",
+      "targetLawCodes": []
+    }
+  ]
+}

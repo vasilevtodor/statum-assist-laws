@@ -96,7 +96,9 @@
       "issuer": "Конституционен съд",
       "kind": "other",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102790",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "788c7b565dd02d8f6684b6a19d7d4d3dbc93b867d7479a25a4b87df68ac07bbb",
+      "path": "materials/102790.md"
     },
     {
       "idMat": "102791",

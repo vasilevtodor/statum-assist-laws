@@ -160,11 +160,32 @@
       "materialCount": 1
     },
     {
+      "number": 19,
+      "year": 1994,
+      "publishedAt": "1994-03-02",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
       "number": 52,
       "year": 1994,
       "publishedAt": "1994-06-28",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 0
+    },
+    {
+      "number": 63,
+      "year": 1994,
+      "publishedAt": "1994-08-05",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 80,
+      "year": 1994,
+      "publishedAt": "1994-09-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
     },
     {
       "number": 20,
@@ -174,11 +195,46 @@
       "materialCount": 0
     },
     {
+      "number": 24,
+      "year": 1995,
+      "publishedAt": "1995-03-14",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 8
+    },
+    {
       "number": 40,
       "year": 1995,
       "publishedAt": "1995-05-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 0
+    },
+    {
+      "number": 45,
+      "year": 1995,
+      "publishedAt": "1995-05-16",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 49,
+      "year": 1995,
+      "publishedAt": "1995-05-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 4
+    },
+    {
+      "number": 57,
+      "year": 1995,
+      "publishedAt": "1995-06-23",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
+      "number": 59,
+      "year": 1995,
+      "publishedAt": "1995-06-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
     },
     {
       "number": 63,
@@ -230,11 +286,25 @@
       "materialCount": 4
     },
     {
+      "number": 92,
+      "year": 1995,
+      "publishedAt": "1995-10-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 94,
       "year": 1995,
       "publishedAt": "1995-10-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 0
+    },
+    {
+      "number": 102,
+      "year": 1995,
+      "publishedAt": "1995-11-21",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
     },
     {
       "number": 112,
@@ -265,6 +335,13 @@
       "materialCount": 0
     },
     {
+      "number": 16,
+      "year": 1996,
+      "publishedAt": "1996-02-23",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
       "number": 28,
       "year": 1996,
       "publishedAt": "1996-04-02",
@@ -284,6 +361,13 @@
       "publishedAt": "1996-04-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
+    },
+    {
+      "number": 37,
+      "year": 1996,
+      "publishedAt": "1996-04-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
     },
     {
       "number": 44,
@@ -328,11 +412,25 @@
       "materialCount": 0
     },
     {
+      "number": 79,
+      "year": 1996,
+      "publishedAt": "1996-09-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
       "number": 82,
       "year": 1996,
       "publishedAt": "1996-09-27",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 4
+    },
+    {
+      "number": 83,
+      "year": 1996,
+      "publishedAt": "1996-10-01",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 5
     },
     {
       "number": 84,
@@ -349,6 +447,13 @@
       "materialCount": 0
     },
     {
+      "number": 86,
+      "year": 1996,
+      "publishedAt": "1996-10-11",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 87,
       "year": 1996,
       "publishedAt": "1996-10-15",
@@ -361,6 +466,13 @@
       "publishedAt": "1996-10-22",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
+    },
+    {
+      "number": 90,
+      "year": 1996,
+      "publishedAt": "1996-10-24",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 6
     },
     {
       "number": 93,
@@ -377,11 +489,46 @@
       "materialCount": 4
     },
     {
+      "number": 103,
+      "year": 1996,
+      "publishedAt": "1996-12-03",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 104,
       "year": 1996,
       "publishedAt": "1996-12-06",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 3
+    },
+    {
+      "number": 110,
+      "year": 1996,
+      "publishedAt": "1996-12-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 4
+    },
+    {
+      "number": 3,
+      "year": 1997,
+      "publishedAt": "1997-01-10",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
+    },
+    {
+      "number": 15,
+      "year": 1997,
+      "publishedAt": "1997-02-18",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
+    },
+    {
+      "number": 16,
+      "year": 1997,
+      "publishedAt": "1997-02-21",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 5
     },
     {
       "number": 46,
@@ -433,6 +580,13 @@
       "materialCount": 6
     },
     {
+      "number": 82,
+      "year": 1997,
+      "publishedAt": "1997-09-19",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
       "number": 85,
       "year": 1997,
       "publishedAt": "1997-09-26",
@@ -447,6 +601,13 @@
       "materialCount": 2
     },
     {
+      "number": 87,
+      "year": 1997,
+      "publishedAt": "1997-10-01",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 3
+    },
+    {
       "number": 95,
       "year": 1997,
       "publishedAt": "1997-10-21",
@@ -459,6 +620,20 @@
       "publishedAt": "1997-10-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
+    },
+    {
+      "number": 98,
+      "year": 1997,
+      "publishedAt": "1997-10-28",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 99,
+      "year": 1997,
+      "publishedAt": "1997-10-29",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 100,
@@ -496,6 +671,13 @@
       "materialCount": 1
     },
     {
+      "number": 122,
+      "year": 1997,
+      "publishedAt": "1997-12-19",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 4
+    },
+    {
       "number": 123,
       "year": 1997,
       "publishedAt": "1997-12-22",
@@ -508,6 +690,20 @@
       "publishedAt": "1997-12-23",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 2
+    },
+    {
+      "number": 10,
+      "year": 1998,
+      "publishedAt": "1998-01-27",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 11,
+      "year": 1998,
+      "publishedAt": "1998-01-29",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
     },
     {
       "number": 15,
@@ -535,7 +731,7 @@
       "year": 1998,
       "publishedAt": "1998-03-10",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 3
     },
     {
       "number": 29,
@@ -557,6 +753,13 @@
       "publishedAt": "1998-03-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 2
+    },
+    {
+      "number": 36,
+      "year": 1998,
+      "publishedAt": "1998-03-31",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 3
     },
     {
       "number": 39,
@@ -815,7 +1018,7 @@
       "year": 1999,
       "publishedAt": "1999-03-23",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 0
+      "materialCount": 1
     },
     {
       "number": 30,
@@ -1035,6 +1238,13 @@
       "materialCount": 1
     },
     {
+      "number": 103,
+      "year": 1999,
+      "publishedAt": "1999-11-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
+    },
+    {
       "number": 110,
       "year": 1999,
       "publishedAt": "1999-12-17",
@@ -1116,7 +1326,7 @@
       "year": 2000,
       "publishedAt": "2000-03-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 0
+      "materialCount": 1
     },
     {
       "number": 26,
@@ -1161,6 +1371,13 @@
       "materialCount": 4
     },
     {
+      "number": 33,
+      "year": 2000,
+      "publishedAt": "2000-04-21",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 34,
       "year": 2000,
       "publishedAt": "2000-04-25",
@@ -1193,7 +1410,7 @@
       "year": 2000,
       "publishedAt": "2000-06-16",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 2
     },
     {
       "number": 54,
@@ -1273,6 +1490,13 @@
       "materialCount": 2
     },
     {
+      "number": 85,
+      "year": 2000,
+      "publishedAt": "2000-10-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 6
+    },
+    {
       "number": 86,
       "year": 2000,
       "publishedAt": "2000-10-20",
@@ -1315,6 +1539,20 @@
       "materialCount": 3
     },
     {
+      "number": 106,
+      "year": 2000,
+      "publishedAt": "2000-12-22",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 3
+    },
+    {
+      "number": 107,
+      "year": 2000,
+      "publishedAt": "2000-12-28",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 108,
       "year": 2000,
       "publishedAt": "2000-12-29",
@@ -1327,6 +1565,13 @@
       "publishedAt": "2001-01-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 3
+    },
+    {
+      "number": 12,
+      "year": 2001,
+      "publishedAt": "2001-02-02",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 22,
@@ -1385,6 +1630,13 @@
       "materialCount": 1
     },
     {
+      "number": 38,
+      "year": 2001,
+      "publishedAt": "1998-11-18",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
+    },
+    {
       "number": 41,
       "year": 2001,
       "publishedAt": "2001-04-24",
@@ -1399,11 +1651,25 @@
       "materialCount": 10
     },
     {
+      "number": 51,
+      "year": 2001,
+      "publishedAt": "2001-05-21",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
+    },
+    {
       "number": 96,
       "year": 2001,
       "publishedAt": "2001-11-09",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 2
+    },
+    {
+      "number": 97,
+      "year": 2001,
+      "publishedAt": "2001-11-05",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 98,
@@ -1439,6 +1705,13 @@
       "publishedAt": "2001-12-14",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
+    },
+    {
+      "number": 109,
+      "year": 2001,
+      "publishedAt": "2001-12-12",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 110,
@@ -1588,6 +1861,13 @@
       "materialCount": 4
     },
     {
+      "number": 66,
+      "year": 2002,
+      "publishedAt": "2002-07-09",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 2
+    },
+    {
       "number": 74,
       "year": 2002,
       "publishedAt": "2002-07-30",
@@ -1630,6 +1910,13 @@
       "materialCount": 1
     },
     {
+      "number": 90,
+      "year": 2002,
+      "publishedAt": "2002-09-24",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 91,
       "year": 2002,
       "publishedAt": "2002-09-25",
@@ -1655,7 +1942,7 @@
       "year": 2002,
       "publishedAt": "2002-10-11",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 0
+      "materialCount": 2
     },
     {
       "number": 98,
@@ -1677,6 +1964,13 @@
       "publishedAt": "2002-10-29",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 2
+    },
+    {
+      "number": 102,
+      "year": 2002,
+      "publishedAt": "2002-11-01",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 0
     },
     {
       "number": 103,
@@ -1703,6 +1997,13 @@
       "number": 112,
       "year": 2002,
       "publishedAt": "2002-11-29",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
+      "number": 113,
+      "year": 2002,
+      "publishedAt": "2002-12-03",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 1
     },
@@ -2176,6 +2477,13 @@
       "materialCount": 25
     },
     {
+      "number": 57,
+      "year": 2004,
+      "publishedAt": "2004-07-02",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 43
+    },
+    {
       "number": 64,
       "year": 2004,
       "publishedAt": "2004-07-23",
@@ -2188,6 +2496,13 @@
       "publishedAt": "2004-07-27",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 29
+    },
+    {
+      "number": 66,
+      "year": 2004,
+      "publishedAt": "2004-07-30",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 10
     },
     {
       "number": 69,
@@ -2411,7 +2726,7 @@
       "year": 2005,
       "publishedAt": "2005-05-31",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 30
+      "materialCount": 37
     },
     {
       "number": 46,
@@ -2495,7 +2810,7 @@
       "year": 2005,
       "publishedAt": "2005-10-25",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 14
     },
     {
       "number": 86,
@@ -2631,6 +2946,13 @@
       "materialCount": 12
     },
     {
+      "number": 23,
+      "year": 2006,
+      "publishedAt": "2006-03-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 10
+    },
+    {
       "number": 24,
       "year": 2006,
       "publishedAt": "2006-03-21",
@@ -2726,7 +3048,7 @@
       "year": 2006,
       "publishedAt": "2006-06-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 12
     },
     {
       "number": 46,
@@ -2859,7 +3181,7 @@
       "year": 2006,
       "publishedAt": "2006-09-01",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 47
     },
     {
       "number": 72,
@@ -3300,7 +3622,7 @@
       "year": 2007,
       "publishedAt": "2007-11-20",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 4
+      "materialCount": 21
     },
     {
       "number": 97,
@@ -3667,6 +3989,13 @@
       "materialCount": 16
     },
     {
+      "number": 26,
+      "year": 2009,
+      "publishedAt": "2009-04-07",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 14
+    },
+    {
       "number": 27,
       "year": 2009,
       "publishedAt": "2009-04-10",
@@ -3842,11 +4171,25 @@
       "materialCount": 8
     },
     {
+      "number": 94,
+      "year": 2009,
+      "publishedAt": "2009-11-27",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 15
+    },
+    {
       "number": 95,
       "year": 2009,
       "publishedAt": "2009-12-01",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 13
+    },
+    {
+      "number": 97,
+      "year": 2009,
+      "publishedAt": "2009-12-08",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 17
     },
     {
       "number": 99,
@@ -4014,7 +4357,7 @@
       "year": 2010,
       "publishedAt": "2010-06-04",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 15
     },
     {
       "number": 43,
@@ -4049,7 +4392,7 @@
       "year": 2010,
       "publishedAt": "2010-07-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 14
     },
     {
       "number": 51,
@@ -4381,6 +4724,13 @@
       "materialCount": 13
     },
     {
+      "number": 30,
+      "year": 2011,
+      "publishedAt": "2011-04-12",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 14
+    },
+    {
       "number": 31,
       "year": 2011,
       "publishedAt": "2011-04-15",
@@ -4414,6 +4764,13 @@
       "publishedAt": "2011-05-03",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 19
+    },
+    {
+      "number": 36,
+      "year": 2011,
+      "publishedAt": "2011-05-10",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 22
     },
     {
       "number": 38,
@@ -5127,7 +5484,7 @@
       "year": 2013,
       "publishedAt": "2013-11-15",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 11
     },
     {
       "number": 100,
@@ -5214,6 +5571,13 @@
       "materialCount": 12
     },
     {
+      "number": 12,
+      "year": 2014,
+      "publishedAt": "2014-02-11",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 12
+    },
+    {
       "number": 14,
       "year": 2014,
       "publishedAt": "2014-02-18",
@@ -5296,6 +5660,13 @@
       "publishedAt": "2014-04-22",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 8
+    },
+    {
+      "number": 38,
+      "year": 2014,
+      "publishedAt": "2014-05-07",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 5
     },
     {
       "number": 40,
@@ -5459,6 +5830,13 @@
       "materialCount": 26
     },
     {
+      "number": 28,
+      "year": 2015,
+      "publishedAt": "2015-04-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 14
+    },
+    {
       "number": 29,
       "year": 2015,
       "publishedAt": "2015-04-21",
@@ -5471,6 +5849,13 @@
       "publishedAt": "2015-04-24",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 14
+    },
+    {
+      "number": 31,
+      "year": 2015,
+      "publishedAt": "2015-04-28",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 13
     },
     {
       "number": 32,
@@ -5631,7 +6016,7 @@
       "year": 2015,
       "publishedAt": "2015-10-16",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 12
     },
     {
       "number": 81,
@@ -5646,6 +6031,13 @@
       "publishedAt": "2015-11-13",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 22
+    },
+    {
+      "number": 89,
+      "year": 2015,
+      "publishedAt": "2015-11-17",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 18
     },
     {
       "number": 92,
@@ -5750,7 +6142,7 @@
       "year": 2016,
       "publishedAt": "2016-03-01",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 22
     },
     {
       "number": 19,
@@ -5778,7 +6170,7 @@
       "year": 2016,
       "publishedAt": "2016-04-05",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 19
     },
     {
       "number": 28,
@@ -5793,6 +6185,13 @@
       "publishedAt": "2016-04-15",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 17
+    },
+    {
+      "number": 31,
+      "year": 2016,
+      "publishedAt": "2016-04-19",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 15
     },
     {
       "number": 32,
@@ -6198,7 +6597,7 @@
       "year": 2017,
       "publishedAt": "2017-10-20",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 15
     },
     {
       "number": 85,
@@ -7192,7 +7591,7 @@
       "year": 2020,
       "publishedAt": "2020-04-09",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 6
     },
     {
       "number": 38,
@@ -7298,6 +7697,13 @@
       "publishedAt": "2020-08-04",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 26
+    },
+    {
+      "number": 70,
+      "year": 2020,
+      "publishedAt": "2020-08-07",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 15
     },
     {
       "number": 71,
@@ -7857,7 +8263,7 @@
       "year": 2022,
       "publishedAt": "2022-11-25",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 1
+      "materialCount": 8
     },
     {
       "number": 96,
@@ -7899,7 +8305,7 @@
       "year": 2023,
       "publishedAt": "2023-01-20",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "materialCount": 2
+      "materialCount": 26
     },
     {
       "number": 7,
@@ -7949,6 +8355,13 @@
       "publishedAt": "2023-06-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 9
+    },
+    {
+      "number": 52,
+      "year": 2023,
+      "publishedAt": "2023-06-16",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 16
     },
     {
       "number": 53,
@@ -8140,6 +8553,13 @@
       "materialCount": 5
     },
     {
+      "number": 8,
+      "year": 2024,
+      "publishedAt": "2024-01-26",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 15
+    },
+    {
       "number": 11,
       "year": 2024,
       "publishedAt": "2024-02-06",
@@ -8194,6 +8614,13 @@
       "publishedAt": "2024-03-19",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 16
+    },
+    {
+      "number": 24,
+      "year": 2024,
+      "publishedAt": "2024-03-20",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 3
     },
     {
       "number": 25,
@@ -8446,6 +8873,13 @@
       "publishedAt": "2025-05-30",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 15
+    },
+    {
+      "number": 45,
+      "year": 2025,
+      "publishedAt": "2025-06-03",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 25
     },
     {
       "number": 47,

@@ -2,7 +2,9 @@
   "idMat": "162496",
   "title": "Решение № 11 от 30 септември 2021 г. по конституционно дело № 7 от 2021 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=162496",
-  "targetLawCodes": []
+  "targetLawCodes": [],
+  "textSha256": "b110534fae6280c9f87a25b858a32ae526dff766039290dd90170a057b702d47",
+  "path": "materials/162496.md"
 }

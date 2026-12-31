@@ -1,0 +1,146 @@
+{
+  "number": 97,
+  "year": 2009,
+  "publishedAt": "2009-12-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "27593",
+      "title": "Указ № 388 за освобождаване на бригаден генерал Огнян Асенов Пачев от длъжността заместник-директор на Националната разузнавателна служба и от военна служба",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27593",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27594",
+      "title": "Указ № 389 за назначаване на Радион Василев Попов за извънреден и пълномощен посланик на Република България в Кралство Саудитска Арабия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27594",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27595",
+      "title": "Указ № 390 за награждаване на Борис Георгиев Николов (Моката) с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27595",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27596",
+      "title": "Указ № 392 за освобождаване на Бранимир Младенов Младенов от длъжността извънреден и пълномощен посланик на Република България в Република Турция",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27596",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27575",
+      "title": "Указ № 393 за освобождаване на Лъчезар Йорданов Петков от длъжността извънреден и пълномощен посланик на Република България в Съединените американски щати",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27575",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27465",
+      "title": "Решение № 9 от 26 ноември 2009 г. по конституционно дело № 8 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27465",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27569",
+      "title": "Решение № 10 от 3 декември 2009 г. по конституционно дело № 12 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27569",
+      "textSha256": "a35c621e8c25ceb43561986e4af2daa0a7e94b95002aac14fde528a7a09ff06f",
+      "path": "materials/27569.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27385",
+      "title": "Постановление № 282 от 27 ноември 2009 г. за създаване на Съвет по децентрализация на държавното управление",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27385",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27386",
+      "title": "Постановление № 283 от 27 ноември 2009 г. за приемане на Правилник за организацията на дейността на Съвета за административната реформа",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27386",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27457",
+      "title": "Постановление № 284 от 30 ноември 2009 г. за изменение и допълнение на Наредбата за етикетиране на аерозолните флакони и изискванията към тях, приета с Постановление № 113 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27457",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27480",
+      "title": "Постановление № 285 от 30 ноември 2009 г. за приемане на Наредба за определяне на процедурите за администриране на нередности по фондове и програми, съфинансирани от Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27480",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27497",
+      "title": "Поправка в Наредбата за условията и реда за издаване на комплексни разрешителни, приета с Постановление № 238 на Министерския съвет от 2009 г. (ДВ, бр. 80 от 2009 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27497",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27307",
+      "title": "Мярка 1 (2003) за създаване на Секретариат на Договора за Антарктика",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27307",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27403",
+      "title": "Договор между правителството на Република България и правителството на Държавата Катар за взаимно насърчаване и защита на инвестиците",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27403",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27467",
+      "title": "Наредба за изменение на Наредба № H-17 от 2006 г. за прилагане на разпоредбите на Приложение № 37 и Приложение № 38 от Регламент (ЕИО) № 2454/93 на Комисията относно писмено деклариране чрез Единния административен документ",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27384",
+      "title": "Правилник за организацията и работата на Съвета по изпълнение на наказанията",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27384",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "27487",
+      "title": "Наредба за изменение и допълнение на Наредба № 11 от 2008 г. за условията и реда за прилагане на мярка 211 „Плащания на земеделски стопани за природни ограничения в планинските райони“ и мярка 212 „Плащания на земеделски стопани в райони с ограничения, различни от планинските райони“ от Програмата за развитие на селските райони за периода 2007 - 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27487",
+      "targetLawCodes": []
+    }
+  ]
+}
