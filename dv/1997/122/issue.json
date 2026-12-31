@@ -1,0 +1,51 @@
+{
+  "number": 122,
+  "year": 1997,
+  "publishedAt": "1997-12-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199712201",
+      "title": "Закон за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "265b16a2d2a685c454bbf330d2f13bac9b4958074e621b994e23b8728141fdbb",
+      "path": "materials/99199712201.md"
+    },
+    {
+      "idMat": "99199712202",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "ZMVR"
+      ],
+      "textSha256": "69e17345269a46836fa361fa2ed3325368cf96a2c4e0764bbf808c936c118064",
+      "path": "materials/99199712202.md"
+    },
+    {
+      "idMat": "99199712203",
+      "title": "Закон за Върховния административен съд",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a490e32327f62da4aec8692bac2a3806ff371c8f32a9a5bac12c4683b3e71fb1",
+      "path": "materials/99199712203.md"
+    },
+    {
+      "idMat": "99199712204",
+      "title": "Закон за изменение и допълнение на Закона за преобразуване и приватизация на държавни и общински предприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "36c4af4ffd44be942b94d8d6383d5b119119678860680a06b406c91704699ac4",
+      "path": "materials/99199712204.md"
+    }
+  ]
+}

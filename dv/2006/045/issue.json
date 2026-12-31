@@ -15,6 +15,94 @@
       "targetLawCodes": [
         "ZSRS"
       ]
+    },
+    {
+      "idMat": "1990",
+      "title": "Постановление № 116 от 22 май 2006 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1990",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1991",
+      "title": "Постановление № 117 от 22 май 2006 г. за изменение и допълнение на Постановление № 14 на Министерския съвет от 2006 г. за изпълнението на държавния бюджет на Република България за 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1991",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1992",
+      "title": "Постановление № 118 от 22 май 2006 г. за изменение и допълнение на Наредбата за условията и реда за допускане на командировани чужденци в Република България в рамките на предоставяне на услуги, приета с Постановление № 142 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1992",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1993",
+      "title": "Постановление № 119 от 22 май 2006 г. за приемане на Наредба за осъществяване правото на достъп до медицинска помощ",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1994",
+      "title": "Споразумение между правителството на Република България и правителството на Италианската република за взаимно признаване и подмяна на свидетелствата за управление на моторни превозни средства",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1994",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1995",
+      "title": "Наредба № 53 от 28 април 2006 г. за мерките за контрол върху остатъци от ветеринарномедицински продукти и замърсители от околната среда",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1996",
+      "title": "Наредба № 54 от 28 април 2006 г. за водене на регистрите по чл. 16 от Закона за рибарството и аквакултурите",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1996",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1997",
+      "title": "Наредба № 22 от 8 май 2006 г. за изпитване на електрозащитни средства в експлоатация",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1998",
+      "title": "Наредба за изменение на Наредба № 2 от 2002 г. за условията и реда за утвърждаване на транспортни схеми и за осъществяване на обществени превози на пътници с автобуси и леки автомобили",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1999",
+      "title": "Наредба за изменение и допълнение на Наредба № 77 от 2003 г. за одобряване типа на нови моторни превозни средства по отношение на емисии на въглероден двуокис и разхода на гориво",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1999",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2000",
+      "title": "Решение № 5465 от 22 май 2006 г. по административно дело № 8356 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2000",
+      "targetLawCodes": []
     }
   ]
 }

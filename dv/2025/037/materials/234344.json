@@ -4,5 +4,7 @@
   "issuer": "Конституционен съд",
   "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234344",
-  "targetLawCodes": []
+  "targetLawCodes": [],
+  "textSha256": "cf91bbba28a6ad7b845494ccc8573fa51e0646180c6ed01a9716508ac9fd784a",
+  "path": "materials/234344.md"
 }

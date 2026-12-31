@@ -28,6 +28,38 @@
       "textSha256": "18e8c16e0e9d7b6c1199b692966b675d24c4e14e91b84c042d599e1234c511d9",
       "path": "materials/147392.md",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "147390",
+      "title": "Решение от 6 април 2020 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147390",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "147377",
+      "title": "Решение № 234 от 6 април 2020 г. за откриване на процедура за възлагане на концесия за морски плаж „Малък плаж – Лозенец“, община Царево, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "147378",
+      "title": "Решение № 235 от 6 април 2020 г. за определяне на концесионер на морски плаж „Каваци-юг“, община Созопол, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "147158",
+      "title": "Наредба № 6 от 11 март 2020 г. за придобиване на квалификация по професията „Помощник в строителството“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=147158",
+      "targetLawCodes": []
     }
   ]
 }

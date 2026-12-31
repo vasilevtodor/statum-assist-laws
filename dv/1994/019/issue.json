@@ -1,0 +1,28 @@
+{
+  "number": 19,
+  "year": 1994,
+  "publishedAt": "1994-03-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199401901",
+      "title": "Закон за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "ed4ea86673131c91a9b5d322342770cd2028fb747cc9fb565bc487da4d109046",
+      "path": "materials/99199401901.md"
+    },
+    {
+      "idMat": "99199401902",
+      "title": "Закон за изменение и допълнение на Закона за данък върху оборота и акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "35a4f5358298e8dbfd1fc8f0b502d7cc2b97bb9a7fc5f56a2fdfc6f4cb4e1108",
+      "path": "materials/99199401902.md"
+    }
+  ]
+}

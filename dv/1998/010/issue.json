@@ -1,0 +1,20 @@
+{
+  "number": 10,
+  "year": 1998,
+  "publishedAt": "1998-01-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199801001",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZAPSMP"
+      ],
+      "textSha256": "8aa6efc8d858140ee5d32cf6a01a7a9b612b695630ec8e0539b34b5b530eea17",
+      "path": "materials/99199801001.md"
+    }
+  ]
+}

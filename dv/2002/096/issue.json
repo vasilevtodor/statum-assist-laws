@@ -3,5 +3,30 @@
   "year": 2002,
   "publishedAt": "2002-10-11",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200209601",
+      "title": "Закон за изменение и допълнение на Закона за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZJT"
+      ],
+      "textSha256": "b59dd04814b1953020ab2739a2b7d47b5cc4bedefcb64ca8d9079193d1409284",
+      "path": "materials/99200209601.md"
+    },
+    {
+      "idMat": "99200209602",
+      "title": "Закон за изменение и допълнение на Закона за подпомагане на земеделските производители",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPZP"
+      ],
+      "textSha256": "0f786f431c2e27e1bf811e1ffa23d51c2e5d4d64bb0f258b282fc46ca563ee74",
+      "path": "materials/99200209602.md"
+    }
+  ]
 }

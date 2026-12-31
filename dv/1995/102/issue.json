@@ -1,0 +1,30 @@
+{
+  "number": 102,
+  "year": 1995,
+  "publishedAt": "1995-11-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199510201",
+      "title": "Закон за контрол на външнотърговската дейност с оръжие и със стоки и технологии с възможна двойна употреба",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "97238c81ca8ac50b5f9d70b627a9ef8343208d4cb574b383625b2eee53b76bd0",
+      "path": "materials/99199510201.md"
+    },
+    {
+      "idMat": "99199510202",
+      "title": "Закон за изменение и допълнение на Закона за административните нарушения и наказания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZANN"
+      ],
+      "textSha256": "c27c2cff2b3440a86267ab45bffbde38015c88165051a1c16a6515f7829364b1",
+      "path": "materials/99199510202.md"
+    }
+  ]
+}

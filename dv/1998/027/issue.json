@@ -27,6 +27,16 @@
       ],
       "textSha256": "10a6ebd404d88235fdbb3b259f212f28410568bfc6646fea3b8fa4126ded222a",
       "path": "materials/99199802701.md"
+    },
+    {
+      "idMat": "99199802703",
+      "title": "Закон за ратифициране на Спогодбата за въздушни съобщения между правителството на Република България и правителството на Руската федерация",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d5dbed87b7b1665556c322beba1010465de431ca1517412fe4e656971457568a",
+      "path": "materials/99199802703.md"
     }
   ]
 }

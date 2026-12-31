@@ -1,0 +1,133 @@
+{
+  "number": 70,
+  "year": 2020,
+  "publishedAt": "2020-08-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "150151",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150151",
+      "textSha256": "cd478ed0b32e56284934fe4a3af6024d492f2a7cfaebd0d88c68c723d9856a0a",
+      "path": "materials/150151.md",
+      "targetLawCodes": [
+        "ZMSMA",
+        "ZONPI"
+      ]
+    },
+    {
+      "idMat": "150396",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150396",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150397",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150397",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150398",
+      "title": "Решение за избиране на член на Комисията за енергийно и водно регулиране",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150398",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150395",
+      "title": "Решение за създаване на Временна комисия по повод придобиването от „Българска банка за развитие“ – АД, на 28 265 200 акции от капитала на „Първа инвестиционна банка“ – АД",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150395",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150416",
+      "title": "Указ № 151 за награждаване на Лозан Георгиев Лозанов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150416",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150630",
+      "title": "Решение № 10 от 23 юли 2020 г. по конституционно дело № 7 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150364",
+      "title": "Решение № 12 от 30 юли 2020 г. по конституционно дело № 1 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150394",
+      "title": "Постановление № 179 от 31 юли 2020 г. за изменение на Устройствения правилник на Агенцията по заетостта, приет с Постановление № 176 на Министерския съвет от 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150394",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150409",
+      "title": "Постановление № 180 от 31 юли 2020 г. за одобряване на допълнителни трансфери по бюджета на Министерството на земеделието, храните и горите за 2020 г. за изплащане на обезщетения за умрели/eвтаназирани животни, унищожени суровини и храни от животински произход, фуражи, фуражни суровини, фуражни добавки и инвентар и прилагане на мерките за ограничаване и ликвидиране на заболяването Африканска чума по свинете на територията на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150409",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150410",
+      "title": "Постановление № 181 от 31 юли 2020 г. за одобряване на допълнителен трансфер по бюджета на Столичната община за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150439",
+      "title": "Постановление № 182 от 3 август 2020 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150658",
+      "title": "Постановление № 183 от 4 август 2020 г. за приемане на Правилник за прилагане за Закона за регионалното развитие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150658",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150654",
+      "title": "Спогодба за сътрудничество в областта на културата между правителството на Република България и правителството на Република Азербайджан",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150654",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "150692",
+      "title": "Наредба № 2 от 5 август 2020 г. за прилагане на мярка 21 „Извънредно временно подпомагане за земеделските стопани и малки и средни предприятия, които са особено засегнати от кризата, предизвикана от COVID-19“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=150692",
+      "targetLawCodes": []
+    }
+  ]
+}

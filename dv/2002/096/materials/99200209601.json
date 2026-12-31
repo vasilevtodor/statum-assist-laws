@@ -1,0 +1,12 @@
+{
+  "idMat": "99200209601",
+  "title": "Закон за изменение и допълнение на Закона за застраховането",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZJT"
+  ],
+  "textSha256": "b59dd04814b1953020ab2739a2b7d47b5cc4bedefcb64ca8d9079193d1409284",
+  "path": "materials/99200209601.md"
+}

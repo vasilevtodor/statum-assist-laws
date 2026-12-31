@@ -1,0 +1,28 @@
+{
+  "number": 16,
+  "year": 1996,
+  "publishedAt": "1996-02-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199601601",
+      "title": "Закон за държавния бюджет на Република България за 1996 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "8bd8cdc42886403932a57eeab289ec27d09b7a534f5d454803aa71be30fd3467",
+      "path": "materials/99199601601.md"
+    },
+    {
+      "idMat": "99199601602",
+      "title": "Закон за таксите върху течните горива за фонд „Републиканска пътна мрежа“ и за Националния фонд за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "54ed469a350802a9338297c1e2fb83475d16432225593c89744113fa5063e609",
+      "path": "materials/99199601602.md"
+    }
+  ]
+}

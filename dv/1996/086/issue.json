@@ -1,0 +1,18 @@
+{
+  "number": 86,
+  "year": 1996,
+  "publishedAt": "1996-10-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199608601",
+      "title": "Закон за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "cb8d93b1ed08ed39d30f12dd212e884d1abfe3c5dd9e87c7853da7a73830a5bc",
+      "path": "materials/99199608601.md"
+    }
+  ]
+}

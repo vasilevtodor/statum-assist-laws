@@ -1,0 +1,18 @@
+{
+  "number": 33,
+  "year": 2000,
+  "publishedAt": "2000-04-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200003301",
+      "title": "Закон за изменение и допълнение на Закона за тютюна и тютюневите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f4442f3d2d0f800072df05960bcb6e0ee65dc9dc0a5b42a9f55519f970be9eb5",
+      "path": "materials/99200003301.md"
+    }
+  ]
+}

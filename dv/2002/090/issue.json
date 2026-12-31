@@ -1,0 +1,18 @@
+{
+  "number": 90,
+  "year": 2002,
+  "publishedAt": "2002-09-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200209001",
+      "title": "Закон за изменение и допълнение на Закона за народната просвета",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "e842f422f072788430030c4a8fcca8f2367b953f9b66dc3fd15c8007655454ed",
+      "path": "materials/99200209001.md"
+    }
+  ]
+}

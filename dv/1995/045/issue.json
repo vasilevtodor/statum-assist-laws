@@ -1,0 +1,20 @@
+{
+  "number": 45,
+  "year": 1995,
+  "publishedAt": "1995-05-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199504501",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "b9de12691dfe9b5ec7b1d0a2418b215132aeffcda2edf6d00786edc447230cc8",
+      "path": "materials/99199504501.md"
+    }
+  ]
+}

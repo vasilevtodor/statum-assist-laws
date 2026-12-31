@@ -255,6 +255,62 @@
       "kind": "decree",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=375",
       "targetLawCodes": []
+    },
+    {
+      "idMat": "376",
+      "title": "Решение № 449 от 17 май 2005 г. за изменение и допълнение на Решение № 429 на Министерския съвет от 2003 г. за утвърждаване на Национална здравна карта на Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=376",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "377",
+      "title": "Спогодба между правителството на Република България и правителството на Хашемитско кралство Йордания за морско търговско корабоплаване и пристанищата",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "378",
+      "title": "Споразумение между правителството на Република България и правителството на Френската република за сътрудничество в областта на вътрешната сигурност",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "379",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на регионалните инспекторати по образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "380",
+      "title": "Устройствен правилник на театрална къща “Надежда”",
+      "issuer": "Министерство на културата и туризма",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "381",
+      "title": "Наредба № 15 от 12 май 2005 г. за имунизациите в Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "382",
+      "title": "Наредба № 16 от 13 май 2005 г. за съдебно-психиатричните експертизи за задължително настаняване и лечение на лица с психични разстройства",
+      "issuer": "Министерство на здравеопазването, Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=382",
+      "targetLawCodes": []
     }
   ]
 }
