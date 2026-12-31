@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-19T12:59:13.252Z",
+    "validatedAt": "2026-12-31T12:18:13.403Z",
     "totalOperations": 31,
     "appliedOperations": 31,
     "skippedOperations": []
@@ -908,8 +908,8 @@
       "newText": "",
       "description": "Изменя чл. 3а, ал. 1",
       "quotes": [],
-      "beforeHash": "e86f85bc65f8c3530ed23c30045979f2273b5c51e4e80e752f4a93d9415bfba8",
-      "afterHash": "a8f26cda66cf24523eade56d6479bcaf19d06fc61cf355b2c3b72af78a0d37fe",
+      "beforeHash": "746983a74b4d2d82da5752efe68bcccd4d6c1b3ae94aeb4854bf99950254e6fb",
+      "afterHash": "13cbfe8da3332a68ec1f7d4edb15d9eaf3c1502968f419149f7eabc9618040c5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -952,8 +952,8 @@
       "quotes": [
         "по ал. 1"
       ],
-      "beforeHash": "a8f26cda66cf24523eade56d6479bcaf19d06fc61cf355b2c3b72af78a0d37fe",
-      "afterHash": "80e2feb1f281166e3200a25981d524acd296f9f290ccbb9699ab9e214755911b",
+      "beforeHash": "13cbfe8da3332a68ec1f7d4edb15d9eaf3c1502968f419149f7eabc9618040c5",
+      "afterHash": "1e7b6abfa9c7f24cc684a96ae2524801c051c5d034b737adc63dfa31d09e8bce",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -996,8 +996,8 @@
       "quotes": [
         "3. извършва дейност, подлежаща на контрол или надзор по реда на Закона за лицата, обслужващи кредити, и купувачите на кредити;"
       ],
-      "beforeHash": "80e2feb1f281166e3200a25981d524acd296f9f290ccbb9699ab9e214755911b",
-      "afterHash": "522cd958c8c60c80f802c35753d25a42e2505d62f633b791d61e6032a7203ccf",
+      "beforeHash": "1e7b6abfa9c7f24cc684a96ae2524801c051c5d034b737adc63dfa31d09e8bce",
+      "afterHash": "8e0d1e35bca19d3f06032f7940f1ebca8fe451e1cb966916679e8c94b773642d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1040,8 +1040,8 @@
       "quotes": [
         "4. подлежи на регистриране по чл. 60 от Закона за потребителския кредит."
       ],
-      "beforeHash": "522cd958c8c60c80f802c35753d25a42e2505d62f633b791d61e6032a7203ccf",
-      "afterHash": "21105d9ebb5849b19b5a64bb13e73b430299a43c5605989c1a79b8b2312ff8fe",
+      "beforeHash": "8e0d1e35bca19d3f06032f7940f1ebca8fe451e1cb966916679e8c94b773642d",
+      "afterHash": "360d641cecf5a81104f40f9b4a1ed6b10f4bb80fc61384cbf877ad9109c89f27",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1084,8 +1084,8 @@
       "quotes": [
         "6. кредиторите, вписани в регистъра по чл. 60 , ал. 3 от Закона за потребителския кредит за целите на дейността по предоставяне на потребителски кредити."
       ],
-      "beforeHash": "21105d9ebb5849b19b5a64bb13e73b430299a43c5605989c1a79b8b2312ff8fe",
-      "afterHash": "6db28c2920726e23d105c0ae4aa765bfc4de9bab57e68d4fe90506d45183b35b",
+      "beforeHash": "360d641cecf5a81104f40f9b4a1ed6b10f4bb80fc61384cbf877ad9109c89f27",
+      "afterHash": "f13abe6d958bc9208686cfc9e9266803fc55c9c6a39f19f1ac0b887b0f373f77",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1125,8 +1125,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "6db28c2920726e23d105c0ae4aa765bfc4de9bab57e68d4fe90506d45183b35b",
-      "afterHash": "ee8870a0f43f5cc1ab3f66218cb56215fa8e5a26444a2f3411114a4dcf499d2e",
+      "beforeHash": "f13abe6d958bc9208686cfc9e9266803fc55c9c6a39f19f1ac0b887b0f373f77",
+      "afterHash": "ee797f486ff76804a240117ca2b8d9f14ef618750cf937fda5602646b7ab7a2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
