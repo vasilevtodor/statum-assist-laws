@@ -28,7 +28,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-31T04:22:49.533Z",
+    "validatedAt": "2026-12-31T04:29:39.045Z",
     "totalOperations": 7,
     "appliedOperations": 7,
     "skippedOperations": [],
@@ -240,8 +240,8 @@
       "quotes": [
         "В дохода, върху който се дължат здравноосигурителни вноски, не се включват доходите от доброволни допълнителни плащания по чл. 13, ал. 1, т. 30 от Закона за данъците върху доходите на физическите лица, когато са отразени на отделен ред във фискалния или системния бон."
       ],
-      "beforeHash": "db9d08aca628206a2a6499f78a1daa2b63a00033090c9f3ad282b8c64182c793",
-      "afterHash": "5f4cf8730a292ea1d1730dc41328870606d8f5a39a23667b65eac3974489c897",
+      "beforeHash": "a76e59dfe98f3755394dc760a98783752ce111855e11dde3631c5537f4f4d009",
+      "afterHash": "f6faadb4ccc01510fbe0cd0ff7978c835196d5201dea3fb8060f45d5742ba336",
       "matchCount": 1,
       "display": {
         "contextBefore": [],

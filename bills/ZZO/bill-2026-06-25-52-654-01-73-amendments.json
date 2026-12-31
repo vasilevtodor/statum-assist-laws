@@ -37,7 +37,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-31T04:15:47.532Z",
+    "validatedAt": "2026-12-31T04:29:28.265Z",
     "totalOperations": 20,
     "appliedOperations": 20,
     "skippedOperations": []
@@ -68,8 +68,8 @@
       "quotes": [
         "подуправителят"
       ],
-      "beforeHash": "de91a8fdb93fa0a70e1e645ba9dae3de5f4e573c131a4ddeb978f512d75efcff",
-      "afterHash": "c1b616832068e4f20516fc06d3cf1e7c1a5bfc506a137f1ecf5bec35de7aeab1",
+      "beforeHash": "783305e1fe929823f21dbe03ff5825c556e28b078a380936b9bf84b592910cd4",
+      "afterHash": "22fe9f832e9627d2b743345fe2ef19f4c770f9fc869f64be14eee45db0c21638",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -113,8 +113,8 @@
       "quotes": [
         "дейността на\nподуправителя"
       ],
-      "beforeHash": "c1b616832068e4f20516fc06d3cf1e7c1a5bfc506a137f1ecf5bec35de7aeab1",
-      "afterHash": "ba7c26cccdfd714b833ba9f5e9755dc399572a9736dc582c363a797f2422391e",
+      "beforeHash": "22fe9f832e9627d2b743345fe2ef19f4c770f9fc869f64be14eee45db0c21638",
+      "afterHash": "67ce274c92aec8b73405170bd8bb81f86761bd5a46b88481fa23d595095aaf1a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -162,8 +162,8 @@
       "quotes": [
         "6. взема решение за временно възлагане на подуправителя на НЗОК да изпълнява\nдлъжността управител на НЗОК в случаите по чл. 19, ал. 4;"
       ],
-      "beforeHash": "ba7c26cccdfd714b833ba9f5e9755dc399572a9736dc582c363a797f2422391e",
-      "afterHash": "86e56faf4d90f37a1144f70f75621df068b62c2d09c45d8f2f82e0372d64abbd",
+      "beforeHash": "67ce274c92aec8b73405170bd8bb81f86761bd5a46b88481fa23d595095aaf1a",
+      "afterHash": "c03fb39e252fa7884d88615fb779eb129f94fd5b009e4e2e9aafcafc54b1ad07",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -205,8 +205,8 @@
         "подуправителят на\nНЗОК"
       ],
       "everywhere": true,
-      "beforeHash": "86e56faf4d90f37a1144f70f75621df068b62c2d09c45d8f2f82e0372d64abbd",
-      "afterHash": "3f27d0f926b2b5f0c666901b8763d855104bbedbff738043645f6ac64bf55fc3",
+      "beforeHash": "c03fb39e252fa7884d88615fb779eb129f94fd5b009e4e2e9aafcafc54b1ad07",
+      "afterHash": "e13fb31256d6a10d54397c2e97639fc015a39893fa51c0f1de11d7c7d93df085",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -247,8 +247,8 @@
       "quotes": [
         "нов подуправител"
       ],
-      "beforeHash": "3f27d0f926b2b5f0c666901b8763d855104bbedbff738043645f6ac64bf55fc3",
-      "afterHash": "6ef73d6085bccd24c6e4305ffe60e1c42f8908e344e133b0c3ad703da241d66f",
+      "beforeHash": "e13fb31256d6a10d54397c2e97639fc015a39893fa51c0f1de11d7c7d93df085",
+      "afterHash": "1808aa6f23159fa141338b5901970e209075c0491e00a6eb48361fc9150cb6d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -289,8 +289,8 @@
       "quotes": [
         "подуправител на НЗОК"
       ],
-      "beforeHash": "6ef73d6085bccd24c6e4305ffe60e1c42f8908e344e133b0c3ad703da241d66f",
-      "afterHash": "4c832fcedc34c60df4903a53f49faae1754963f2ef46898b1269541487661e08",
+      "beforeHash": "1808aa6f23159fa141338b5901970e209075c0491e00a6eb48361fc9150cb6d0",
+      "afterHash": "b80ad0e08e0bb53b8eb27eee0736f081151fe19a669d3fd6f5f4d0476786824a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -333,8 +333,8 @@
       "quotes": [
         "Подуправител на НЗОК може да бъде лице, което отговаря"
       ],
-      "beforeHash": "4c832fcedc34c60df4903a53f49faae1754963f2ef46898b1269541487661e08",
-      "afterHash": "04efbcbe0a595d9966960cf10381181a52cdef03414e2037c6f3a64770dd8bd6",
+      "beforeHash": "b80ad0e08e0bb53b8eb27eee0736f081151fe19a669d3fd6f5f4d0476786824a",
+      "afterHash": "f2744d217174fdaaf1de724285500c1960531657969342b462b7a51f6dc663ef",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -382,8 +382,8 @@
       "quotes": [
         "подуправителя на НЗОК"
       ],
-      "beforeHash": "04efbcbe0a595d9966960cf10381181a52cdef03414e2037c6f3a64770dd8bd6",
-      "afterHash": "dcf2cb9ac5a4688acc575cf817a8458d61a08679d79c5ac6fd683f5e22e8774e",
+      "beforeHash": "f2744d217174fdaaf1de724285500c1960531657969342b462b7a51f6dc663ef",
+      "afterHash": "715e9cd71829d39c37b41b195398eeeb37380509aa35cc7be93cc5dd4951aaca",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -432,8 +432,8 @@
       "quotes": [
         "на подуправителя на НЗОК"
       ],
-      "beforeHash": "dcf2cb9ac5a4688acc575cf817a8458d61a08679d79c5ac6fd683f5e22e8774e",
-      "afterHash": "830c41490379a53065d1dc81c86bf27e5769aea46bb31af28eeee1792d073600",
+      "beforeHash": "715e9cd71829d39c37b41b195398eeeb37380509aa35cc7be93cc5dd4951aaca",
+      "afterHash": "acb2fdf7b63d71caeb0913312aa296c3703547aec557d55c8f30a27e69903c69",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -480,8 +480,8 @@
       "quotes": [
         "подуправителя на НЗОК"
       ],
-      "beforeHash": "830c41490379a53065d1dc81c86bf27e5769aea46bb31af28eeee1792d073600",
-      "afterHash": "7a6baa51bd1c80ef4fc020e0f0fab242599a58ef48e628b078ce970d1565e521",
+      "beforeHash": "acb2fdf7b63d71caeb0913312aa296c3703547aec557d55c8f30a27e69903c69",
+      "afterHash": "e0c66d321a2e1bf53e781d3ce586cb45b2e5eaaf673216f1557bdacfeae062c3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -529,8 +529,8 @@
       "quotes": [
         "нов подуправител"
       ],
-      "beforeHash": "7a6baa51bd1c80ef4fc020e0f0fab242599a58ef48e628b078ce970d1565e521",
-      "afterHash": "6d9407063d1a1dcdf2197dd248d651f861a3c4048166a1b059a4174f27b804d0",
+      "beforeHash": "e0c66d321a2e1bf53e781d3ce586cb45b2e5eaaf673216f1557bdacfeae062c3",
+      "afterHash": "a1bc3560ea38cabf42bd2f4e28366768ce9d69fb90da77ca5d97dde8ae3c4b09",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -578,8 +578,8 @@
       "quotes": [
         "подуправителя"
       ],
-      "beforeHash": "6d9407063d1a1dcdf2197dd248d651f861a3c4048166a1b059a4174f27b804d0",
-      "afterHash": "0bf020405f70bdf1edef78c74cc7121804abc5ed9d4bce981036fbbb39d481c7",
+      "beforeHash": "a1bc3560ea38cabf42bd2f4e28366768ce9d69fb90da77ca5d97dde8ae3c4b09",
+      "afterHash": "1795e61df0f241986c9af11f72ae1ad88b8a69899f6951d690ca6316d6efa3d6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -628,8 +628,8 @@
       "quotes": [
         "правомощията и ресора на подуправителя на НЗОК"
       ],
-      "beforeHash": "0bf020405f70bdf1edef78c74cc7121804abc5ed9d4bce981036fbbb39d481c7",
-      "afterHash": "b45d3e26459298395d1663fecaf93f00e2d82600658df4d876d1f42a43f73be6",
+      "beforeHash": "1795e61df0f241986c9af11f72ae1ad88b8a69899f6951d690ca6316d6efa3d6",
+      "afterHash": "90dc1870f09304b62db3083dc91fe81d2d6c61f954d23d317f4466b3ceb25038",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -678,8 +678,8 @@
       "quotes": [
         "правомощията и ресора на подуправителя на НЗОК"
       ],
-      "beforeHash": "b45d3e26459298395d1663fecaf93f00e2d82600658df4d876d1f42a43f73be6",
-      "afterHash": "bfdc6392e40fed59a4addb067e4e2dfa70b713d184f68c30f108e207d08cf024",
+      "beforeHash": "90dc1870f09304b62db3083dc91fe81d2d6c61f954d23d317f4466b3ceb25038",
+      "afterHash": "dfd072942e95d0c05421eb71e38e65296bd12776aae02a059808ecd461fc1db7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -719,8 +719,8 @@
       "quotes": [
         "подуправителят на НЗОК се подпомага"
       ],
-      "beforeHash": "bfdc6392e40fed59a4addb067e4e2dfa70b713d184f68c30f108e207d08cf024",
-      "afterHash": "b8587000a7ae377f46f5f19ec97484b643da6b2faddaabf9f86c65385841b9bd",
+      "beforeHash": "dfd072942e95d0c05421eb71e38e65296bd12776aae02a059808ecd461fc1db7",
+      "afterHash": "7db9a88d22c8287baa4c247cf585a28c4877a008c3815f26e610411924837f94",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -760,8 +760,8 @@
       "quotes": [
         "има право"
       ],
-      "beforeHash": "b8587000a7ae377f46f5f19ec97484b643da6b2faddaabf9f86c65385841b9bd",
-      "afterHash": "13b1309207d923e8bfb129fdf2c2ee68ed8f0f2f725f6ecca8651408f9295fd7",
+      "beforeHash": "7db9a88d22c8287baa4c247cf585a28c4877a008c3815f26e610411924837f94",
+      "afterHash": "abe32de1980a8103817fe5efb5c038440fc18b07e0ceab779813400949e28859",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -801,8 +801,8 @@
       "quotes": [
         "управител и подуправител на НЗОК"
       ],
-      "beforeHash": "13b1309207d923e8bfb129fdf2c2ee68ed8f0f2f725f6ecca8651408f9295fd7",
-      "afterHash": "c7fdb9f8a0a1db1a545a7ed22f91e9fb8abea1b32aad51d55d6fe2427ccb8bc1",
+      "beforeHash": "abe32de1980a8103817fe5efb5c038440fc18b07e0ceab779813400949e28859",
+      "afterHash": "bd7e02d7cb9587bc13543d9a4a1c4776308c917faa18b4897efeeac8e7aa6a9b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -840,8 +840,8 @@
       "quotes": [
         "Неприключилите до влизането в сила на този закон процедури за избор на втори подуправител на Националната здравноосигурителна каса се прекратяват."
       ],
-      "beforeHash": "c7fdb9f8a0a1db1a545a7ed22f91e9fb8abea1b32aad51d55d6fe2427ccb8bc1",
-      "afterHash": "19d9cefd466bef30ebc1564ff154e90e482c7932d6fa3c0f060b3a9a92f97f17",
+      "beforeHash": "bd7e02d7cb9587bc13543d9a4a1c4776308c917faa18b4897efeeac8e7aa6a9b",
+      "afterHash": "e27ba297f611bac2723034d24a895bca701544cc1bfb22e9f3b3931326b61abc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -868,8 +868,8 @@
       "quotes": [
         "подуправителя на НЗОК"
       ],
-      "beforeHash": "19d9cefd466bef30ebc1564ff154e90e482c7932d6fa3c0f060b3a9a92f97f17",
-      "afterHash": "f8af062e774c778654620aefec86b6e9542a54194c84f282ed68651978e4f4e3",
+      "beforeHash": "e27ba297f611bac2723034d24a895bca701544cc1bfb22e9f3b3931326b61abc",
+      "afterHash": "23fc4c025cac579eed3acfd7223aefdcb3687e83fb32a71bd5fe0fbd5cf55fb7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -900,8 +900,8 @@
       "quotes": [
         "Законът влиза в сила от деня на обнародването му в „Държавен вестник“."
       ],
-      "beforeHash": "f8af062e774c778654620aefec86b6e9542a54194c84f282ed68651978e4f4e3",
-      "afterHash": "b859d52c1be43ee5032fcbae14237f678ee968809d369ec86912f312f06d51aa",
+      "beforeHash": "23fc4c025cac579eed3acfd7223aefdcb3687e83fb32a71bd5fe0fbd5cf55fb7",
+      "afterHash": "526a2d68d862e76c042f6e99a1fee75b2a05e4842034dd429cc7f5e5babcc3f6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5614,7 +5614,7 @@
       "",
       "1. (предишна т. 1 - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) минимален брой на регистрираните здравноосигурени лица от изпълнител на първична извънболнична помощ;",
       "",
-      "2. (нова - ДВ, бр. 105 от 2006 г., в сила от 01.01.2007 г., изм. - ДВ, бр. 113 от 2007 г., в сила от 01.12.2007 г., изм. - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) условия, възпрепятстващи свободния избор от осигурения на изпълнители на медицинска помощ, сключили договор с РЗОК;",
+      "2. (нова - ДВ, бр. 113 от 2007 г., в сила от 01.12.2007 г., изм. - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) условия, възпрепятстващи свободния избор от осигурения на изпълнители на медицинска помощ, сключили договор с РЗОК;",
       "",
       "3. (предишна т. 3 - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г., изм. - ДВ, бр. 48 от 2015 г.) извършване на високоспециализирани медицински дейности извън пакета, гарантиран от бюджета на НЗОК, от изпълнителите на специализирана извънболнична помощ;",
       "",
@@ -9081,7 +9081,7 @@
       "",
       "1. (предишна т. 1 - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) минимален брой на регистрираните здравноосигурени лица от изпълнител на първична извънболнична помощ;",
       "",
-      "2. (нова - ДВ, бр. 105 от 2006 г., в сила от 01.01.2007 г., изм. - ДВ, бр. 113 от 2007 г., в сила от 01.12.2007 г., изм. - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) условия, възпрепятстващи свободния избор от осигурения на изпълнители на медицинска помощ, сключили договор с РЗОК;",
+      "2. (нова - ДВ, бр. 113 от 2007 г., в сила от 01.12.2007 г., изм. - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г.) условия, възпрепятстващи свободния избор от осигурения на изпълнители на медицинска помощ, сключили договор с РЗОК;",
       "",
       "3. (предишна т. 3 - ДВ, бр. 101 от 2009 г., в сила от 18.12.2009 г., изм. - ДВ, бр. 48 от 2015 г.) извършване на високоспециализирани медицински дейности извън пакета, гарантиран от бюджета на НЗОК, от изпълнителите на специализирана извънболнична помощ;",
       "",

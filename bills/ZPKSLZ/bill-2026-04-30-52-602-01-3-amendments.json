@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-31T04:24:09.522Z",
+    "validatedAt": "2026-12-31T04:29:48.336Z",
     "totalOperations": 230,
     "appliedOperations": 228,
     "skippedOperations": [
@@ -5768,8 +5768,8 @@
       "quotes": [
         "Закона за противодействие на корупцията сред лица, заемащи публични длъжности"
       ],
-      "beforeHash": "2e9b3c16958c3322c968a30a01ed5c273a21e20acb53fb2678b481adc8db01bf",
-      "afterHash": "f760f27e72e32c22a2c725fe6911e85d131499b2d79c869fe81cfc58540da662",
+      "beforeHash": "fd3f8a6645f1557e5de475e9d388ef685d95b662e326664b620cb8718448ed8a",
+      "afterHash": "1412aff359d3bceefb7d90385e315ece26700479bf224c3ed98de1d6fb2c5b5e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
