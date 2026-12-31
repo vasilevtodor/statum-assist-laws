@@ -2,7 +2,9 @@
   "idMat": "3619",
   "title": "Решение № 7 от 23 април 2007 г. по конституционно дело № 1 от 2007 г.",
   "issuer": "Конституционен съд",
-  "kind": "other",
+  "kind": "court-decision",
   "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3619",
+  "textSha256": "62e7f713891e80055c488f3d3e16af6ad36d7ae98674d27e2d9d2aceaa2a6299",
+  "path": "materials/3619.md",
   "targetLawCodes": []
 }

@@ -15,9 +15,18 @@
       ]
     },
     {
+      "date": "2007-05-11",
+      "path": "versions/2007-05-11.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2007-05-11.diff",
+      "published": "2007-05-08",
+      "issues": [
+        "37/2007"
+      ]
+    },
+    {
       "date": "2007-05-25",
       "path": "versions/2007-05-25.md",
-      "diff_from_prev": "diffs/2007-01-01_to_2007-05-25.diff",
+      "diff_from_prev": "diffs/2007-05-11_to_2007-05-25.diff",
       "published": "2007-05-22",
       "issues": [
         "41/2007"
@@ -239,6 +248,7 @@
       "diff_from_prev": "diffs/2013-12-01_to_2014-01-01.diff",
       "published": "2013-12-20",
       "issues": [
+        "98/2013",
         "101/2013",
         "109/2013"
       ]
