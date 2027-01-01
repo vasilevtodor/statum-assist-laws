@@ -1,0 +1,26 @@
+{
+  "number": 41,
+  "year": 1999,
+  "publishedAt": "1999-05-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199904101",
+      "title": "Закон за уреждане правните последици на бракове, сключени в нарушение на чл. 7 от Семейния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1c8d8bae7a36c162782a84bdc3a173830ab22c1044f0ac1ef2f22bacc7ebbb87",
+      "path": "materials/99199904101.md"
+    },
+    {
+      "idMat": "99199904102",
+      "title": "Закон за ратифициране на изменението на Конвенцията за правата на детето",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
+}
