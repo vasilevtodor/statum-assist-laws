@@ -492,13 +492,22 @@
       "diff_from_prev": "diffs/2024-01-05_to_2024-04-30.diff"
     },
     {
+      "date": "2024-05-01",
+      "path": "versions/2024-05-01.md",
+      "published": "2024-05-01",
+      "issues": [
+        "39/2024"
+      ],
+      "diff_from_prev": "diffs/2024-04-30_to_2024-05-01.diff"
+    },
+    {
       "date": "2025-01-01",
       "path": "versions/2025-01-01.md",
       "published": "2024-04-30",
       "issues": [
         "38/2024"
       ],
-      "diff_from_prev": "diffs/2024-04-30_to_2025-01-01.diff"
+      "diff_from_prev": "diffs/2024-05-01_to_2025-01-01.diff"
     },
     {
       "date": "2025-11-25",
