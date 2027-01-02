@@ -14,7 +14,8 @@
       "path": "materials/212720.md",
       "targetLawCodes": [
         "ZEZR",
-        "NK2"
+        "NK2",
+        "ZODOV"
       ]
     },
     {
@@ -83,6 +84,8 @@
       "issuer": "Конституционен съд",
       "kind": "court-decision",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=212960",
+      "textSha256": "cd16547aa96e7ead494538057368a48155c1ea9207d2edbe935a71290f49ed45",
+      "path": "materials/212960.md",
       "targetLawCodes": []
     },
     {

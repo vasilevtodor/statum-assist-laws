@@ -10,6 +10,8 @@
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223521",
+      "textSha256": "73dc5409856ab13d0be630a854e5d71e66a8ac1552635ca1481f67fb25561ddf",
+      "path": "materials/223521.md",
       "targetLawCodes": []
     },
     {
@@ -21,7 +23,8 @@
       "textSha256": "aaee93451e5d363773798867ef2df78cfa6898f6e619c45a979aaf4a8c5f9869",
       "path": "materials/223522.md",
       "targetLawCodes": [
-        "KT"
+        "KT",
+        "KSOI"
       ]
     },
     {
@@ -68,7 +71,7 @@
       "idMat": "223760",
       "title": "Решение № 13 от 26 юли 2024 г. по конституционно дело № 1 от 2024 г.",
       "issuer": "Конституционен съд",
-      "kind": "other",
+      "kind": "court-decision",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=223760",
       "targetLawCodes": []
     },
