@@ -1,0 +1,234 @@
+{
+  "number": 110,
+  "year": 2003,
+  "publishedAt": "2003-12-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123364",
+      "title": "Закон за ратифициране на Допълнителния протокол към Наказателната конвенция относно корупцията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123365",
+      "title": "Закон за оттегляне на резервите, направени от Република България в съответствие с чл. 37, ал. 1 от Наказателната конвенция относно корупцията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123365",
+      "textSha256": "9df503f17581ff46eb36e25e8ae9879fe9cb597c33b62f1912b91033bec03030",
+      "path": "materials/123365.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123366",
+      "title": "Решение за разрешаване изпращането на невъоръжени офицери на кадрова военна служба от Въоръжените сили на Република България за военни наблюдатели в Мисията на ООН в Либерия (UNMIL)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123367",
+      "title": "Решение за промени в ръководството на Комисията по икономическата политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123367",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123368",
+      "title": "Решение за попълване състава на Комисията по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123369",
+      "title": "Решение за попълване състава на Комисията по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123369",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123370",
+      "title": "Решение за промени в състава на Комисията по въпросите на гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123371",
+      "title": "Решение за избиране на членове на Висшия съдебен съвет от квотата на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123372",
+      "title": "Указ № 517 за насрочване на нов избор за кмет на кметство в с. Казашка река, община Аврен, област Варна, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123373",
+      "title": "Указ № 518 за насрочване на нов избор за кмет на кметство в с. Поповци, община Габрово, област Габрово, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123373",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123374",
+      "title": "Указ № 519 за насрочване на нов избор за кмет на кметство в с. Отец Кирилово, община Брезово, област Пловдив, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123374",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123375",
+      "title": "Указ № 520 за насрочване на нов избор за кмет на кметство в с. Шаново, община Мъглиж, област Стара Загора, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123376",
+      "title": "Указ № 521 за насрочване на нов избор за кмет на кметство в с. Скобелево, община Ловеч, област Ловеч, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123376",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123377",
+      "title": "Указ № 522 за насрочване на нов избор за кмет на кметство в с. Церово, община Своге, Софийска област, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123377",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123378",
+      "title": "Указ № 523 за насрочване на нов избор за кмет на кметство в с. Веселие, община Приморско, област Бургас, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123378",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123379",
+      "title": "Указ № 524 за насрочване на нов избор за кмет на кметство в с. Върбово, община Харманли, област Хасково, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123379",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123380",
+      "title": "Указ № 525 за насрочване на нов избор за кмет на кметство в с. Татарево, община Първомай, област Пловдив, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123380",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123381",
+      "title": "Указ № 526 за насрочване на нов избор за кмет на кметство в с. Щерна, община Джебел, област Кърджали, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123382",
+      "title": "Указ № 527 за насрочване на нов избор за кмет на кметство в с. Църквица, община Джебел, област Кърджали, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123382",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123383",
+      "title": "Указ № 528 за насрочване на нов избор за кмет на кметство в с. Козица, община Джебел, област Кърджали, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123384",
+      "title": "Указ № 529 за насрочване на нов избор за кмет на кметство в с. Телчарка, община Джебел, област Кърджали, на 22 февруари 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123384",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123385",
+      "title": "Постановление № 290 от 11 декември 2003 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123385",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123386",
+      "title": "Спогодба между правителството на Република България и правителството на Федерална република Германия за финансово сътрудничество (2002 г.)",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123386",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123387",
+      "title": "Споразумение за предоставяне на безвъзмездна помощ по програма „Превенция и контрол на ХИВ/СПИН в България\" между Глобалния фонд за борба срещу СПИН, туберкулоза и малария и Министерството на здравеопазването на Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123387",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123388",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 1998 г. за кредитиране на банки в левове срещу обезпечение",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123388",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123389",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 1998 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123389",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123390",
+      "title": "Наредба № 12 от 10 декември 2003 г. за начина и реда за определяне на минималната доходност при управление на активите на фондовете за допълнително задължително пенсионно осигуряване, за покриване на разликата до минималната доходност и за формиране и използване на резервите за гарантиране на минималната доходност",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123390",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123391",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 1999 г. за материално стимулиране на обществените възпитатели",
+      "issuer": "Централна комисия за борба срещу противообществените прояви на малолетните и непълнолетните към Министерския съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123391",
+      "targetLawCodes": []
+    }
+  ]
+}

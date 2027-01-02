@@ -1,0 +1,42 @@
+{
+  "number": 107,
+  "year": 2001,
+  "publishedAt": "2001-12-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200110701",
+      "title": "Закон за оттегляне на резервата, направена от Република България в съответствие с чл. 13, ал. 1 от Европейската конвенция за борба с тероризма",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "24b426ee9063c74d57498dacffd80434660ffb58644609eb6ff21fdd1df2044a",
+      "path": "materials/99200110701.md"
+    },
+    {
+      "idMat": "99200110702",
+      "title": "Закон за ратифициране на Финансовия договор между Република България и Европейската инвестиционна банка (България—проект за рехабилитация на пътища)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200110703",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Словашката република за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200110704",
+      "title": "Закон за ратифициране на Договора между Република България и Украйна за социално осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
+}
